@@ -52,6 +52,7 @@ const review = z.object({
   reviewer: z.string().default(''),
   reviewer_credential: z.string().default(''),
   reviewed_at: z.string().default(''),
+  editorial_review_confirmed_at: z.string().date().optional(),
 }).passthrough();
 
 const changelogEntry = z.object({ date: z.string(), change: z.string() });

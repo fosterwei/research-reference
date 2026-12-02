@@ -42,6 +42,8 @@
     .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16.5rem, 21rem); gap: clamp(2rem, 6vw, 5rem); align-items: start; padding-block: 1.55rem 2.8rem; }
     .status { display: inline-block; margin-bottom: .85rem; padding: .18rem .58rem; color: #244b72; border: 1px solid #c7daeb; border-radius: .25rem; font-size: .75rem; font-weight: 700; background: #e6eff8; }
     .lead { color: var(--muted); margin-top: .65rem; font-size: clamp(1rem, 1.75vw, 1.19rem); }
+    .editorial-review { display: flex; align-items: baseline; flex-wrap: wrap; gap: .5rem; margin-top: .65rem; color: var(--muted); font-size: .85rem; }
+    .editorial-review a { padding: .12rem .5rem; border: 1px solid var(--line); border-radius: .25rem; background: var(--white); font-weight: 650; }
     .quick-heading { margin-top: 1.45rem; font-family: inherit; font-size: .875rem; font-weight: 750; letter-spacing: 0; }
     .quick-facts { margin: .35rem 0 0; }
     .quick-facts > div { border-top: 1px solid #cadbe9; padding-block: .56rem; }

@@ -2,12 +2,16 @@
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Calculators from '../../components/Calculators.astro';
+import { fmtDate } from '../../lib/format';
 import { SITE_NAME, description, imageObjects, isIndexable, lastmod, title } from '../../lib/site';
 import '../../styles/cagrilintide.css';
 
 const entry = await getEntry('compounds', 'cagrilintide');
 if (!entry) throw new Error('Missing Cagrilintide compound record');
 const path = '/compounds/cagrilintide';
+const editorialReviewDate = entry.data.review.editorial_review_confirmed_at;
+const revisionDate = lastmod(entry);
+const showEditorialReview = editorialReviewDate && revisionDate && editorialReviewDate >= revisionDate;
 const faq = [
   {
     "question": "Is cagrilintide a GLP-1 drug?",
@@ -99,6 +103,12 @@ const questions = {
             <p class="status">Not FDA-approved</p>
             <h1 id="page-title">Cagrilintide <span class="title-topics">Dosage, Reconstitution &amp; Safety</span></h1>
             <p class="lead">An investigational drug that mimics amylin, a fullness hormone.</p>
+            {showEditorialReview && (
+              <p class="editorial-review">
+                <a href="#review-details">Editorially reviewed</a>
+                <time datetime={editorialReviewDate}>{fmtDate(editorialReviewDate)}</time>
+              </p>
+            )}
             <h2 class="quick-heading">Quick Answer</h2>
             <dl class="quick-facts">
               <div>
@@ -612,7 +622,11 @@ const questions = {
 
         <section aria-labelledby="sources">
           <h2 id="sources">Sources &amp; Updates</h2>
-          <p class="source-meta">Trial and regulatory sources checked <time datetime="2026-11-30">November 30, 2026</time>. Storage sources checked <time datetime="2026-12-01">December 1, 2026</time>. Phase 2 dose changes verified <time datetime="2026-12-02">December 2, 2026</time>. Trial results come from the original papers and registries. U.S. approval and compounding status come from the FDA. Clinical review of this revised guide is pending.</p>
+          <p class="source-meta" id="review-details">
+            {showEditorialReview && <>Editorial review confirmed on <time datetime={editorialReviewDate}>{fmtDate(editorialReviewDate)}</time>. </>}
+            Clinical review of this revised guide is pending.
+          </p>
+          <p class="source-meta">Trial and regulatory sources checked <time datetime="2026-11-30">November 30, 2026</time>. Storage sources checked <time datetime="2026-12-01">December 1, 2026</time>. Phase 2 dose changes verified <time datetime="2026-12-02">December 2, 2026</time>. Trial results come from the original papers and registries. U.S. approval and compounding status come from the FDA.</p>
           <ol class="sources">
             <li id="source-1"><a rel="nofollow noopener" href="https://pubmed.ncbi.nlm.nih.gov/34798060/">Lau et al., phase 2 cagrilintide dose-finding trial</a>. <cite>The Lancet</cite>, 2021.</li>
             <li id="source-2"><a rel="nofollow noopener" href="https://mediacenteratypon.nejmgroup-production.org/NEJMoa2502081.pdf">Garvey et al., REDEFINE 1 randomized trial (PDF)</a>. <cite>New England Journal of Medicine</cite>, 2025.</li>
