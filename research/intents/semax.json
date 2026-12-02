@@ -10,7 +10,7 @@
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "h1": "Semax: nasal spray doses in studies and in practice, side effects, how it works, and the Russian trials behind it",
+  "h1": "Semax Nasal Drops, Dosage, Side Effects and Focus",
   "queries": [
     {
       "query": "semax",
@@ -22,8 +22,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Semax is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does Semax improve focus?"
     },
     {
       "query": "semax nasal spray",
@@ -36,8 +36,8 @@
       "intent": "informational",
       "policy": "evidence-with-boundary",
       "section": "reconstitution",
-      "heading": "Semax as a nasal solution: concentrations and what a spray delivers",
-      "boundary": "Concentrations and delivered amounts are arithmetic. Which product or amount anyone uses is not decided here."
+      "heading": "Nasal drops, sprays and reconstitution",
+      "boundary": "Drop volume is product-specific. The registered drops are ready to use and a spray requires its own actuation volume."
     },
     {
       "query": "semax peptide",
@@ -49,8 +49,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Semax is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does Semax improve focus?"
     },
     {
       "query": "semax reddit",
@@ -62,8 +62,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "Human studies on focus and stroke recovery"
     },
     {
       "query": "semax vs selank",
@@ -75,8 +75,8 @@
       },
       "intent": "informational",
       "policy": "redirect",
-      "section": "compare",
-      "heading": "Other compounds in its class",
+      "section": "comparisons",
+      "heading": "Semax vs Selank and N-acetyl Semax amidate",
       "target": "/compare/selank-vs-semax"
     },
     {
@@ -89,9 +89,9 @@
       },
       "intent": "informational",
       "policy": "answer",
-      "section": "protocol",
-      "heading": "Semax dosing: what the human studies gave",
-      "boundary": "These are doses from Russian clinical studies of stroke and other indications, and from rats. No trial has tested a Semax dose for cognition in healthy adults; the 200 to 600 microgram figures that circulate follow the Russian 0.1 percent label loosely."
+      "section": "dosage",
+      "heading": "Semax dosage chart and study schedule",
+      "boundary": "Russian product labels and doses reported in human studies are separately identified. No established dose for sustained attention in healthy adults."
     },
     {
       "query": "semax side effects",
@@ -103,8 +103,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects have been reported?"
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking"
     },
     {
       "query": "n-acetyl semax amidate",
@@ -116,8 +116,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "comparisons",
+      "heading": "Semax vs Selank and N-acetyl Semax amidate"
     },
     {
       "query": "what is semax",
@@ -129,8 +129,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Semax is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does Semax improve focus?"
     },
     {
       "query": "semax half life",
@@ -143,8 +143,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "How fast does Semax work?",
-      "answer": "The peptide is cleared within minutes; effects in animals persist for hours through gene-expression changes. Users report effects within fifteen to thirty minutes lasting several hours. Nothing has been measured in healthy adults."
+      "heading": "What is the human half-life of Semax?"
     },
     {
       "query": "semax nootropic",
@@ -156,8 +155,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "who",
-      "heading": "Who Semax is discussed for, and the cautions that recur"
+      "section": "clinical-evidence",
+      "heading": "Human studies on focus and stroke recovery"
     },
     {
       "query": "semax adhd",
@@ -169,8 +168,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Is Semax approved anywhere?"
+      "section": "eligibility",
+      "heading": "Who was studied and who should avoid it?"
     },
     {
       "query": "semax depression",
@@ -182,8 +181,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "mechanism",
-      "heading": "How Semax is thought to work"
+      "section": "eligibility",
+      "heading": "Who was studied and who should avoid it?"
     },
     {
       "query": "semax before and after",
@@ -195,52 +194,28 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "Human studies on focus and stroke recovery"
     }
   ],
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
-    "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
+    "dosage",
     "reconstitution",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "storage",
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "competitors": [
     {
       "url": "https://www.peptidedosingprotocols.com/protocol/semax",
@@ -264,6 +239,17 @@
       "source": "SERP top result, not fetched"
     }
   ],
-  "information_gain": "The only page on this SERP that separates the Russian 0.1 and 1 percent products and their label indications from what circulates as a nootropic, quotes the indexed Russian trials with their sample sizes, and states why a registered medicine shows one indexed randomized trial: the evidence is largely outside English-language indexes and unreplicated elsewhere.",
-  "serp_format_rewarded": "Long-form explainer; vendor and dosing-guide pages dominate, with one pharmacy page and one authority page absent"
+  "information_gain": "Matches each Russian nasal-drop strength to its registered label, separates MRI signals from everyday focus and compares the original microgram unit with the translated abstract.",
+  "serp_format_rewarded": "Long-form explainer; vendor and dosing-guide pages dominate, with one pharmacy page and one authority page absent",
+  "updated": "2026-12-02",
+  "sources_checked": [
+    "https://www.lsgeotar.ru/drugs/semax-BAZ7",
+    "https://www.lsgeotar.ru/drugs/semax-BAo1",
+    "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy-appendix-b.pdf#page=8",
+    "https://www.fda.gov/media/193348/download",
+    "https://ekf.folium.ru/index.php/ekf/article/view/1819",
+    "https://pubmed.ncbi.nlm.nih.gov/30225715/",
+    "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+    "https://poisonhelp.hrsa.gov/sites/default/files/poisonhelp/resources/brochure_poison-help-overview.pdf#page=5"
+  ]
 }
