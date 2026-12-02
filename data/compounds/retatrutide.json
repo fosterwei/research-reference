@@ -9,10 +9,10 @@
   "slug": "retatrutide",
   "status": "draft",
   "evidence_tier": "human-clinical-trial",
-  "summary": "Retatrutide is a peptide in the incretin & amylin analogs class (GIP, GLP-1 and glucagon receptor triple agonist). Europe PMC indexes 197 publications naming it or a listed alias in a title or abstract, including 7 randomized controlled trials and 9 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "Retatrutide is an investigational weekly injection that acts on three hormone receptors. In TRIUMPH-1, adults without diabetes assigned to the highest dose lost an average of 25.0% of their starting weight over 80 weeks. The placebo group lost 3.9%.",
   "seo": {
-    "title": "Retatrutide Dosage, Trial Results and Side Effects",
-    "description": "Retatrutide doses as the trials gave them, weight loss at 24 and 48 weeks for every dose group, side effects, and each registered trial by its number."
+    "title": "Retatrutide Dosage Chart, Weight Loss and Side Effects",
+    "description": "Compare retatrutide trial doses by week, weight loss versus placebo, side-effect rates and FDA status. Check what trial findings mean for vials sold online."
   },
   "attributes": {
     "routes_studied": [
@@ -65,16 +65,6 @@
         "source_excerpt": "TRIUMPH consists of four Phase 3, multicenter, randomized, double-blind studies assessing weekly subcutaneous retatrutide compared to placebo, in conjunction with healthy diet and physical activity in over 5800 participants.",
         "drafting": "extractive",
         "plain": "TRIUMPH is a set of four phase 3 placebo-controlled trials in over 5800 people testing weekly retatrutide injections under the skin alongside diet and exercise; this 2025 paper describes the design, with no results yet."
-      },
-      {
-        "value": "Animal study, 2026: administration by oral route reported. Recent evidence reinforces this framework: the SOUL trial established cardiovascular superiority for oral semaglutide, extending disease-modifying properties beyond injectable formulations, while Phase 3 TRIUMPH data position retatrutide as an emerging triple-agonist candidate awaiting cardiovascular outcome data.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42649514"
-        ],
-        "source_excerpt": "Recent evidence reinforces this framework: the SOUL trial established cardiovascular superiority for oral semaglutide, extending disease-modifying properties beyond injectable formulations, while Phase 3 TRIUMPH data position retatrutide as an emerging triple-agonist candidate awaiting cardiovascular outcome data.",
-        "drafting": "extractive",
-        "plain": "Background: a 2026 review, not an animal or human study of retatrutide, noted that oral semaglutide showed heart benefits in the SOUL trial and that retatrutide still awaits heart outcome data. It reports no oral use of retatrutide."
       }
     ],
     "study_doses": [
@@ -440,9 +430,11 @@
     "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "ChEMBL CHEMBL5095485: maximum clinical phase 3. Jurisdiction-level status pending human review.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": []
+        "value": "FDA lists retatrutide as outside the federal compounding pathways and states it is not a component of an approved drug.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "fda-unapproved-glp1"
+        ]
       }
     ],
     "evidence_table": [
@@ -825,27 +817,6 @@
         "plain": "In a 2026 study of human heart tissue strips tested in a lab (Neumann), retatrutide increased the force of contraction more strongly when the drug cilostamide (1 µM) was also present."
       },
       {
-        "value": "Animal study, 2026: Recent evidence reinforces this framework: the SOUL trial established cardiovascular superiority for oral semaglutide, extending disease-modifying properties beyond injectable formulations, while Phase 3 TRIUMPH data position retatrutide as an emerging triple-agonist candidate awaiting cardiovascular outcome data.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42649514"
-        ],
-        "source_excerpt": "Recent evidence reinforces this framework: the SOUL trial established cardiovascular superiority for oral semaglutide, extending disease-modifying properties beyond injectable formulations, while Phase 3 TRIUMPH data position retatrutide as an emerging triple-agonist candidate awaiting cardiovascular outcome data.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Koca 2026",
-          "year": "2026",
-          "design": "Animal study",
-          "n": null,
-          "species": "not indexed",
-          "dose": "not stated in abstract",
-          "route": "oral",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background: a 2026 review (Koca), not an animal or human study of retatrutide, noted oral semaglutide's heart benefit in the SOUL trial and that retatrutide still awaits heart outcome data."
-      },
-      {
         "value": "Animal study, mice, 2026: In the UUO model, semaglutide effects were associated with PI3K-AKT inhibition, tirzepatide effects with PI3K-AKT inhibition and PPAR pathway activation, and retatrutide effects with concurrent inhibition of both PI3K-AKT and NF-κB pathways.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
@@ -973,6 +944,119 @@
       }
     ],
     "protocol": [
+      {
+        "value": "TRIUMPH-1 assigned this group a target of 4 mg of retatrutide once weekly.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-41090431",
+          "triumph-1-nejm-2026",
+          "lilly-triumph-1-design"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "4 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "80-week TRIUMPH-1 primary period",
+          "population": "Adults with obesity or overweight without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "pmid-41090431",
+          "end_week": 80,
+          "steps": [
+            {
+              "week": 0,
+              "amount": 2
+            },
+            {
+              "week": 4,
+              "amount": 4
+            }
+          ]
+        }
+      },
+      {
+        "value": "TRIUMPH-1 assigned this group a target of 9 mg of retatrutide once weekly.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-41090431",
+          "triumph-1-nejm-2026",
+          "lilly-triumph-1-design"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "9 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "80-week TRIUMPH-1 primary period",
+          "population": "Adults with obesity or overweight without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "pmid-41090431",
+          "end_week": 80,
+          "steps": [
+            {
+              "week": 0,
+              "amount": 2
+            },
+            {
+              "week": 4,
+              "amount": 4
+            },
+            {
+              "week": 8,
+              "amount": 6
+            },
+            {
+              "week": 12,
+              "amount": 9
+            }
+          ]
+        }
+      },
+      {
+        "value": "TRIUMPH-1 assigned this group a target of 12 mg of retatrutide once weekly.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-41090431",
+          "triumph-1-nejm-2026",
+          "lilly-triumph-1-design"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "12 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "80-week TRIUMPH-1 primary period",
+          "population": "Adults with obesity or overweight without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "pmid-41090431",
+          "end_week": 80,
+          "steps": [
+            {
+              "week": 0,
+              "amount": 2
+            },
+            {
+              "week": 4,
+              "amount": 4
+            },
+            {
+              "week": 8,
+              "amount": 6
+            },
+            {
+              "week": 12,
+              "amount": 9
+            },
+            {
+              "week": 16,
+              "amount": 12
+            }
+          ]
+        }
+      },
       {
         "value": "Phase 2 obesity trial, n=338, 2023: 2 mg initial dose in the 4 mg, 8 mg and 12 mg arms: Participants were randomly assigned in a 2:1:1:1:1:2:2 ratio to receive subcutaneous retatrutide (1 mg, 4 mg [initial dose, 2 mg], 4 mg [initial dose, 4 mg], 8 mg [initial dose, 2 mg], 8 mg [initial dose, 4 mg], or 12 mg [initial dose, 2 mg]) or placebo once weekly for 48 weeks.",
         "evidence_label": "human-clinical-trial",
@@ -1139,9 +1223,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports weight-normalized doses for Retatrutide.",
-    "No study in this record's ledger reports dose-escalation schedules for Retatrutide.",
-    "No study in this record's ledger reports interactions with other agents for Retatrutide."
+    "What longer-term outcomes follow treatment beyond the selected 104-week extension?",
+    "How do retatrutide and approved medicines compare in a randomized head-to-head trial of similar patients?",
+    "What evidence establishes safety when retatrutide is used alongside another incretin treatment?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -1149,23 +1233,116 @@
   },
   "faq": [
     {
-      "question": "Has Retatrutide been tested in humans?",
-      "answer": "Yes. Europe PMC indexes 9 clinical trials and 7 randomized controlled trials naming Retatrutide or a listed alias in the title or abstract. The evidence table above lists the ones in this record's ledger with their design and sample size; check the study name, since an alias can refer to a different formulation of the same molecule."
+      "question": "Why do I see both 25% and 28.3% weight loss?",
+      "answer": "Both are averages reported for the TRIUMPH-1 12 mg group at week 80. The 25.0% estimate includes treatment discontinuation and other weight-management treatment. The 28.3% estimate models continued treatment without prohibited medicines. Compare the same analysis across groups."
     },
     {
-      "question": "What kind of evidence exists for Retatrutide?",
-      "answer": "The strongest tier is human clinical trial: human clinical trials. Every claim on this page carries its own tier, because a compound with one human trial and forty animal studies is described by both facts, not the better one."
+      "question": "Can a U.S. pharmacy compound retatrutide?",
+      "answer": "FDA says federal law does not allow retatrutide to be used in compounding."
     },
     {
-      "question": "Is Retatrutide an approved medicine?",
-      "answer": "ChEMBL records CHEMBL5095485 at maximum clinical phase 3, with no approval recorded. Approval status differs by jurisdiction and is pending human review on this record."
+      "question": "Does the 12 mg group mean participants started at 12 mg?",
+      "answer": "No. In TRIUMPH-1 that was the assigned target. Participants began on the lower trial dose and escalated every four weeks toward their assigned target."
     },
     {
-      "question": "Which species has Retatrutide been studied in?",
-      "answer": "Studies in this record's ledger report work in: Humans, Mice, Rats. Findings in one species do not transfer to another, and weight-normalized doses in particular do not scale linearly between them."
+      "question": "Can I use the calculator to decide how much water to add?",
+      "answer": "The <a href=\"#calculator\">reconstitution calculator</a> works with a known volume and mass. It cannot verify how to prepare a retatrutide vial or determine a personal dose."
+    },
+    {
+      "question": "How long does a mixed retatrutide vial last in the fridge?",
+      "answer": "The checked sources provide no validated refrigerated shelf life for a consumer-mixed retatrutide vial. For study material, contact the dispensing site with the product label."
     }
   ],
   "sources": [
+    {
+      "id": "triumph-1-nejm-2026",
+      "title": "TRIUMPH-1. Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity (Figure 1 and safety results)",
+      "url": "https://doi.org/10.1056/NEJMoa2604169",
+      "published": "2026-11-05",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "fda-unapproved-glp1",
+      "title": "FDA concerns about unapproved GLP-1 drugs for weight loss (section on retatrutide and compounding) (accessed 2 December 2026)",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "published": "2026-12-02",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "triumph-1-lilly",
+      "title": "Lilly medical information on TRIUMPH-1 (Figure 1, design and Table 3, safety) (accessed 2 December 2026)",
+      "url": "https://www.lilly.com/hcp/medical-information/answers/what-are-the-results-of-retatrutide-from-triumph-1-in-participants-with-obesity-or-overweight-without-type-2-diabetes-386151",
+      "published": "2026-12-02",
+      "kind": "manufacturer",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "retatrutide-phase2-protocol",
+      "title": "Retatrutide phase 2 protocol J1I-MC-GZBF, amendment b, section 6.2 (storage and handling)",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/60/NCT04881760/Prot_000.pdf#page=44",
+      "published": "2022-08-29",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "pmid-42810372",
+      "title": "TRIUMPH-2. Retatrutide in adults with obesity and type 2 diabetes (Findings)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42810372/",
+      "published": "2026-10-10",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "niddk-weight-management",
+      "title": "NIDDK prescription medications for overweight and obesity, approved weight-management products (accessed 2 December 2026)",
+      "url": "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity",
+      "published": "2026-12-02",
+      "kind": "other",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "lilly-triumph-1-design",
+      "title": "Lilly TRIUMPH-1 results and dose escalation in About TRIUMPH-1",
+      "url": "https://investor.lilly.com/node/54321/pdf",
+      "published": "2026-05-21",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "retatrutide-nct05929066",
+      "title": "ClinicalTrials.gov NCT05929066, TRIUMPH-1 eligibility and interventions",
+      "url": "https://clinicaltrials.gov/study/NCT05929066",
+      "published": "2023-07-03",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "cfr-211-167",
+      "title": "21 CFR 211.167, special testing requirements for sterile or pyrogen-free batches (accessed 2 December 2026)",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/subpart-I/section-211.167",
+      "published": "2026-12-02",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "sia-retatrutide",
+      "title": "Sport Integrity Australia, retatrutide and contamination risks for athletes (accessed 2 December 2026)",
+      "url": "https://www.sportintegrity.gov.au/what-we-do/anti-doping/substance-education/retatrutide",
+      "published": "2026-12-02",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "fda-zepbound-approval",
+      "title": "FDA approval of Zepbound injection for adult chronic weight management",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management",
+      "published": "2023-11-08",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-wegovy-approval",
+      "title": "FDA approval of Wegovy injection for adult chronic weight management",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215256Orig1s000Approv.pdf",
+      "published": "2021-06-04",
+      "kind": "regulatory"
+    },
     {
       "id": "doi-10-22541-authorea-15008173-v1",
       "title": "From Potency Ratios to Target Engagement: Translational Identifiability of Multi-Incretin Receptor Balance",
@@ -1184,13 +1361,6 @@
       "id": "pmid-42669023",
       "title": "Online-Sourced Retatrutide Complicating Impending Diabetic Ketoacidosis in a Patient With Type 1 Diabetes and Concurrent Shigella Gastroenteritis.",
       "url": "https://europepmc.org/article/MED/42669023",
-      "published": "2026-08-26",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-42649514",
-      "title": "Disease-modifying anti-diabetic drugs (DMADDs): bridging the SIMPLE approach to disease interception.",
-      "url": "https://europepmc.org/article/MED/42649514",
       "published": "2026-08-26",
       "kind": "peer-reviewed"
     },
@@ -1427,7 +1597,7 @@
     }
   ],
   "related": [],
-  "uniqueness_pct": 86.7,
+  "uniqueness_pct": 97.0,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1436,10 +1606,6 @@
     "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
-    {
-      "date": "2026-11-20",
-      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
-    },
     {
       "date": "2026-09-14",
       "change": "Evidence fetched from Europe PMC and ChEMBL by scripts/fetch_evidence.py; claims not yet written."
@@ -1513,6 +1679,10 @@
       "change": "Corrected extracted study durations that included participant ages."
     },
     {
+      "date": "2026-11-20",
+      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
+    },
+    {
       "date": "2026-11-24",
       "change": "Added mg/mcg switching, selectable syringe capacity, and a volume-first result with a fill gauge to the calculator."
     },
@@ -1523,38 +1693,144 @@
     {
       "date": "2026-11-30",
       "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Added TRIUMPH-1 and TRIUMPH-2 results, the phase 3 week-by-week dose chart, side-effect comparisons, FDA status and format-specific storage answers. Removed an oral semaglutide finding previously attributed to retatrutide."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "Retatrutide in two minutes",
-      "lede": "What it is, what the best-evidenced number actually says, and what has not happened yet.",
-      "html": "<p>Retatrutide, developed as LY3437943, activates three receptors at once: the glucose-dependent insulinotropic polypeptide receptor, the glucagon-like peptide-1 receptor and the glucagon receptor. Semaglutide acts on one of those, tirzepatide on two.</p><p><strong>No regulator has approved it, anywhere, for anything.</strong> It is an investigational molecule. Every figure on this page comes from a trial run by or for its developer, and none of those trials was a prescription.</p><p>The largest published obesity trial was phase 2: 338 adults, 48 weeks, once-weekly injection.{{cite:pmid-37366315}} At the highest dose the least-squares mean weight change was -24.2% in the 12-mg group{{cite:pmid-37366315}} against -2.1% in the placebo group{{cite:pmid-37366315}}. That number is real, and it is also a 48-week result at 12&nbsp;mg in a trial of 338 people, which is a narrower claim than the way it usually travels.</p><p>A phase 3 trial in type 2 diabetes has since reported,{{cite:pmid-42250575}} and a four-trial phase 3 programme in obesity is still running.{{cite:pmid-41090431}} Both are tabled below with the registration numbers their own papers declare.</p>"
+      "heading": "Retatrutide at a glance",
+      "html": "<p>Retatrutide is an <b>investigational weekly injection</b> for weight management. FDA has not approved a retatrutide product or a home dosing schedule. {{cite:fda-unapproved-glp1}}</p><ul><li><strong>Results.</strong> Adults without diabetes assigned to 12 mg lost 25.0% of starting weight on average at week 80, versus 3.9% with placebo. {{cite:triumph-1-nejm-2026}}</li><li><strong>Safety.</strong> Nausea affected 42.4% of the 12 mg group and 14.8% on placebo. {{cite:triumph-1-lilly}}</li><li><strong>What to check.</strong> A trial participant can confirm handling with the study site. An online vial has no FDA-approved mixing instructions. {{cite:retatrutide-phase2-protocol}}{{cite:fda-unapproved-glp1}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "assessment",
+        "reference-card",
+        "card"
+      ]
     },
     {
-      "id": "registrations",
-      "heading": "The registered trials, and which have reported",
-      "lede": "Registrations as the published papers declare them, separating trials that have results from trials that only have a design.",
-      "html": "<p>Every row below is a trial registration as stated in the published paper that reports or describes it. The registry pages themselves were not retrieved when this page was built, so the paper is the source and the registry link is a pointer, not a citation.</p><div class='card clip'><div class='tblwrap'><table class='tbl'><caption>Registered retatrutide trials that have a published paper in this record's ledger.</caption><thead><tr><th scope='col'>Registration</th><th scope='col'>What it tested</th><th scope='col'>Phase</th><th scope='col'>People</th><th scope='col'>Reported in</th></tr></thead><tbody><tr><th scope='row' class='study'><a href='https://clinicaltrials.gov/study/NCT04881760' rel='nofollow noopener'>NCT04881760</a></th><td>Retatrutide against placebo for obesity, once weekly for 48 weeks</td><td>2</td><td>338 enrolled</td><td>Jastreboff 2023, <i>New England Journal of Medicine</i>{{cite:pmid-37366315}}</td></tr><tr><th scope='row' class='study'><a href='https://clinicaltrials.gov/study/NCT06354660' rel='nofollow noopener'>NCT06354660</a></th><td>TRANSCEND-T2D-1: retatrutide as monotherapy in type 2 diabetes not controlled by diet and exercise, 40 weeks</td><td>3</td><td>537 randomly assigned, of 930 screened</td><td>Bajaj 2026, <i>The Lancet</i>{{cite:pmid-42250575}}</td></tr><tr><th scope='row' class='study'><a href='https://clinicaltrials.gov/study/NCT04867785' rel='nofollow noopener'>NCT04867785</a></th><td>Body-composition substudy in type 2 diabetes, fat mass by DXA at 36 weeks</td><td>2</td><td>substudy of the phase 2 diabetes trial</td><td>Coskun 2025, <i>The Lancet Diabetes &amp; Endocrinology</i>{{cite:pmid-40609566}}</td></tr></tbody></table></div></div><p>The phase 3 obesity programme, TRIUMPH, is described in a design paper rather than a results paper. It describes four phase 3, multicentre, randomised, double-blind studies comparing weekly retatrutide injections under the skin with placebo, alongside a healthy diet and physical activity, in more than 5800 participants{{cite:pmid-41090431}}, covering obesity, obstructive sleep apnoea and knee osteoarthritis. A design paper states what a trial intends to measure. It is not a result, and nothing about weight loss in those 5,800 people can be read from it.</p><p>The phase 3 diabetes trial states that it is registered with ClinicalTrials.gov as NCT06354660 and has been completed{{cite:pmid-42250575}}.</p>"
+      "id": "safety",
+      "heading": "Retatrutide side effects and safety",
+      "html": "<p>Stomach and bowel symptoms were common in TRIUMPH-1. At the highest assigned dose, <b>about 4 in 10 people experienced nausea</b> and about 1 in 4 experienced vomiting. {{cite:triumph-1-lilly}}</p><div class=\"table-wrap\"><table><caption>TRIUMPH-1 safety population through 80 weeks, adults without diabetes. Percent of each assigned group. {{cite:triumph-1-lilly}}</caption><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">4 mg</th><th scope=\"col\">9 mg</th><th scope=\"col\">12 mg</th><th scope=\"col\">Placebo</th></tr></thead><tbody><tr><th scope=\"row\">Nausea</th><td>28.6%</td><td>38.4%</td><td>42.4%</td><td>14.8%</td></tr><tr><th scope=\"row\">Vomiting</th><td>10.6%</td><td>22.8%</td><td>25.3%</td><td>4.8%</td></tr><tr><th scope=\"row\">Severe or serious gastrointestinal events</th><td>2.6%</td><td>6.0%</td><td>5.2%</td><td>1.4%</td></tr><tr><th scope=\"row\">Stopped study drug because of an adverse event</th><td>4.1%</td><td>6.5%</td><td>11.2%</td><td>4.6%</td></tr></tbody></table></div><h3 id=\"interactions-stacking\">Can retatrutide be stacked with semaglutide or tirzepatide?</h3><p>TRIUMPH-1 compared retatrutide with placebo. It did not test adding it to another weight-loss drug. People already taking a GLP-1 medicine can ask their prescriber about evidence for their exact combination. {{cite:triumph-1-nejm-2026}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions",
+        "combination"
+      ]
     },
     {
-      "id": "trials",
-      "heading": "What the weight-loss numbers were, dose by dose",
-      "lede": "The phase 2 obesity trial at both of its time points, and the phase 3 diabetes trial's blood-sugar result.",
-      "html": "<p>One trial produced the weight-loss figures that circulate: a phase 2, double-blind, placebo-controlled trial of 338 adults with obesity, dosed once weekly for 48 weeks.{{cite:pmid-37366315}} Both time points are given below because the primary endpoint was at 24 weeks and the number people quote is from 48.</p><div class='card clip'><div class='tblwrap'><table class='tbl'><caption>Least-squares mean percentage change in body weight, Jastreboff 2023, n=338. Dose groups are as randomised.{{cite:pmid-37366315}}</caption><thead><tr><th scope='col'>Weekly dose</th><th scope='col'>At 24 weeks</th><th scope='col'>At 48 weeks</th></tr></thead><tbody><tr><th scope='row'>1 mg</th><td>-7.2%</td><td>-8.7%</td></tr><tr><th scope='row'>4 mg (combined)</th><td>-12.9%</td><td>-17.1%</td></tr><tr><th scope='row'>8 mg (combined)</th><td>-17.3%</td><td>-22.8%</td></tr><tr><th scope='row'>12 mg</th><td>-17.5%</td><td>-24.2%</td></tr><tr><th scope='row'>Placebo</th><td>-1.6%</td><td>-2.1%</td></tr></tbody></table></div></div><p>The trial also reported how many people crossed each threshold at 48 weeks. Among those given 12&nbsp;mg, 100%, 93% and 83%{{cite:pmid-37366315}} reached 5%, 10% and 15% weight reduction respectively, against 27%, 9% and 2%{{cite:pmid-37366315}} on placebo.</p><p>One finding is reported in almost no secondary coverage of this trial: heart rate rose in a dose-dependent way, peaking at 24 weeks and declining after that{{cite:pmid-37366315}}. It is in the abstract, it is dose-dependent, and it is the reason the 24-week and 48-week pictures are not the same picture.</p><p>In type 2 diabetes the phase 3 trial measured blood sugar rather than weight as its primary endpoint. Mean HbA1c change from baseline at 40 weeks was -1.69% (SE 0.11) with retatrutide 4 mg, -1.86% (0.10) with 9 mg and -1.94% (0.08) with 12 mg, compared with -0.81% (0.12) with placebo{{cite:pmid-42250575}}. Note that its dose ladder is 4, 9 and 12&nbsp;mg, not the 1, 4, 8 and 12 of the obesity trial.</p>"
+      "id": "approval",
+      "heading": "U.S. approval, compounding and product quality",
+      "html": "<p>As checked on December 2, 2026, FDA says retatrutide <b>cannot be used in compounding</b> under federal law. A listing on a clinic or seller website does not change that status. {{cite:fda-unapproved-glp1}}</p><h3 id=\"purity-coa\">How to read a certificate of analysis</h3><p>Match the certificate’s lot number to the container. Look for separate results for identity, amount, sterility and endotoxins. A purity percentage alone cannot establish sterility, potency in every vial or FDA approval. U.S. manufacturing rules require a separate batch test when a drug is described as sterile or pyrogen-free. {{cite:cfr-211-167}} FDA has warned about retatrutide sold online with research-only labeling. {{cite:fda-unapproved-glp1}}</p><h3>What should athletes check?</h3><p>Check with your national anti-doping organization before using any medicine. Sport Integrity Australia warns that products sold as retatrutide can contain undisclosed prohibited substances. {{cite:sia-retatrutide}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
     },
     {
-      "id": "escalation",
-      "heading": "The escalation schedules the trials used",
-      "lede": "The starting dose changed the side-effect rate, which is why it is reported here and not only the target.",
-      "html": "<p>Nobody in either trial started at the dose they ended on, and the starting dose was not a detail. The phase 2 obesity trial randomised people to six retatrutide arms, and two of its doses were deliberately tested from two different starting points: 1 mg; 4 mg starting at 2 mg; 4 mg starting at 4 mg; 8 mg starting at 2 mg; 8 mg starting at 4 mg; or 12 mg starting at 2 mg{{cite:pmid-37366315}}.</p><p>That design existed to answer a question about tolerability, and it did. Gastrointestinal events were related to dose, mostly mild to moderate in severity, and partly reduced by a lower starting dose (2 mg vs. 4 mg){{cite:pmid-37366315}}. The same target dose was easier to tolerate when approached from 2&nbsp;mg than from 4&nbsp;mg.</p><p>A dose chart that lists only target doses has therefore dropped the variable the trial was built to test.</p>"
+      "id": "clinical-evidence",
+      "heading": "Retatrutide weight loss in human trials",
+      "html": "<p>At week 80, the highest assigned dose in TRIUMPH-1 produced <b>25.0% average weight loss</b>. The analysis counted participants in their assigned groups even if they stopped treatment. {{cite:triumph-1-nejm-2026}}</p><div class=\"table-wrap\"><table><caption>Mean weight loss from baseline at 80 weeks. Each row compares groups within one randomized trial, using the treatment-regimen analysis.</caption><thead><tr><th scope=\"col\">Population and trial</th><th scope=\"col\">4 mg</th><th scope=\"col\">9 mg</th><th scope=\"col\">12 mg</th><th scope=\"col\">Placebo</th></tr></thead><tbody><tr><th scope=\"row\">2,339 adults without diabetes · TRIUMPH-1 {{cite:triumph-1-nejm-2026}}</th><td>17.6%</td><td>23.7%</td><td>25.0%</td><td>3.9%</td></tr><tr><th scope=\"row\">1,152 adults with type 2 diabetes · TRIUMPH-2 {{cite:pmid-42810372}}</th><td>11.9%</td><td>16.8%</td><td>18.8%</td><td>5.1%</td></tr></tbody></table></div><h3 id=\"research-gaps\">What remains uncertain</h3><ul><li>Individual responses varied. An average at week 80 cannot predict a person’s first-month weight change. {{cite:triumph-1-nejm-2026}}</li><li>These studies used a trial-supplied injection. They did not test online powders, tablets, nasal sprays or creams. {{cite:triumph-1-nejm-2026}}{{cite:pmid-42810372}}</li><li>The main 80-week trial did not establish safety over a lifetime of treatment. {{cite:triumph-1-nejm-2026}}</li></ul><dl><dt>Placebo</dt><dd>An injection without the active drug, used as a comparison.</dd><dt>Assigned target dose</dt><dd>The dose researchers planned for a group after escalation. A participant could stop or need a lower dose.</dd></dl>",
+      "legacy_anchors": [
+        "trials",
+        "human-trials",
+        "evidence",
+        "open"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how retatrutide is discussed",
-      "lede": "Each of these appears on a page currently ranking for this compound.",
-      "html": "<p>Four things go wrong repeatedly in how this molecule is written about, and all four are visible in the pages currently ranking for it.</p><ul class='list'><li><strong>Quoting -24.2% as retatrutide's weight loss.</strong> It is the 48-week least-squares mean at 12&nbsp;mg in a 338-person phase 2 trial. At 24 weeks the same group was at -17.5%, and at 1&nbsp;mg the 48-week figure was -8.7%.{{cite:pmid-37366315}}</li><li><strong>Treating a phase 3 registration as a result.</strong> The obesity programme is described in a design paper.{{cite:pmid-41090431}} A trial that has enrolled 5,800 people has not thereby reported anything.</li><li><strong>Printing 12 mg as a dose to take.</strong> In the trial it was a target reached by escalation from 2&nbsp;mg, under supervision, with dropout and adverse events recorded.{{cite:pmid-37366315}}</li><li><strong>Comparing the headline number to tirzepatide's or semaglutide's.</strong> Different trials, different durations, different populations and different endpoints. The arithmetic looks like a comparison and is not one.</li></ul>"
+      "id": "calculator",
+      "heading": "Reconstitution calculator",
+      "html": "<p>The general calculator converts known values. The trials used study-supplied injections. Neither the published schedule nor an online vial label verifies a powder’s identity, concentration or suitability for injection. {{cite:fda-unapproved-glp1}}{{cite:triumph-1-nejm-2026}}</p><p><a href=\"#calculator-example\">See the worked conversion example</a> or <a href=\"#reconstitution\">check which product you have</a>.</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Retatrutide dosage chart and study schedule",
+      "html": "<h3>Why some charts show 8 mg</h3><p>The earlier 48-week phase 2 trial included an 8 mg target. Its groups and dose changes belong to a different trial from TRIUMPH-1. {{cite:pmid-37366315}}{{cite:triumph-1-nejm-2026}}</p>",
+      "legacy_anchors": [
+        "protocol",
+        "doses",
+        "escalation"
+      ],
+      "lede": "TRIUMPH-1 assigned 4, 9 or 12 mg once weekly. Its first scheduled dose was 2 mg, followed by four-week steps up to the assigned target. Permanent reductions were possible. The chart shows what the trial planned. No FDA-approved starting or maintenance dose exists. {{cite:pmid-41090431}}{{cite:lilly-triumph-1-design}}{{cite:fda-unapproved-glp1}}"
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution and product formats",
+      "html": "<p>A public protocol for retatrutide injections does not give a way to prepare online powder for human use. The trial pharmacy supplied and tracked its own study material. {{cite:retatrutide-phase2-protocol}}{{cite:fda-unapproved-glp1}}</p><div class=\"table-wrap\"><table><caption>How to identify the applicable instructions</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">Next step</th></tr></thead><tbody><tr><th scope=\"row\">Investigational injection from a study</th><td>Check the study label and contact the dispensing site for that supply. {{cite:retatrutide-phase2-protocol}}</td></tr><tr><th scope=\"row\">Powder, including a vial sold with bacteriostatic water</th><td>Leave it unmixed. Neither the seller’s mass marking nor a units calculator establishes the contents or a verified diluent volume. {{cite:fda-unapproved-glp1}}</td></tr><tr><th scope=\"row\">An oral, nasal or topical product</th><td>The pivotal studies delivered the drug by injection. They do not validate absorption, instructions or efficacy through another route. {{cite:triumph-1-nejm-2026}}{{cite:pmid-42810372}}</td></tr></tbody></table></div>",
+      "legacy_anchors": [
+        "routes",
+        "reconstitution-math",
+        "method-equipment",
+        "method-recon"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Retatrutide storage and shelf life",
+      "html": "<p>For trial supply, check with the <b>study pharmacy</b>. The phase 2 protocol tells sites to follow labeled storage conditions and monitor shipments. It gives no temperature or expiry date. {{cite:retatrutide-phase2-protocol}}</p><div class=\"table-wrap\"><table><caption>What the checked sources establish for each formulation</caption><thead><tr><th scope=\"col\">Product or state</th><th scope=\"col\">Verified temperature and shelf life</th><th scope=\"col\">If storage is uncertain</th></tr></thead><tbody><tr><th scope=\"row\">Study-supplied injection</th><td>The protocol specifies no temperature or shelf life. Sites follow the labeled storage conditions. {{cite:retatrutide-phase2-protocol}}</td><td>Keep the label and packaging. Contact the site before the next scheduled use.</td></tr><tr><th scope=\"row\">Online powder, unopened or already mixed</th><td>No validated consumer temperature or after-mixing discard period was identified for the exact vial. {{cite:fda-unapproved-glp1}}{{cite:retatrutide-phase2-protocol}}</td><td>Set the vial aside. Refrigeration cannot verify sterility or identity.</td></tr><tr><th scope=\"row\">Oral, nasal or topical preparation</th><td>The pivotal product was injected. Its study documents give no verified temperature or shelf life for these formulations. {{cite:triumph-1-nejm-2026}}{{cite:retatrutide-phase2-protocol}}</td><td>A conclusion would require stability testing on the exact formulation and container.</td></tr></tbody></table></div>"
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who was excluded?",
+      "html": "<p>TRIUMPH-1 included adults with obesity or overweight and a weight-related condition who did not have diabetes. It excluded people with pancreatitis and certain recent cardiovascular events. Those exclusions limit how far its results apply. {{cite:triumph-1-lilly}}{{cite:retatrutide-nct05929066}}</p><p>TRIUMPH-2 separately studied adults with type 2 diabetes. Its 80-week weight outcomes are in the <a href=\"#clinical-evidence\">human evidence table</a>. {{cite:pmid-42810372}}</p>",
+      "legacy_anchors": [
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "How retatrutide works",
+      "html": "<p>Retatrutide is one investigational molecule that activates three hormone receptors involved in metabolism: GIP, GLP-1 and glucagon. Tirzepatide targets GIP and GLP-1. The additional glucagon target explains the term “triple agonist.” It does not tell us how much weight a particular person will lose. {{cite:pmid-41090431}}{{cite:triumph-1-nejm-2026}}</p><h3>How long does retatrutide stay in the body?</h3><p>In an early trial in people with type 2 diabetes, retatrutide had a <b>half-life of about six days</b>. This is the time it takes the concentration in blood to fall by half. {{cite:pmid-36354040}}</p>",
+      "legacy_anchors": [
+        "what"
+      ]
+    },
+    {
+      "id": "timeline",
+      "heading": "When were weight and side effects measured?",
+      "html": "<div class=\"table-wrap\"><table><caption>Study milestones and their meaning</caption><thead><tr><th scope=\"col\">When</th><th scope=\"col\">What researchers measured</th><th scope=\"col\">How to read it</th></tr></thead><tbody><tr><th scope=\"row\">Weeks 24 and 48</th><td>Body-weight change in the phase 2 study. {{cite:pmid-37366315}}</td><td>These were scheduled assessments in separate dose groups.</td></tr><tr><th scope=\"row\">Week 80</th><td>Weight change and safety in TRIUMPH-1. {{cite:triumph-1-nejm-2026}}</td><td>The outcome includes the weeks spent escalating. At week 80, 532 eligible participants entered an extension. {{cite:lilly-triumph-1-design}}</td></tr><tr><th scope=\"row\">Week 104</th><td>Weight was assessed again in the extension subgroup. They had a starting BMI of at least 35 and had tolerated their assigned dose through week 80. {{cite:lilly-triumph-1-design}}</td><td>This selection limits comparison with everyone originally randomized.</td></tr></tbody></table></div><p>Trial monitoring and visit dates do not establish a home monitoring schedule. Participants should use their study site’s contact instructions. {{cite:retatrutide-phase2-protocol}}</p>",
+      "legacy_anchors": [
+        "registrations",
+        "durations",
+        "timelines",
+        "biomarkers"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Missed injection, warm shipment or uncertain exposure",
+      "html": "<ul><li><strong>Missed a trial injection?</strong> Call the study team with the scheduled date and when the last injection occurred. The trial protocol governs your supply. {{cite:retatrutide-phase2-protocol}}</li><li><strong>Study shipment arrived warm?</strong> Keep its package and any temperature indicator. Have the study pharmacy check whether it can still be used. {{cite:retatrutide-phase2-protocol}}</li><li><strong>Already used a vial of uncertain origin?</strong> Contact a clinician or poison center with the packaging, lot and time of exposure. In a medical emergency, call local emergency services. FDA accepts product-quality and adverse-event reports through MedWatch. {{cite:fda-unapproved-glp1}}</li></ul>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
+    },
+    {
+      "id": "comparisons",
+      "heading": "Retatrutide versus tirzepatide and semaglutide",
+      "html": "<p>For people asking which medicines they can discuss with a U.S. prescriber today, Wegovy and Zepbound have FDA-approved weight-management uses. Retatrutide remains investigational. {{cite:fda-unapproved-glp1}}{{cite:niddk-weight-management}}</p><div class=\"table-wrap\"><table><caption>Weight-management options in the United States</caption><thead><tr><th scope=\"col\">Ingredient</th><th scope=\"col\">Product or study</th><th scope=\"col\">Approval status</th></tr></thead><tbody><tr><th scope=\"row\">Retatrutide</th><td>TRIUMPH-1, weekly trial injection</td><td>Investigational. {{cite:triumph-1-nejm-2026}}{{cite:fda-unapproved-glp1}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/tirzepatide\">Tirzepatide</a></th><td>Zepbound injection</td><td>FDA-approved for eligible patients. {{cite:fda-zepbound-approval}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/semaglutide\">Semaglutide</a></th><td>Wegovy injection</td><td>FDA-approved for eligible patients. {{cite:fda-wegovy-approval}}</td></tr></tbody></table></div><p>TRIUMPH-1 used placebo. Its results cannot tell us how retatrutide would compare with an active treatment in the same patients. {{cite:triumph-1-nejm-2026}}</p><p>See the comparisons with <a href=\"/compare/retatrutide-vs-tirzepatide\">tirzepatide</a> and <a href=\"/compare/semaglutide-vs-retatrutide\">semaglutide</a> for the differences between their clinical studies.</p>",
+      "legacy_anchors": [
+        "related",
+        "compare"
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "html": ""
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and updates",
+      "html": ""
     }
-  ]
+  ],
+  "guide_version": 2,
+  "guide_revision": "2026-12-02.1"
 }
