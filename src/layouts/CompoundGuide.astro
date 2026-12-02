@@ -40,7 +40,7 @@ const faq = d.faq.map(({question,answer}) => ({question,answer:cite.tokens(answe
 const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schema.org','@type':'FAQPage',mainEntity:
   faq.map(q => ({'@type':'Question',name:q.question,acceptedAnswer:{'@type':'Answer',text:q.answer}}))}] : [])];
 ---
-<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={schema} fullWidth>
+<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={schema} siteSuffix={`${title(entry)} | ${SITE_NAME}`.length <= 60} fullWidth>
   <article class="compound-guide refreshed-guide">
     <header class="hero-band"><div class="wrap">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/compounds">Compounds</a> / {d.preferred_name}</nav>
@@ -83,6 +83,18 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
     </div>
   </article>
 </Base>
+<script>
+  const contents = document.querySelector<HTMLDetailsElement>('.refreshed-guide .toc-mobile');
+  contents?.addEventListener('click', event => {
+    const link = event.target instanceof Element && event.target.closest<HTMLAnchorElement>('a[href^="#"]');
+    if (!link) return;
+    const heading = document.getElementById(link.hash.slice(1));
+    if (!heading) return;
+    contents.open = false;
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+  });
+</script>
 <style is:global>
   .refreshed-guide .quick-summary li { margin-top: .45rem; }
   .refreshed-guide .section-copy { overflow-x: auto; }
