@@ -12,6 +12,15 @@ const path = '/compounds/cagrilintide';
 const editorialReviewDate = entry.data.review.editorial_review_confirmed_at;
 const revisionDate = lastmod(entry);
 const showEditorialReview = editorialReviewDate && revisionDate && editorialReviewDate >= revisionDate;
+const review = entry.data.review;
+const editorialReviewer = showEditorialReview && review.reviewed_at === editorialReviewDate && review.reviewer
+  ? {
+      '@type': 'Person',
+      name: review.reviewer,
+      honorificSuffix: review.reviewer_credential || undefined,
+      sameAs: typeof review.reviewer_url === 'string' ? review.reviewer_url : undefined,
+    }
+  : undefined;
 const faq = [
   {
     "question": "Is cagrilintide a GLP-1 drug?",
@@ -72,7 +81,7 @@ const article = {
   '@context': 'https://schema.org', '@type': 'Article',
   headline: title(entry), description: description(entry), mainEntityOfPage: new URL(path, Astro.site).href,
   datePublished: entry.data.changelog[0]?.date, dateModified: lastmod(entry),
-  author: organization, publisher: { ...organization, logo: images.logo }, image: images.image,
+  author: organization, editor: editorialReviewer, publisher: { ...organization, logo: images.logo }, image: images.image,
 };
 const breadcrumbs = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -105,7 +114,12 @@ const questions = {
             <p class="lead">An investigational drug that mimics amylin, a fullness hormone.</p>
             {showEditorialReview && (
               <p class="editorial-review">
-                <a href="#review-details">Editorially reviewed</a>
+                <a class="review-tag" href="#review-details">Editorially reviewed</a>
+                {editorialReviewer && (
+                  <span>by <strong>{editorialReviewer.sameAs
+                    ? <a href={editorialReviewer.sameAs} rel="nofollow noopener">{editorialReviewer.name}</a>
+                    : editorialReviewer.name}</strong>{editorialReviewer.honorificSuffix && `, ${editorialReviewer.honorificSuffix}`}</span>
+                )}
                 <time datetime={editorialReviewDate}>{fmtDate(editorialReviewDate)}</time>
               </p>
             )}
