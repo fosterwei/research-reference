@@ -22,7 +22,7 @@ const read = (slug) => {
   return m[1];
 };
 
-function mount(script, values) {
+function mount(script, values, emptyStart = false) {
   const fields = {
     'r-reset': {},
     'r-unit-mcg': { checked: true },
@@ -31,14 +31,16 @@ function mount(script, values) {
   };
   for (const [id, value] of Object.entries(values)) fields[id] = { ...fields[id], value: String(value) };
   const els = Object.fromEntries(Object.entries(fields).map(([id, field]) => [
-    id, { ...field, addEventListener(event, run) { this[event] = run; } },
+    id, { ...field, validity: { badInput: false }, addEventListener(event, run) { this[event] = run; } },
   ]));
   for (const id of ['out', 'current-unit', 'message', 'summary', 'volume', 'reading', 'fill',
     'gauge-max', 'concentration', 'count', 'small-draw']) {
     els[`r-${id}`] = { textContent: '', style: {} };
   }
-  // The standalone calculator has preset fields and no data-empty-start attribute.
-  els['r-out'].hasAttribute = () => false;
+  els['r-out'].hasAttribute = (attribute) => emptyStart && attribute === 'data-empty-start';
+  els['r-reset'].form = { reset() {
+    for (const [id, value] of Object.entries(values)) els[id].value = String(value);
+  } };
   els['c-out'] = { textContent: '' };
   els['v-out'] = { textContent: '' };
   globalThis.document = { getElementById: (id) => els[id] ?? null };
@@ -202,6 +204,29 @@ if (fs.existsSync(CALC_DIR)) {
     if (!/will not take a body weight/i.test(html)) fails.push(`calculators/${slug}: no refusal statement`);
     const m = html.match(/<script type="module">([\s\S]*?)<\/script>/i);
     if (!m) { fails.push(`calculators/${slug}: no inline module script`); continue; }
+    const record = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'data', 'compounds', slug + '.json'), 'utf8'));
+    const attributed = (record.attributes.study_doses ?? []).some((claim) => claim.calculator_doses?.length);
+    if (record.guide_version === 2 && !attributed) {
+      const fields = ['r-mass', 'r-vol', 'r-want'];
+      for (const id of fields) {
+        const tag = html.match(new RegExp('<input\\b[^>]*\\bid="' + id + '"[^>]*>'))?.[0];
+        if (!tag || /\bvalue=/.test(tag)) fails.push(slug + ': expected blank initial ' + id);
+        else pass++;
+      }
+      check(slug + ': worked example is explicitly fictional', html, 'Practice with a fictional vial');
+      check(slug + ': dedicated tool resets to the empty state', html, 'data-empty-start');
+      checkAbsent(slug + ': reset cannot reintroduce example values', html, 'Reset example');
+      checkAbsent(slug + ': no drug-specific preparation schema', html, '"HowTo"');
+      checkAbsent(slug + ': no schedule translated to syringe units', html, 'id="schedule"');
+      checkAbsent(slug + ': no study-dose units chart', html, 'id="chart"');
+      const blank = mount(m[1], { 'r-mass': '', 'r-vol': '', 'r-want': '', 'r-scale': 100 }, true);
+      check(slug + ': blank state shows no result', resultText(blank, 'r-out'), 'The conversion will appear here.');
+      for (const [i, id] of fields.entries()) blank[id].value = ['4', '1', '200'][i];
+      blank['r-want'].input();
+      check(slug + ': neutral table reproduces displayed result', resultText(blank, 'r-out'), '0.05 mL = 5 units on a U-100');
+      blank['r-reset'].click();
+      check(slug + ': reset clears computed result', resultText(blank, 'r-out'), 'The conversion will appear here.');
+    }
     const els = mount(m[1], { 'r-mass': 5, 'r-vol': 2, 'r-want': 250, 'r-scale': 100 });
     const result = resultText(els, 'r-out');
     if (!result.startsWith('0.1 mL = 10 units on a U-100')) {

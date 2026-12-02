@@ -12,6 +12,7 @@
 // Showing what a trial gave is reporting, which is what every record does.
 import Base from '../../layouts/Base.astro';
 import Calculators from '../../components/Calculators.astro';
+import CalculatorExample from '../../components/shared/CalculatorExample.astro';
 import Tier from '../../components/v2/Tier.astro';
 import { records } from '../../lib/collections';
 import {
@@ -41,6 +42,11 @@ const routes = claimRows(entry, 'routes_studied');
 const sources = new Map<string, any>((d.sources ?? []).map((s: any) => [s.id, s]));
 
 const doses = chartDoses(entry);
+// Migrated guides retain the source's route when no injectable mass is attributed.
+const neutralExample = d.guide_version === 2 && doses.length === 0;
+const pageHeading = neutralExample ? `${name} unit calculator` : `${name} dosage calculator`;
+const hasFormats = Array.isArray(d.guide) && d.guide.some((section: { id: string }) => section.id === 'reconstitution');
+const formatsPath = `/compounds/${d.slug}` + (hasFormats ? '#reconstitution' : '');
 
 // A worked example in four steps, using a dose this compound's studies actually
 // used where one exists, so the HowTo below mirrors the visible text exactly.
@@ -64,27 +70,29 @@ const faq: Array<{ q: string; a: string }> = [
     q: `How many units is ${formatDose(exMcg)} of ${name}?`,
     a: `It depends on the concentration. In a hypothetical ${exMg} mg vial with ${exMl} mL of diluent the volume corresponds to ${fmt(exUnits, 2)} units on a U-100 syringe. With ${DILUENT_ML[0]} mL it corresponds to ${fmt(compare.units, 2)} units.`,
   }] : []),
-  { q: 'Does adding more diluent waste the peptide?', a: 'No. The mass in the vial does not change. More diluent spreads the same mass through more liquid, so each dose is a larger, easier-to-measure volume and the vial yields exactly as many doses as before.' },
+  ...(neutralExample ? [{
+    q: 'Which values can I enter?',
+    a: 'Enter the known mass, final volume and mass per draw. The worked example uses a fictional vial. An amount reported for a different formulation or route does not establish an injectable dose.',
+  }] : [{ q: 'Does adding more diluent waste the peptide?', a: 'No. The mass in the vial does not change. More diluent spreads the same mass through more liquid, so each dose is a larger, easier-to-measure volume and the vial yields exactly as many doses as before.' }]),
   { q: 'Why does this page not recommend a dose?', a: 'Because a dose is a clinical decision rather than a division. It depends on why someone is taking something, what else they take and how their kidneys and liver are working, none of which is knowable from a number typed into a box.' },
-  { q: 'Where do the doses in the table come from?', a: `Each is taken from a specific paper indexed in Europe PMC, linked in the source column, and labelled with the kind of study it came from. The full evidence is on the <a href="/compounds/${d.slug}">${name} record</a>.` },
+  { q: 'Where do the doses in the table come from?', a: `${neutralExample ? 'Each row links to the study or product information that reports the amount and identifies the kind of evidence it provides.' : 'Each is taken from a specific paper indexed in Europe PMC, linked in the source column, and labelled with the kind of study it came from.'} The full evidence is on the <a href="/compounds/${d.slug}">${name} record</a>.` },
 ];
-const site = Astro.site?.toString();
 const jsonld = [
-  {
+  ...(neutralExample ? [] : [{
     '@context': 'https://schema.org', '@type': 'HowTo',
     name: `How to work out ${name} syringe units from a vial and a dose`,
     description: `The reconstitution arithmetic for ${name}: vial mass, diluent volume, concentration, volume to draw and units on a U-100 syringe, with a worked example.`,
     tool: [{ '@type': 'HowToTool', name: 'U-100 insulin syringe' }],
     supply: [{ '@type': 'HowToSupply', name: `${name} vial, mass as labelled` }, { '@type': 'HowToSupply', name: 'Diluent, volume as chosen' }],
     step: steps.map((st, i) => ({ '@type': 'HowToStep', position: i + 1, name: st.name, text: st.text, url: new URL(`${path}#steps`, Astro.site).toString() })),
-  },
+  }]),
   {
     '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })),
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-    itemListElement: [{ name: 'Home', path: '/' }, { name: 'Calculators', path: '/calculators' }, { name: `${name} dosage calculator`, path }].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.path, Astro.site).toString() })),
+    itemListElement: [{ name: 'Home', path: '/' }, { name: 'Calculators', path: '/calculators' }, { name: pageHeading, path }].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: new URL(c.path, Astro.site).toString() })),
   },
 ];
 // The reviewed dosing schedule from the compound page, with each single-figure
@@ -97,7 +105,7 @@ const singleMcg = (dose?: string): number | null => {
   const m = (dose ?? '').trim().match(/^(\d+(?:\.\d+)?)\s*(mg|mcg|µg)$/i);
   return m ? Number(m[1]) * (m[2].toLowerCase() === 'mg' ? 1000 : 1) : null;
 };
-const schedule = proto.practical.map((c) => {
+const schedule = (neutralExample ? [] : proto.practical).map((c) => {
   const mcg = singleMcg(c.fields?.dose);
   return { weeks: whenLabel(c.fields?.weeks), dose: c.fields?.dose ?? '—', action: c.fields?.action ?? '', draws: mcg ? VIAL_MG.map((mg) => chartDraw(mcg, mg, SCHED_ML)) : null };
 });
@@ -107,23 +115,33 @@ const drawLabel = (draw: ReturnType<typeof chartDraw>) => {
   if (draw.status === 'over-syringe') return 'Exceeds 1 mL syringe';
   return '—';
 };
-const title = `${name} Dosage Calculator: Units, mg and Reconstitution`;
-const description = `How many syringe units ${name} doses work out to, for 2, 5 and 10 mg vials at 1, 2 or 3 mL of diluent, beside the doses published studies actually used, each one cited.`;
+const title = neutralExample ? `${name} Unit Calculator and Study Doses` : `${name} Dosage Calculator: Units, mg and Reconstitution`;
+const description = neutralExample
+  ? `Convert a known mass and volume with a fictional worked example. Check the original routes, amounts and sources for ${name} studies.`
+  : `How many syringe units ${name} doses work out to, for 2, 5 and 10 mg vials at 1, 2 or 3 mL of diluent, beside the doses published studies actually used, each one cited.`;
 
 ---
 <Base title={title} description={description} path={path} indexable={isIndexable(entry)} siteSuffix={false} jsonld={jsonld}>
-  <article class="prose-page">
+  <article class="prose-page compound-calculator">
     <p class="eyebrow"><a href="/calculators">Calculators</a></p>
-    <h1>{name} dosage calculator</h1>
-    <p class="dek">
+    <h1>{pageHeading}</h1>
+    {neutralExample ? (
+      <p class="dek">Enter known amounts to calculate a concentration and volume. The worked example uses a fictional vial. The <a href="#studied">{name} study table</a> keeps each amount in its original context. Check the <a href={formatsPath}>product formats</a> for preparation details.</p>
+    ) : (<p class="dek">
       Enter a vial and a dose and this returns the concentration, the volume and the syringe units.
       Underneath it, the same arithmetic worked out in advance for common vials, and the doses
       published studies of {name} actually used, every one cited. It converts numbers.
       It does not suggest what to take.
-    </p>
+    </p>)}
 
-    <Calculators slug="reconstitution-calculator" />
+    <Calculators slug="reconstitution-calculator" startWithExample={!neutralExample} />
 
+    {neutralExample ? (
+      <section aria-labelledby="steps">
+        <h2 id="steps">How to use the unit calculator</h2>
+        <CalculatorExample />
+      </section>
+    ) : (<Fragment>
     <h2 id="steps">Reconstituting {name}: the arithmetic in four steps</h2>
     <p class="prose">
       The example uses a hypothetical {exMg}&nbsp;mg vial, {exMl}&nbsp;mL of diluent and a mass of
@@ -132,6 +150,7 @@ const description = `How many syringe units ${name} doses work out to, for 2, 5 
     <ol class="list steps">
       {steps.map((st) => <li><strong>{st.name}.</strong> {st.text}</li>)}
     </ol>
+    </Fragment>)}
 
     {doses.length > 0 && (
       <Fragment>
@@ -252,13 +271,13 @@ const description = `How many syringe units ${name} doses work out to, for 2, 5 
 
     {durations.length > 0 && (
       <Fragment>
-        <h2 id="howlong">How long studies ran, and how far a vial goes</h2>
-        <p class="prose">
+        <h2 id="howlong">{neutralExample ? "How long the studies ran" : "How long studies ran, and how far a vial goes"}</h2>
+        {neutralExample ? <p class="prose">Each time point belongs to the study and route cited below.</p> : (<p class="prose">
           A vial lasts for a number of draws, not a number of weeks: divide the mass in the vial by the
           mass per draw and round down, which the <a href="/tools/vial-planner">vial planner</a> does.
           How long that represents depends on frequency. For context, these are the durations studies of
           {' '}{name} actually ran for.
-        </p>
+        </p>)}
         <ul class="list">{durations.slice(0, 5).map((r) => <li>{r.display ?? r.value} <small><SourceIds ids={r.sourceIds} sources={sources} /></small></li>)}</ul>
       </Fragment>
     )}
@@ -266,11 +285,11 @@ const description = `How many syringe units ${name} doses work out to, for 2, 5 
     {storage.length > 0 && (
       <Fragment>
         <h2 id="storage">Storage and stability, as published</h2>
-        <p class="prose">
+        {neutralExample ? <p class="prose">Each temperature or expiry applies to the product and condition named in its source.</p> : (<p class="prose">
           Reconstitution starts a clock. These are the storage and stability conditions stated in papers
           in this ledger. They describe what the study did, which is not the same as a shelf life for a
           vial in your fridge.
-        </p>
+        </p>)}
         <ul class="list">{storage.slice(0, 6).map((r) => <li>{r.display ?? r.value} <small><SourceIds ids={r.sourceIds} sources={sources} /></small></li>)}</ul>
       </Fragment>
     )}
@@ -278,7 +297,7 @@ const description = `How many syringe units ${name} doses work out to, for 2, 5 
     {routes.length > 0 && (
       <Fragment>
         <h2 id="routes">How {name} was given</h2>
-        <p class="prose">The route changes what a dose means. The same number given intravenously and subcutaneously is not the same exposure.</p>
+        <p class="prose">{neutralExample ? "Keep each amount with its original route and formulation." : "The route changes what a dose means. The same number given intravenously and subcutaneously is not the same exposure."}</p>
         <ul class="list">{routes.slice(0, 6).map((r) => <li>{r.display ?? r.value} <small><SourceIds ids={r.sourceIds} sources={sources} /></small></li>)}</ul>
       </Fragment>
     )}
@@ -306,3 +325,7 @@ const description = `How many syringe units ${name} doses work out to, for 2, 5 
     </ul>
   </article>
 </Base>
+<style is:global>
+  .compound-calculator .tblwrap { max-width: 100%; overflow-x: auto; }
+  .compound-calculator .tbl a { overflow-wrap: anywhere; }
+</style>
