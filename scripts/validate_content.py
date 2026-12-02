@@ -343,6 +343,14 @@ def check_review(record: dict, path: pathlib.Path, report: Report, gated: bool) 
             report.error(path, "a named review.reviewer needs review.reviewer_credential")
         if review.get("author") and review.get("author") == review.get("reviewer"):
             report.error(path, "review.reviewer must differ from review.author")
+    if record.get("type") == "compound" and ("editorial_review_confirmed_at" in review or "editorial_review_revision" in review):
+        confirmed = review.get("editorial_review_confirmed_at")
+        if not is_iso_date(confirmed) or confirmed != review.get("reviewed_at"):
+            report.error(path, "editorial confirmation needs matching ISO reviewed_at and editorial_review_confirmed_at")
+        if not all(str(review.get(key) or "").strip() for key in ("reviewer", "reviewer_credential", "editorial_review_revision")) or not record.get("guide_revision"):
+            report.error(path, "editorial confirmation needs a name, credential, signed revision and current guide revision")
+        if not re.fullmatch(r"https://(?:www\.)?linkedin\.com/in/[\w%-]+/?", str(review.get("reviewer_url") or ""), re.ASCII):
+            report.error(path, "editorial confirmation needs the reviewer's HTTPS LinkedIn profile URL")
 
 
 def check_seo(record: dict, path: pathlib.Path, report: Report, gated: bool) -> None:

@@ -21,6 +21,8 @@ import Toc from '../components/v2/Toc.astro';
 import FactTiles from '../components/v2/FactTiles.astro';
 import EvidenceAssessment from '../components/v2/EvidenceAssessment.astro';
 import StatusBar from '../components/v2/StatusBar.astro';
+import EditorialByline from '../components/EditorialByline.astro';
+import { confirmedEditorialReview } from '../lib/editorialReview';
 import EvidenceTable from '../components/v2/EvidenceTable.astro';
 import ClaimCards from '../components/v2/ClaimCards.astro';
 import ClaimTable from '../components/v2/ClaimTable.astro';
@@ -80,6 +82,7 @@ const path = `/compounds/${d.slug}`;
 const guides = await guidesFor(path);
 const guideKind = (g: any) => ({ index: 'Guide index', pillar: 'Topic guide', sub: 'In-depth guide' } as Record<string, string>)[g.data.role] ?? 'Guide';
 const updated = lastmod(entry);
+const credit = confirmedEditorialReview(d.review, d.guide_revision, updated);
 const seen = new Set<string>();
 const jsonld = {
   '@context': 'https://schema.org', '@type': 'Article', headline: title(entry), description: description(entry), dateModified: updated,
@@ -93,7 +96,7 @@ const jsonld = {
   author: d.review.author
     ? { '@type': 'Person', name: d.review.author }
     : { '@type': 'Organization', name: SITE_NAME, url: Astro.site?.toString() },
-  ...(d.review.reviewer ? { reviewedBy: { '@type': 'Person', name: d.review.reviewer, jobTitle: d.review.reviewer_credential, ...(d.review.reviewer_url ? { sameAs: d.review.reviewer_url } : {}) } } : {}),
+  ...(credit ? { editor: credit.person } : !d.guide_revision && d.review.reviewer ? { reviewedBy: { '@type': 'Person', name: d.review.reviewer, jobTitle: d.review.reviewer_credential, ...(d.review.reviewer_url ? { sameAs: d.review.reviewer_url } : {}) } } : {}),
 };
 const breadcrumbs = {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -318,12 +321,13 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
       <p class="dek" set:html={dek} />
       <div class="pills">
         <span class="pill"><Tier tier={d.evidence_tier} /></span>
-        {d.review?.reviewer && <span class="pill">Reviewed <Fragment set:html={timeTag(d.review.reviewed_at)} /></span>}
+        {!d.guide_revision && d.review?.reviewer && <span class="pill">Reviewed <Fragment set:html={timeTag(d.review.reviewed_at)} /></span>}
         <span class="pill">{d.sources.length} sources</span>
         {updated && <span class="pill">Updated <Fragment set:html={timeTag(updated)} /></span>}
         {brandAliases.length > 0 && <span class="pill dashed">Also: {brandAliases.join(', ')}</span>}
       </div>
-      {d.review?.reviewer && (
+      {credit && <EditorialByline credit={credit} details="#changelog" />}
+      {!d.guide_revision && d.review?.reviewer && (
         <p class="byline">Reviewed by <b>{d.review.reviewer_url ? <a href={d.review.reviewer_url} rel="nofollow noopener">{d.review.reviewer}</a> : d.review.reviewer}</b>, {d.review.reviewer_credential}<span class="sep">·</span>Last reviewed <Fragment set:html={timeTag(d.review.reviewed_at)} />{updated && updated !== d.review.reviewed_at && <><span class="sep">·</span>Updated <Fragment set:html={timeTag(updated)} /></>}<span class="sep">·</span><a href="#changelog">What changed</a></p>
       )}
       {hasAnyEvidence && <EvidenceMix rows={fullRows} pubs={pubs} name={d.preferred_name} />}
@@ -352,7 +356,7 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
             </div>
           )}
         </section>
-        <StatusBar review={d.review} status={d.status} sources={d.sources.length} updated={updated} />
+        {!d.guide_revision && <StatusBar review={d.review} status={d.status} sources={d.sources.length} updated={updated} />}
         {intent?.decline_notice && <p class="lede">{intent.decline_notice}</p>}
         {quick
           ? <EditorialSection id={quick.id} heading={kwh(quick.heading)} lede={quick.lede} html={guideHtml(quick)} pending={quick.pending} addedAfterReview={(quick as any).added_after_review} />

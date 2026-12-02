@@ -1,0 +1,21 @@
+<h3 id="calculator-example" tabindex="-1">Reconstitution calculator worked example</h3>
+<p><strong>Practice with a fictional vial.</strong> Enter the first five rows in the <a href="#r-mass">calculator</a>. For mass per draw, select mcg and enter 200, or select mg and enter 0.2. Compare your results with the shaded rows.</p>
+<div class="table-wrap">
+  <table class="numeric-table" aria-describedby="calculator-scale-note">
+    <caption>Example inputs and expected results</caption>
+    <thead><tr><th scope="col">Calculator field or result</th><th scope="col">Worked example</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Vial size (mass in vial)</th><td>4 mg</td></tr>
+      <tr><th scope="row">Diluent added (volume)</th><td>1 mL</td></tr>
+      <tr><th scope="row">Mass per draw</th><td>200 mcg (0.2 mg)</td></tr>
+      <tr><th scope="row">Syringe scale</th><td>U-100 (100 units/mL)</td></tr>
+      <tr><th scope="row">Syringe capacity</th><td>1 mL</td></tr>
+    </tbody>
+    <tbody class="calculator-example-results">
+      <tr><th scope="row">Concentration</th><td>4 mg &divide; 1 mL = <strong>4 mg/mL</strong></td></tr>
+      <tr><th scope="row">Volume to draw</th><td>0.2 mg &divide; 4 mg/mL = <strong>0.05 mL</strong></td></tr>
+      <tr><th scope="row">Syringe units</th><td>0.05 mL &times; 100 units/mL = <strong>5 units on U-100</strong></td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="table-note" id="calculator-scale-note">Syringe units describe the volume on the selected scale. The same 0.05 mL reads 2 units on U-40. <slot /></p>

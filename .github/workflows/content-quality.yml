@@ -55,5 +55,7 @@ jobs:
         run: python3 scripts/check_lastmod.py
       - name: Links resolve, and nothing outbound follows
         run: python3 scripts/check_links.py
+      - name: Compound editorial bylines match the confirmed revisions
+        run: python3 scripts/check_editorial_reviews.py
       - name: Every written page completed the content loop
         run: python3 scripts/loop_status.py --strict

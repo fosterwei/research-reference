@@ -169,10 +169,13 @@ skipped, and the merge carried the gap to `main`.
 
 ## Step 7: human review
 
-The reviewer reads the page on the preview, checks each claim against its
-quoted sentence, its heading and its tier, rules on the `defer-reviewer` items,
-and signs the record. Only then does `status` become `published`, the page
-lose its `noindex`, and the URL enter the sitemap.
+The reviewer reads the identified preview, checks material claims against their sources and resolves the items assigned to them. For compound pages, follow the four-field byline and revision rules in [the content contract](content-contract.md#editorial-review-and-the-compound-byline). Record the actual confirmation in the handoff. Verify the linked name, credential and date on the rebuilt page and the same person in its Article metadata. A pharmacist's protocol review has its own sign-off. Existing indexing behavior is defined in `src/lib/site.ts`.
+
+## Scheduled compound refresh
+
+The active Codex workflow reads the [refresh queue](../research/plans/compound-refresh-2026-12-02.md) and the current contract from the repository. The lead assigns one compound at a time to `compound-research`, then `compound-drafting`, then `compound-audit`. Send corrections to drafting and have audit verify them on the rebuilt revision. Keep one branch and a dated audit per page. Resume an interrupted page before selecting another and check existing branches and PRs to avoid duplicate work.
+
+An audited preview with no unresolved material findings is ready for the human editor. Record its exact revision and link before starting the next page. Track editor confirmation, release and live verification separately. Use the established PR release path after authorization. Verify the deployed canonical, sitemap eligibility, byline and linked assets before recording a page as live.
 
 ## Audit file layout
 
