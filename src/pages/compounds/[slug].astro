@@ -4,12 +4,13 @@
 // a page composes from research/intents/<slug>.json when a map exists.
 import { records } from '../../lib/collections';
 import CompoundV2 from '../../layouts/CompoundV2.astro';
+import CompoundGuide from '../../layouts/CompoundGuide.astro';
 
 export async function getStaticPaths() {
   const entries = await records('compounds');
   // Cagrilintide has its own authored compound page.
-  return entries.filter((entry) => entry.data.slug !== 'cagrilintide').map((entry) => ({ params: { slug: entry.data.slug }, props: { slug: entry.data.slug } }));
+  return entries.filter((entry) => entry.data.slug !== 'cagrilintide').map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
 }
-const { slug } = Astro.props;
+const { entry } = Astro.props;
 ---
-<CompoundV2 slug={slug} />
+{entry.data.guide_version === 2 ? <CompoundGuide entry={entry} /> : <CompoundV2 slug={entry.data.slug} />}

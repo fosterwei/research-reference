@@ -48,6 +48,14 @@ For future template changes, a medical reference page may add `MedicalWebPage` f
 
 Use this for every new or substantially revised `/compounds/{slug}` page. A reader arriving for a dosage, safety, results, preparation or storage question should get an answer or reach it in one tap from the opening. Each section opens with the answer in plain English, immediately followed by the table, steps or comparison needed to use it. Put full study methods and secondary findings after the core answer.
 
+### Editorial review and the compound byline
+
+After the editor or an authorized site owner confirms that a named person reviewed the exact revision, display **Editorially reviewed by [name], credential · review date** under the title. Link the name directly to the reviewer's verified public LinkedIn profile. Use a semantic `time` with its ISO date. Sources & Updates identifies the revision and gives readers its change history. Cagrilintide is the reference implementation.
+
+The human handoff records the compound, preview commit or revision, actual name, credential, LinkedIn profile and date the review was completed. Enter `review.reviewer`, `review.reviewer_credential`, `review.reviewer_url`, `review.reviewed_at` and `review.editorial_review_confirmed_at`. Set `review.editorial_review_revision` to the current `guide_revision`. Advance `guide_revision` for each material change, including a second edit on the same day. Preserve prior signed details in the dated history. A previous signature, a passing automated audit and a confirmed review of another compound do not establish who reviewed this revision.
+
+The shared compound renderer shows the current byline only when the two revision identifiers match, both review dates match, the confirmation covers the latest change, and all four public fields are present. Emit the same person as `Article.editor`, with the credential in `honorificSuffix` and the LinkedIn URL in `sameAs`. An unsigned revision can enter the editor's preview queue. Keep historical reviews dated and keep protocol or clinical sign-off separate. Indexing continues to use the existing record-state and sitemap rules.
+
 ### Research before drafting
 
 1. In `research/intents/<slug>.json`, capture the main entity intent and the material questions found in Google suggestions, related questions or search results. Record what people are trying to do, the best observed answer format and which H2, FAQ or related URL will answer it. Check safety and efficacy first, then access and goal fit, dosage and preparation, compatibility, cost, and storage. Include verified demand where available. Treat suggestions as evidence of a question and record unknown volumes as unknown.

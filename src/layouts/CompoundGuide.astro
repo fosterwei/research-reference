@@ -1,0 +1,94 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Base from './Base.astro';
+import Calculators from '../components/Calculators.astro';
+import CalculatorExample from '../components/shared/CalculatorExample.astro';
+import EditorialByline from '../components/EditorialByline.astro';
+import DoseFigure from '../components/v2/DoseFigure.astro';
+import Sources from '../components/v2/Sources.astro';
+import { confirmedEditorialReview } from '../lib/editorialReview';
+import { citer } from '../lib/cite';
+import { fmtDate } from '../lib/format';
+import { doseFigureGroup, type PClaim } from '../lib/protocol';
+import { SITE_NAME, description, imageObjects, isIndexable, lastmod, title } from '../lib/site';
+import '../styles/cagrilintide.css';
+
+interface Props { entry: CollectionEntry<'compounds'> }
+interface Section { id: string; heading: string; lede?: string; html: string; legacy_anchors?: string[] }
+const { entry } = Astro.props;
+const d = entry.data;
+const sections = d.guide as Section[];
+const [quick, ...body] = sections;
+const path = '/compounds/' + d.slug;
+const date = lastmod(entry);
+const credit = confirmedEditorialReview(d.review, d.guide_revision, date);
+const cite = citer(d.sources);
+const hasCalc = sections.some(s => s.id === 'calculator');
+const exampleParent = sections.some(s => s.id === 'reconstitution') ? 'reconstitution' : 'calculator';
+const jumps = sections.filter(s => ['safety','approval','clinical-evidence','calculator','dosage','reconstitution','storage'].includes(s.id));
+const claims = (d.attributes.protocol ?? []) as PClaim[];
+const figure = doseFigureGroup(claims, d.sources);
+const organization = { '@type': 'Organization', name: SITE_NAME, url: Astro.site?.href };
+const images = imageObjects(Astro.site);
+const article = { '@context':'https://schema.org', '@type':'Article', headline:title(entry), description:description(entry),
+  mainEntityOfPage:new URL(path,Astro.site).href, author:organization, editor:credit?.person,
+  publisher:{ ...organization, logo:images.logo }, image:images.image, datePublished:d.changelog[0]?.date, dateModified:date };
+const trail = [{name:'Home',path:'/'},{name:'Compounds',path:'/compounds'},{name:d.preferred_name,path}];
+const breadcrumbs = { '@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:
+  trail.map((item,i) => ({'@type':'ListItem',position:i+1,name:item.name,item:new URL(item.path,Astro.site).href})) };
+const faq = d.faq.map(({question,answer}) => ({question,answer:cite.tokens(answer)}));
+const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schema.org','@type':'FAQPage',mainEntity:
+  faq.map(q => ({'@type':'Question',name:q.question,acceptedAnswer:{'@type':'Answer',text:q.answer}}))}] : [])];
+---
+<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={schema} fullWidth>
+  <article class="compound-guide refreshed-guide">
+    <header class="hero-band"><div class="wrap">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/compounds">Compounds</a> / {d.preferred_name}</nav>
+      <div class="hero"><section id={quick.id}>
+        <h1>{title(entry).split(' | ')[0]}</h1>
+        {credit ? <EditorialByline credit={credit} /> : <p class="lead">Editorial review pending for this revision.</p>}
+        <h2 class="quick-heading">{quick.heading}</h2>
+        {(quick.legacy_anchors ?? []).map(id => <span id={id} />)}
+        {quick.lede && <p class="lead" set:html={cite.tokens(quick.lede)} />}
+        <div class="quick-summary" set:html={cite.tokens(quick.html)} />
+      </section><nav class="jump" aria-label="Quick links"><p class="jump-title">Jump to an answer</p><ul>
+        {jumps.map(s => <li><a href={'#'+s.id}>{s.heading}</a></li>)}
+      </ul></nav></div>
+    </div></header>
+    <div class="wrap main-grid">
+      <nav class="toc toc-desktop" aria-label="On this page"><p class="toc-title">On this page</p>
+        <ol>{sections.map(s => <li><a href={'#'+s.id}>{s.heading}</a></li>)}</ol>
+      </nav>
+      <div class="content">
+        <details class="toc toc-mobile"><summary>On this page</summary><ol>{sections.map(s => <li><a href={'#'+s.id}>{s.heading}</a></li>)}</ol></details>
+        {body.map(s => <section aria-labelledby={s.id}>
+          {(s.legacy_anchors ?? []).map(id => <span id={id} />)}
+          <h2 id={s.id}>{s.heading}</h2>
+          {s.lede && <p class="section-answer" set:html={cite.tokens(s.lede)} />}
+          {s.id === 'dosage' && figure && <DoseFigure claims={claims} sources={d.sources} name={d.preferred_name} slug={d.slug} />}
+          {s.html && <div class="section-copy" set:html={cite.tokens(s.html)} />}
+          {s.id === 'calculator' && <>
+            <Calculators slug="reconstitution-calculator" headingLevel={3} startWithExample={false} />
+            <p><a href="#calculator-example">Try the worked example</a> · <a href="/tools/reconstitution-calculator">Open the standalone calculator</a></p>
+          </>}
+          {hasCalc && s.id === exampleParent && <CalculatorExample />}
+          {s.id === 'faq' && faq.map(q => <><h3>{q.question}</h3><p set:html={q.answer} /></>)}
+          {s.id === 'sources' && <>
+            <p id="review-details">{credit ? <>Editorial review confirmed on <time datetime={credit.date}>{fmtDate(credit.date)}</time>.</> : 'This revision is awaiting editorial review.'}</p>
+            <Sources sources={d.sources} />
+            <h3 id="changelog">What changed</h3><ul>{[...d.changelog].reverse().map(c => <li><time datetime={c.date}>{fmtDate(c.date)}</time> · {c.change}</li>)}</ul>
+          </>}
+        </section>)}
+      </div>
+    </div>
+  </article>
+</Base>
+<style is:global>
+  .refreshed-guide .quick-summary li { margin-top: .45rem; }
+  .refreshed-guide .section-copy { overflow-x: auto; }
+  .refreshed-guide .section-copy table { margin-block: .9rem; }
+  .refreshed-guide .src-row { margin-block: .6rem; }
+  .refreshed-guide .src-row .n { display: none; }
+  .refreshed-guide .src-row .m { color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
+  .refreshed-guide .content { min-width: 0; }
+</style>
