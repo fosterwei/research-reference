@@ -3,7 +3,7 @@
   "title": "KLOW (GHK-Cu + KPV + BPC-157 + TB-500)",
   "slug": "ghk-cu-kpv-bpc-157-tb-500",
   "status": "draft",
-  "summary": "KLOW is a seller's name for the glow stack with a fourth compound added: GHK-Cu, BPC-157 and TB-500 plus KPV, the tripeptide at the end of alpha-MSH, included for inflammation and the gut. No study has tested any combination of the four, and none has tested the three-compound version either. Each component's research used a route the stack does not: every human study of GHK-Cu applied it topically, the thymosin beta-4 human evidence is eye drops and infusions, BPC-157's human record is two people, and KPV's animal studies deliver it orally inside hydrogels and nanoparticles built to survive digestion and release it at inflamed tissue. KPV's effect also depends on a transporter overexpressed in colon cells, and disappeared in mice lacking it. Adding a fourth untested compound to an untested three multiplies the unknowns, and no published analysis describes four peptides in one solution.",
+  "summary": "KLOW is a seller's name for GHK-Cu, BPC-157, TB-500 and KPV in a blend marketed for skin, injury recovery and the gut. No study identified here tested this four-peptide combination. The copper peptide has been studied in skin products and in a multi-ingredient scalp injection. KPV studies in animals used delivery systems designed to carry the peptide to inflamed gut tissue. These studies leave the effects and stability of the injectable blend unknown.",
   "seo": {
     "title": "KLOW Peptide Dosage: No Combination Data, Four Routes",
     "description": "KLOW blends four peptides, but no study has tested the combination in people. See what dosing evidence exists for each component and why."
@@ -53,6 +53,13 @@
       "url": "https://europepmc.org/article/MED/25826322",
       "published": "2015-05-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "ghk-scalp-combination",
+      "title": "Köse and colleagues (2026) · multicomponent scalp injections in androgenetic alopecia",
+      "url": "https://doi.org/10.1111/jocd.70993",
+      "kind": "peer-reviewed",
+      "published": "2026-06-19"
     }
   ],
   "related": [
@@ -130,7 +137,7 @@
   "open_questions": [
     "No study has tested any combination of these four compounds, or the three-compound version.",
     "No study has injected plain KPV subcutaneously; its animal evidence uses oral delivery inside engineered carriers and depends on the PepT1 transporter in colon cells.",
-    "Every human study of GHK-Cu used a topical route, and the thymosin beta-4 human evidence is eye drops and infusions.",
+    "What does copper tripeptide-1 contribute to an injected scalp mixture? Human data on the multi-ingredient product do not separate its effects.",
     "No published analysis describes the stability of four peptides in one solution.",
     "Whether any of the four reaches its target tissue after subcutaneous injection is unaddressed by the evidence the stack is sold on."
   ],
@@ -170,6 +177,10 @@
     {
       "date": "2026-11-08",
       "change": "Added 18 numbered citation marks to the written sections, each linking a stated finding to the paper it comes from. Sentences that are the page's own reasoning, general background or regulatory status remain unmarked."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Corrected the human GHK-Cu route summary, FAQs and study table to distinguish topical evidence from a 50-person, multi-ingredient scalp injection study (Köse and Borlu, June 2026). This correction awaits editorial review."
     }
   ],
   "components": [
@@ -182,7 +193,8 @@
     {
       "id": "quick-answer",
       "heading": "This four-compound stack in two minutes",
-      "html": "<p><strong>What it is.</strong> The three-compound glow stack with a fourth added: <b>GHK-Cu</b> for skin, <b>TB-500</b> and <b>BPC-157</b> for repair, and <b>KPV</b>, a three-amino-acid fragment of the hormone alpha-MSH, added for inflammation and the gut.</p><p><strong>Nothing has tested any combination of the four.</strong> The three-compound version has not been tested either. The combination ledger here is empty.</p><p><strong>Each component's research used a route this stack does not.</strong> The copper peptide's human studies are creams.{{cite:pmid-42619529}} The thymosin work is eye drops and infusions.{{cite:pmid-25826322}} BPC-157's human record is two people.{{cite:pmid-40131143}} And KPV's animal studies deliver it <b>orally, inside engineered particles and gels built to survive digestion</b> and release it at inflamed tissue.</p><p><strong>That last one is the sharpest mismatch on this site.</strong> KPV's results are as much about the delivery system as about the peptide.</p><p><strong>Adding a fourth compound to an untested three</strong> multiplies what is unknown. No published analysis describes four peptides in one solution.</p>"
+      "html": "<p><strong>What it is.</strong> The three-compound glow stack with a fourth added: <b>GHK-Cu</b> for skin, <b>TB-500</b> and <b>BPC-157</b> for repair, and <b>KPV</b>, a three-amino-acid fragment of the hormone alpha-MSH, added for inflammation and the gut.</p><p><strong>Nothing has tested any combination of the four.</strong> The three-compound version has not been tested either. The combination ledger here is empty.</p><p><strong>Each component's research used a route this stack does not.</strong> Human studies tested topical copper peptides for skin and a multi-ingredient scalp injection for hair loss.{{cite:pmid-42619529}}{{cite:ghk-scalp-combination}} The thymosin work is eye drops and infusions.{{cite:pmid-25826322}} BPC-157's human record is two people.{{cite:pmid-40131143}} And KPV's animal studies deliver it <b>orally, inside engineered particles and gels built to survive digestion</b> and release it at inflamed tissue.</p><p><strong>That last one is the sharpest mismatch on this site.</strong> KPV's results are as much about the delivery system as about the peptide.</p><p><strong>Adding a fourth compound to an untested three</strong> multiplies what is unknown. No published analysis describes four peptides in one solution.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "no-combination-study",
@@ -199,7 +211,8 @@
     {
       "id": "adding-a-fourth",
       "heading": "What adding a fourth compound does to the evidence",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Each component, what its evidence used, and what the stack does.</caption><thead><tr><th scope=\"col\">Component</th><th scope=\"col\">What its studies used</th><th scope=\"col\">What the stack does</th></tr></thead><tbody><tr><td>GHK-Cu</td><td>Topical creams, in every human study{{cite:pmid-42619529}}</td><td>Subcutaneous injection</td></tr><tr><td>TB-500 (thymosin beta-4)</td><td>Eye drops, intravenous infusion, topical dosing of the natural protein{{cite:pmid-25826322}}</td><td>Subcutaneous injection</td></tr><tr><td>BPC-157</td><td>Two people, oral and intravenous; rodents otherwise{{cite:pmid-40131143}}</td><td>Subcutaneous injection</td></tr><tr><td><b>KPV</b></td><td><b>Oral delivery inside hydrogels and nanoparticles built to reach inflamed gut</b></td><td>Subcutaneous injection</td></tr><tr><td>All four together</td><td><b>Nothing</b></td><td>Four injections, or one blend</td></tr></tbody></table></div></div><p>Three compounds with no combination evidence is a gap. Four is the same gap with an extra unknown attached, and the arithmetic does not improve: each addition multiplies the number of interactions nobody has looked at, while adding no evidence of its own.</p><p>There is also a practical question nobody has answered publicly. Four peptides in one solution is a stability problem, and no published analysis describes what happens to these four together, or to their individual concentrations over the time a vial is used.</p><p>The three-compound version of this stack has its own page, with the same route argument at greater length: <a href=\"/stacks/bpc-157-tb-500-ghk-cu\">the glow stack</a>.</p>"
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Each component, what its evidence used, and what the stack does.</caption><thead><tr><th scope=\"col\">Component</th><th scope=\"col\">What its studies used</th><th scope=\"col\">What the stack does</th></tr></thead><tbody><tr><td>GHK-Cu</td><td>Topical creams for skin and a multi-ingredient scalp injection for hair loss. Neither tested KLOW.{{cite:pmid-42619529}}{{cite:ghk-scalp-combination}}</td><td>Subcutaneous injection</td></tr><tr><td>TB-500 (thymosin beta-4)</td><td>Eye drops, intravenous infusion, topical dosing of the natural protein{{cite:pmid-25826322}}</td><td>Subcutaneous injection</td></tr><tr><td>BPC-157</td><td>Two people, oral and intravenous; rodents otherwise{{cite:pmid-40131143}}</td><td>Subcutaneous injection</td></tr><tr><td><b>KPV</b></td><td><b>Oral delivery inside hydrogels and nanoparticles built to reach inflamed gut</b></td><td>Subcutaneous injection</td></tr><tr><td>All four together</td><td><b>Nothing</b></td><td>Four injections, or one blend</td></tr></tbody></table></div></div><p>Three compounds with no combination evidence is a gap. Four is the same gap with an extra unknown attached, and the arithmetic does not improve: each addition multiplies the number of interactions nobody has looked at, while adding no evidence of its own.</p><p>There is also a practical question nobody has answered publicly. Four peptides in one solution is a stability problem, and no published analysis describes what happens to these four together, or to their individual concentrations over the time a vial is used.</p><p>The three-compound version of this stack has its own page, with the same route argument at greater length: <a href=\"/stacks/bpc-157-tb-500-ghk-cu\">the glow stack</a>.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "what-klow-is",
@@ -220,7 +233,8 @@
     {
       "id": "who",
       "heading": "Who this is discussed for, and what is unresolved",
-      "html": "<p><strong>Discussed for:</strong> skin, hair, gut inflammation and recovery at once, which is the appeal of a four-compound stack and also the reason to be careful: a protocol aimed at everything has no endpoint that could fail.</p><p><strong>Studied in:</strong> people using creams, people with dry eye, two people given BPC-157, and rodents given KPV inside engineered carriers.{{cite:pmid-42619529}}{{cite:pmid-25826322}}{{cite:pmid-40131143}}{{cite:pmid-34547895}}{{cite:pmid-34846053}}</p><p>The unresolved questions start with whether any of the four reaches its target after subcutaneous injection, and for KPV specifically whether the PepT1-dependent mechanism that makes it work in the gut means anything at all when it is injected elsewhere.</p>"
+      "html": "<p><strong>Discussed for:</strong> skin, hair, gut inflammation and recovery at once, which is the appeal of a four-compound stack and also the reason to be careful: a protocol aimed at everything has no endpoint that could fail.</p><p><strong>Studied in:</strong> people using copper peptide creams, 50 patients who received a multi-ingredient scalp injection,{{cite:ghk-scalp-combination}} people with dry eye, two people given BPC-157, and rodents given KPV inside engineered carriers.{{cite:pmid-42619529}}{{cite:pmid-25826322}}{{cite:pmid-40131143}}{{cite:pmid-34547895}}{{cite:pmid-34846053}}</p><p>The unresolved questions start with whether any of the four reaches its target after subcutaneous injection, and for KPV specifically whether the PepT1-dependent mechanism that makes it work in the gut means anything at all when it is injected elsewhere.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "status",
@@ -230,7 +244,8 @@
     {
       "id": "mistakes",
       "heading": "Common mistakes in how this stack is discussed",
-      "html": "<ol class=\"list\"><li><strong>Citing KPV's gut results for an injection.</strong> Those studies delivered it orally inside carriers designed to reach the colon, and the effect depends on a transporter in colon cells.{{cite:pmid-27458604}}</li><li><strong>Adding a compound to fix a gap in the evidence.</strong> A fourth untested component does not strengthen an untested three.</li><li><strong>Reading a cosmetic ingredient's safety as an injectable's.</strong> GHK-Cu's record is topical.{{cite:pmid-42619529}}</li><li><strong>Treating TB-500 and thymosin beta-4 as the same thing.</strong> The human evidence belongs to the protein, mostly as eye drops.{{cite:pmid-25826322}}</li><li><strong>Assuming four peptides are stable in one vial.</strong> No published analysis says so.</li><li><strong>Expecting a protocol aimed at everything to be testable.</strong> A stack for skin, gut and recovery at once has no endpoint that could fail.</li></ol>"
+      "html": "<ol class=\"list\"><li><strong>Citing KPV's gut results for an injection.</strong> Those studies delivered it orally inside carriers designed to reach the colon, and the effect depends on a transporter in colon cells.{{cite:pmid-27458604}}</li><li><strong>Adding a compound to fix a gap in the evidence.</strong> A fourth untested component does not strengthen an untested three.</li><li><strong>Reading a cosmetic ingredient's safety as an injectable's.</strong> Topical skin studies and a series of multi-ingredient scalp injections leave the safety of the KLOW blend unknown.{{cite:pmid-42619529}}{{cite:ghk-scalp-combination}}</li><li><strong>Treating TB-500 and thymosin beta-4 as the same thing.</strong> The human evidence belongs to the protein, mostly as eye drops.{{cite:pmid-25826322}}</li><li><strong>Assuming four peptides are stable in one vial.</strong> No published analysis says so.</li><li><strong>Expecting a protocol aimed at everything to be testable.</strong> A stack for skin, gut and recovery at once has no endpoint that could fail.</li></ol>",
+      "added_after_review": "2026-12-02"
     }
   ],
   "prose_reviewed": true
