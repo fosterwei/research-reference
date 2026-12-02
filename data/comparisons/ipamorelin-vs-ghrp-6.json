@@ -3,10 +3,10 @@
   "title": "Ipamorelin vs GHRP-6",
   "slug": "ipamorelin-vs-ghrp-6",
   "status": "draft",
-  "summary": "Ipamorelin and GHRP-6 act on the same receptor, the ghrelin receptor, to make the pituitary release growth hormone. GHRP-6 came first and is not selective: it raises ACTH and cortisol alongside growth hormone and produces marked hunger. Ipamorelin was designed afterwards to separate the growth hormone effect from the rest, and its selectivity is why it displaced the older compounds in research use. GHRP-6 is more potent per milligram, by roughly fifty times in the rat study that gave both. Neither has shown a clinical benefit in a randomised human trial: ipamorelin's largest, in 114 people after bowel surgery, found no significant difference from placebo, and GHRP-6's 2026 trial in 95 people after stroke found no difference in disability, function or survival. The direct comparisons between them are all in animals.",
+  "summary": "Ipamorelin and GHRP-6 stimulate growth hormone through the ghrelin receptor. The direct hormone comparison was in awake pigs. Ipamorelin released growth hormone without a significant ACTH or cortisol increase in that experiment. Human long-term endocrine safety remains unknown. The published postoperative trial analyzed 114 people and did not show a significant benefit. A separate registered trial enrolled 320 and posts no summary results.",
   "seo": {
-    "title": "Ipamorelin vs GHRP-6: Selectivity, and Two Failed Trials",
-    "description": "Ipamorelin vs GHRP-6: selectivity, potency, the rat comparisons, and the randomised human trials in which neither compound beat placebo."
+    "title": "Ipamorelin vs GHRP-6: Hormone Effects and Human Trials",
+    "description": "Compare the hormone findings in pigs, the postoperative ipamorelin trial, and the stroke trial of GHRP-6 with epidermal growth factor."
   },
   "attributes": {
     "head_to_head": [
@@ -21,14 +21,14 @@
         "plain": "In a 2014 randomized controlled trial of 114 people with postoperative ileus (slowed gut function after surgery), ipamorelin did no better than placebo on the main or secondary measures."
       },
       {
-        "value": "Phase 3 randomized trial, humans, n=95, 2026: In the intention-to-treat population, no differences were found in mRS, Barthel index nor survival.",
+        "value": "Phase 3 randomized trial, humans, n=188, 2026: In the intention-to-treat population, no differences were found in mRS, Barthel index nor survival.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-42462342"
         ],
         "source_excerpt": "In the intention-to-treat population, no differences were found in mRS, Barthel index nor survival.",
         "drafting": "extractive",
-        "plain": "In a 2026 open-label phase 3 trial of 95 stroke patients, epidermal growth factor given with GHRP-6 made no difference in disability scores (mRS), daily-living scores (Barthel index) or survival."
+        "plain": "In a 2026 open-label trial in people recovering from stroke, epidermal growth factor plus GHRP-6 showed no significant difference from standard care in disability, daily function or survival."
       },
       {
         "value": "Pharmacokinetic study, humans, n=9, 2012: Disposition of GHRP-6 best fitted a bi-exponential function with R(2) higher than 0.99, according to a mathematic modeling",
@@ -199,6 +199,20 @@
       "url": "https://europepmc.org/article/MED/9879640",
       "published": "1998-11-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-9849822",
+      "title": "Raun et al., ipamorelin and comparative hormonal effects in awake pigs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9849822/",
+      "kind": "peer-reviewed",
+      "published": "1998-11-01"
+    },
+    {
+      "id": "ipa-nct",
+      "title": "NCT01280344, postoperative IV dose-finding study",
+      "url": "https://clinicaltrials.gov/study/NCT01280344",
+      "kind": "clinical-registry",
+      "published": "2011-01-20"
     }
   ],
   "related": [
@@ -208,11 +222,11 @@
   "faq": [
     {
       "question": "What is the difference between ipamorelin and GHRP-6?",
-      "answer": "Selectivity. Both activate the ghrelin receptor to release growth hormone; GHRP-6 also raises ACTH and cortisol and produces marked hunger, and ipamorelin was designed to avoid those. GHRP-6 is also more potent per milligram."
+      "answer": "Both activate the ghrelin receptor. The direct hormone comparison was in awake pigs. Ipamorelin released growth hormone without a significant ACTH or cortisol increase in that experiment. Human long-term endocrine safety remains unknown."
     },
     {
       "question": "Has either been shown to work in people?",
-      "answer": "Not for a clinical outcome. Ipamorelin's largest randomised trial, in 114 people after bowel surgery, found no significant difference from placebo. GHRP-6's most recent randomised trial, in 95 people after stroke, found no difference in disability, function or survival. Both reliably release growth hormone."
+      "answer": "The 114-person postoperative ipamorelin trial found no significant benefit over placebo. The stroke trial assigned 95 people to epidermal growth factor plus GHRP-6 and 93 to standard care. The groups showed no significant difference in disability, daily function or survival in the primary analysis."
     },
     {
       "question": "Has anyone compared them directly?",
@@ -228,7 +242,7 @@
     },
     {
       "question": "Does ipamorelin raise cortisol?",
-      "answer": "It was specifically developed not to, and that selectivity is why it displaced the older secretagogues in research use. GHRP-6's own record shows repeated dosing raising ACTH and cortisol alongside growth hormone."
+      "answer": "The direct hormone comparison was in awake pigs. Ipamorelin released growth hormone without a significant ACTH or cortisol increase in that experiment. Human long-term endocrine safety remains unknown."
     },
     {
       "question": "What is GHRP-6 actually used for clinically?",
@@ -293,6 +307,10 @@
     {
       "date": "2026-11-08",
       "change": "Added 23 numbered citation marks to the written sections, each linking a stated finding to the paper it comes from. Sentences that are the page's own reasoning, general background or regulatory status remain unmarked."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Checked the species and outcomes behind ipamorelin selectivity claims and scoped human results to the studied preparations. These corrections await editorial review."
     }
   ],
   "sides": [
@@ -303,24 +321,28 @@
     {
       "id": "quick-answer",
       "heading": "The comparison in two minutes",
-      "html": "<p><strong>Same receptor, different manners.</strong> Both act on the ghrelin receptor to make the pituitary release growth hormone. GHRP-6 came first, in the 1980s; ipamorelin was designed afterwards to do the same job with fewer side effects.</p><p><strong>The difference is selectivity.</strong> GHRP-6 raises <b>ACTH and cortisol</b> as well as growth hormone, and produces strong hunger. Ipamorelin was selected for releasing growth hormone without those.</p><p><strong>Neither has shown a clinical benefit in a randomised human trial.</strong> Ipamorelin's largest, in 114 people after bowel surgery, found no significant difference from placebo.{{cite:pmid-25331030}} GHRP-6's most recent, in 95 people after stroke, found no difference in disability, function or survival.{{cite:pmid-42462342}}</p><p><strong>The direct comparisons are in rats.</strong> Several studies gave both compounds to the same animals, for bowel motility and for growth hormone release.{{cite:pmid-19289567}}{{cite:pmid-10828840}}</p><p><strong>GHRP-6 has a real clinical use that has nothing to do with why it is sold:</strong> combined with growth hormone-releasing hormone, it is a diagnostic test of pituitary reserve.{{cite:pmid-11030292}}</p>"
+      "html": "<p><strong>Same receptor, different manners.</strong> Both act on the ghrelin receptor to make the pituitary release growth hormone. GHRP-6 came first, in the 1980s; ipamorelin was designed afterwards to do the same job with fewer side effects.</p><p><strong>The difference is selectivity.</strong> GHRP-6 raises <b>ACTH and cortisol</b> as well as growth hormone, and produces strong hunger. The direct hormone comparison was in awake pigs. Ipamorelin released growth hormone without a significant ACTH or cortisol increase in that experiment. Human long-term endocrine safety remains unknown.{{cite:pmid-9849822}}</p><p><strong>How did the clinical trials turn out?</strong> The published postoperative trial analyzed 114 people and did not show a significant benefit. A separate registered trial enrolled 320 and posts no summary results.{{cite:ipa-nct}}{{cite:pmid-25331030}} The stroke trial assigned 95 people to epidermal growth factor plus GHRP-6 and 93 to standard care. The groups showed no significant difference in disability, daily function or survival in the primary analysis.{{cite:pmid-42462342}}</p><p><strong>The direct comparisons are in animals.</strong> Several studies gave both compounds to the same animals, for bowel motility and for growth hormone release.{{cite:pmid-19289567}}{{cite:pmid-10828840}}</p><p><strong>GHRP-6 has a real clinical use that has nothing to do with why it is sold:</strong> combined with growth hormone-releasing hormone, it is a diagnostic test of pituitary reserve.{{cite:pmid-11030292}}</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "selectivity",
       "heading": "Selectivity: the whole of the difference",
       "lede": "This is not marketing language. It is the design brief ipamorelin was built to.",
-      "html": "<p>The ghrelin receptor sits on pituitary cells that release growth hormone, and also on pathways that release ACTH, which drives cortisol, and on the circuits that drive appetite. A compound that activates the receptor without discrimination does all of it.</p><p><b>GHRP-6</b> does all of it. Its own record shows repeated intravenous dosing raising ACTH and cortisol alongside growth hormone, and in Cushing's disease that ACTH response is exaggerated. The hunger it produces is not a side effect in the incidental sense: it is the ghrelin pathway doing what ghrelin does.</p><p><b>Ipamorelin</b> was developed from that starting point with the explicit aim of separating the growth hormone effect from the rest, and its selectivity is the reason it displaced the older compounds in research use.</p><p>What follows from that is narrower than the marketing suggests. Selectivity is a statement about which hormones move, demonstrated in pharmacology studies. It is not evidence that either compound produces a result a person would notice, and on that question the two are level, because neither has.</p>"
+      "html": "<p>The ghrelin receptor sits on pituitary cells that release growth hormone, and also on pathways that release ACTH, which drives cortisol, and on the circuits that drive appetite. A compound that activates the receptor without discrimination does all of it.</p><p><b>GHRP-6</b> does all of it. Its own record shows repeated intravenous dosing raising ACTH and cortisol alongside growth hormone, and in Cushing's disease that ACTH response is exaggerated. The hunger it produces is not a side effect in the incidental sense: it is the ghrelin pathway doing what ghrelin does.</p><p><b>Ipamorelin</b> was developed from that starting point with the explicit aim of separating the growth hormone effect from the rest, and the selectivity frequently quoted comes from a direct hormone comparison in awake pigs.{{cite:pmid-9849822}}</p><p>What follows from that is narrower than the marketing suggests. Selectivity is a statement about which hormones move, demonstrated in pharmacology studies. It is not evidence that either compound produces a result a person would notice, and on that question the two are level, because neither has.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "human-evidence",
       "heading": "What each has shown in people",
       "lede": "Both have human trials. Read what they found.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>The randomised human evidence for each compound.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Trial</th><th scope=\"col\">People</th><th scope=\"col\">Finding</th></tr></thead><tbody><tr><td><b>Ipamorelin</b></td><td>Postoperative ileus, 2014</td><td>114</td><td><b>No significant differences</b> from placebo in the key and secondary efficacy analyses{{cite:pmid-25331030}}</td></tr><tr><td>Ipamorelin</td><td>Dose-ranging pharmacology</td><td>Early trials</td><td>Releases growth hormone at all dose levels, dose-dependently</td></tr><tr><td><b>GHRP-6</b></td><td>Stroke recovery, 2026</td><td>95</td><td><b>No differences</b> in modified Rankin score, Barthel index or survival{{cite:pmid-42462342}}</td></tr><tr><td>GHRP-6</td><td>Phase 1 pharmacokinetics</td><td>—</td><td>Disposition fitted a two-compartment model{{cite:pmid-23099431}}</td></tr><tr><td>GHRP-6</td><td>Pituitary testing, 2000 onwards</td><td>Varied</td><td>Used with growth hormone-releasing hormone as a test of growth hormone reserve{{cite:pmid-11030292}}</td></tr><tr><td>GHRP-6</td><td>Endocrine studies</td><td>Varied</td><td>Raises ACTH and cortisol; response exaggerated in Cushing's disease</td></tr></tbody></table></div></div><p>The pattern is the same for both and it is worth stating plainly: each reliably does something measurable to hormones, and neither has been shown to change an outcome that matters to a patient. Ipamorelin's failure was in a condition, slow return of bowel function, chosen because a ghrelin agonist should plausibly help it.{{cite:pmid-25331030}} GHRP-6's 2026 stroke trial measured disability and survival and found nothing.{{cite:pmid-42462342}}</p><p>That is a stronger statement than either vendor page makes, and it rests on the trials themselves rather than on mechanism.</p>"
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>The randomised human evidence for each compound.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Trial</th><th scope=\"col\">People</th><th scope=\"col\">Finding</th></tr></thead><tbody><tr><td><b>Ipamorelin</b></td><td>Postoperative ileus, 2014</td><td>114</td><td><b>No significant differences</b> from placebo in the key and secondary efficacy analyses{{cite:pmid-25331030}}</td></tr><tr><td>Ipamorelin</td><td>Dose-ranging pharmacology</td><td>Early trials</td><td>Releases growth hormone at all dose levels, dose-dependently</td></tr><tr><td><b>Epidermal growth factor plus GHRP-6</b></td><td>Stroke recovery, 2026</td><td>188 (95 combination, 93 standard care)</td><td><b>No differences</b> in modified Rankin score, Barthel index or survival{{cite:pmid-42462342}}</td></tr><tr><td>GHRP-6</td><td>Phase 1 pharmacokinetics</td><td>—</td><td>Disposition fitted a two-compartment model{{cite:pmid-23099431}}</td></tr><tr><td>GHRP-6</td><td>Pituitary testing, 2000 onwards</td><td>Varied</td><td>Used with growth hormone-releasing hormone as a test of growth hormone reserve{{cite:pmid-11030292}}</td></tr><tr><td>GHRP-6</td><td>Endocrine studies</td><td>Varied</td><td>Raises ACTH and cortisol; response exaggerated in Cushing's disease</td></tr></tbody></table></div></div><p>In the postoperative trial, the groups had similar times to the first tolerated solid meal.{{cite:pmid-25331030}} The stroke trial assigned 95 people to epidermal growth factor plus GHRP-6 and 93 to standard care. The groups showed no significant difference in disability, daily function or survival in the primary analysis.{{cite:pmid-42462342}}</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "head-to-head-animals",
-      "heading": "The direct comparisons, which are in rats",
-      "html": "<p>Unusually for this site, direct comparisons exist. They are animal studies, and several of them gave both compounds to the same animals under the same conditions.</p><p>In a 2009 rat model of postoperative ileus, a single dose of ipamorelin (1 mg/kg) or GHRP-6 (20 µg/kg) shortened the time to the first bowel movement compared with vehicle{{cite:pmid-19289567}}. Note the doses: ipamorelin was given at fifty times the amount, which is a potency difference rather than an effect difference, and it is the kind of detail that disappears when a comparison is made from prose.</p><p>A 2000 study set out to test whether the growth hormone secretagogues ipamorelin and GHRP-6 (GH-releasing peptide-6) increase{{cite:pmid-10828840}} the measure it was testing, in seven rats. A 1998 study compared the pharmacokinetics of ipamorelin with two related compounds in rats.{{cite:pmid-9879640}} And a 2019 forensic analysis identified seized powders as analogues of these same secretagogues, which is a comparison of a different kind.{{cite:pmid-30136411}}</p><p>No human study has given both.</p>"
+      "heading": "What happened in direct animal comparisons?",
+      "html": "<p>In awake pigs, the two drugs differed in their effects on ACTH and cortisol. {{cite:pmid-9849822}} A postoperative study in rats found that each shortened the time to the first bowel movement compared with vehicle. The researchers tested different amounts of each drug. {{cite:pmid-19289567}}</p><p>Another rat experiment studied bone mineral content. {{cite:pmid-10828840}} No controlled human head-to-head study was identified.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "family",
@@ -340,12 +362,14 @@
     {
       "id": "choosing",
       "heading": "What the evidence lets you say",
-      "html": "<p><strong>Supported:</strong> both release growth hormone through the ghrelin receptor; GHRP-6 also raises ACTH, cortisol and appetite and ipamorelin largely does not; ipamorelin is less potent per milligram; both improved bowel transit in rats;{{cite:pmid-19289567}} neither changed a clinical outcome in its randomised human trial.{{cite:pmid-25331030}}{{cite:pmid-42462342}}</p><p><strong>Not supported:</strong> that either produces a benefit a person would notice; that selectivity translates into better results rather than fewer hormonal side effects; that the rat potency difference tells you anything about human dosing; that either is safer, since neither has a safety database worth the name.</p>"
+      "html": "<p>Both drugs stimulate growth hormone. In awake pigs, ACTH and cortisol after ipamorelin resembled the GHRH control, while GHRP-6 increased both. {{cite:pmid-9849822}} In rats, both drugs affected postoperative bowel transit. {{cite:pmid-19289567}}</p><p>The human trials assessed different clinical outcomes. They provide no head-to-head evidence of an advantage for either drug. {{cite:pmid-25331030}} {{cite:pmid-42462342}}</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "mistakes",
       "heading": "Common mistakes in this comparison",
-      "html": "<ol class=\"list\"><li><strong>Treating selectivity as efficacy.</strong> It means fewer hormones move, not that more happens.</li><li><strong>Omitting the failed trials.</strong> Both compounds have a randomised human trial that found nothing.{{cite:pmid-25331030}}{{cite:pmid-42462342}}</li><li><strong>Comparing potency without the doses.</strong> The rat study used fifty times more ipamorelin than GHRP-6.{{cite:pmid-19289567}}</li><li><strong>Reading GHRP-6's hunger as a bonus or a flaw.</strong> It is the ghrelin pathway working as designed.</li><li><strong>Assuming a human head-to-head exists.</strong> The direct comparisons are in rats.</li><li><strong>Ignoring that GHRP-6 has a legitimate diagnostic use.</strong> It is a pituitary test agent, which is not what it is sold for.{{cite:pmid-11030292}}</li></ol>"
+      "html": "<ol class=\"list\"><li><strong>Treating selectivity as efficacy.</strong> It means fewer hormones move, not that more happens.</li><li><strong>Omitting the failed trials.</strong> The postoperative trial and the combination stroke trial missed their primary endpoints.{{cite:pmid-25331030}}{{cite:pmid-42462342}}</li><li><strong>Comparing potency without the doses.</strong> The rat study used fifty times more ipamorelin than GHRP-6.{{cite:pmid-19289567}}</li><li><strong>Reading GHRP-6's hunger as a bonus or a flaw.</strong> It is the ghrelin pathway working as designed.</li><li><strong>Assuming a human head-to-head exists.</strong> The hormone comparison involved pigs and the bowel study involved rats. {{cite:pmid-9849822}} {{cite:pmid-19289567}}</li><li><strong>Ignoring that GHRP-6 has a legitimate diagnostic use.</strong> It is a pituitary test agent, which is not what it is sold for.{{cite:pmid-11030292}}</li></ol>",
+      "added_after_review": "2026-12-02"
     }
   ],
   "prose_reviewed": true
