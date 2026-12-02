@@ -125,6 +125,8 @@ List the inputs in form order with their units and selections **vial size (mass 
 
 The worked example must reproduce the displayed result and units. Check blank and invalid values, mg/mcg switching, scale and capacity changes, and clearing or recalculating when inputs change. Show the existing capacity and small-draw messages in the output panel and expose changes to assistive technology. A separate compound-calculator URL must add verified product-specific value and have a distinct search purpose.
 
+Follow the link to `/calculators/{slug}` during the audit. When the companion has no applicable mass for its syringe chart, its form also starts blank and resets to blank. Use a fictional material for the arithmetic example. State the product's actual route beside its study references. Check the visible introduction, title, FAQ and structured data for any wording that presents the example as preparation instructions for that product.
+
 ### Comparison tables
 
 Put one sentence answering the reader's main decision above the first table. Use an H3 with the actual names readers compare. Put one compound, formulation or product per row and choose two or three columns that could change the reader's decision, such as approved use and jurisdiction, route, mechanism or strength of evidence. Link the row to the relevant page and cite regulatory claims to the label or regulator. A single distinction can be answered in a sentence.
