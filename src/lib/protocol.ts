@@ -3,7 +3,18 @@
 // readers of dosing guides expect: a quick-start box, a week-by-week table, and
 // FAQ answers. Every figure here is a field of a cited claim; nothing is
 // computed into a new dose.
-export type PClaim = { value: string; evidence_label: string; source_ids?: string[]; fields?: Record<string, string>; pending_source?: boolean };
+type DoseStep = { week: number; amount: number };
+type DoseTimeline = { source_id: string; end_week: number; steps: DoseStep[] };
+type DoseSource = { id: string; kind?: string };
+
+export type PClaim = {
+  value: string;
+  evidence_label: string;
+  source_ids?: string[];
+  fields?: Record<string, string>;
+  pending_source?: boolean;
+  dose_timeline?: DoseTimeline;
+};
 
 const HUMAN = ['human-clinical-trial', 'observational-human'];
 const phaseNum = (c: PClaim) => Number(c.fields?.phase) || 0;
@@ -19,6 +30,118 @@ export function splitProtocol(claims: PClaim[]) {
 
 /** "1–4" reads as "Weeks 1–4"; "by week 24" as "By week 24". */
 export const whenLabel = (w?: string) => !w ? '' : /^\d/.test(w) ? `Weeks ${w}` : `${w[0].toUpperCase()}${w.slice(1)}`;
+
+type PlottedDose = { value: number; text: string; unit: string };
+type DoseGroup = { claim: PClaim; sourceId: string; doses: PlottedDose[]; claims: PClaim[] };
+
+// Accept exact amounts and same-unit lists. Keep ranges, combinations and
+// qualified values in the table, where the source's wording stays intact.
+function plottedDoses(dose: string): PlottedDose[] {
+  const parts = dose.trim().split(/,\s+(?:(?:or|and)\s+)?|\s+(?:or|and)\s+/i);
+  const matches = parts.map((part) => part.match(/^(\d+(?:\.\d+)?)\s*(mg|g|mcg|µg|μg|microg|IU|units?|%)?(\/kg|\/mL|\/cm²|\/day)?$/i));
+  const last = matches.at(-1);
+  if (!last?.[2]) return [];
+
+  const unit = `${last[2]}${last[3] ?? ''}`;
+  const values: PlottedDose[] = [];
+  for (const match of matches) {
+    if (!match || (match[2] && `${match[2]}${match[3] ?? ''}` !== unit) || (!match[2] && match[3])) return [];
+    const value = Number(match[1]);
+    if (!Number.isFinite(value) || value <= 0) return [];
+    values.push({ value, text: `${match[1]}${unit === '%' ? '' : ' '}${unit}`, unit });
+  }
+  return values;
+}
+
+export function doseFigureGroup(claims: PClaim[], sources: DoseSource[]): DoseGroup | undefined {
+  const sourcesById = new Map(sources.map((source) => [source.id, source]));
+  const { label, studied } = splitProtocol(claims);
+  const groups = new Map<string, DoseGroup>();
+  let firstCited: DoseGroup | undefined;
+
+  for (const claim of [...label, ...studied]) {
+    if (claim.pending_source) continue;
+    const sourceId = claim.source_ids?.find((id) => {
+      const source = sourcesById.get(id);
+      return source && (claim.evidence_label !== 'approved-label' || source.kind === 'regulatory');
+    });
+    if (!sourceId) continue;
+
+    firstCited ??= { claim, sourceId, doses: [], claims: [claim] };
+    const { dose, phase, frequency, route, duration, population } = claim.fields ?? {};
+    const doses = typeof dose === 'string' ? plottedDoses(dose) : [];
+    if (doses.length === 0) continue;
+
+    // Merge separate target rows only if the source and trial context match.
+    // Other rows may represent successive steps or different schedules.
+    const context = [frequency, route, duration, population];
+    const sameContext = phase === 'maintenance' && context.every((field) => field && !/^not stated/i.test(field));
+    const key = sameContext
+      ? JSON.stringify([claim.evidence_label, claim.source_ids, phase, claim.fields?.weeks, ...context, doses[0].unit])
+      : `row-${groups.size}`;
+    const group = groups.get(key) ?? { claim, sourceId, doses: [], claims: [] };
+    group.claims.push(claim);
+    for (const entry of doses) {
+      if (!group.doses.some((existing) => existing.value === entry.value)) group.doses.push(entry);
+    }
+    groups.set(key, group);
+  }
+
+  const candidates = [...groups.values()];
+  return candidates.find((group) => group.claim.evidence_label === 'approved-label')
+    ?? candidates.find((group) => group.claim.fields?.phase === 'maintenance' && group.doses.length > 1)
+    ?? candidates.find((group) => group.doses.length > 1)
+    ?? candidates[0] ?? firstCited;
+}
+
+export function doseFigureTimeline(group: DoseGroup | undefined, sources: DoseSource[]) {
+  if (!group || group.claim.evidence_label !== 'human-clinical-trial') return;
+  const first = group.claim.dose_timeline;
+  if (!first || !sources.some((source) => source.id === first.source_id &&
+    (source.kind === 'clinical-registry' || source.kind === 'peer-reviewed'))) return;
+
+  const arms = [];
+  for (const claim of group.claims) {
+    const timeline = claim.dose_timeline;
+    const dose = claim.fields?.dose;
+    const targets = typeof dose === 'string' ? plottedDoses(dose) : [];
+    if (!timeline || timeline.source_id !== first.source_id || timeline.end_week !== first.end_week ||
+      !claim.source_ids?.includes(timeline.source_id) || targets.length !== 1) return;
+    const [target] = targets;
+    const { steps, end_week: endWeek } = timeline;
+    if (steps[0]?.week !== 0 || steps.at(-1)?.amount !== target.value ||
+      steps.some(({ week }, index) => week >= endWeek || (index > 0 && week <= steps[index - 1].week))) return;
+    arms.push({ target, steps });
+  }
+  if (!arms.some((arm) => arm.steps.length > 1)) return;
+  const frequency = group.claim.fields?.frequency;
+  return {
+    arms,
+    endWeek: first.end_week,
+    sourceId: first.source_id,
+    unit: group.doses[0].unit,
+    frequency: frequency && !/^not stated/i.test(frequency) ? frequency : undefined,
+  };
+}
+
+export type TrialDoseTimeline = NonNullable<ReturnType<typeof doseFigureTimeline>>;
+
+export function trialDoseLookup({ arms, endWeek }: TrialDoseTimeline) {
+  const weeks = [...new Set(arms.flatMap(({ steps }) => steps.map(({ week }) => week)))].sort((a, b) => a - b);
+  const columns = weeks.map((week, index) => ({
+    week,
+    label: index === weeks.length - 1 ? `Weeks ${week}–${endWeek}` : `Week ${week}`,
+  }));
+  const rows = arms.map(({ target, steps }) => ({
+    target,
+    cells: weeks.map((week) => {
+      const step = steps.findLast((step) => step.week <= week)!;
+      const prior = steps.findLast((step) => step.week < week);
+      return { amount: step.amount, increased: Boolean(prior && prior.amount < step.amount) };
+    }),
+  }));
+  return { columns, rows };
+}
 
 const uniq = (xs: (string | undefined)[]) => [...new Set(xs.filter((x): x is string => Boolean(x && !/not stated/i.test(x))))];
 const sentence = (s: string) => s.replace(/\s+$/, '').replace(/([^.])$/, '$1.');

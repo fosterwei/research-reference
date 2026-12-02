@@ -261,63 +261,6 @@
           "duration": "7 days",
           "population": "Patients with severe acute pancreatitis"
         }
-      },
-      {
-        "value": "The chronic hepatitis B trial gave 1.6 mg twice a week under the skin for six months, and the conventional-dose arm of the colorectal cancer trial used the same 1.6 mg twice a week; the TESTS investigators describe 1.6 mg twice weekly as the conventional dose in cancers and viral hepatitis. The trials gave 1.6 mg from the first injection, so no titration is stated in any source.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-17075991",
-          "pmid-37248723",
-          "pmid-39814420"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "1",
-          "weeks": "months 1–6",
-          "action": "Inject 1.6 mg under the skin twice a week.",
-          "dose": "1.6 mg",
-          "frequency": "twice a week",
-          "route": "subcutaneous"
-        }
-      },
-      {
-        "value": "The hepatitis B trial's course was six months, and it measured response again after six months off treatment, when more patients in the thymosin alpha-1 group had responded than at the end of treatment.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-17075991"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "2",
-          "weeks": "month 6",
-          "action": "Stop after six months, and reassess six months later."
-        }
-      },
-      {
-        "value": "In TESTS each subcutaneous dose was 1.6 mg of lyophilised thymosin alpha-1 dissolved in 1 mL of sterilised water.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-39814420"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Dissolve 1.6 mg of powder in 1 mL of sterile water for each injection."
-        }
-      },
-      {
-        "value": "The every-12-hour and twice-daily schedules were seven- to fourteen-day courses in hospital patients with sepsis or acute pancreatitis.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-39814420",
-          "pmid-35713670",
-          "pmid-20549321"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Do not read the every-12-hour schedules as an outpatient course."
-        }
       }
     ],
     "escalation_schedules": [],
@@ -1193,8 +1136,7 @@
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
     "reviewed_at": "2026-09-29",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
-    "protocol_reviewed_at": "2026-11-08"
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
     {
@@ -1276,6 +1218,10 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-11-30",
+      "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
     }
   ],
   "guide": [

@@ -151,8 +151,8 @@ function research_db_register_meta(): void
         register_post_meta($type, 'review_reviewer', $string('Named human reviewer'));
         register_post_meta($type, 'review_reviewer_credential', $string('Reviewer\'s stated qualification'));
         register_post_meta($type, 'reviewed_at', $string('Review date, YYYY-MM-DD'));
-        register_post_meta($type, 'seo_title', $string('Title tag, at most 60 characters'));
-        register_post_meta($type, 'seo_description', $string('Meta description, at most 160 characters'));
+        register_post_meta($type, 'seo_title', $string('Title tag, target about 60 characters'));
+        register_post_meta($type, 'seo_description', $string('Meta description, target about 160 characters'));
         register_post_meta($type, 'uniqueness_pct', $number('Measured unique body content, percent'));
         register_post_meta($type, 'changelog', $json_list('Revision history driving lastmod', $changelog_schema));
         register_post_meta($type, 'record_hash', $string('Hash of the imported record, for idempotent re-import'));

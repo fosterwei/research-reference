@@ -259,62 +259,6 @@
           "duration": "24 weeks",
           "population": "Adults with hypothalamic obesity"
         }
-      },
-      {
-        "value": "In the 24-week obesity trial this dose produced a mean weight loss of 9.2% against 2.0% on diet and placebo, close to the 10.6% of 1.0 mg, and it is the dose carried into Tesomet. Both trials paired the drug with a diet.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-18950853",
-          "pmid-35294397"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "1",
-          "weeks": "1–24",
-          "action": "Take 0.5 mg by mouth once a day, alongside a reduced-calorie diet.",
-          "dose": "0.5 mg",
-          "frequency": "once daily",
-          "route": "oral"
-        }
-      },
-      {
-        "value": "No human regimen in this ledger runs longer than 24 weeks; the Parkinson's trials stopped at 14.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-18950853",
-          "pmid-35294397",
-          "pmid-18474731"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "2",
-          "weeks": "week 24",
-          "action": "Reassess at 24 weeks."
-        }
-      },
-      {
-        "value": "The trials gave fixed doses from day one; 0.25 mg and 1.0 mg are alternative arms, not steps.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-18950853"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "There is no titration step."
-        }
-      },
-      {
-        "value": "Tesofensine raised heart rate at therapeutic doses in obesity trials; Tesomet added 50 mg metoprolol and showed no significant heart-rate or blood-pressure difference from placebo.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-35294397"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Expect a faster heart rate on tesofensine alone."
-        }
       }
     ],
     "escalation_schedules": [],
@@ -1315,8 +1259,7 @@
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
     "reviewed_at": "2026-09-25",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
-    "protocol_reviewed_at": "2026-11-08"
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
     {
@@ -1398,6 +1341,10 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-11-30",
+      "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
     }
   ],
   "guide": [

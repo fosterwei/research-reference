@@ -37,6 +37,8 @@ function mount(script, values) {
     'gauge-max', 'concentration', 'count', 'small-draw']) {
     els[`r-${id}`] = { textContent: '', style: {} };
   }
+  // The standalone calculator has preset fields and no data-empty-start attribute.
+  els['r-out'].hasAttribute = () => false;
   els['c-out'] = { textContent: '' };
   els['v-out'] = { textContent: '' };
   globalThis.document = { getElementById: (id) => els[id] ?? null };

@@ -51,7 +51,7 @@ Enforced by the validator and CI:
 - every source has id, title, http(s) url, and publication date;
 - every claim cites known source ids; non-editorial claims cite at least one;
 - records in `draft`, `reviewed` or `published` are indexable; a reviewer is named on a record only when a real person has reviewed it, and then appears on the page;
-- reviewed/published records carry an `seo.title` within 60 characters and an `seo.description` within 160;
+- reviewed/published records carry an `seo.title` and an `seo.description`. Lengths above the 60- and 160-character targets produce warnings;
 - reviewed/published records carry a measured `uniqueness_pct`; below 40% fails and below 30% is a hard stop;
 - `changelog` entries use YYYY-MM-DD dates and describe what changed;
 - slugs are at most 100 characters.
@@ -73,6 +73,6 @@ rename sections but never change a claim, a tier or a source. How
 those sections are rendered, the tokens, type, component anatomy, budgets and
 anti-patterns, is `docs/design.md`; changes to `src/` follow it, and the
 design changes only through the process it describes. The
-competitive measurements behind the uniqueness target and the metadata limits are
+competitive measurements behind the uniqueness target and the metadata guidance are
 in `docs/competitive-baseline.md`. Re-measure the baseline before each expansion
 batch rather than treating those figures as fixed.

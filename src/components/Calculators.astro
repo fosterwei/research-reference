@@ -17,8 +17,9 @@ interface Props {
   id?: string;
   heading?: string;
   headingLevel?: 2 | 3;
+  startWithExample?: boolean;
 }
-const { slug, id = 'calc-recon', heading = 'Work out concentration and what to draw', headingLevel = 2 } = Astro.props;
+const { slug, id = 'calc-recon', heading = 'Work out concentration and what to draw', headingLevel = 2, startWithExample = true } = Astro.props;
 const H = headingLevel === 3 ? 'h3' : 'h2';
 ---
 {slug === 'reconstitution-calculator' && (
@@ -27,16 +28,16 @@ const H = headingLevel === 3 ? 'h3' : 'h2';
     <p class="prose">Two divisions, both shown. <b>Concentration</b> = mass in the vial &divide; diluent volume. <b>Volume to draw</b> = mass you want &divide; that concentration. Syringe capacity sets how much fits, and the scale sets how many units each millilitre represents.</p>
     <form class="calc" onsubmit="return false">
       <div class="draw-example">
-        <span>Example values are prefilled. Replace them with your own.</span>
-        <button id="r-reset" type="button">Reset example</button>
+        <span>{startWithExample ? 'Example values are prefilled. Replace them with your own.' : 'Enter known values to see the conversion.'}</span>
+        <button id="r-reset" type="button">{startWithExample ? 'Reset example' : 'Reset'}</button>
       </div>
       <label for="r-mass">Mass in vial (mg)</label>
-      <input id="r-mass" type="number" step="any" min="0" inputmode="decimal" value="5" />
+      <input id="r-mass" type="number" step="any" min="0" inputmode="decimal" value={startWithExample ? '5' : undefined} />
       <label for="r-vol">Diluent added (mL)</label>
-      <input id="r-vol" type="number" step="any" min="0" inputmode="decimal" value="2" />
+      <input id="r-vol" type="number" step="any" min="0" inputmode="decimal" value={startWithExample ? '2' : undefined} />
       <label for="r-want">Mass per draw</label>
       <div class="draw-mass">
-        <input id="r-want" type="number" step="any" min="0" inputmode="decimal" value="250" aria-describedby="r-current-unit" />
+        <input id="r-want" type="number" step="any" min="0" inputmode="decimal" value={startWithExample ? '250' : undefined} aria-describedby="r-current-unit" />
         <span id="r-current-unit" hidden>Micrograms</span>
         <fieldset class="mass-units" aria-label="Mass per draw unit">
           <input id="r-unit-mcg" type="radio" name="r-unit" value="mcg" checked />
@@ -57,7 +58,7 @@ const H = headingLevel === 3 ? 'h3' : 'h2';
           <option value={capacity} selected={capacity === DEFAULT_SYRINGE_ML}>{capacity} mL</option>
         ))}
       </select>
-      <output id="r-out" class="draw-result" aria-live="polite" aria-atomic="true" hidden>
+      <output id="r-out" class="draw-result" aria-live="polite" aria-atomic="true" data-empty-start={!startWithExample ? '' : undefined} hidden>
         <span id="r-message" hidden></span>
         <span id="r-summary" hidden>
           <span class="draw-kicker">Volume to draw</span>
@@ -76,7 +77,14 @@ const H = headingLevel === 3 ? 'h3' : 'h2';
         </span>
       </output>
     </form>
-    <p class="prose">Worked example: 5&nbsp;mg in 2&nbsp;mL is 2,500&nbsp;mcg/mL, so 250&nbsp;mcg is 0.1&nbsp;mL, which is 10&nbsp;units on a U-100 syringe and 4&nbsp;units on a U-40. The scale is printed on the barrel; reading a U-40 syringe as if it were U-100 is a two-and-a-half-fold error.</p>
+    <p class="prose">
+      {startWithExample ? (
+        <Fragment>Worked example: 5&nbsp;mg in 2&nbsp;mL is 2,500&nbsp;mcg/mL, so 250&nbsp;mcg is 0.1&nbsp;mL, which is 10&nbsp;units on a U-100 syringe and 4&nbsp;units on a U-40.</Fragment>
+      ) : (
+        <Fragment>Generic arithmetic example: 4&nbsp;mg in 1&nbsp;mL is 4,000&nbsp;mcg/mL, so 200&nbsp;mcg is 0.05&nbsp;mL, which is 5&nbsp;units on a U-100 syringe and 2&nbsp;units on a U-40.</Fragment>
+      )}
+      {' '}The scale is printed on the barrel; reading a U-40 syringe as if it were U-100 is a two-and-a-half-fold error.
+    </p>
   </section>
 )}
 
@@ -205,7 +213,14 @@ const H = headingLevel === 3 ? 'h3' : 'h2';
       message.hidden = result.status === 'ok';
 
       if (result.status === 'invalid') {
-        message.textContent = 'Enter a positive number for the vial, the diluent and the mass per draw.';
+        const untouched = out.hasAttribute('data-empty-start')
+          && ['r-mass', 'r-vol', 'r-want'].every((id) => {
+            const field = byId(id) as HTMLInputElement;
+            return field.value === '' && !field.validity.badInput;
+          });
+        message.textContent = untouched
+          ? 'The conversion will appear here.'
+          : 'Enter a positive number for the vial, the diluent and the mass per draw.';
         return;
       }
       if (result.status === 'over-vial') {

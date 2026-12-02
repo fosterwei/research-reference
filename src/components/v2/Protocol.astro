@@ -1,11 +1,12 @@
 ---
 // The protocol layer (docs/content-contract.md, "Protocol layer"). Three
 // provenances, rendered as three blocks that are never merged: label dosing,
-// regimens as studied, and a practical protocol synthesised from them. The
+// regimens as studied, and practical instructions from an approved label. The
 // third is the one the owner widened the scope to allow on 2026-11-07; every
 // step in it names the rows it derives from, and it is signed by the reviewer
 // separately from the page.
 import Tier from './Tier.astro';
+import DoseFigure from './DoseFigure.astro';
 import { timeTag } from '../../lib/format';
 import { splitProtocol, quickStart, whenLabel, type PClaim } from '../../lib/protocol';
 import { citer } from '../../lib/cite';
@@ -13,9 +14,10 @@ interface Props {
   claims: any[];
   sources: any[];
   name: string;
+  slug: string;
   review: { reviewer?: string; reviewer_credential?: string; protocol_reviewed_at?: string };
 }
-const { claims, sources, name, review } = Astro.props;
+const { claims, sources, name, slug, review } = Astro.props;
 const src = new Map<string, any>((sources ?? []).map((s: any) => [s.id, s]));
 const { label, studied, practical, notes } = splitProtocol(claims as PClaim[]);
 const facts = quickStart(claims as PClaim[]);
@@ -33,6 +35,7 @@ const signed = Boolean(review?.protocol_reviewed_at);
       {facts.map((f) => <div class="fact"><dt class="k">{f.k}</dt><dd class="v sm">{f.v}</dd>{f.s && <dd class="s">{f.s}</dd>}</div>)}
     </dl>
   </div>
+  <DoseFigure claims={claims} sources={sources} name={name} slug={slug} />
   {label.length > 0 && (
     <div class="prov">
       <h3>Approved label dosing</h3>
@@ -46,7 +49,7 @@ const signed = Boolean(review?.protocol_reviewed_at);
   {studied.length > 0 && (
     <div class="prov">
       <h3>Regimens as studied</h3>
-      <p class="lede">One row per trial arm or phase, with the population and duration reported by the source.{practical.length > 0 && ' These rows provide the evidence behind the schedule below.'}</p>
+      <p class="lede">One row per trial arm or phase, with the population and duration reported by the source.</p>
       <div class="card clip"><div class="tblwrap"><table class="tbl">
         <thead><tr>{cols.map((c) => <th scope="col">{head[c]}</th>)}<th scope="col">Evidence</th><th scope="col">Source</th></tr></thead>
         <tbody>{studied.map((c) => <tr>{cols.map((k) => <td data-label={head[k]}>{c.fields?.[k] ?? ''}</td>)}<td data-label="Evidence"><Tier tier={c.evidence_label} /></td><td data-label="Source"><Fragment set:html={cite.marks(c.source_ids ?? [])} /></td></tr>)}</tbody>
@@ -61,7 +64,7 @@ const signed = Boolean(review?.protocol_reviewed_at);
           ? <span class="pill ok">Reviewed by {review.reviewer}, {review.reviewer_credential}, <Fragment set:html={timeTag(review.protocol_reviewed_at!)} /></span>
           : <span class="pill dashed">Awaiting pharmacist review</span>}
       </div>
-      <p class="lede">A schedule we have written by reading the label and the trial arms above together. It is a synthesis of what was studied, not a prescription, and each step names the rows it comes from. It assumes the population those studies enrolled; a clinician who knows your history is the only source for what applies to you.</p>
+      <p class="lede">This schedule summarizes the approved product label. Each step cites the label for its formulation, route, and indication.</p>
       <div class="card clip"><div class="tblwrap"><table class="tbl schedule">
         <caption>{name} dosing schedule, week by week. Each row is a numbered step below, with its reason.</caption>
         <thead><tr><th scope="col">Weeks</th><th scope="col">Dose</th><th scope="col">What to do</th><th scope="col">Basis</th></tr></thead>

@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Dashnaiv | Compound guide preview</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f8f3;
+      --white: #fff;
+      --ink: #172d27;
+      --body: #334a45;
+      --muted: #4f625c;
+      --green: #235951;
+      --line: #d7e2da;
+      --wash: #edf4ef;
+      --warm: #f7f1df;
+      --warm-line: #e4d6ab;
+      --radius: 13px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 24px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, sans-serif; }
+    a { color: var(--green); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #2f7566; outline-offset: 3px; border-radius: 3px; }
+    [hidden] { display: none !important; }
+    .frame { width: min(1140px, 100% - 52px); margin: auto; }
+    .mast { background: #133a32; color: #fff; }
+    .mast .frame { min-height: 64px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 7px 17px; padding-block: 8px; }
+    .brand { font: 700 24px/1.2 Georgia, serif; letter-spacing: -.04em; }
+    .preview-note { padding-left: 12px; margin-left: 9px; border-left: 1px solid #80a699; color: #e2efe9; font-size: 13px; }
+    .switch, .examples { display: flex; flex-wrap: wrap; gap: 5px; }
+    button { font: inherit; cursor: pointer; }
+    .switch button { color: #fff; border: 1px solid transparent; border-radius: 7px; background: transparent; padding: 5px 10px; font-size: 14px; }
+    .switch button[aria-pressed="true"], .switch button:hover { border-color: #8ab0a1; background: #285248; }
+    .switch button:focus-visible { outline-color: #d7edb3; }
+    .example-bar { background: var(--white); border-bottom: 1px solid var(--line); }
+    .example-bar .frame { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding-block: 10px; }
+    .example-bar span { color: var(--muted); font-size: 13px; font-weight: 650; }
+    .examples button { min-height: 38px; background: var(--paper); border: 1px solid var(--line); border-radius: 7px; color: var(--ink); padding: 4px 11px; font-size: 14px; }
+    .examples button[aria-pressed="true"] { background: var(--wash); border-color: #4f8275; color: #163f36; font-weight: 700; }
+    .examples button:hover { border-color: #4f8275; }
+    .hero { padding: 37px 0 30px; }
+    .crumb { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.1; letter-spacing: -.033em; text-wrap: balance; }
+    h1 { font-size: clamp(38px, 6vw, 66px); margin: 0 0 11px; }
+    h2 { font-size: clamp(26px, 3.4vw, 36px); margin: 0 0 10px; }
+    h3 { line-height: 1.3; margin: 0 0 6px; font-size: 16px; }
+    p { margin: 0 0 12px; color: var(--body); }
+    p:last-child { margin-bottom: 0; }
+    .hero p:last-child { max-width: 70ch; font-size: clamp(17px, 2vw, 20px); }
+    .columns { display: grid; grid-template-columns: 195px minmax(0, 1fr); align-items: start; gap: 27px; padding-bottom: 46px; }
+    .toc { position: sticky; top: 24px; }
+    .toc nav { border-top: 1px solid var(--line); display: grid; padding-top: 4px; }
+    .toc a { padding: 6px 4px; color: var(--body); font-size: 14px; text-decoration: none; }
+    .toc a:hover { text-decoration: underline; }
+    .toc-title { font-weight: 750; margin-bottom: 5px; }
+    .toc-mobile { display: none; }
+    .box { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(14px, 3.2vw, 28px); margin-bottom: 17px; }
+    .box:last-child { margin-bottom: 0; }
+    .answers { background: var(--wash); border-color: #b7d0c1; }
+    .answers dl { margin: 15px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .answers dl > div { border-top: 2px solid #a1bfb2; padding-top: 6px; }
+    .answers dt, .label { font-size: 13px; color: #355b51; font-weight: 750; }
+    .answers dd { margin: 3px 0 0; line-height: 1.45; }
+    .jump-links { display: flex; flex-wrap: wrap; gap: 7px; padding: 13px 0 0; margin: 0; list-style: none; }
+    .jump-links a { display: block; padding: 5px 9px; border: 1px solid #9bbcaf; border-radius: 5px; background: var(--white); font-size: 14px; font-weight: 700; }
+    .reference-table { margin: 14px 0; }
+    .answer-items { margin-top: 12px; }
+    .answer-item { border-top: 1px solid var(--line); padding: 11px 0; }
+    .answer-item:last-child { padding-bottom: 0; }
+    .answer-item p { margin: 0; }
+    .rows { margin: 12px 0 0; }
+    .rows > div { display: grid; grid-template-columns: 142px minmax(0, 1fr); gap: 8px 12px; border-top: 1px solid var(--line); padding: 9px 0; }
+    .rows > div:last-child { padding-bottom: 0; }
+    .rows dt { font-weight: 730; }
+    .rows dd { margin: 0; color: var(--body); }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 13px 0; }
+    .card { border: 1px solid var(--line); border-radius: 8px; background: #fbfcfa; padding: 13px; min-width: 0; }
+    .card dt { margin-top: 7px; }
+    .card dd { margin: 0; color: var(--body); }
+    .card dl { margin: 0; }
+    .tip { margin: 12px 0 0; padding: 10px 13px; background: var(--warm); border: 1px solid var(--warm-line); border-radius: 7px; }
+    .study { padding: 12px 0; border-top: 1px solid var(--line); }
+    .study:last-child { padding-bottom: 0; }
+    .study p { margin: 4px 0 0; }
+    .study .label { margin: 0 0 4px; }
+    .next-actions { margin: 16px 0 0; }
+    .next-actions h3 { margin-bottom: 8px; }
+    .next-actions ul { margin: 0; padding-left: 20px; }
+    .next-actions li { margin-block: 7px; color: var(--body); }
+    .action-link { display: inline-block; margin-left: .25em; font-weight: 700; }
+    .sources { margin: 0; padding-left: 23px; }
+    .sources li { padding: 5px 1px; overflow-wrap: anywhere; }
+    .sources li::marker { font-weight: 700; color: var(--green); }
+    .ref { margin-left: .25em; font-size: .78em; font-weight: 700; white-space: nowrap; }
+    details { border-top: 1px solid var(--line); padding: 9px 0; }
+    details:last-child { padding-bottom: 0; }
+    summary { cursor: pointer; font-weight: 700; }
+    details p { padding: 6px 0 0 17px; }
+    .audit { max-width: 990px; padding-bottom: 46px; }
+    .audit .hero { padding-bottom: 22px; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; line-height: 1.45; }
+    caption { text-align: left; font-weight: 650; margin: 8px 0; }
+    th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 9px; overflow-wrap: anywhere; }
+    thead th { background: var(--wash); }
+    th:first-child { padding-left: 5px; }
+    .number { font-variant-numeric: tabular-nums; }
+    .audit ul, .audit ol { margin: 9px 0; padding-left: 22px; }
+    .audit li { margin: 5px 0; }
+    code { overflow-wrap: anywhere; }
+    .small { color: var(--muted); font-size: 14px; }
+    footer { border-top: 1px solid var(--line); padding: 15px 0 24px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 800px) {
+      .columns { grid-template-columns: 1fr; gap: 14px; }
+      .toc { position: static; }
+      .toc-desktop { display: none; }
+      .toc-mobile { display: block; padding: 7px 10px; border: 1px solid var(--line); border-radius: 7px; font-size: 14px; }
+      .toc-mobile:last-child { padding-bottom: 7px; }
+      .toc nav { display: flex; flex-wrap: wrap; gap: 5px; padding: 7px 0 1px; border: 0; }
+      .toc a { border: 1px solid var(--line); background: var(--white); border-radius: 5px; padding: 4px 8px; }
+    }
+    @media (max-width: 560px) {
+      .frame { width: calc(100% - 26px); }
+      .hero { padding-top: 25px; padding-bottom: 21px; }
+      .answers dl { grid-template-columns: 1fr; gap: 9px; }
+      .rows > div { grid-template-columns: 1fr; gap: 1px; }
+      .cards { grid-template-columns: 1fr; }
+      .audit th, .audit td { padding: 6px 3px; font-size: 13px; }
+      .reference-table caption { margin-top: 0; }
+      .reference-table th, .reference-table td { padding: 8px 5px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="mast">
+    <div class="frame">
+      <div><span class="brand">Dashnaiv</span><span class="preview-note">Editorial preview</span></div>
+      <nav class="switch" aria-label="Preview views">
+        <button type="button" id="guide-view" aria-pressed="true">Guide preview</button>
+        <button type="button" id="audit-view" aria-pressed="false">Site audit</button>
+      </nav>
+    </div>
+  </header>
+  <div id="guide">
+    <div class="example-bar">
+      <div class="frame"><span>Try a guide</span><div class="examples" id="examples" role="group" aria-label="Example guides"></div></div>
+    </div>
+    <div id="guide-content"></div>
+  </div>
+  <main id="audit" class="frame audit" hidden>
+    <header class="hero">
+      <h1>Programmatic page audit</h1>
+      <p>The competitor anticipates the reader’s next decision. It gives named products, start dates, dose changes and what to do if something goes wrong. Dashnaiv already has a dosing section and much of the source material. That information needs to show up at the point where the reader is deciding what applies to them.</p>
+    </header>
+    <section class="box" aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading">The site architecture</h2>
+      <table>
+        <caption>Sitemap detail URLs by page type</caption>
+        <thead><tr><th scope="col">Reader task</th><th scope="col">Peptide Dosing Protocols</th><th scope="col">Dashnaiv</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Look up one compound</th><td>44 protocols</td><td>30 compounds</td></tr>
+          <tr><th scope="row">Look up a combination</th><td>12 stacks</td><td>8 stacks</td></tr>
+          <tr><th scope="row">Compare options</th><td>Comparison blocks inside sampled protocols</td><td>9 comparisons plus on-page links</td></tr>
+          <tr><th scope="row">Check duration or a term</th><td>19 cycle guides, 1 definition detail</td><td>Cycle and glossary hubs plus targeted blog guides</td></tr>
+          <tr><th scope="row">Check a calculation</th><td>Embedded calculators and a sitewide dosage chart</td><td>19 compound calculators and 3 general tools</td></tr>
+          <tr><th scope="row">Research suppliers or offers</th><td>33 supplier reviews, 18 deal pages</td><td>No equivalent sitemap family</td></tr>
+        </tbody>
+      </table>
+      <p class="small">152 total sitemap URLs for the competitor and 102 for Dashnaiv, including hubs and utility pages. Counts measure XML listing coverage on November 25, 2026. Search performance requires query-level data. <a href="https://www.peptidedosingprotocols.com/sitemap.xml">Competitor sitemap</a> · <a href="https://www.dashnaiv.com/sitemap.xml">Dashnaiv sitemap</a></p>
+    </section>
+    <section class="box" aria-labelledby="anatomy-heading">
+      <h2 id="anatomy-heading">What repeats across the guides</h2>
+      <p>The four sampled competitor protocols share almost the same sequence. A definition and a quick-start section precede the calculator, schedule, supplies, mixing and dosage chart. Safety, monitoring, clinical evidence, storage, troubleshooting, comparisons, FAQ and sources follow. Each page changes the terms, chart, supporting evidence and next links around the compound. The KLOW stack adds composition and a comparison with related stacks. <a href="https://www.peptidedosingprotocols.com/protocols">Protocol directory</a> · <a href="https://www.peptidedosingprotocols.com/protocol/bpc-157">BPC-157</a> · <a href="https://www.peptidedosingprotocols.com/protocol/ghk-cu">GHK-Cu</a> · <a href="https://www.peptidedosingprotocols.com/protocol/tesamorelin">Tesamorelin</a> · <a href="https://www.peptidedosingprotocols.com/protocol/retatrutide">Retatrutide</a> · <a href="https://www.peptidedosingprotocols.com/stacks/klow-stack">KLOW</a></p>
+      <p>The page families work together. The KLOW definition explains the term and ingredients, the stack covers the combination and practical questions, and the cycle page targets duration. The dosage chart offers a cross-catalog lookup and links into the guides. PeptIQ’s KLOW guide is a useful model for writing a short explanation inside a single guide. Its article answers a narrower question than the competitor’s multi-page KLOW set. <a href="https://www.peptidedosingprotocols.com/peptide-definitions/klow-peptide">KLOW definition</a> · <a href="https://www.peptidedosingprotocols.com/peptide-cycles/klow-peptide-cycle-length">KLOW cycle page</a> · <a href="https://www.peptidedosingprotocols.com/peptide-dosage-chart">Dosage chart</a> · <a href="https://peptiq.io/blog/klow-peptide-blend-guide">PeptIQ KLOW guide</a></p>
+      <table class="number">
+        <caption>Matched pages by main text length and HTML tables</caption>
+        <thead><tr><th scope="col">Topic</th><th scope="col">Competitor</th><th scope="col">Dashnaiv</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">BPC-157</th><td>5,727 words · 10 tables</td><td>10,075 words · 14 tables</td></tr>
+          <tr><th scope="row">GHK-Cu</th><td>5,128 words · 9 tables</td><td>8,063 words · 9 tables</td></tr>
+          <tr><th scope="row">Tesamorelin</th><td>6,471 words · 12 tables</td><td>8,120 words · 13 tables</td></tr>
+          <tr><th scope="row">KLOW</th><td>5,801 words · 11 tables</td><td>3,933 words · 2 tables</td></tr>
+        </tbody>
+      </table>
+      <p class="small">Approximate counts from scraped main HTML, including controls, navigational text within main, and references. Use the comparisons directionally. <a href="https://www.dashnaiv.com/compounds/bpc-157">Dashnaiv BPC-157</a> · <a href="https://www.dashnaiv.com/compounds/ghk-cu">GHK-Cu</a> · <a href="https://www.dashnaiv.com/compounds/tesamorelin">Tesamorelin</a> · <a href="https://www.dashnaiv.com/stacks/ghk-cu-kpv-bpc-157-tb-500">KLOW</a></p>
+    </section>
+    <section class="box" aria-labelledby="reader-coverage">
+      <h2 id="reader-coverage">Which reader questions were missing?</h2>
+      <table>
+        <caption>How the preview was expanded</caption>
+        <thead><tr><th scope="col">Reader task</th><th scope="col">What the earlier preview answered</th><th scope="col">What the new guide helps you check</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Identify what I have</th><td>Names the blend ingredients or the prescription brand</td><td>Compare two KLOW label formats, match a test report to its lot, or identify the correct Zepbound or EGRIFTA form</td></tr>
+          <tr><th scope="row">Understand the dose or schedule</th><td>A Zepbound starter chart and a short note about KLOW</td><td>Find the approved chart, split out missed-dose and schedule changes, or check what a KLOW chart can actually tell you</td></tr>
+          <tr><th scope="row">Mix it or store it</th><td>One short combined section, with few exceptions</td><td>Separate powder and mixed liquid, check temperature and opening dates, and find what to do about conflicting instructions, heat or freezing</td></tr>
+          <tr><th scope="row">Compare outcomes</th><td>A few study summaries</td><td>Compare blend ingredients, trial results by group, or the route and outcome behind a skin, gut or joint claim</td></tr>
+        </tbody>
+      </table>
+      <p class="small">The competitor’s calculators and community schedules also cover an intent the KLOW pilot cannot fully satisfy with the available evidence. The KLOW sections explicitly answer dose, frequency, cycle length, mixing and storage while explaining the limits of the label and the studies. <a href="https://www.peptidedosingprotocols.com/stacks/klow-stack">Peptide Dosing Protocols KLOW</a> · <a href="https://peptiq.io/blog/klow-peptide-blend-guide">PeptIQ KLOW</a></p>
+    </section>
+    <section class="box" aria-labelledby="template-heading">
+      <h2 id="template-heading">One template with conditional sections</h2>
+      <ol>
+        <li><strong>Definition and quick answers.</strong> Start with what it is, who the answer applies to, and the first thing the reader can check. For a label-backed dose query, give the starting dose directly.</li>
+        <li><strong>Dose, preparation and storage.</strong> Give each major reader question a heading, one direct answer, and a table or short list when the answer varies by situation. Add common exceptions, such as a missed dose, heat exposure or a device change. Use the exact product and its source.</li>
+        <li><strong>Composition.</strong> A stack lists its components and links to their compound records. Give the combination its own evidence conclusion.</li>
+        <li><strong>Safety and evidence.</strong> Place source-backed cautions before the deeper research. A study card names the people or model, route, outcome and limit. Add detail where it changes an answer.</li>
+        <li><strong>FAQs, links and sources.</strong> Answer questions that remain after the main sections. Offer a specific comparison, ingredient record or genuinely distinct guide. Keep a short inline reference next to each material claim.</li>
+      </ol>
+    </section>
+    <section class="box" aria-labelledby="policy-heading">
+      <h2 id="policy-heading">The current dosing policy</h2>
+      <p>The move from <code>/protocols/</code> to <code>/compounds/</code> predates the November 7, 2026 change to the content contract. The contract now permits three kinds of content in <code>#protocol</code>. It treats approved labeling, regimens actually used in human studies, and editorial synthesis as distinct. An editorial synthesis needs cited support for every step and its own pharmacist review status.</p>
+      <p>Tirzepatide shows the difference in presentation. The competitor answers a dose query with a titration table near the start. The Dashnaiv title leads with research. The preview starts with the Zepbound label’s first four weeks, then explains when the next dose change can happen, what to do after a missed dose, and how to check the form on the carton. <a href="https://www.peptidedosingprotocols.com/protocol/tirzepatide">Competitor tirzepatide guide</a> · <a href="https://www.dashnaiv.com/compounds/tirzepatide">Current Dashnaiv guide</a> · <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b">Zepbound U.S. label</a></p>
+    </section>
+    <section class="box" aria-labelledby="production-heading">
+      <h2 id="production-heading">How Dashnaiv can generate the pages</h2>
+      <ol>
+        <li><strong>Assign query ownership.</strong> Use <code>/compounds/{slug}</code> for the main substance intent and <code>/stacks/{slug}</code> for combination intent. Use existing comparison, calculator and blog routes when the task warrants a separate page. A simple definition or dose question can usually live as a section on the main record.</li>
+        <li><strong>Reuse the record and sources.</strong> Map the display to the existing Astro compound and stack layouts, JSON entries, claim fields, source ledger, and related records. Make practical and safety summaries short cited fields. Use product, formulation, route and jurisdiction as keys for any label-backed instructions.</li>
+        <li><strong>Render by evidence.</strong> For each question store the one-line answer, exact product and route, any comparison or exception rows, and a source for each claim. Use the same table and answer components across records. Generate the outline from rendered sections and check whether a reader with the stated problem could use the answer.</li>
+        <li><strong>Ship a pilot and measure.</strong> Keep drafts in a preview surface. On release, use server-rendered headings, summary, actual HTML links and citations, and existing canonical URLs. Track impressions, clicks and page/query overlap for each question group before widening coverage. Search and AI visibility gains remain hypotheses until measured. <a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central on AI features</a></li>
+      </ol>
+      <p class="small">The existing Astro sitemap follows the repository’s record indexability policy, which currently includes records in its <code>draft</code> state. Keep this standalone preview outside that route and sitemap pipeline.</p>
+    </section>
+  </main>
+  <div id="status" class="sr-only" role="status" aria-live="polite"></div>
+  <footer><div class="frame small">Dashnaiv editorial preview · November 25, 2026</div></footer>
+  <noscript><p class="frame">Enable JavaScript to switch between the example guides in this local preview.</p></noscript>
+  <script>
+    // Each guide supplies only the fields its evidence and reader questions support.
+    const links = {
+      compounds: 'https://www.dashnaiv.com/compounds',
+      stacks: 'https://www.dashnaiv.com/stacks',
+      bpc: 'https://www.dashnaiv.com/compounds/bpc-157',
+      copper: 'https://www.dashnaiv.com/compounds/ghk-cu',
+      kpv: 'https://www.dashnaiv.com/compounds/kpv',
+      tb: 'https://www.dashnaiv.com/compounds/tb-500',
+      glow: 'https://www.dashnaiv.com/stacks/bpc-157-tb-500-ghk-cu',
+      wolverine: 'https://www.dashnaiv.com/stacks/bpc-157-tb-500'
+    };
+    const ledger = {
+      wr: { title: 'DailyMed · EGRIFTA WR U.S. prescribing information and Instructions for Use', url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75' },
+      sv: { title: 'DailyMed · EGRIFTA SV U.S. prescribing information and Instructions for Use', url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224' },
+      tes: { title: 'Falutz et al. · Pooled phase 3 tesamorelin trials (2010)', url: 'https://pubmed.ncbi.nlm.nih.gov/20554713/' },
+      zep: { title: 'DailyMed · Zepbound U.S. prescribing information and device instructions', url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b' },
+      zepGuide: { title: 'DailyMed · Zepbound Medication Guide for patients', url: 'https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b' },
+      moun: { title: 'DailyMed · Mounjaro U.S. prescribing information', url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0' },
+      surmount: { title: 'Jastreboff et al. · SURMOUNT-1 trial (2022)', url: 'https://pubmed.ncbi.nlm.nih.gov/35658024/' },
+      fda: { title: 'FDA · Potential safety risks for certain compounding ingredients', url: 'https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks' },
+      iv: { title: 'Lee and Burgess · Two-person intravenous BPC-157 pilot (2025)', url: 'https://pubmed.ncbi.nlm.nih.gov/40131143/' },
+      knee: { title: 'Lee and Padgett · Retrospective BPC-157 knee report (2021)', url: 'https://pubmed.ncbi.nlm.nih.gov/34324435/' },
+      bpcReview: { title: 'Human evidence for BPC-157 · Systematic review (2026)', url: 'https://pubmed.ncbi.nlm.nih.gov/42885452/' },
+      retaFda: { title: 'FDA · Unapproved GLP-1 drugs and retatrutide', url: 'https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss' },
+      retaTrial: { title: 'Jastreboff et al. · Phase 3 trial of retatrutide in adults with obesity (2026)', url: 'https://pubmed.ncbi.nlm.nih.gov/42814954/' },
+      retaSponsor: { title: 'Lilly · November 2026 update on investigational retatrutide', url: 'https://investor.lilly.com/node/55256' },
+      retaHeadline: { title: 'Lilly · TRIUMPH-1 results and analysis assumptions', url: 'https://lilly.gcs-web.com/node/54321' },
+      retaRegistry: { title: 'ClinicalTrials.gov · TRIUMPH-1 trial record', url: 'https://clinicaltrials.gov/study/NCT05929066' },
+      copperTopical: { title: 'Miller et al. · Topical copper tripeptide after laser resurfacing (2006)', url: 'https://pubmed.ncbi.nlm.nih.gov/16847171/' },
+      copperReview: { title: 'GHK-Cu formulation and evidence · Translational review (2026)', url: 'https://pubmed.ncbi.nlm.nih.gov/42797253/' },
+      klow: { title: 'Dashnaiv · KLOW component and combination evidence inventory', url: 'https://www.dashnaiv.com/stacks/ghk-cu-kpv-bpc-157-tb-500' },
+      fdaQuality: { title: 'FDA · Quality and testing information for investigational drugs', url: 'https://www.fda.gov/drugs/investigational-new-drug-application-ind/ind-applications-clinical-investigations-chemistry-manufacturing-and-control-cmc-information' },
+      fdaLot: { title: 'FDA · Lot numbers and tests on a certificate of analysis', url: 'https://www.fda.gov/drugs/guidances-drugs/questions-and-answers-current-good-manufacturing-practice-requirements-control-components-and-drug-product-containers-and' },
+      fdaStorage: { title: 'FDA · Assessing improper drug storage conditions', url: 'https://www.fda.gov/drugs/pharmaceutical-quality-resources/questions-and-answers-current-good-manufacturing-practice-requirements-returned-and-salvaged-drugs' },
+      fdaCompounding: { title: 'FDA · Compounding rules and approved-drug status', url: 'https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers' },
+      fdaBpc: { title: 'FDA · BPC-157 advisory committee briefing and human study table', url: 'https://www.fda.gov/media/193343/download' },
+      fdaMeeting: { title: 'FDA · July 2026 Pharmacy Compounding Advisory Committee meeting', url: 'https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026' },
+      fdaCosmetic: { title: 'FDA · Shelf life and expiration dates for cosmetics', url: 'https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics' },
+      poisonHelp: { title: 'HRSA · What to do after a possible exposure', url: 'https://poisonhelp.hrsa.gov/what-you-can-do' },
+      kpv: { title: 'Sun et al. · KPV hydrogel in a rat colitis model (2021)', url: 'https://doi.org/10.1021/acsbiomaterials.1c00792' },
+      thymosin: { title: 'Sosne and Ousler · Thymosin beta-4 eye drops in severe dry eye (2015)', url: 'https://pubmed.ncbi.nlm.nih.gov/25826322/' }
+    };
+    const records = {
+      tirzepatide: {
+        name: 'Tirzepatide', type: 'compound', heading: 'Tirzepatide dosing guide',
+        summary: ['Tirzepatide is the medicine in Zepbound and Mounjaro. Start by checking the brand and the reason it was prescribed. The schedule below covers the U.S. Zepbound label for weight management. Mounjaro has its own label for type 2 diabetes.', ['zep', 'moun']],
+        quick: [
+          ['What is the starting dose?', 'The U.S. Zepbound label starts at 2.5 mg once weekly for 4 weeks.', ['zep']],
+          ['What comes next?', 'Week 5 begins at 5 mg once weekly. Any further increase depends on response and side effects.', ['zep']],
+          ['Missed a dose?', 'The Zepbound label gives a 4-day window. After 4 days, skip that dose and return to the usual day.', ['zepGuide']]
+        ],
+        jumps: [['Dose chart', 'dose'], ['Missed dose', 'missed-dose'], ['Device and mixing', 'mixing'], ['Storage', 'storage'], ['Side effects', 'safety']],
+        sections: [
+          {
+            id: 'dose', title: 'Zepbound weekly dosage chart',
+            intro: ['U.S. label for weight management. This is a weekly injection under the skin. Follow the dose on your prescription and check with your prescriber before changing it.', ['zep']],
+            table: {
+              caption: 'Zepbound weight-management schedule', headings: ['Timing', 'Weekly dose', 'What to check'], sources: ['zep'],
+              rows: [
+                { cells: ['Weeks 1–4', '2.5 mg', 'Starting dose. The label does not use it as a maintenance dose.'] },
+                { cells: ['After week 4', '5 mg', 'This can also be the ongoing dose for weight management.'] },
+                { cells: ['Any later increase', '2.5 mg at a time', 'Wait at least 4 weeks at the current dose. Response and side effects guide any increase.'] },
+                { cells: ['Maintenance', '5, 10 or 15 mg', 'These are maintenance choices for weight management. The weekly maximum is 15 mg.'] }
+              ]
+            }
+          },
+          {
+            id: 'missed-dose', title: 'Missed a Zepbound dose or need to change days?',
+            table: {
+              caption: 'Use the time since your scheduled dose', headings: ['Situation', 'What the U.S. label says'],
+              rows: [
+                { cells: ['4 days (96 hours) late or less', 'Take the missed dose as soon as possible.'], sources: ['zepGuide'] },
+                { cells: ['More than 4 days late', 'Skip the missed dose. Take the next dose on your usual day.'], sources: ['zepGuide'] },
+                { cells: ['Changing your usual day', 'Leave at least 3 days (72 hours) between doses.'], sources: ['zepGuide'] }
+              ]
+            },
+            items: [
+              ['What if I missed several weeks?', 'The label provides the rule for one missed dose. Ask your prescriber how to restart after a longer gap instead of guessing at the previous dose.', ['zep']],
+              ['What if I took too much?', 'Call your healthcare provider or U.S. Poison Help at 1-800-222-1222, or go to the nearest emergency department right away, as directed by the Medication Guide.', ['zepGuide']]
+            ]
+          },
+          {
+            id: 'mixing', title: 'Does Zepbound need mixing?',
+            intro: ['No. All U.S. Zepbound forms in the label are ready-to-use liquids. Use the instructions for the exact device on your carton. A powder vial sold under the name tirzepatide is a different product.', ['zep', 'retaFda']],
+            table: {
+              caption: 'Match the device on the carton', headings: ['Carton says', 'What to check'],
+              rows: [
+                { cells: ['Single-dose pen', 'Check the strength on each pen against the prescription. The pen is for one dose.'], sources: ['zep'] },
+                { cells: ['Single-dose vial', 'It contains liquid for one dose. The label says to discard the vial after use, even if liquid remains.'], sources: ['zep'] },
+                { cells: ['Multi-dose vial', 'Follow the multi-dose vial instructions. It contains four weekly doses and has its own discard dates.'], sources: ['zep'] },
+                { cells: ['KwikPen', 'It contains four weekly doses for one patient. Follow the KwikPen instructions. The label says not to count clicks or draw out leftover medicine.'], sources: ['zep'] }
+              ]
+            },
+            tip: ['If the form changes at your next refill, ask the pharmacy to show you the new device. The prescribing information specifically calls for training when the device changes.', ['zep']]
+          },
+          {
+            id: 'storage', title: 'Zepbound fridge, travel and discard dates',
+            intro: ['Keep it in the original carton to protect it from light. All forms have a fridge range of 36–46°F (2–8°C) and must be discarded if frozen. The room-temperature clock depends on the form.', ['zep']],
+            table: {
+              caption: 'Find the rule for your Zepbound form', headings: ['Form', 'At up to 86°F (30°C)', 'Discard'],
+              rows: [
+                { cells: ['Single-dose pen and single-dose vial', 'Up to 21 days total at room temperature', 'After that limit. Also discard an opened single-dose vial after use.'], sources: ['zep'] },
+                { cells: ['Multi-dose vial or KwikPen, unopened', 'Up to 30 days total at room temperature', 'At the room-temperature limit or printed expiration date, whichever comes first.'], sources: ['zep'] },
+                { cells: ['Multi-dose vial or KwikPen, opened', 'May be refrigerated or kept at up to 86°F (30°C)', 'At 30 days at room temperature, 30 days after first use, or after four doses, whichever comes first.'], sources: ['zep'] }
+              ]
+            },
+            items: [
+              ['It sat in a hot car or arrived warm', 'Note how long it was out and how warm it may have been. If it may have exceeded the label’s limit, ask the pharmacist or manufacturer about that exact device before use.', ['zep']],
+              ['The liquid is cloudy or has particles', 'The vial and pen instructions describe a clear, colorless to slightly yellow solution. They say to avoid using a device if the medicine is cloudy, discolored, frozen or contains particles.', ['zep']]
+            ]
+          },
+          {
+            id: 'comparison', title: 'Zepbound vs Mounjaro',
+            intro: ['Both contain tirzepatide. The reason you take it determines the label to read. Check the prescribed product before using a chart or switching devices.', ['zep', 'moun']],
+            table: {
+              caption: 'Which U.S. label answers your question?', headings: ['If you’re looking up', 'Where to look'],
+              rows: [
+                { cells: ['Weight reduction and maintenance in adults', 'Zepbound section 2.2. Maintenance choices are 5, 10 or 15 mg once weekly.'], sources: ['zep'] },
+                { cells: ['Moderate to severe sleep apnea in adults with obesity', 'Zepbound section 2.2. Maintenance choices are 10 or 15 mg once weekly.'], sources: ['zep'] },
+                { cells: ['Type 2 diabetes', 'Mounjaro sections 1 and 2. Check the recommendations for the patient’s age and blood sugar treatment.'], sources: ['moun'] }
+              ]
+            }
+          }
+        ],
+        safety: [
+          ['How common was nausea?', 'In two pooled weight-management trials, 25–29% across the Zepbound groups reported nausea, compared with 8% on placebo. Diarrhea ranged from 19–23%, compared with 8% on placebo.', ['zep']],
+          ['Symptoms before an increase', 'Tell the care team about ongoing nausea, vomiting or diarrhea before a planned increase. Persistent vomiting or diarrhea can cause dehydration and kidney problems.', ['zep', 'zepGuide']],
+          ['When to seek help right away', 'Get immediate medical help for trouble breathing or swelling of the mouth or throat. The Medication Guide also says to call a healthcare provider right away for severe belly pain that won’t go away or a sudden loss of vision.', ['zepGuide']],
+          ['Who should check the warning first?', 'The label excludes people with a personal or family history of medullary thyroid cancer, MEN 2, or a serious allergic reaction to tirzepatide or its ingredients.', ['zepGuide']],
+          ['Insulin and planned procedures', 'Tell your care team if you use insulin or a sulfonylurea because the risk of low blood sugar can rise. Tell the procedure team you take Zepbound before surgery or deep sedation.', ['zep', 'zepGuide']]
+        ],
+        evidence: [
+          ['Randomized phase 3 trial · 2,539 adults · 72 weeks', 'What happened in the weight-management trial?', 'Average weight change was −15.0%, −19.5% and −20.9% in the 5, 10 and 15 mg groups, respectively, versus −3.1% with placebo. The trial enrolled adults with obesity or overweight plus a weight-related complication and excluded people with diabetes. Both active and placebo groups received diet and exercise counseling.', ['surmount', 'zep']]
+        ],
+        faq: [
+          ['Do I have to reach 15 mg?', 'No. For weight management, the label lists 5, 10 and 15 mg as maintenance options. The prescriber chooses based on response and how well you tolerate treatment.', ['zep']],
+          ['Can I take it with food?', 'Yes. The U.S. label allows a weekly dose at any time of day, with or without food.', ['zepGuide']],
+          ['What if I take birth-control pills?', 'The label advises switching to a non-oral method or adding a barrier method for 4 weeks after starting and 4 weeks after each dose increase. Ask your prescriber which option fits you.', ['zep']],
+          ['Can I take Zepbound with another GLP-1 medicine?', 'The label advises against combining it with another tirzepatide product or a GLP-1 receptor agonist. If you are switching, confirm the plan with your prescriber.', ['zep']]
+        ],
+        related: [
+          ['Tirzepatide vs semaglutide', 'https://www.dashnaiv.com/compare/semaglutide-vs-tirzepatide'],
+          ['Tirzepatide vs retatrutide', 'https://www.dashnaiv.com/compare/retatrutide-vs-tirzepatide']
+        ]
+      },
+      tesamorelin: {
+        name: 'Tesamorelin', type: 'compound', heading: 'Tesamorelin',
+        summary: ['Tesamorelin is a prescription medicine that prompts the body to release growth hormone. In the U.S., EGRIFTA is approved to reduce excess belly fat in adults with HIV-associated lipodystrophy, a condition that changes where the body stores fat.', ['wr', 'sv']],
+        quick: [
+          ['Who is it approved for?', 'Adults with HIV-associated lipodystrophy and excess abdominal fat.', ['wr', 'sv']],
+          ['Which kit do I have?', 'Find WR or SV on the carton. WR is prepared once a week for daily doses. SV is prepared one dose at a time.', ['wr', 'sv']],
+          ['Can I store it after mixing?', 'WR can be kept at room temperature for up to seven days after mixing. The SV solution is for immediate use.', ['wr', 'sv']]
+        ],
+        jumps: [['WR vs SV', 'practical'], ['Discard dates', 'storage'], ['What the care team checks', 'monitoring']],
+        practical: {
+          title: 'Dose, mixing and storage',
+          intro: ['Choose the exact U.S. product name. The prescribing information gives the dose and preparation instructions in section 2 and storage in section 16.', ['wr', 'sv']],
+          forms: [
+            { name: 'EGRIFTA WR', source: 'wr', rows: [
+              ['Look for', 'WR and 11.6 mg per vial on the carton.'],
+              ['U.S. label dose', '1.28 mg once daily by injection under the skin.'],
+              ['Mixing', 'Section 2.2 lists 1.3 mL of the supplied bacteriostatic water for one vial. The mixed vial provides seven daily doses.'],
+              ['How to mix', 'Follow the WR Instructions for Use. It specifies swirling, without shaking.']
+            ] },
+            { name: 'EGRIFTA SV', source: 'sv', rows: [
+              ['Look for', 'SV and 2 mg per vial on the carton.'],
+              ['U.S. label dose', '1.4 mg once daily by injection under the skin.'],
+              ['Mixing', 'Section 2.2 lists 0.5 mL of the supplied sterile water for one vial. It is prepared for a single dose.'],
+              ['How to mix', 'Follow the SV Instructions for Use. It specifies rolling the vial gently between the hands, without shaking.']
+            ] }
+          ],
+          actions: [
+            ['If the vial and the instruction sheet show different letters,', 'pause and confirm the correct kit with your pharmacist before mixing.', ['wr', 'sv']]
+          ]
+        },
+        sections: [
+          {
+            id: 'storage', title: 'EGRIFTA storage and discard dates',
+            intro: ['Keep the unmixed medication in its original box away from light, at 68–77°F (20–25°C) under normal conditions. After mixing, WR and SV have different discard rules.', ['wr', 'sv']],
+            table: {
+              caption: 'Track the vial and water separately', headings: ['What you opened or mixed', 'When to discard'],
+              rows: [
+                { cells: ['Mixed WR vial', 'Keep at 68–77°F (20–25°C). Discard unused medicine seven days after mixing.'], sources: ['wr'] },
+                { cells: ['WR bacteriostatic water', 'Discard 28 days after first use. This date applies to the water bottle.'], sources: ['wr'] },
+                { cells: ['Mixed SV vial', 'Use immediately. Discard leftover medicine and do not refrigerate or freeze it for later.'], sources: ['sv'] },
+                { cells: ['SV sterile water', 'Discard the remaining water in the bottle after use.'], sources: ['sv'] }
+              ]
+            },
+            tip: ['If the mixed solution is cloudy, colored or has visible particles, the kit instructions say not to use it. If you used water from the other kit, check with the pharmacy before using the vial.', ['wr', 'sv']]
+          },
+          {
+            id: 'monitoring', title: 'What the care team checks during treatment',
+            items: [
+              ['Did the treatment change abdominal fat?', 'The key trials tracked fat around organs with CT scans. The label asks the care team to weigh whether to continue if that fat hasn’t decreased. Body weight alone does not answer that question.', ['wr', 'sv']],
+              ['Do I need blood tests?', 'The labels call for checking blood sugar before and during treatment, and monitoring IGF-1 during treatment. Tell your care team if you have diabetes or a history of cancer.', ['wr', 'sv']]
+            ]
+          }
+        ],
+        safety: [
+          ['Who should avoid it?', 'The U.S. labels list pregnancy and active cancer among the reasons a person should avoid treatment. See section 4 for the full list.', ['wr', 'sv']],
+          ['What may the care team check?', 'The labels discuss blood sugar and IGF-1 monitoring. IGF-1 is a hormone level that can rise with treatment.', ['wr', 'sv']]
+        ],
+        evidence: [
+          ['Two randomized phase 3 trials · 806 adults', 'What changed by week 26?', 'The U.S. label reports that fat around organs fell by an average of 18% and 14% in the two tesamorelin groups. It rose 2% and fell 2% in their respective placebo groups. The studies tested adults being treated for HIV who had excess belly fat, using an earlier formulation.', ['tes', 'wr']]
+        ],
+        faq: [
+          ['Is tesamorelin approved for general weight loss?', 'The U.S. label limits the indication to excess abdominal fat in adults with HIV-associated lipodystrophy and explicitly excludes weight-loss management.', ['wr', 'sv']],
+          ['What if I have the other EGRIFTA kit’s instructions?', 'Check the exact product on the carton and ask your pharmacist for its current Instructions for Use. The U.S. labels treat WR and SV as non-interchangeable.', ['wr', 'sv']],
+          ['Where can I check other warnings and interactions?', 'Open sections 4, 5 and 7 of the label for your formulation for contraindications, warnings and drug interactions.', ['wr', 'sv']]
+        ],
+        related: [
+          ['Tesamorelin vs sermorelin', 'https://www.dashnaiv.com/compare/sermorelin-vs-tesamorelin'],
+          ['Tesamorelin vs ipamorelin', 'https://www.dashnaiv.com/compare/ipamorelin-vs-tesamorelin']
+        ]
+      },
+      'bpc-157': {
+        name: 'BPC-157', type: 'compound', heading: 'BPC-157',
+        summary: ['BPC-157 is a research peptide often discussed for injury recovery. The human reports are small and use different routes, so the evidence depends on what was given, where it was given, and what researchers measured.', ['bpcReview', 'knee', 'iv']],
+        quick: [
+          ['Does the knee study show healing?', '11 of 12 people reached by phone after BPC-157 alone reported less knee pain. The study had no comparison group and did not measure tendon healing.', ['knee']],
+          ['Is there a proven dose for recovery?', 'The human reports do not establish a recovery dose.', ['bpcReview']],
+          ['Saw an injection claim online?', 'Check where it was injected. The knee study used the joint. The small safety pilot used a vein.', ['knee', 'iv']]
+        ],
+        jumps: [['Dose, mixing and storage', 'practical'], ['Oral vs injected', 'routes'], ['Side effects', 'safety']],
+        practical: {
+          title: 'Dose, mixing and storage',
+          rows: [
+            ['Dose', 'For tendon recovery or a shot under the skin, check whether the source studied that injury and route. The cited knee and infusion reports did neither.', ['iv', 'knee']],
+            ['Mixing', 'A recipe citing the two-person study is citing a vein infusion done in a clinic. Look for a source that matches the product and route being claimed.', ['iv']],
+            ['Storage', 'If a chart gives an expiry after mixing, look for stability data for that exact product. The human reports here give no usable life for a retail vial.', ['iv', 'knee']]
+          ],
+          actions: [
+            ['If you’re reading about knee pain,', 'open the original report and check whether it measured pain, function, or actual repair.', ['knee'], 'Open the knee study', ledger.knee.url],
+            ['If the claim is about injection safety,', 'check the route and how many people were followed.', ['iv', 'fda'], 'Read the FDA safety entry', ledger.fda.url]
+          ]
+        },
+        sections: [
+          {
+            id: 'routes', title: 'BPC-157 capsules, knee injections and vein infusions',
+            intro: ['“Human study” tells you who took part. Ask how they received BPC-157 and what the study measured before using it to judge a claim about capsules or injections.', ['fdaBpc']],
+            table: {
+              caption: 'Match the claim to the human evidence', headings: ['Common claim', 'What was studied', 'What remains open'],
+              rows: [
+                { cells: ['“It heals knee injuries”', 'Small retrospective report using injections into the knee joint', 'Pain reports do not show whether a tendon healed.'], sources: ['knee'] },
+                { cells: ['“The infusion shows shots are safe”', 'Safety pilot using vein infusions in two adults', 'Safety of repeated shots under the skin.'], sources: ['iv'] },
+                { cells: ['“Capsules work for gut symptoms”', 'The FDA briefing includes a colitis study using an enema, reported as a meeting abstract.', 'Whether a retail oral capsule works for those symptoms.'], sources: ['fdaBpc'] }
+              ]
+            }
+          },
+          {
+            id: 'label-check', title: 'What to check on a BPC-157 label or test report',
+            items: [
+              ['BPC-157 acetate or free base?', 'FDA evaluated them as separate nominated forms in its briefing. Check which form is named on the label and which one the source studied.', ['fdaBpc']],
+              ['Is a high purity percentage enough?', 'A purity result tells you about the sample tested by that method. Check whether the report names the finished product and lot, and whether it includes a separate sterility test.', ['fdaLot', 'fdaQuality']]
+            ]
+          }
+        ],
+        safety: [
+          ['What does FDA flag?', 'FDA identifies potential immune reactions for some routes, issues with peptide impurities and limited safety information for proposed compounding uses.', ['fda']],
+          ['Were side effects ruled out?', 'Two previously exposed adults were followed in the vein-infusion pilot. That sample could miss uncommon or delayed effects.', ['iv']]
+        ],
+        evidence: [
+          ['Retrospective report · Knee joint · 16 reached by phone', 'What patients reported about knee pain', '11 of 12 in the BPC-157-only group reported improved pain. The researchers did not use specific tests of function, and there was no control group to show how much change came from the peptide.', ['knee']],
+          ['Pilot safety study · Vein infusion · 2 adults', 'What the clinic measured', 'The authors reported no side effects during short follow-up. They measured safety markers, with no test of tendon repair or efficacy.', ['iv']]
+        ],
+        faq: [
+          ['Can research on knee pain answer a tendon-repair question?', 'Pain reports and structural repair are different outcomes. The knee report did not measure tendon repair.', ['knee']],
+          ['Can the vein-infusion result apply to an injection under the skin?', 'The pilot studies delivery into a vein. Its findings apply to the two people and route studied.', ['iv']],
+          ['Are there other human reports?', 'A 2026 systematic review identified three human studies within its criteria, with small samples and different routes.', ['bpcReview']]
+        ],
+        related: [['BPC-157 vs TB-500', 'https://www.dashnaiv.com/compare/bpc-157-vs-tb-500'], ['Wolverine stack', links.wolverine]]
+      },
+      retatrutide: {
+        name: 'Retatrutide', type: 'compound', heading: 'Retatrutide',
+        summary: ['Retatrutide is an investigational drug that acts on three hormone receptors involved in metabolism and appetite. Human obesity trials have reported weight changes. FDA describes retatrutide as unapproved in the U.S.', ['retaTrial', 'retaFda', 'retaSponsor']],
+        quick: [
+          ['What is it being studied for?', 'Obesity and several related conditions, including type 2 diabetes.', ['retaSponsor']],
+          ['How much did weight change?', 'At 80 weeks the trial reported an average loss of 17.6% to 25.0% across treated groups, compared with 3.9% with placebo.', ['retaTrial']],
+          ['Is there a U.S. prescribing label?', 'FDA describes retatrutide as unapproved. Check the FDA notice if a site advertises it as an approved drug.', ['retaFda']]
+        ],
+        jumps: [['Mixing and storage', 'practical'], ['Trial results', 'trial-results'], ['Side effects', 'safety']],
+        practical: {
+          title: 'Trial dosing, mixing and storage',
+          rows: [
+            ['Dose', 'The cited phase 3 trial compared multiple study groups receiving retatrutide under the skin or placebo. Those are trial assignments.', ['retaTrial']],
+            ['Mixing', 'If a mixing chart cites the trial, check whether it identifies the tested product. FDA describes retatrutide as unapproved, so there is no FDA-approved mixing instruction to match to a retail vial.', ['retaFda', 'retaTrial']],
+            ['Storage', 'Check what product a storage rule applies to. The cited trial used its own study drug, and it does not establish shelf life for products sold online.', ['retaTrial', 'retaFda']]
+          ],
+          actions: [
+            ['If you’re comparing treatment options,', 'check which products have a U.S. label and which results come from trials.', ['retaFda', 'zep'], 'Compare retatrutide and tirzepatide', 'https://www.dashnaiv.com/compare/retatrutide-vs-tirzepatide']
+          ]
+        },
+        sections: [
+          {
+            id: 'trial-results', title: 'Retatrutide results by study group',
+            intro: ['TRIUMPH-1 followed adults without diabetes for 80 weeks. The numbers show average weight change by trial arm, with participants compared as assigned. They describe a monitored study.', ['retaTrial', 'retaRegistry']],
+            table: {
+              caption: 'TRIUMPH-1 group averages at week 80', headings: ['Study arm', 'Average change'],
+              rows: [
+                { cells: ['Placebo', '−3.9%'], sources: ['retaTrial'] },
+                { cells: ['4 mg study arm', '−17.6%'], sources: ['retaTrial'] },
+                { cells: ['9 mg study arm', '−23.7%'], sources: ['retaTrial'] },
+                { cells: ['12 mg study arm', '−25.0%'], sources: ['retaTrial'] }
+              ]
+            },
+            items: [
+              ['Why do some headlines give a larger number?', 'Check how the headline handles people who stop treatment. The sponsor’s estimate assuming people stayed on treatment was different from the trial figures shown here.', ['retaTrial', 'retaHeadline']],
+              ['Can I compare this with a Zepbound headline?', 'TRIUMPH-1 compared retatrutide with placebo. Two percentages from separate trials can differ because the groups, trial length and approach to missed data differ.', ['retaTrial', 'zep']]
+            ]
+          },
+          {
+            id: 'product-check', title: 'Is online retatrutide the trial drug?',
+            items: [
+              ['A seller quotes the trial', 'The registry identifies the sponsor and study sites. A seller citing the paper hasn’t shown that its vial is the product used in that trial.', ['retaRegistry', 'retaFda']],
+              ['A vial says “research use only”', 'FDA warns that some products labeled for research are pitched directly to people as drugs. The agency says retatrutide is unapproved and cannot be used in compounding under federal law.', ['retaFda']]
+            ]
+          }
+        ],
+        safety: [
+          ['What should I check when reading side effects?', 'Look for the group, how often events occurred, how long people were followed, and how often people stopped treatment.', ['retaTrial']],
+          ['What about products sold online?', 'FDA warns about unapproved retatrutide products advertised directly to consumers, including products labeled for research.', ['retaFda']]
+        ],
+        evidence: [
+          ['Randomized phase 3 trial · 80 weeks', 'Weight change in adults with obesity without diabetes', 'The retatrutide groups had greater average weight loss than placebo at the end of the study. Results are group averages under trial conditions.', ['retaTrial']]
+        ],
+        faq: [
+          ['Is this the same medicine as tirzepatide?', 'Retatrutide acts on GIP, GLP-1 and glucagon receptors. Tirzepatide acts on GIP and GLP-1 receptors.', ['retaTrial', 'retaSponsor']],
+          ['Does the trial mean anyone could expect the same weight change?', 'The trial reports averages in its enrolled population and includes a placebo group. Individual outcomes vary.', ['retaTrial']]
+        ],
+        related: [['Retatrutide vs tirzepatide', 'https://www.dashnaiv.com/compare/retatrutide-vs-tirzepatide']]
+      },
+      'ghk-cu': {
+        name: 'GHK-Cu', type: 'compound', heading: 'GHK-Cu',
+        summary: ['GHK-Cu is a small peptide bound to copper. It appears in skin-care products and in research using different formulations. Results depend on the product and how it reaches the body.', ['copperTopical', 'copperReview']],
+        quick: [
+          ['What is a topical copper peptide?', 'A copper-peptide ingredient put into a product applied to the skin.', ['copperTopical']],
+          ['Does route matter?', 'Yes. Skin-care findings apply to the tested product and application route.', ['copperReview']],
+          ['What should I check first?', 'Check whether the source describes a cream, serum, another skin application, or an injection.', ['copperReview']]
+        ],
+        jumps: [['Application and storage', 'practical'], ['Cream vs serum vs injection', 'forms'], ['Skin and hair claims', 'claims']],
+        practical: {
+          title: 'Application, formulation and storage',
+          rows: [
+            ['Application', 'The cited post-laser study applied specific skin-care products to skin. Use the finished product’s directions for its own application and frequency.', ['copperTopical']],
+            ['Formulation', 'Copper-peptide products can differ in composition, formulation and stability. Read the exact ingredient and form before comparing results.', ['copperReview']],
+            ['Storage', 'Use the directions for the finished product in your hand. A storage claim needs to match the form, such as cream or serum, and the packaging.', ['copperReview']]
+          ],
+          actions: [
+            ['If you have a cream or serum,', 'use the finished product’s directions for how often and where to apply it.', ['copperReview']],
+            ['If a source talks about an injection,', 'check FDA’s entry for injectable GHK-Cu before applying skin-care claims to that route.', ['fda'], 'Read the FDA safety entry', ledger.fda.url]
+          ]
+        },
+        sections: [
+          {
+            id: 'forms', title: 'GHK-Cu cream, serum and injectable claims',
+            table: {
+              caption: 'Find the instructions for the form you have', headings: ['Form', 'What to check'],
+              rows: [
+                { cells: ['Finished cream or serum', 'Use the product’s own application, storage and opening guidance. If the label doesn’t give a shelf life, ask the maker about the exact formula.'], sources: ['fdaCosmetic', 'copperReview'] },
+                { cells: ['Cosmetic powder ingredient', 'A raw ingredient and a finished product are different formulations. A finished serum’s instructions do not tell you the shelf life or application of a raw ingredient.'], sources: ['copperReview', 'fdaCosmetic'] },
+                { cells: ['Injectable product', 'Read the FDA entry for injectable GHK-Cu. A study of a cream or serum gives no injected dose or assurance of injectable safety.'], sources: ['fda', 'copperTopical'] }
+              ]
+            },
+            tip: ['A cosmetic may have no printed expiration date in the U.S. Ask the manufacturer before assuming that a serum needs refrigeration or stays usable for a set period after opening.', ['fdaCosmetic']]
+          },
+          {
+            id: 'claims', title: 'Does GHK-Cu improve skin or hair?',
+            items: [
+              ['Skin after laser treatment', 'The cited study asked people about satisfaction and also measured skin changes. Satisfaction was higher with the tested topical regimen. The measured differences were not significant.', ['copperTopical']],
+              ['Hair growth or everyday wrinkles', 'The laser study did not test hair growth or people using a serum as everyday wrinkle care. Look for a human study that names the formula and measures the outcome in the claim.', ['copperTopical', 'copperReview']]
+            ]
+          }
+        ],
+        safety: [
+          ['What can topical research tell me?', 'A study on a skin product can speak to that product and the skin application it tested.', ['copperTopical', 'copperReview']],
+          ['What does FDA say about compounded injections?', 'FDA lists potential safety concerns for injectable GHK-Cu, including immune reactions and limited human safety data.', ['fda']]
+        ],
+        evidence: [
+          ['Controlled topical study · Post-laser care', 'Skin recovery after laser resurfacing', 'Participants who used GHK-Cu skin-care products reported higher satisfaction. The investigators did not find a significant difference in the objective measures they assessed.', ['copperTopical']]
+        ],
+        faq: [
+          ['Can I use a topical result to choose an injection dose?', 'The study tested a product applied to skin. It did not establish an injected regimen.', ['copperTopical']],
+          ['Do all products called copper peptides use the same ingredient?', 'Copper-peptide names can refer to different chemical forms. Check the ingredient and product tested when comparing claims.', ['copperReview']]
+        ],
+        related: [['GHK-Cu in the GLOW stack', links.glow]]
+      },
+      klow: {
+        name: 'KLOW', type: 'stack', heading: 'KLOW peptide blend guide',
+        summary: ['KLOW usually means a blend of GHK-Cu, KPV, BPC-157 and TB-500. Here’s how to read a KLOW label, compare it with GLOW, and check what claims about dosing, mixing and storage actually cover.', ['klow']],
+        quick: [
+          ['Is there a proven dose or cycle?', 'No human study of all four together was identified. There is no established human dose, frequency or cycle for the blend.', ['klow']],
+          ['Which strength do I have?', 'Read the amount beside each ingredient. A total for the whole vial can’t tell you how much of each peptide it claims to contain.', ['klow']],
+          ['KLOW or GLOW?', 'Look for KPV. Both names usually include GHK-Cu, BPC-157 and TB-500. KLOW adds KPV.', ['klow']]
+        ],
+        jumps: [['Read a vial label', 'vial-label'], ['Dose and cycle', 'dose'], ['Mixing', 'mixing'], ['Storage', 'storage'], ['Side effects', 'safety']],
+        ingredients: [
+          ['GHK-Cu', links.copper, 'A copper-binding peptide. The cited human study used a skin product after laser treatment.', ['copperTopical']],
+          ['KPV', links.kpv, 'A short peptide investigated in inflammation research. One frequently cited experiment used a gel in rats with colitis.', ['kpv']],
+          ['BPC-157', links.bpc, 'A peptide discussed for recovery. Two human reports used different routes: into a knee joint and into a vein.', ['iv', 'knee']],
+          ['TB-500', links.tb, 'A name FDA uses for a short fragment of thymosin beta-4. Check whether a paper tested that fragment or full-length thymosin beta-4.', ['fda', 'thymosin']]
+        ],
+        sections: [
+          {
+            id: 'vial-label', title: 'How to read a KLOW vial label',
+            intro: ['Two boxes can use the same KLOW name and list different contents. Read the actual carton and vial before relying on a screenshot, chart or supplier description.', ['klow']],
+            table: {
+              caption: 'A total-only label and an itemized label', headings: ['Check', 'Total only', 'Ingredient amounts listed'],
+              rows: [
+                { cells: ['What it says', '“KLOW” and one amount for the vial', 'Four ingredient names, each with its own amount'], sources: ['klow'] },
+                { cells: ['What you can read', 'The seller’s claimed total', 'The seller’s claimed amount and share of each ingredient'], sources: ['klow'] },
+                { cells: ['What remains unknown', 'How much of each ingredient is claimed', 'Whether testing verifies the actual contents and quality of that lot'], sources: ['fdaQuality', 'fdaLot'] }
+              ]
+            },
+            items: [
+              ['Compare the shares before comparing two labels', 'Imagine Label A lists all four shares as equal. Each ingredient is one quarter of the total. Label B lists GHK-Cu as more than half. Even at the same stated total, Label B claims more GHK-Cu and less of the other three combined.', ['klow']],
+              ['Look for the same lot on the vial and test report', 'A report for a different lot or for one raw ingredient doesn’t describe this finished blend. Check the sample name, lot number, and which tests were actually run. Identity, strength and sterility answer different questions.', ['fdaQuality', 'fdaLot']],
+              ['What if the package lists a fifth ingredient?', 'Use the full ingredient list when comparing products. Some listings also use the KLOW name for versions with larazotide. This guide covers the four listed above.', ['klow']]
+            ]
+          },
+          {
+            id: 'dose', title: 'KLOW dosage, frequency and cycle length',
+            intro: ['The sources here don’t establish a human dose, how often to use the blend, or when to stop. A table titled “dose chart” may compare quantities instead of reporting a tested schedule.', ['klow']],
+            table: {
+              caption: 'Four common questions about KLOW dosing', headings: ['The question', 'What the evidence can tell you'],
+              rows: [
+                { cells: ['How much per dose?', 'The reviewed sources supply no human dose for the four-peptide blend.'], sources: ['klow'] },
+                { cells: ['How often?', 'The reviewed sources supply no frequency for the blend. The component studies used different forms and routes.'], sources: ['klow', 'kpv', 'iv', 'thymosin'] },
+                { cells: ['How long is a cycle?', 'The reviewed sources supply no cycle length, break between cycles or restart rule for the blend.'], sources: ['klow'] },
+                { cells: ['Can I change just one peptide?', 'In a premixed product the labeled proportions travel together. Changing the amount of blend changes the amounts of all four.'], sources: ['klow'] }
+              ]
+            },
+            tip: ['When two charts disagree, first check whether they use the same four ingredients, the same amounts per ingredient, and the same unit. Vial mass, liquid volume and an amount administered describe different things.', ['klow']]
+          },
+          {
+            id: 'mixing', title: 'KLOW mixing and reconstitution',
+            intro: ['Reconstitution means turning a powder into a liquid. A page that lists a liquid volume may be giving a concentration example. A tested preparation would need instructions and data for the exact four-ingredient product.', ['klow', 'fdaQuality']],
+            items: [
+              ['Does the chart start with a pre-blended vial?', 'A pre-blended vial and four separate vials are different products. When a page cites a single ingredient, check whether the cited source actually evaluated all four after mixing.', ['klow']],
+              ['Does the source name the liquid and the finished product?', 'A formula from a KPV gel study, a BPC-157 vein infusion or a thymosin beta-4 eye drop describes that study’s own preparation. Those products differ in ingredients, delivery and why they were made.', ['kpv', 'iv', 'thymosin']],
+              ['What if the instructions disagree?', 'Keep the vial, carton, lot number and any written instructions together. If the product came from a pharmacy, ask that pharmacy to check which directions apply before you mix it. Packaging that says “research use only” gives you no patient instructions.', ['fdaCompounding', 'fdaQuality']]
+            ]
+          },
+          {
+            id: 'storage', title: 'KLOW storage before and after mixing',
+            intro: ['A date for dry powder and a date for mixed liquid answer different questions. The reviewed research does not verify a universal fridge or freezer time for KLOW.', ['klow', 'fdaQuality']],
+            table: {
+              caption: 'What to check in each situation', headings: ['Situation', 'What to look for'],
+              rows: [
+                { cells: ['Unopened vial', 'A date and temperature for the exact packaged product. Record the lot if you need to ask about delivery conditions.'], sources: ['fdaLot', 'fdaQuality'] },
+                { cells: ['Already mixed', 'A separate use-by date for the finished liquid. The date on the powder or water bottle alone cannot answer this.'], sources: ['fdaQuality'] },
+                { cells: ['Arrived warm or froze', 'Ask the dispensing pharmacy, if applicable, about that product and lot. Give the approximate time and temperature. A rule for another peptide does not apply automatically.'], sources: ['fdaStorage', 'fdaQuality'] },
+                { cells: ['Clear or blue liquid', 'Appearance alone cannot establish identity, strength or sterility. A color description on a forum is no substitute for testing.'], sources: ['fdaQuality'] }
+              ]
+            }
+          },
+          {
+            id: 'comparison', title: 'KLOW vs GLOW vs Wolverine',
+            intro: ['These names are easiest to tell apart by the ingredient list. The differences below describe what the names commonly refer to.', ['klow']],
+            table: {
+              caption: 'What each blend adds', headings: ['Stack name', 'Usual ingredients', 'What changes'],
+              rows: [
+                { cells: ['Wolverine', 'BPC-157 and TB-500', 'Two ingredients'], sources: ['klow'] },
+                { cells: ['GLOW', 'BPC-157, TB-500 and GHK-Cu', 'Adds GHK-Cu'], sources: ['klow'] },
+                { cells: ['KLOW', 'BPC-157, TB-500, GHK-Cu and KPV', 'Adds KPV to GLOW'], sources: ['klow'] }
+              ]
+            },
+            tip: ['Adding KPV changes what’s listed on the label. The cited studies don’t show that KLOW works better than GLOW for recovery, skin or gut symptoms.', ['klow', 'kpv']]
+          },
+          {
+            id: 'benefits', title: 'What is KLOW claimed to help with?',
+            intro: ['People look up KLOW for recovery, skin and gut concerns. Most claims start with a study of one ingredient. Use this table to check the outcome behind each claim.', ['klow']],
+            table: {
+              caption: 'Popular claims and what was measured', headings: ['Claim', 'Where it comes from', 'What to look for'],
+              rows: [
+                { cells: ['Joint or tendon recovery', 'A small BPC-157 knee report tracked what patients said about pain.', 'A study of the blend that measures function or structural healing.'], sources: ['knee', 'klow'] },
+                { cells: ['Skin or collagen', 'A GHK-Cu skin-care study after laser treatment measured satisfaction and physical changes.', 'A study of the same finished product and route as the claim.'], sources: ['copperTopical', 'klow'] },
+                { cells: ['Gut comfort or inflammation', 'A KPV gel was studied in rats with a model of colitis.', 'Human data for the symptom and the finished blend.'], sources: ['kpv', 'klow'] }
+              ]
+            }
+          }
+        ],
+        safety: [
+          ['How common are side effects?', 'There are no reliable rates for the complete blend in the reviewed sources. Forum reports can describe experiences. They cannot show how often a reaction occurs or which ingredient caused it.', ['klow', 'fda']],
+          ['What does FDA flag for GHK-Cu and BPC-157?', 'For injected GHK-Cu, FDA notes limited human safety data and possible immune reactions related to clumping and impurities. For BPC-157, the agency cites possible immune reactions for some routes and difficulty characterizing the active ingredient and impurities.', ['fda']],
+          ['What about KPV and TB-500?', 'FDA’s current safety page says it did not identify human exposure data for KPV drug products or products containing the short TB-500 fragment. The eye-drop study used the full-length parent molecule.', ['fda', 'thymosin']],
+          ['What if I feel unwell after using it?', 'If you think you may have been exposed to a harmful or mislabeled product, contact a poison center. In the U.S., Poison Help is 1-800-222-1222. Keep the container nearby and be ready to give the product name, time of exposure and symptoms.', ['poisonHelp']],
+          ['What should I bring to a clinician?', 'Bring the carton or photos of the vial and its lot number, plus any written instructions. If you’ve already used the product, note how and when you used it and when symptoms began.', ['poisonHelp', 'fdaLot']]
+        ],
+        evidence: [
+          ['Combination evidence · Four peptides', 'What the review found', 'Dashnaiv’s evidence inventory did not identify an experiment or case series reporting outcomes for all four ingredients given together. The studies below explain where common claims come from.', ['klow']],
+          ['Skin', 'Did the copper peptide improve recovery?', 'After laser treatment, the group using GHK-Cu skin products reported greater satisfaction. The study found no significant differences on its objective measures. It tested skin products after a procedure.', ['copperTopical']],
+          ['Gut', 'What did the KPV study test?', 'Researchers used a gel containing KPV in rats with experimentally induced colitis. The result describes that gel and animal model.', ['kpv']],
+          ['Joints and tendons', 'Did BPC-157 repair a tendon?', 'In a small knee report, 11 of 12 patients reached by phone who received BPC-157 alone reported less knee pain. The authors had no comparison group and did not measure tendon repair.', ['knee']],
+          ['TB-500 identity', 'Was the eye-drop trial a test of TB-500?', 'The study tested full-length thymosin beta-4 eye drops in people with severe dry eye. FDA lists TB-500 as a short fragment of that molecule.', ['thymosin', 'fda']]
+        ],
+        faq: [
+          ['Is KLOW FDA-approved?', 'KLOW has no FDA-approved prescribing label. FDA’s discussion of an individual ingredient for compounding is a separate question from approving a finished medicine.', ['klow', 'fda', 'fdaCompounding']],
+          ['Does “research use only” or a test report make it safe to inject?', 'A label describes how a seller presents the product. A test report tells you which tests were performed on the sample it names. Neither supplies human safety data for KLOW.', ['fdaQuality', 'fdaCompounding', 'klow']],
+          ['Does a higher total mean more of all four ingredients?', 'Check the amount listed beside each one. Two blends can have different total amounts and different proportions.', ['klow']],
+          ['Can a single-peptide study explain a result from KLOW?', 'A study can show a result for the product it tested. It cannot identify which ingredient produced a change after exposure to all four.', ['klow', 'iv', 'knee']],
+          ['Does a 503A committee discussion mean KLOW is approved?', 'A committee can review whether an individual substance should be considered for compounding. FDA approval is a separate review of a finished drug. The July 2026 meeting concerned individual substances including BPC-157, KPV and TB-500.', ['fdaMeeting', 'fdaCompounding']],
+          ['Is KLOW known to be safe with other medicines?', 'The reviewed sources do not establish interaction or combined-use safety. Give your clinician the full ingredient list and the medicines or supplements you take.', ['klow', 'fda']]
+        ],
+        related: [['GLOW stack', links.glow], ['Wolverine stack', links.wolverine]]
+      }
+    };
+
+    const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (character) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[character]);
+
+    const guide = document.querySelector('#guide');
+    const audit = document.querySelector('#audit');
+    const examplePicker = document.querySelector('#examples');
+    const target = document.querySelector('#guide-content');
+    const guideButton = document.querySelector('#guide-view');
+    const auditButton = document.querySelector('#audit-view');
+    const status = document.querySelector('#status');
+
+    function renderGuide(record) {
+      const refs = new Map();
+      function cite(keys = []) {
+        return keys.map((key) => {
+          if (!ledger[key]) throw new Error('Unknown source ' + key);
+          if (!refs.has(key)) refs.set(key, refs.size + 1);
+          const number = refs.get(key);
+          return '<a class="ref" href="#source-' + key + '" aria-label="Source ' + number + '">[' + number + ']</a>';
+        }).join('');
+      }
+      const e = escapeHtml;
+      const link = (label, href) => '<a href="' + e(href) + '">' + e(label) + '</a>';
+      const paragraph = (copy, sources) => '<p>' + e(copy) + cite(sources) + '</p>';
+      const rowList = (rows, className = 'rows') => '<dl class="' + className + '">' + rows.map(
+        ([label, copy, sources]) => '<div><dt>' + e(label) + '</dt><dd>' + e(copy) + cite(sources) + '</dd></div>'
+      ).join('') + '</dl>';
+      function renderTable({ caption, headings, rows, sources }) {
+        return '<table class="reference-table"><caption>' + e(caption) +
+          cite(sources) + '</caption><thead><tr>' + headings.map((heading) => '<th scope="col">' + e(heading) + '</th>').join('') +
+          '</tr></thead><tbody>' + rows.map(({ cells: [label, ...values], sources: rowSources }) =>
+            '<tr><th scope="row">' + e(label) + '</th>' + values.map((value, index) =>
+              '<td>' + e(value) + (index === values.length - 1 ? cite(rowSources) : '') + '</td>'
+            ).join('') + '</tr>'
+          ).join('') + '</tbody></table>';
+      }
+      function renderAnswerItems(items) {
+        return '<div class="answer-items">' + items.map(([question, answer, sources]) =>
+          '<div class="answer-item"><h3>' + e(question) + '</h3>' + paragraph(answer, sources) + '</div>'
+        ).join('') + '</div>';
+      }
+      const sections = [];
+      function add(id, title, html, className = '') {
+        if (html) sections.push({ id, title, html, className });
+      }
+
+      const collection = record.type === 'stack'
+        ? link('Stacks', links.stacks)
+        : link('Compounds', links.compounds);
+      const hero = '<header class="hero frame"><p class="crumb">' + collection +
+        '</p><h1>' + e(record.heading) + '</h1>' + paragraph(...record.summary) + '</header>';
+
+      const jumps = record.jumps?.length ? '<ul class="jump-links" aria-label="Jump to a key answer">' +
+        record.jumps.map(([label, id]) => '<li>' + link(label, '#' + id) + '</li>').join('') + '</ul>' : '';
+      add('quick-answers', 'Quick answers', rowList(record.quick, 'quick-grid') + jumps, 'answers');
+      if (record.ingredients?.length) {
+        const ingredientCards = record.ingredients.map(([name, href, summary, sources]) =>
+          '<div class="card"><h3>' + link(name, href) + '</h3>' + paragraph(summary, sources) + '</div>'
+        ).join('');
+        add('composition', 'What’s in the blend?', '<div class="cards">' + ingredientCards + '</div>');
+      }
+      if (record.practical) {
+        const { title, intro, forms, rows, actions } = record.practical;
+        const opening = intro ? paragraph(...intro) : '';
+        const content = forms?.length
+          ? '<div class="cards">' + forms.map(({ name, source, rows: productRows }) =>
+            '<div class="card"><h3>' + e(name) + '</h3><dl>' + productRows.map(([term, description]) =>
+              '<dt class="label">' + e(term) + '</dt><dd>' + e(description) + '</dd>'
+            ).join('') + '</dl><p class="tip">' + link('Read the ' + name + ' label', ledger[source].url) + cite([source]) + '</p></div>'
+          ).join('') + '</div>'
+          : rows?.length ? rowList(rows) : '';
+        const next = actions?.length ? '<div class="next-actions"><h3>What to do next</h3><ul>' +
+          actions.map(([situation, action, sources, label, href]) =>
+            '<li><strong>' + e(situation) + '</strong> ' + e(action) + cite(sources) +
+            (href ? '<span class="action-link">' + link(label, href) + '</span>' : '') + '</li>'
+          ).join('') + '</ul></div>' : '';
+        add('practical', title, opening + content + next);
+      }
+      for (const { id, title, intro, table, items, tip } of record.sections ?? []) {
+        add(id, title, (intro ? paragraph(...intro) : '') + (table ? renderTable(table) : '') +
+          (items?.length ? renderAnswerItems(items) : '') + (tip ? '<p class="tip">' + e(tip[0]) + cite(tip[1]) + '</p>' : ''));
+      }
+      if (record.safety?.length) add('safety', 'Side effects and safety', rowList(record.safety));
+      if (record.evidence?.length) {
+        add('evidence', 'What the research shows', record.evidence.map(([context, title, copy, sources]) =>
+          '<div class="study"><p class="label">' + e(context) + '</p><h3>' + e(title) +
+          '</h3>' + paragraph(copy, sources) + '</div>'
+        ).join(''));
+      }
+      if (record.faq?.length) {
+        add('faq', 'Common questions', record.faq.map(([question, answer, sources]) =>
+          '<details><summary>' + e(question) + '</summary>' + paragraph(answer, sources) + '</details>'
+        ).join(''));
+      }
+      if (record.related?.length) {
+        add('related', 'Related guides', '<ul class="sources">' + record.related.map(([label, url]) =>
+          '<li>' + link(label, url) + '</li>'
+        ).join('') + '</ul>');
+      }
+      if (refs.size) {
+        add('sources', 'Sources', '<ol class="sources">' + [...refs.keys()].map((key) => {
+          const { title, url } = ledger[key];
+          return '<li id="source-' + key + '">' + link(title, url) + '</li>';
+        }).join('') + '</ol>');
+      }
+
+      const navigation = '<nav aria-label="On this page">' +
+        sections.map(({ id, title }) => link(title, '#' + id)).join('') + '</nav>';
+      const toc = '<aside class="toc"><div class="toc-desktop"><p class="toc-title">On this page</p>' +
+        navigation + '</div><details class="toc-mobile"><summary>On this page</summary>' + navigation + '</details></aside>';
+      const body = sections.map(({ id, title, html, className }) =>
+        '<section class="box ' + className + '" id="' + id + '" aria-labelledby="heading-' + id + '">' +
+        '<h2 id="heading-' + id + '">' + e(title) + '</h2>' + html + '</section>'
+      ).join('');
+      return '<main>' + hero + '<div class="columns frame">' + toc + '<article>' + body + '</article></div></main>';
+    }
+
+    function resetPosition() {
+      if (location.hash) history.replaceState(null, '', location.href.split('#')[0]);
+      window.scrollTo(0, 0);
+    }
+
+    function changeGuide(key, announce = true) {
+      const record = records[key];
+      target.innerHTML = renderGuide(record);
+      for (const button of examplePicker.querySelectorAll('button')) {
+        button.setAttribute('aria-pressed', String(button.dataset.key === key));
+      }
+      if (announce) {
+        resetPosition();
+        status.textContent = record.heading + ' guide is displayed.';
+      }
+    }
+
+    function showView(showAudit) {
+      guide.hidden = showAudit;
+      audit.hidden = !showAudit;
+      guideButton.setAttribute('aria-pressed', String(!showAudit));
+      auditButton.setAttribute('aria-pressed', String(showAudit));
+      resetPosition();
+      status.textContent = showAudit ? 'Site audit is displayed.' : 'Guide preview is displayed.';
+    }
+
+    const exampleOrder = ['klow', ...Object.keys(records).filter((key) => key !== 'klow')];
+    examplePicker.innerHTML = exampleOrder.map((key) =>
+      '<button type="button" data-key="' + key + '" aria-pressed="false">' + escapeHtml(records[key].name) + '</button>'
+    ).join('');
+    examplePicker.addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-key]');
+      if (button) changeGuide(button.dataset.key);
+    });
+    guideButton.addEventListener('click', () => showView(false));
+    auditButton.addEventListener('click', () => showView(true));
+    changeGuide('klow', false);
+  </script>
+</body>
+</html>

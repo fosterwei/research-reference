@@ -11,12 +11,12 @@ Product goals, audience, non-goals, milestones, and success metrics are in [`doc
 | Path | Purpose |
 |---|---|
 | `docs/PRD.md` | Product requirements, non-goals, milestones, metrics |
-| `docs/content-contract.md` | Canonical page types, URL patterns, record states, evidence labels, source ledger shape, metadata limits |
+| `docs/content-contract.md` | Canonical page types, URL patterns, record states, evidence labels, source ledger shape, metadata guidance |
 | `docs/page-template-spec.md` | Section-level structure per page type, shared-text budget, heading style |
 | `docs/content-sop.md` | Per-page content process: keyword research, SERP research, intent map, information gain, outline |
 | `docs/content-automation.md` | The loop around the SOP: brief → generate → audit → triage → adjust → gate → review, with the five triage labels |
 | `docs/design.md` | Rendering spec: tokens, type, component anatomy, budgets, anti-patterns, how design changes are made |
-| `docs/competitive-baseline.md` | Measured competitor benchmark behind the uniqueness target and metadata limits |
+| `docs/competitive-baseline.md` | Measured competitor benchmark behind the uniqueness target and metadata guidance |
 | `docs/launch-checklist.md` | Pilot launch QA checklist |
 | `agent/AGENT.md` | Agent mission, allowed and prohibited actions, release gates |
 | `data/<type>/*.json` | One JSON record per page; `data/examples/` holds reference templates |

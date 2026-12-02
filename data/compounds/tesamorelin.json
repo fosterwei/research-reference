@@ -868,21 +868,6 @@
     ],
     "protocol": [
       {
-        "value": "Egrifta (tesamorelin) approved label: 2 mg once daily by subcutaneous injection into the abdomen, for the reduction of excess abdominal fat in HIV-infected adults with lipodystrophy. Label document to be added to the ledger.",
-        "evidence_label": "approved-label",
-        "source_ids": [],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "maintenance",
-          "dose": "2 mg",
-          "frequency": "once daily",
-          "route": "subcutaneous, abdomen",
-          "duration": "ongoing while treatment continues",
-          "population": "Adults with HIV and lipodystrophy with excess abdominal fat"
-        },
-        "pending_source": true
-      },
-      {
         "value": "Phase 3 trial, n=410, 2008: HIV patients with central fat accumulation in the context of antiretroviral therapy were randomized to tesamorelin 2 mg (n = 273) or placebo (n = 137) s.c. daily for 26 weeks.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
@@ -915,47 +900,6 @@
           "population": "Adults with HIV and abdominal fat accumulation on antiretroviral therapy"
         },
         "source_excerpt": "At week 26, patients originally on tesamorelin were rerandomized to 2 mg tesamorelin (T-T group, n = 154) or placebo (T-P group, n = 50), whereas patients originally on placebo were switched to tesamorelin (P-T group, n = 111)."
-      },
-      {
-        "value": "2 mg daily is both the label dose and the dose every pivotal trial used; the trials started and stayed at 2 mg.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-18690162"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "1",
-          "weeks": "every day",
-          "action": "Inject 2 mg under the skin of the abdomen once a day.",
-          "dose": "2 mg",
-          "frequency": "once daily",
-          "route": "subcutaneous, abdomen"
-        }
-      },
-      {
-        "value": "The pivotal trial measured its primary endpoint at 26 weeks; in the extension the visceral-fat reduction was kept only by those who continued.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-18690162"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "2",
-          "weeks": "week 26",
-          "action": "Reassess at 26 weeks, and expect the effect to fade if you stop."
-        }
-      },
-      {
-        "value": "The trials gave 2 mg from the first day.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-18690162"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "There is no titration step."
-        }
       }
     ]
   },
@@ -1234,8 +1178,7 @@
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
     "reviewed_at": "2026-09-29",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
-    "protocol_reviewed_at": "2026-11-08"
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
     {
@@ -1321,6 +1264,10 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-11-30",
+      "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available. Also removed an uncited label row."
     }
   ],
   "guide": [
