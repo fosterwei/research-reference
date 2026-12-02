@@ -8,6 +8,7 @@ import DoseFigure from '../components/v2/DoseFigure.astro';
 import Sources from '../components/v2/Sources.astro';
 import { confirmedEditorialReview } from '../lib/editorialReview';
 import { citer } from '../lib/cite';
+import { qualifies as hasCalculatorPage } from '../lib/calculators';
 import { fmtDate } from '../lib/format';
 import { doseFigureGroup, type PClaim } from '../lib/protocol';
 import { SITE_NAME, description, imageObjects, isIndexable, lastmod, title } from '../lib/site';
@@ -70,6 +71,7 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
           {s.id === 'calculator' && <>
             <Calculators slug="reconstitution-calculator" headingLevel={3} startWithExample={false} />
             <p><a href="#calculator-example">Try the worked example</a> · <a href="/tools/reconstitution-calculator">Open the standalone calculator</a></p>
+            {hasCalculatorPage(entry) && <p><a href={'/calculators/'+d.slug}>View the {d.preferred_name} calculator and study references</a></p>}
           </>}
           {hasCalc && s.id === exampleParent && <CalculatorExample />}
           {s.id === 'faq' && faq.map(q => <><h3>{q.question}</h3><p set:html={q.answer} /></>)}

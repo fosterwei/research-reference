@@ -152,3 +152,4 @@ Built from `dist/compounds/retatrutide/index.html`.
 1. No named reviewer (JSON-LD `reviewedBy` absent). For a YMYL topic this caps every E-E-A-T factor; it is the launch blocker in Issue #3, not a content edit.
 2. Own prose reads at Flesch 16 (avg sentence 15.5 words). Quotations are verbatim by policy; this measures only the text we wrote.
 3. Internal links 2.0 per 1,000 words (guideline 3–5).
+`nThe release-candidate build also passed all 78 calculator integration checks. The embedded calculator links to the existing Retatrutide calculator page. Browser verification passed at 1280, 390 and 360 px after that addition.
