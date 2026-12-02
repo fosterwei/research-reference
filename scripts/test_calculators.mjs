@@ -220,7 +220,7 @@ if (fs.existsSync(CALC_DIR)) {
     if (!fs.existsSync(file)) { fails.push(`compounds/${slug}: no compound page for calculator page`); continue; }
     const html = fs.readFileSync(file, 'utf8');
     if (!html.includes(`href="/calculators/${slug}"`)) fails.push(`compounds/${slug}: no link to /calculators/${slug}`);
-    if (!/<section id="calculator">/.test(html)) { fails.push(`compounds/${slug}: no calculator section`); continue; }
+    if (!/<section\b[^>]*\bid="calculator"[^>]*>/.test(html)) { fails.push(`compounds/${slug}: no calculator section`); continue; }
     if (!/id="r-out"/.test(html)) { fails.push(`compounds/${slug}: calculator section has no output element`); continue; }
     const m = html.match(/<script type="module">([\s\S]*?)<\/script>/i);
     if (!m) { fails.push(`compounds/${slug}: calculator present but no module script`); continue; }
