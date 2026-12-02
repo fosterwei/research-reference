@@ -18,7 +18,7 @@ anything runs unattended.
 | 4 | triage (a person) | the audit | `research/audits/<slug>-<date>.md`, part 2 | every suggestion labelled |
 | 5 | adjust at the right layer | the triage | commits | accepted items applied; rejected items have a written reason |
 | 6 | gate | build | `measure_pages.py` reports; second `/seo-content` run | minimums met; exit audit compared to the first, not looped |
-| 7 | editorial check | the page | dated changelog entry; reviewer named if one reviewed | editorial passages accurate; nothing reads as an instruction |
+| 7 | human editorial review | the exact preview revision | dated confirmation and changelog entry | on compounds, verify the reviewer’s linked name, credential and review date in the byline and the matching editor in structured data |
 
 Steps 1 and 3 are skills that already exist. Steps 0, 2 and 6 are scripts that
 already exist. Steps 4 and 7 are people. Step 5 is whoever the triage assigns.
@@ -176,6 +176,8 @@ The reviewer reads the identified preview, checks material claims against their 
 The active Codex workflow reads the [refresh queue](../research/plans/compound-refresh-2026-12-02.md) and the current contract from the repository. The lead assigns one compound at a time to `compound-research`, then `compound-drafting`, then `compound-audit`. Send corrections to drafting and have audit verify them on the rebuilt revision. Keep one branch and a dated audit per page. Resume an interrupted page before selecting another and check existing branches and PRs to avoid duplicate work.
 
 An audited preview with no unresolved material findings is ready for the human editor. Record its exact revision and link before starting the next page. Track editor confirmation, release and live verification separately. Use the established PR release path after authorization. Verify the deployed canonical, sitemap eligibility, byline and linked assets before recording a page as live.
+
+When several approved page PRs are ready, merge them one at a time. Update each branch from the latest `main` and rebuild before release. If the generated `research/lastmod.json` conflicts, start with the current main manifest and retain the record changelogs and any documented same-day changes. Run `python scripts/check_lastmod.py --write`, rebuild and check the sitemap again. Verify that previously merged updates are still present. Compare the resulting guide, calculator example, chart and linked comparison with the preview the editor signed. If a material passage or figure changed, send that revision to the editor for confirmation.
 
 ## Audit file layout
 

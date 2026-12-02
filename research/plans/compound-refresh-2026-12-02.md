@@ -19,6 +19,27 @@ Ten distinct existing compound pages are due for an audited editorial preview. T
 
 Use the ordered list as a work queue. The durable handoff for each slug is its `codex/refresh-20261202-<slug>` branch and `research/audits/<slug>-2026-12-02.md`. Record the exact revision, preview, validation and editorial status there. Count a page once when the exit audit verifies the revised page. A listing here alone does not count as an update.
 
+When releasing these previews, apply GHK-Cu before TB-500. Both correct the GLOW and KLOW stack pages. The TB-500 revision brings together the GHK-Cu scalp study, the distinction between the fragment and full-length thymosin beta-4, and both dated change histories. Preserve that wording and its source references when reconciling the two stack records and their intent maps. Rebuild the sitemap manifest on the release branch. [GHK-Cu changes](https://github.com/fosterwei/research-reference/pull/135) · [TB-500 changes](https://github.com/fosterwei/research-reference/pull/140)
+
+## Audited previews
+
+Ten revised guides passed independent content audits, the site build and the deployed preview checks on December 2, 2026 (Asia/Shanghai). Each preview below points to the checked revision. Human editorial confirmation and production release are pending for all ten. Vercel may require the project login.
+
+| Order | Compound and preview | Draft PR | Audit at the checked revision |
+| --- | --- | --- | --- |
+| 1 | [Retatrutide](https://research-reference-40y4kll8p-samyings-8318.vercel.app/compounds/retatrutide) | [#131](https://github.com/fosterwei/research-reference/pull/131) | [d96126319a](https://github.com/fosterwei/research-reference/blob/d96126319ac7d4589e0603bfaa93c158be160f90/research/audits/retatrutide-2026-12-02.md) |
+| 2 | [BPC-157](https://research-reference-5gnjs0yp2-samyings-8318.vercel.app/compounds/bpc-157) | [#133](https://github.com/fosterwei/research-reference/pull/133) | [ae8917a293](https://github.com/fosterwei/research-reference/blob/ae8917a293cd723eb3f7f2834beb7e4b4805a542/research/audits/bpc-157-2026-12-02.md) |
+| 3 | [Semax](https://research-reference-je0toupe2-samyings-8318.vercel.app/compounds/semax) | [#134](https://github.com/fosterwei/research-reference/pull/134) | [9de42c3e6e](https://github.com/fosterwei/research-reference/blob/9de42c3e6e9ada11d4bc2c1876a2e567413ec415/research/audits/semax-2026-12-02.md) |
+| 4 | [GHK-Cu](https://research-reference-kizpn96ep-samyings-8318.vercel.app/compounds/ghk-cu) | [#135](https://github.com/fosterwei/research-reference/pull/135) | [e10cf04c86](https://github.com/fosterwei/research-reference/blob/e10cf04c86bbdb358344307d2b9894bead50388d/research/audits/ghk-cu-2026-12-02.md) |
+| 5 | [KPV](https://research-reference-degxjyb1r-samyings-8318.vercel.app/compounds/kpv) | [#136](https://github.com/fosterwei/research-reference/pull/136) | [10f0e60dfb](https://github.com/fosterwei/research-reference/blob/10f0e60dfb2efe337c21c03989d18bf783ff580c/research/audits/kpv-2026-12-02.md) |
+| 6 | [SLU-PP-332](https://research-reference-5w1xxmhp8-samyings-8318.vercel.app/compounds/slu-pp-332) | [#137](https://github.com/fosterwei/research-reference/pull/137) | [7ecf0c8489](https://github.com/fosterwei/research-reference/blob/7ecf0c84897e2ebd7347784f6d042b44225ef78d/research/audits/slu-pp-332-2026-12-02.md) |
+| 7 | [Selank](https://research-reference-6ppn52h8v-samyings-8318.vercel.app/compounds/selank) | [#139](https://github.com/fosterwei/research-reference/pull/139) | [faf813d9ca](https://github.com/fosterwei/research-reference/blob/faf813d9ca4a915ebd042afd842cff6a25de1d75/research/audits/selank-2026-12-02.md) |
+| 8 | [TB-500](https://research-reference-a4uhuedtb-samyings-8318.vercel.app/compounds/tb-500) | [#140](https://github.com/fosterwei/research-reference/pull/140) | [ea68eaae1e](https://github.com/fosterwei/research-reference/blob/ea68eaae1e698de7f6cec76b8445974444566467/research/audits/tb-500-2026-12-02.md) |
+| 9 | [Ipamorelin](https://research-reference-popcetg55-samyings-8318.vercel.app/compounds/ipamorelin) | [#141](https://github.com/fosterwei/research-reference/pull/141) | [175572993c](https://github.com/fosterwei/research-reference/blob/175572993c49e2a378e418dd6421310d14058e12/research/audits/ipamorelin-2026-12-02.md) |
+| 10 | [MOTS-c](https://research-reference-66yn05f63-samyings-8318.vercel.app/compounds/mots-c) | [#142](https://github.com/fosterwei/research-reference/pull/142) | [24fee22639](https://github.com/fosterwei/research-reference/blob/24fee22639de7b165c54ffefaf35bf305121e536/research/audits/mots-c-2026-12-02.md) |
+
+Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
+
 ## After the evening batch
 
 Within each group, reuse the measured order. Reclassify any product with a new approval before selecting it. The original queue's “done” refers to the earlier content pass.
