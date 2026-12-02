@@ -122,7 +122,7 @@ const description = neutralExample
 
 ---
 <Base title={title} description={description} path={path} indexable={isIndexable(entry)} siteSuffix={false} jsonld={jsonld}>
-  <article class="prose-page">
+  <article class="prose-page compound-calculator">
     <p class="eyebrow"><a href="/calculators">Calculators</a></p>
     <h1>{pageHeading}</h1>
     {neutralExample ? (
@@ -325,3 +325,7 @@ const description = neutralExample
     </ul>
   </article>
 </Base>
+<style is:global>
+  .compound-calculator .tblwrap { max-width: 100%; overflow-x: auto; }
+  .compound-calculator .tbl a { overflow-wrap: anywhere; }
+</style>
