@@ -22,25 +22,25 @@ TYPES = {'compounds': 'compounds', 'stacks': 'stacks', 'comparisons': 'compare',
 
 def status():
     rows = []
-    for f in sorted(glob.glob(str(ROOT / 'data/*/*.json'))):
-        if '/examples/' in f: continue
-        d = json.load(open(f))
+    for f in sorted((ROOT / 'data').glob('*/*.json')):
+        if f.parent.name == 'examples': continue
+        d = json.loads(f.read_text(encoding='utf-8'))
         # Written pages: records with guide[], and guide posts with sections[].
-        if not (d.get('guide') or (f.split('/')[-2] == 'posts' and d.get('sections'))): continue
-        t = TYPES[f.split('/')[-2]]; slug = d['slug']
+        if not (d.get('guide') or (f.parent.name == 'posts' and d.get('sections'))): continue
+        t = TYPES[f.parent.name]; slug = d['slug']
         mp = ROOT / 'research/intents' / f'{slug}.json'
-        m = json.load(mp.open()) if mp.exists() else {}
+        m = json.loads(mp.read_text(encoding='utf-8')) if mp.exists() else {}
         qs = m.get('queries', [])
         # A measured volume from any instrument counts: DataForSEO clickstream or Ads, or a Semrush export.
         # A recorded measured absence (key present, value null, with a source) counts too.
         vol = bool(qs) and all(any(k in (q.get('volume') or {}) for k in ('clickstream', 'google_ads', 'semrush')) for q in qs)
         audits = glob.glob(str(ROOT / f'research/audits/{slug}-*.md'))
-        texts = [open(a).read() for a in audits]
+        texts = [pathlib.Path(a).read_text(encoding='utf-8') for a in audits]
         page = ROOT / 'dist' / t / slug / 'index.html'
         fmt = None
         if page.exists():
-            main = re.search(r'<main.*?</main>', page.read_text(), re.S).group(0)
-            fmt = main.count('<caption') >= 1 and main.count('<b>') >= 6 and main.count('<ol') >= 1 and main.count('<dl') >= 1 and main.count('<time') >= 1
+            main = re.search(r'<main.*?</main>', page.read_text(encoding='utf-8'), re.S).group(0)
+            fmt = main.count('<caption') >= 1 and len(re.findall(r'<(?:b|strong)\b', main)) >= 6 and main.count('<ol') >= 1 and main.count('<dl') >= 1 and main.count('<time') >= 1
         rows.append(dict(page=slug, type=t, S1=vol, S2=len(m.get('competitors', [])) >= 2, S3=bool(m), S4=bool(m.get('information_gain')),
                          S5=bool(m.get('outline')), S6u=d.get('uniqueness_pct') is not None, S6f=fmt, audit=any('## Part 2' in x for x in texts), exit=any('## Part 3' in x for x in texts)))
     return rows
