@@ -7,7 +7,8 @@ import CompoundV2 from '../../layouts/CompoundV2.astro';
 
 export async function getStaticPaths() {
   const entries = await records('compounds');
-  return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { slug: entry.data.slug } }));
+  // Cagrilintide has its own authored compound page.
+  return entries.filter((entry) => entry.data.slug !== 'cagrilintide').map((entry) => ({ params: { slug: entry.data.slug }, props: { slug: entry.data.slug } }));
 }
 const { slug } = Astro.props;
 ---

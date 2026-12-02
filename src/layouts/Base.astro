@@ -14,6 +14,7 @@ interface Props {
   siteSuffix?: boolean;
   /** Social card image, root-relative. The site-wide card is the default. */
   image?: string;
+  fullWidth?: boolean;
 }
 const { title, description, path, indexable = false, jsonld, siteSuffix = true, image = OG_IMAGE } = Astro.props;
 const canonical = new URL(path, Astro.site).toString();
@@ -80,7 +81,7 @@ gtag('config', '${GA_MEASUREMENT_ID}');`} />
         </nav>
       </div>
     </header>
-    <main class="wrap">
+    <main class={Astro.props.fullWidth ? undefined : "wrap"}>
       <slot />
     </main>
     <footer class="site-foot">
