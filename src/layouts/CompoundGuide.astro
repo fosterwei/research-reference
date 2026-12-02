@@ -40,7 +40,7 @@ const faq = d.faq.map(({question,answer}) => ({question,answer:cite.tokens(answe
 const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schema.org','@type':'FAQPage',mainEntity:
   faq.map(q => ({'@type':'Question',name:q.question,acceptedAnswer:{'@type':'Answer',text:q.answer}}))}] : [])];
 ---
-<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={schema} fullWidth>
+<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={schema} siteSuffix={`${title(entry)} | ${SITE_NAME}`.length <= 60} fullWidth>
   <article class="compound-guide refreshed-guide">
     <header class="hero-band"><div class="wrap">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/compounds">Compounds</a> / {d.preferred_name}</nav>
@@ -61,9 +61,9 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
       </nav>
       <div class="content">
         <details class="toc toc-mobile"><summary>On this page</summary><ol>{sections.map(s => <li><a href={'#'+s.id}>{s.heading}</a></li>)}</ol></details>
-        {body.map(s => <section aria-labelledby={s.id}>
+        {body.map(s => <section id={s.id} aria-labelledby={s.id+'-heading'}>
           {(s.legacy_anchors ?? []).map(id => <span id={id} />)}
-          <h2 id={s.id}>{s.heading}</h2>
+          <h2 id={s.id+'-heading'}>{s.heading}</h2>
           {s.lede && <p class="section-answer" set:html={cite.tokens(s.lede)} />}
           {s.id === 'dosage' && figure && <DoseFigure claims={claims} sources={d.sources} name={d.preferred_name} slug={d.slug} />}
           {s.html && <div class="section-copy" set:html={cite.tokens(s.html)} />}
@@ -83,6 +83,18 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
     </div>
   </article>
 </Base>
+<script>
+  const contents = document.querySelector<HTMLDetailsElement>('.refreshed-guide .toc-mobile');
+  contents?.addEventListener('click', event => {
+    const link = event.target instanceof Element && event.target.closest<HTMLAnchorElement>('a[href^="#"]');
+    if (!link) return;
+    const heading = document.getElementById(link.hash.slice(1));
+    if (!heading) return;
+    contents.open = false;
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+  });
+</script>
 <style is:global>
   .refreshed-guide .quick-summary li { margin-top: .45rem; }
   .refreshed-guide .section-copy { overflow-x: auto; }
