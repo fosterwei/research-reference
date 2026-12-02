@@ -248,8 +248,8 @@ Until they get a v2 pass they keep the current single-column layout.
 |---|---|---|
 | HTML per page | ≤ 100 KB | `scripts/measure_pages.py` (size) |
 | Client JavaScript | none, except tool pages | review |
-| Title including site suffix | ≤ 60 chars; drop the suffix whenever the combined title would exceed 60 | `Base.astro` `siteSuffix` prop; v2 page opts in |
-| Meta description | ≤ 160 chars | `scripts/validate_content.py` |
+| Title | Target about 60 chars for the stored title. The v2 layouts opt into the site suffix only if the combined title fits within 60. | `scripts/validate_content.py` warns on length. `Base.astro` renders the suffix when requested. |
+| Meta description | Target about 160 chars. | `scripts/validate_content.py` warns on length. |
 | Own prose | ≤ ~22 words per sentence | review; `measure_pages.py` reports Flesch |
 | Internal links | 3–5 per 1,000 words, descriptive anchors | `measure_pages.py` (to implement) |
 | Uniqueness | ≥ 40% gate, 85% target | `measure_pages.py --write` |

@@ -376,6 +376,127 @@
           "duration": "not stated in abstract",
           "population": "Adults with overweight or obesity in an east Asian population (Japan and Taiwan); CagriSema (co-administered with semaglutide)"
         }
+      },
+      {
+        "value": "In the 26-week phase 2 dose-finding trial, one cagrilintide group was assigned a target of 0.3 mg once weekly by subcutaneous injection.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-34798060",
+          "eudract-2018-001945-14-results"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.3 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "26-week phase 2 trial (Lau et al., 2021)",
+          "population": "Adults with overweight or obesity without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "eudract-2018-001945-14-results",
+          "end_week": 26,
+          "steps": [
+            { "week": 0, "amount": 0.3 }
+          ]
+        }
+      },
+      {
+        "value": "In the 26-week phase 2 dose-finding trial, one cagrilintide group was assigned a target of 0.6 mg once weekly by subcutaneous injection.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-34798060",
+          "eudract-2018-001945-14-results"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.6 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "26-week phase 2 trial (Lau et al., 2021)",
+          "population": "Adults with overweight or obesity without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "eudract-2018-001945-14-results",
+          "end_week": 26,
+          "steps": [
+            { "week": 0, "amount": 0.6 }
+          ]
+        }
+      },
+      {
+        "value": "In the 26-week phase 2 dose-finding trial, one cagrilintide group was assigned a target of 1.2 mg once weekly by subcutaneous injection.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-34798060",
+          "eudract-2018-001945-14-results"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "1.2 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "26-week phase 2 trial (Lau et al., 2021)",
+          "population": "Adults with overweight or obesity without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "eudract-2018-001945-14-results",
+          "end_week": 26,
+          "steps": [
+            { "week": 0, "amount": 0.6 },
+            { "week": 2, "amount": 1.2 }
+          ]
+        }
+      },
+      {
+        "value": "In the 26-week phase 2 dose-finding trial, one cagrilintide group was assigned a target of 2.4 mg once weekly by subcutaneous injection.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-34798060",
+          "eudract-2018-001945-14-results"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "2.4 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "26-week phase 2 trial (Lau et al., 2021)",
+          "population": "Adults with overweight or obesity without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "eudract-2018-001945-14-results",
+          "end_week": 26,
+          "steps": [
+            { "week": 0, "amount": 0.6 },
+            { "week": 2, "amount": 1.2 },
+            { "week": 4, "amount": 2.4 }
+          ]
+        }
+      },
+      {
+        "value": "In the 26-week phase 2 dose-finding trial, one cagrilintide group was assigned a target of 4.5 mg once weekly by subcutaneous injection.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-34798060",
+          "eudract-2018-001945-14-results"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "4.5 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "26-week phase 2 trial (Lau et al., 2021)",
+          "population": "Adults with overweight or obesity without diabetes"
+        },
+        "dose_timeline": {
+          "source_id": "eudract-2018-001945-14-results",
+          "end_week": 26,
+          "steps": [
+            { "week": 0, "amount": 0.6 },
+            { "week": 2, "amount": 1.2 },
+            { "week": 4, "amount": 2.4 },
+            { "week": 6, "amount": 4.5 }
+          ]
+        }
       }
     ],
     "escalation_schedules": [
@@ -1570,6 +1691,13 @@
       "url": "https://europepmc.org/article/MED/34798060",
       "published": "2021-11-16",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "eudract-2018-001945-14-results",
+      "title": "EU Clinical Trials Register: cagrilintide phase 2 dose-finding trial results (NCT03856047).",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-001945-14/results",
+      "published": "2022-02-09",
+      "kind": "clinical-registry"
     },
     {
       "id": "pmid-34176426",

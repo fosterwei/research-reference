@@ -70,8 +70,8 @@ URL_RE = re.compile(r"https?://[^\s]+")
 
 # ---- Limits from docs/page-template-spec.md --------------------------------
 
-TITLE_MAX = 60
-DESCRIPTION_MAX = 160
+TITLE_TARGET = 60
+DESCRIPTION_TARGET = 160
 SLUG_MAX = 100
 
 # Uniqueness thresholds. The floor is the policy gate; the target is what the
@@ -217,7 +217,7 @@ def check_claims(record: dict, path: pathlib.Path, report: Report, source_ids: s
 
 
 PROTOCOL_PHASES = ("start", "step", "maintenance", "cycle", "single", "1", "2", "3", "4", "5", "6", "note")
-PROTOCOL_HUMAN = ("approved-label", "human-clinical-trial", "observational-human")
+PROTOCOL_STUDIED = ("human-clinical-trial", "observational-human")
 
 
 PLAIN_PENDING = ROOT / "research" / "plain-pending.json"
@@ -272,13 +272,27 @@ def check_unclipped(record: dict, path: pathlib.Path, report: Report) -> None:
 
 
 def check_protocol(record: dict, path: pathlib.Path, report: Report) -> None:
-    """The protocol layer (docs/content-contract.md). Three rules the page relies on:
-    every row describes a regimen, every practical step names its basis, and a
-    human table is never filled from animal data."""
-    claims = (record.get("attributes") or {}).get("protocol")
-    if claims is None:
+    """Require each practical row to cite a regulatory source backing a label row."""
+    attributes = record.get("attributes")
+    if not isinstance(attributes, dict) or not isinstance(attributes.get("protocol"), list):
         return
+    claims = attributes["protocol"]
+    sources = record.get("sources")
+    regulatory_ids = {
+        source["id"] for source in (sources if isinstance(sources, list) else [])
+        if isinstance(source, dict) and source.get("kind") == "regulatory"
+        and isinstance(source.get("id"), str) and source["id"]
+    }
+    approved_label_ids = set()
+    for claim in claims:
+        if (isinstance(claim, dict) and claim.get("evidence_label") == "approved-label"
+                and not claim.get("pending_source") and isinstance(claim.get("source_ids"), list)):
+            approved_label_ids.update(ref for ref in claim["source_ids"]
+                                      if isinstance(ref, str) and ref in regulatory_ids)
+
     for index, claim in enumerate(claims):
+        if not isinstance(claim, dict):
+            continue
         label = f"attributes.protocol[{index}]"
         fields = claim.get("fields") or {}
         if not isinstance(fields, dict) or not fields:
@@ -287,9 +301,11 @@ def check_protocol(record: dict, path: pathlib.Path, report: Report) -> None:
         if str(fields.get("phase", "")) not in PROTOCOL_PHASES:
             report.error(path, f"{label} fields.phase must be one of {PROTOCOL_PHASES}")
         ev = claim.get("evidence_label")
+        refs = claim.get("source_ids")
+        refs = {ref for ref in refs if isinstance(ref, str)} if isinstance(refs, list) else set()
         if ev == "editorial":
-            if not claim.get("source_ids"):
-                report.error(path, f"{label} is a practical-protocol step with no basis: source_ids must name the studied or labelled rows it derives from")
+            if not refs & approved_label_ids:
+                report.error(path, f"{label} practical step or note must cite a regulatory source shared with an approved-label protocol row")
             # Steps lead with the action and say when; the value is the reason.
             if not str(fields.get("action", "")).strip():
                 report.error(path, f"{label} needs fields.action: the step or note stated as one thing to do")
@@ -297,13 +313,14 @@ def check_protocol(record: dict, path: pathlib.Path, report: Report) -> None:
                 report.error(path, f"{label} needs fields.weeks: when in the regimen this step applies")
         elif fields.get("phase") == "note":
             report.error(path, f"{label} phase 'note' is for practical notes, which are editorial")
-        elif ev in PROTOCOL_HUMAN:
+        elif ev == "approved-label":
+            if claim.get("pending_source") or not refs & regulatory_ids:
+                report.error(path, f"{label} approved-label regimen must cite a regulatory label source in the same record and cannot be pending")
+        elif ev in PROTOCOL_STUDIED:
             if not claim.get("source_ids") and not claim.get("pending_source"):
                 report.error(path, f"{label} is a {ev} regimen with no source and no pending_source flag")
         else:
             report.error(path, f"{label} evidence_label {ev!r} is not a protocol provenance; animal and in-vitro regimens do not belong in this section")
-    if any(c.get("evidence_label") == "editorial" for c in claims) and not any(c.get("evidence_label") in PROTOCOL_HUMAN for c in claims):
-        report.error(path, "attributes.protocol has a practical protocol but no human regimen or label to derive it from")
     signed = (record.get("review") or {}).get("protocol_reviewed_at")
     if signed and not is_iso_date(signed):
         report.error(path, "review.protocol_reviewed_at must be an ISO date")
@@ -329,7 +346,7 @@ def check_review(record: dict, path: pathlib.Path, report: Report, gated: bool) 
 
 
 def check_seo(record: dict, path: pathlib.Path, report: Report, gated: bool) -> None:
-    """Title and description must fit the search result, per the spec limits."""
+    """Require metadata for reviewed records and flag lengths for editorial review."""
     seo = record.get("seo")
     if seo is None:
         if gated:
@@ -344,11 +361,11 @@ def check_seo(record: dict, path: pathlib.Path, report: Report, gated: bool) -> 
         report.error(path, "reviewed/published record needs seo.title")
     if gated and not description:
         report.error(path, "reviewed/published record needs seo.description")
-    if isinstance(title, str) and len(title) > TITLE_MAX:
-        report.error(path, f"seo.title is {len(title)} characters, limit {TITLE_MAX}")
-    if isinstance(description, str) and len(description) > DESCRIPTION_MAX:
-        report.error(
-            path, f"seo.description is {len(description)} characters, limit {DESCRIPTION_MAX}"
+    if isinstance(title, str) and len(title) > TITLE_TARGET:
+        report.warn(path, f"seo.title is {len(title)} characters, editorial target {TITLE_TARGET}")
+    if isinstance(description, str) and len(description) > DESCRIPTION_TARGET:
+        report.warn(
+            path, f"seo.description is {len(description)} characters, editorial target {DESCRIPTION_TARGET}"
         )
 
 

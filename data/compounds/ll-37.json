@@ -154,61 +154,6 @@
           "duration": "4 weeks",
           "population": "Patients with diabetic foot ulcers"
         }
-      },
-      {
-        "value": "These are HEAL LL-37's amounts and spacing, timed to coincide with routine dressing changes; compression therapy continued throughout.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-34687253"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "1",
-          "weeks": "1–13",
-          "action": "Apply 25 µL per cm² of ulcer at 0.5 or 1.6 mg/mL, twice a week (every 3 ± 1 days), at each dressing change.",
-          "dose": "0.5 or 1.6 mg/mL, 25 µL/cm²",
-          "frequency": "twice weekly",
-          "route": "topical"
-        }
-      },
-      {
-        "value": "HEAL LL-37's treatment period ended at 13 weeks, followed by observation only; the diabetic foot ulcer trial treated for 4 consecutive weeks.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-34687253",
-          "pmid-37480520"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "2",
-          "weeks": "week 13",
-          "action": "Reassess the wound at 13 weeks; for a diabetic foot ulcer, at 4 weeks."
-        }
-      },
-      {
-        "value": "The amount applied is set by wound area, and the HEAL LL-37 investigators warn that mis-measured area means too little or too much peptide.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-34687253"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Measure the ulcer before each application."
-        }
-      },
-      {
-        "value": "Both trials applied the peptide to the wound; the foot-ulcer trial drew the cream into a 1 mL syringe and spread it with a spatula.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-37480520",
-          "pmid-34687253"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Apply to the wound surface and spread evenly; do not inject."
-        }
       }
     ],
     "escalation_schedules": [],
@@ -1260,8 +1205,7 @@
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
     "reviewed_at": "2026-09-25",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
-    "protocol_reviewed_at": "2026-11-08"
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
     {
@@ -1323,6 +1267,10 @@
     {
       "date": "2026-11-19",
       "change": "Corrected extracted study durations that included participant ages."
+    },
+    {
+      "date": "2026-11-30",
+      "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
     }
   ],
   "guide": [

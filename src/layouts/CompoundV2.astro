@@ -377,8 +377,8 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
               </section>
             );
             case 'protocol': return (
-              <section id="protocol"><div><h2>{b.label}</h2>{dosingGlance.length > 0 && <p class="answer">{dosingGlance.map((f, i) => <>{i > 0 && ' · '}<b>{f.k}:</b> {f.v}</>)}</p>}<p class="lede">{boundaryFor(intent, 'protocol') ?? `How ${d.preferred_name} has been dosed: on an approved label where one exists, in the trials that gave it, and as a practical schedule read from those. Each block says where its figures come from.`}</p></div>
-                <Protocol claims={protocolClaims} sources={d.sources} name={d.preferred_name} review={d.review ?? {}} />
+              <section id="protocol"><div><h2>{b.label}</h2>{dosingGlance.length > 0 && <p class="answer">{dosingGlance.map((f, i) => <>{i > 0 && ' · '}<b>{f.k}:</b> {f.v}</>)}</p>}<p class="lede">{boundaryFor(intent, 'protocol') ?? `See how ${d.preferred_name} was dosed in human studies or what an approved product label specifies, where available. Each table cites its source.`}</p></div>
+                <Protocol claims={protocolClaims} sources={d.sources} name={d.preferred_name} slug={slug} review={d.review ?? {}} />
               </section>
             );
             case 'calculator': return (

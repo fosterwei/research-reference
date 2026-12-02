@@ -1,0 +1,94 @@
+---
+import { trialDoseLookup, type TrialDoseTimeline } from '../../lib/protocol';
+
+interface Props {
+  timeline: TrialDoseTimeline;
+  name: string;
+}
+
+const { timeline, name } = Astro.props;
+const { arms, endWeek, unit } = timeline;
+const { columns, rows } = trialDoseLookup(timeline);
+const ticks = [...columns.map(({ week }) => week), endWeek];
+const largest = Math.max(...arms.flatMap(({ steps }) => steps.map(({ amount }) => amount)));
+const doses = [0, largest / 3, largest * 2 / 3, largest];
+const left = 48;
+const right = 411;
+const top = 34;
+const bottom = 192;
+const x = (week: number) => left + (week / endWeek) * (right - left);
+const y = (dose: number) => bottom - (dose / largest) * (bottom - top);
+const format = new Intl.NumberFormat('en-US', { maximumSignificantDigits: 5 });
+const lines = arms.map(({ steps }) => {
+  const [first, ...changes] = steps;
+  const stairs = changes.map(({ week, amount }) => `H ${x(week)} V ${y(amount)}`).join(' ');
+  return `M ${x(first.week)} ${y(first.amount)} ${stairs} H ${x(endWeek)}`;
+});
+let previousLabel = 0;
+const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.value).map((target) => {
+  const lineY = y(target.value);
+  const labelY = Math.max(lineY, previousLabel + 17);
+  previousLabel = labelY;
+  return { lineY, labelY, amount: format.format(target.value) };
+});
+---
+<div class="dose-timeline">
+  <svg viewBox="0 0 482 242" role="img" aria-label={`${name} planned trial doses over ${endWeek} weeks. Exact values are in the table below.`}>
+    <text x={left} y="20" class="dose-timeline-axis">Dose per administration ({unit})</text>
+    {doses.map((dose) => (
+      <g>
+        <line x1={left} x2={right} y1={y(dose)} y2={y(dose)} class="dose-timeline-grid" />
+        <text x={left - 8} y={y(dose)} dominant-baseline="middle" text-anchor="end">{format.format(dose)}</text>
+      </g>
+    ))}
+    {ticks.map((week) => (
+      <g>
+        <line x1={x(week)} x2={x(week)} y1={top} y2={bottom} class="dose-timeline-grid" />
+        <text x={x(week)} y={bottom + 19} text-anchor="middle">{week}</text>
+      </g>
+    ))}
+    {lines.map((line) => <path d={line} class="dose-timeline-line" />)}
+    {endpoints.map(({ lineY, labelY, amount }) => (
+      <g>
+        <circle cx={right} cy={lineY} r="3.5" class="dose-timeline-end" />
+        <line x1={right} x2={right + 10} y1={lineY} y2={labelY} class="dose-timeline-leader" />
+        <text x={right + 14} y={labelY} dominant-baseline="middle" class="dose-timeline-axis">{amount} {unit}</text>
+      </g>
+    ))}
+    <text x={(left + right) / 2} y="234" text-anchor="middle" class="dose-timeline-axis">Study week</text>
+  </svg>
+  <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>
+  <table class="dose-timeline-table">
+    <caption>Planned doses by study week ({unit})</caption>
+    <thead>
+      <tr>
+        <th scope="col">Assigned target</th>
+        {columns.map(({ label }) => <th scope="col">{label}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(({ target, cells }) => (
+        <tr>
+          <th scope="row">{target.text}</th>
+          {cells.map(({ amount }) => <td>{amount}</td>)}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<style is:global>
+  .dose-timeline { margin-block-start: 16px; }
+  .dose-timeline svg { display: block; width: min(100%, 650px); height: auto; margin-inline: auto; }
+  .dose-timeline svg text { font-size: 16px; fill: var(--ink-2, #526477); }
+  .dose-timeline svg .dose-timeline-axis { font-weight: 650; }
+  .dose-timeline-grid { stroke: var(--rule, #d8e3ec); }
+  .dose-timeline-line { fill: none; stroke: var(--accent, #296499); stroke-width: 3; stroke-linejoin: round; }
+  .dose-timeline-end { fill: var(--accent, #296499); }
+  .dose-timeline-leader { stroke: var(--accent, #296499); }
+  .dose-timeline-table { margin-block-start: 14px; border-collapse: collapse; width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; }
+  .dose-timeline-table caption { text-align: start; margin-block-end: 5px; font-weight: 650; }
+  .dose-timeline-table :is(th, td) { padding: .4rem clamp(.2rem, 1vw, .75rem); text-align: center; border-bottom: 1px solid var(--rule, #d8e3ec); }
+  .dose-timeline-table th:first-child { text-align: start; }
+  .dose-timeline-table thead { background: var(--sunk, #edf2f7); }
+</style>

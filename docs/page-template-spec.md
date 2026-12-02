@@ -49,7 +49,7 @@ against the incumbent's 96.2% mean.
 | 8 | **Preparation walkthrough** NEW | Short video plus full transcript, no administration instruction | 200 | Per record | — |
 | 9 | Equipment described in studies | What published protocols used | 200 | Shared | — |
 | 10 | **Escalation schedules used in studies** NEW | How trials stepped doses, reported as study design | 300 | Per record | yes |
-| 10a | **Dosing protocol** (2026-11-07) | Approved-label dosing, regimens as studied (one row per arm or phase), and a practical protocol synthesised from them with its basis cited; see `docs/content-contract.md` Protocol layer | 500 | Per record | yes |
+| 10a | **Dosing protocol** (2026-11-07) | Approved-label dosing, regimens as studied (one row per arm or phase), and a practical protocol where the approved product label supports it. See the Protocol layer in `docs/content-contract.md`. | 500 | Per record | yes |
 | 11 | **Reported interactions** NEW | Interaction table with mechanism and label | 350 | Per record | yes |
 | 12 | Exclusion criteria in studies | Who published trials excluded, and why | 250 | Per record | yes |
 | 13 | **Adverse events and frequency** NEW | Event, incidence, denominator, source | 400 | Per record | yes |
@@ -125,15 +125,10 @@ write normally.
 
 ## Metadata limits
 
-| Element | Limit | Reason |
-|---|---|---|
-| Title | 60 characters | 44 incumbent titles exceed 65 and truncate in results |
-| Description | 160 characters | 34 incumbent descriptions exceed it |
-| H1 | Exactly one | Enforced by the validator |
-| Slug | Lowercase, hyphenated, under 100 characters | Matches existing contract |
-
-Reserve the first 55 characters of a title for the entity name and the page's
-purpose. Move qualifiers into subheadings.
+Follow the stored metadata targets, title rendering rule and heading guidance in
+[the content contract](content-contract.md#metadata-limits). Check the rendered
+title and description in the preview. Put the entity and the page's main question
+first in the title.
 
 ## Post-pilot sections
 

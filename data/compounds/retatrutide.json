@@ -1091,96 +1091,6 @@
           "duration": "80 weeks",
           "population": "Adults with moderate-to-severe obstructive sleep apnea and BMI 27 or more, without or with type 2 diabetes"
         }
-      },
-      {
-        "value": "Every arm in the phase 2 obesity trial that reached 8 or 12 mg started here, and the trial reported that gastrointestinal events were partially mitigated by the 2 mg start compared with 4 mg. Each step lasts 4 weeks, the escalation interval that trial used.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-37366315",
-          "pmid-38858523"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "1",
-          "weeks": "1–4",
-          "action": "Inject 2 mg once weekly under the skin.",
-          "dose": "2 mg",
-          "frequency": "once weekly",
-          "route": "subcutaneous"
-        }
-      },
-      {
-        "value": "4 mg was both a trial arm in its own right and the intermediate step to 8 and 12 mg in the phase 2 trial, and the lowest arm of the phase 3 diabetes trial.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-37366315",
-          "pmid-42250575",
-          "pmid-38858523"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "2",
-          "weeks": "5–8",
-          "action": "Increase to 4 mg once weekly.",
-          "dose": "4 mg",
-          "frequency": "once weekly"
-        }
-      },
-      {
-        "value": "The combined 8 mg arms reached a least-squares mean weight change of −22.8% at 48 weeks against −2.1% on placebo. Gastrointestinal events were more frequent at 8 and 12 mg than at lower doses.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-37366315",
-          "pmid-38858523"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "3",
-          "weeks": "9–12",
-          "action": "Increase to 8 mg once weekly, or stay at 4 mg.",
-          "dose": "8 mg",
-          "frequency": "once weekly"
-        }
-      },
-      {
-        "value": "12 mg was the highest arm in both the obesity and the diabetes trials; 9 mg exists only in the phase 3 diabetes trial. Dose-dependent heart-rate increases peaked at 24 weeks in the obesity trial and declined afterwards.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-37366315",
-          "pmid-42250575"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "4",
-          "weeks": "13–48",
-          "action": "Increase to 12 mg once weekly or hold the dose reached, and keep it there to week 48.",
-          "dose": "up to 12 mg",
-          "frequency": "once weekly"
-        }
-      },
-      {
-        "value": "Gastrointestinal events in the phase 2 trial occurred mainly during dose escalation, and the trial never shortened the 4-week interval.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-38858523"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Do not step up sooner than every 4 weeks."
-        }
-      },
-      {
-        "value": "4 mg and 8 mg were full trial arms held for 48 weeks, not only stepping stones, so holding at either is a regimen the trial tested.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-37366315"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Stopping at a lower step is a studied option."
-        }
       }
     ]
   },
@@ -1523,8 +1433,7 @@
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
     "reviewed_at": "2026-09-29",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
-    "protocol_reviewed_at": "2026-11-08"
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
     {
@@ -1610,6 +1519,10 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-11-30",
+      "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
     }
   ],
   "guide": [

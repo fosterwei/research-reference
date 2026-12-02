@@ -1,0 +1,81 @@
+---
+import { citer } from '../../lib/cite';
+import { doseChartImageSize } from '../../lib/dose-chart-image';
+import { doseFigureGroup, doseFigureTimeline, type PClaim } from '../../lib/protocol';
+import DoseTimeline from './DoseTimeline.astro';
+
+interface Props {
+  claims: PClaim[];
+  sources: { id: string; kind?: string }[];
+  name: string;
+  slug: string;
+}
+
+const { claims, sources, name, slug } = Astro.props;
+const group = doseFigureGroup(claims, sources);
+const timeline = doseFigureTimeline(group, sources);
+const doses = group?.doses ?? [];
+const largestDose = Math.max(...doses.map((dose) => dose.value));
+const fields = group?.claim.fields ?? {};
+const evidence = group?.claim.evidence_label;
+const scope = evidence === 'approved-label' ? 'Approved label' : evidence === 'observational-human' ? 'Human observational study' : 'Human clinical trial';
+const context = [fields.frequency, fields.route, fields.duration].filter((value) => value && !/^not stated/i.test(value));
+const cite = citer(sources);
+---
+<figure class="dose-figure">
+  <figcaption>
+    <strong>{name} {timeline ? 'dose changes by study week' : doses.length > 1 ? 'dose groups' : 'dosage evidence'}{group && <Fragment set:html={cite.marks(timeline ? [...new Set([timeline.sourceId, group.sourceId])] : [group.sourceId])} />}</strong>
+    {group && <span>{scope}{context.length > 0 && ` · ${context.join(' · ')}`}</span>}
+    {fields.population && !/^not stated/i.test(fields.population) && <span>{fields.population}</span>}
+    {timeline && <span>Planned doses for the trial groups. Individual doses could differ.</span>}
+  </figcaption>
+  {timeline ? <DoseTimeline timeline={timeline} name={name} /> : doses.length > 1 ? (
+    <Fragment>
+      <ul role="list" class="dose-figure-bars">
+        {doses.map((dose) => (
+          <li>
+            <span>{dose.text}</span>
+            <span class="dose-figure-track" aria-hidden="true"><span style={`inline-size: ${100 * (dose.value / largestDose)}%`}></span></span>
+          </li>
+        ))}
+      </ul>
+      <p>{evidence === 'approved-label' ? 'Each bar shows a dose listed in the label.' : 'Each bar shows a separate dose group in the cited study.'}</p>
+    </Fragment>
+  ) : doses.length === 1 ? (
+    <p class="dose-figure-single"><strong>{doses[0].text}</strong> {evidence === 'approved-label' ? 'Dose in the cited label' : 'Dose in the cited study'}</p>
+  ) : (
+    <p>See the dosage table for the original dose wording and study context.</p>
+  )}
+</figure>
+{timeline && <figure class="dose-chart-image" id="dosage-chart-image">
+  <img src={`/compounds/${slug}/dosage-chart.svg`} {...doseChartImageSize(timeline)}
+    alt={`${name} dosage chart showing planned trial doses by group over ${timeline.endWeek} weeks`}
+    loading="lazy" decoding="async" />
+  <figcaption>Planned trial doses by group<Fragment set:html={cite.marks([timeline.sourceId])} /> · <a href={`/compounds/${slug}/dosage-chart.svg`}>Open full-size dosage chart</a></figcaption>
+</figure>}
+
+<style is:global>
+  figure.dose-chart-image { width: min(100%, 720px); margin: 16px 0 24px; scroll-margin-top: 6rem; }
+  .dose-chart-image img { display: block; width: 100%; height: auto; }
+  .dose-chart-image figcaption { margin-top: 6px; font-size: .875rem; color: var(--ink-2, #526477); }
+  figure.dose-figure {
+    margin: 12px 0 18px;
+    padding: clamp(14px, 3vw, 24px);
+    border: 1px solid var(--rule, #d8e3ec);
+    border-radius: 10px;
+    background: var(--surface, #fff);
+    color: var(--ink, #182b3f);
+    overflow-wrap: anywhere;
+  }
+  .dose-figure figcaption { display: grid; gap: 3px; }
+  .dose-figure figcaption strong { font-size: 1.125rem; }
+  .dose-figure figcaption span, figure.dose-figure p { color: var(--ink-2, #526477); font-size: .875rem; }
+  .dose-figure figcaption sup { margin-inline-start: .25em; }
+  .dose-figure ul.dose-figure-bars { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 12px; margin: 16px 0 12px; padding: 0; list-style: none; }
+  .dose-figure-bars li { display: grid; grid-template-columns: max-content minmax(0, 1fr); grid-template-columns: subgrid; grid-column: span 2; align-items: center; gap: 12px; font-size: .875rem; font-variant-numeric: tabular-nums; font-weight: 650; }
+  .dose-figure-track { height: 12px; background: var(--sunk, #edf2f7); border-radius: 2px; }
+  .dose-figure-track span { display: block; height: 100%; background: var(--accent, #296499); border-radius: inherit; }
+  figure.dose-figure p { margin: 10px 0 0; }
+  .dose-figure-single { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2em .65em; }
+  .dose-figure-single strong { font-size: 1.5rem; color: var(--ink, #182b3f); }
+</style>

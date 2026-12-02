@@ -283,49 +283,6 @@
           "duration": "4 weeks",
           "population": "Patients with sarcoidosis and symptoms of small fiber neuropathy, n=22 (12 on ARA 290)"
         }
-      },
-      {
-        "value": "4 mg a day was the only dose in the phase 2b sarcoidosis trial that met its primary endpoint at day 28, and the type 2 diabetes trial gave the same 4 mg daily for 28 days. No trial stepped the dose up; each gave its dose from the first day, so no starting or escalation dose is stated in any source.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-28475703",
-          "pmid-25387363"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "1",
-          "weeks": "1–4",
-          "action": "Inject 4 mg under the skin once a day.",
-          "dose": "4 mg",
-          "frequency": "once daily",
-          "route": "subcutaneous"
-        }
-      },
-      {
-        "value": "The 28-day trials ended treatment at day 28; the type 2 diabetes trial then followed participants for an additional month without further treatment.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-25387363",
-          "pmid-28475703"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "2",
-          "weeks": "after day 28",
-          "action": "Stop, and follow symptoms for a further month without treatment."
-        }
-      },
-      {
-        "value": "The diabetic macular oedema trial, in which patients self-administered 4 mg a day for 12 weeks, is the longest course in the record.",
-        "evidence_label": "editorial",
-        "source_ids": [
-          "pmid-32674280"
-        ],
-        "drafting": "editorial",
-        "fields": {
-          "phase": "note",
-          "action": "Treat 12 weeks of 4 mg a day as the longest course studied."
-        }
       }
     ],
     "escalation_schedules": [],
@@ -1370,8 +1327,7 @@
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
     "reviewed_at": "2026-09-25",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
-    "protocol_reviewed_at": "2026-11-08"
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
     {
@@ -1453,6 +1409,10 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-11-30",
+      "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
     }
   ],
   "guide": [

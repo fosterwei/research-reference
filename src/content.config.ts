@@ -29,6 +29,14 @@ const claim = z.object({
     mcg: z.number().finite().positive(),
     arm: z.string().min(1),
   })).optional(),
+  dose_timeline: z.object({
+    source_id: z.string().min(1),
+    end_week: z.number().int().positive(),
+    steps: z.array(z.object({
+      week: z.number().int().nonnegative(),
+      amount: z.number().finite().positive(),
+    })).nonempty(),
+  }).optional(),
 }).passthrough();
 
 const source = z.object({

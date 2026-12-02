@@ -31,7 +31,7 @@
 - [ ] Every editorial passage is labelled and hedged; reviewers named only where a real review happened.
 - [ ] Uniqueness measured per page with `scripts/measure_pages.py --write` and recorded in `uniqueness_pct`.
 - [ ] Every extractive claim's excerpt checked against its value and heading by the reviewer; comparator doses removed where the attribution heuristic missed.
-- [ ] Titles within 60 characters and descriptions within 160, checked across all page types.
+- [ ] Titles and descriptions checked across all page types. Review length warnings using the [content contract](content-contract.md#metadata-limits).
 - [ ] Sitemap contains no redirecting or placeholder URLs.
 - [ ] `lastmod` matches record revision time, not build time.
 - [ ] Mixed-case and trailing-slash URL variants resolve to the canonical page.
