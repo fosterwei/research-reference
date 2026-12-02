@@ -1,0 +1,680 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Calculators from '../../components/Calculators.astro';
+import { SITE_NAME, description, imageObjects, isIndexable, lastmod, title } from '../../lib/site';
+import '../../styles/cagrilintide.css';
+
+const entry = await getEntry('compounds', 'cagrilintide');
+if (!entry) throw new Error('Missing Cagrilintide compound record');
+const path = '/compounds/cagrilintide';
+const faq = [
+  {
+    "question": "Is cagrilintide a GLP-1 drug?",
+    "answer": "Cagrilintide acts on amylin receptors. Semaglutide is the GLP-1 component of CagriSema. <a href=\"#mechanism\">How it works</a>"
+  },
+  {
+    "question": "Is there an oral version with human weight-loss evidence?",
+    "answer": "The human weight-loss results on this page come from injections under the skin. <a href=\"#other-formats\">See what is known about other formats.</a>"
+  },
+  {
+    "question": "What is the starting dose of cagrilintide?",
+    "answer": "There’s no FDA-approved starting dose. The 2.4 mg figure from REDEFINE 1 was the trial’s weekly target. <a href=\"#dosage\">See the dosage chart.</a>"
+  },
+  {
+    "question": "What is the highest weekly dose in the dosage chart?",
+    "answer": "4.5 mg was the highest target tested in the 26-week phase 2 study. REDEFINE 1 tested a 2.4 mg target for cagrilintide alone. <a href=\"#dosage\">See the studied-dose table.</a> <a class=\"ref\" href=\"#source-1\" aria-label=\"Source 1\">[1]</a> <a class=\"ref\" href=\"#source-2\" aria-label=\"Source 2\">[2]</a>"
+  },
+  {
+    "question": "Can I use bacteriostatic water to mix a cagrilintide vial?",
+    "answer": "Leave the powder unmixed. The reviewed sources give no verified liquid or amount for an online cagrilintide vial. <a href=\"#bac-water\">See what the bacteriostatic water instructions say.</a>"
+  },
+  {
+    "question": "Can I calculate syringe units for cagrilintide powder?",
+    "answer": "The reviewed sources establish no concentration or syringe scale for cagrilintide powder sold online. The <a href=\"#calculator\">general calculator</a> converts values you already know."
+  },
+  {
+    "question": "Can I refrigerate a vial after mixing it?",
+    "answer": "Set the vial aside. The sources reviewed give no verified refrigerated shelf life for mixed research powder. <a href=\"#storage\">See the storage guidance.</a>"
+  },
+  {
+    "question": "What if I miss a dose in a clinical trial?",
+    "answer": "Contact your study team. They can tell you what to do under your trial’s protocol. <a href=\"#troubleshooting\">See more common situations.</a>"
+  },
+  {
+    "question": "How long is a cagrilintide cycle?",
+    "answer": "There’s no FDA-approved cagrilintide treatment duration. The 26-, 32-, and 68-week figures are measurements from separate trials. <a href=\"#timeline\">See who was studied at each time point.</a>"
+  },
+  {
+    "question": "How much weight did people lose with cagrilintide alone?",
+    "answer": "In REDEFINE 1, adults without diabetes lost an estimated 11.5% at 68 weeks, versus 3.0% with placebo. <a href=\"#clinical-evidence\">See the weight-loss comparisons.</a>"
+  },
+  {
+    "question": "Does a “pharmacy-grade” label mean the vial is approved?",
+    "answer": "No. A seller’s claim doesn’t establish FDA approval or show that the vial matches the product tested in people. <a href=\"#approval\">U.S. approval and compounding status</a>"
+  },
+  {
+    "question": "Does a third-party COA prove a cagrilintide vial is sterile?",
+    "answer": "A purity result alone doesn’t establish sterility. <a href=\"#purity-coa\">See how to read batch numbers and separate test results.</a>"
+  },
+  {
+    "question": "Can I stack cagrilintide with a GLP-1 drug?",
+    "answer": "The CagriSema trial studied one specific combination product. The evidence reviewed does not establish safety for products obtained separately. <a href=\"#interactions-stacking\">See interactions and stacking.</a>"
+  }
+];
+const organization = { '@type': 'Organization', name: SITE_NAME, url: Astro.site?.href };
+const images = imageObjects(Astro.site);
+const article = {
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: title(entry), description: description(entry), mainEntityOfPage: new URL(path, Astro.site).href,
+  datePublished: entry.data.changelog[0]?.date, dateModified: lastmod(entry),
+  author: organization, publisher: { ...organization, logo: images.logo }, image: images.image,
+};
+const breadcrumbs = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [['Home', '/'], ['Compounds', '/compounds'], ['Cagrilintide', path]].map(([name, url], i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: new URL(url, Astro.site).href,
+  })),
+};
+const questions = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faq.map(({ question, answer }) => ({
+    '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
+---
+<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={[article, breadcrumbs, questions]} fullWidth>
+  <div class="compound-guide">
+    <div class="hero-band">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/compounds">Compounds</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Cagrilintide</span>
+        </nav>
+        <div class="hero">
+          <section id="quick-answer" aria-labelledby="page-title">
+            <p class="status">Not FDA-approved</p>
+            <h1 id="page-title">Cagrilintide <span class="title-topics">Dosage, Reconstitution &amp; Safety</span></h1>
+            <p class="lead">An investigational drug that mimics amylin, a fullness hormone.</p>
+            <h2 class="quick-heading">Quick Answer</h2>
+            <dl class="quick-facts">
+              <div>
+                <dt>Weight loss in humans?</dt>
+                <dd> In REDEFINE 1, adults without diabetes lost 11.5% on average with cagrilintide alone vs 3.0% with placebo at 68 weeks. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></dd>
+              </div>
+              <div>
+                <dt>Digestive side effects?</dt>
+                <dd> Reported by 54.0% on cagrilintide alone vs 39.9% on placebo in the same trial. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></dd>
+              </div>
+              <div>
+                <dt>Have a research vial?</dt>
+                <dd> Leave the powder unmixed. <a href="#reconstitution">Check what to do with your vial or pen.</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></dd>
+              </div>
+            </dl>
+          </section>
+          <nav class="jump" aria-labelledby="jump-title">
+            <p class="jump-title" id="jump-title">Jump to an answer</p>
+            <ul>
+              <li><a href="#safety">Side effects <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#approval">Approval &amp; vial quality <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#clinical-evidence">Does it work? <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#calculator">Calculator <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#dosage">Dosage chart <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#reconstitution">Vial mixing <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#storage">Storage <span aria-hidden="true">↓</span></a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap main-grid">
+      <nav id="toc" class="toc toc-desktop" aria-label="On this page">
+        <p class="toc-title">On this page</p>
+        <ol>
+          <li><a href="#quick-answer">Quick Answer</a></li>
+          <li><a href="#safety">Side Effects &amp; Safety</a></li>
+          <li><a href="#approval">Approval &amp; Product Quality</a></li>
+          <li><a href="#clinical-evidence">Clinical Evidence &amp; Research Gaps</a></li>
+          <li><a href="#calculator">Reconstitution Calculator</a></li>
+          <li><a href="#dosage">Dosage Chart &amp; Schedule</a></li>
+          <li><a href="#reconstitution">Reconstitution &amp; Product Formats</a></li>
+          <li><a href="#storage">Storage &amp; Handling</a></li>
+          <li><a href="#eligibility">Indications &amp; Who Should Avoid It</a></li>
+          <li><a href="#mechanism">What It Is &amp; How It Works</a></li>
+          <li><a href="#timeline">Timeline &amp; Monitoring</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+          <li><a href="#comparisons">Comparisons &amp; Related Reading</a></li>
+          <li><a href="#faq">Frequently Asked Questions</a></li>
+          <li><a href="#sources">Sources &amp; Updates</a></li>
+        </ol>
+      </nav>
+      <details class="toc toc-mobile">
+        <summary class="toc-title">On this page · 15 sections</summary>
+        <nav aria-label="On this page">
+          <ol>
+            <li><a href="#quick-answer">Quick Answer</a></li>
+            <li><a href="#safety">Side Effects &amp; Safety</a></li>
+            <li><a href="#approval">Approval &amp; Product Quality</a></li>
+            <li><a href="#clinical-evidence">Clinical Evidence &amp; Research Gaps</a></li>
+            <li><a href="#calculator">Reconstitution Calculator</a></li>
+            <li><a href="#dosage">Dosage Chart &amp; Schedule</a></li>
+            <li><a href="#reconstitution">Reconstitution &amp; Product Formats</a></li>
+            <li><a href="#storage">Storage &amp; Handling</a></li>
+            <li><a href="#eligibility">Indications &amp; Who Should Avoid It</a></li>
+            <li><a href="#mechanism">What It Is &amp; How It Works</a></li>
+            <li><a href="#timeline">Timeline &amp; Monitoring</a></li>
+            <li><a href="#troubleshooting">Troubleshooting</a></li>
+            <li><a href="#comparisons">Comparisons &amp; Related Reading</a></li>
+            <li><a href="#faq">Frequently Asked Questions</a></li>
+            <li><a href="#sources">Sources &amp; Updates</a></li>
+          </ol>
+        </nav>
+      </details>
+
+      <article class="content" aria-label="Cagrilintide reference">
+        <section aria-labelledby="safety">
+          <h2 id="safety">Side Effects &amp; Safety</h2>
+          <p class="section-answer"><strong>In REDEFINE 1, 54.0% of people on cagrilintide alone reported digestive side effects, versus 39.9% on placebo.</strong> Nausea was the most common individual digestive complaint. Constipation, diarrhea, and vomiting were also reported. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-4" aria-label="Source 4">[4]</a></p>
+          <div class="table-wrap">
+            <table class="numeric-table" aria-describedby="safety-note">
+              <caption>How often side effects occurred in REDEFINE 1 <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-4" aria-label="Source 4">[4]</a></caption>
+              <thead><tr><th scope="col">Event</th><th scope="col">Cagrilintide alone</th><th scope="col">Placebo</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Any digestive side effect</th><td>54.0%</td><td>39.9%</td></tr>
+                <tr><th scope="row">Nausea</th><td>23.8%</td><td>12.6%</td></tr>
+                <tr><th scope="row">Constipation</th><td>20.5%</td><td>11.6%</td></tr>
+                <tr><th scope="row">Diarrhea</th><td>15.2%</td><td>12.1%</td></tr>
+                <tr><th scope="row">Vomiting</th><td>7.0%</td><td>4.1%</td></tr>
+                <tr><th scope="row">Injection-site reactions</th><td>16.9%</td><td>3.0%</td></tr>
+                <tr><th scope="row">Gallbladder-related events</th><td>2.3%</td><td>1.0%</td></tr>
+                <tr><th scope="row">Serious adverse events</th><td>8.9%</td><td>6.1%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note" id="safety-note">The first seven rows count events during treatment. Serious adverse events were counted over the full trial period. Long-term risks remain uncertain. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <h3 id="interactions-stacking">Interactions &amp; Stacking</h3>
+          <p><strong>Can I add cagrilintide to semaglutide or tirzepatide?</strong> REDEFINE 1 studied CagriSema, a single trial product containing cagrilintide and semaglutide. The sources reviewed do not establish the safety of adding separately purchased cagrilintide to either medicine. If you already take a weight-loss medicine, discuss the exact product and any other medicines or supplements with your prescriber before making changes. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <h3 id="already-injected">What if I already injected a product sold online?</h3>
+          <div class="next-step">
+            <ul class="checklist">
+              <li><strong><a href="tel:911">Call 911 immediately</a></strong> in the U.S. for trouble breathing, a seizure, a collapse, or if the person cannot be awakened.</li>
+              <li><strong>For any other suspected exposure, call <a href="tel:18002221222">U.S. Poison Control at 1-800-222-1222</a>.</strong> Have the vial or a photo, the time of the injection, the amount if known, and any symptoms ready. <a class="ref" href="#source-11" aria-label="Source 11">[11]</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section aria-labelledby="approval">
+          <h2 id="approval">Approval &amp; Product Quality</h2>
+          <p class="section-answer"><strong>You can’t get an FDA-approved cagrilintide prescription in the U.S.</strong> The FDA also says cagrilintide can’t be used in compounding under federal law. A seller’s “research use only” label doesn’t make the product suitable for use in people. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-10" aria-label="Source 10">[10]</a></p>
+          <h3 id="purity-coa">Purity, Gray-Market Products &amp; COAs</h3>
+          <p><strong>A certificate of analysis (COA) reports the tests run on a sample.</strong> Even independent testing covers only the samples and tests listed. A COA alone can’t establish FDA approval or that a vial is suitable for injection. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-25" aria-label="Source 25">[25]</a></p>
+          <div class="table-wrap">
+            <table class="case-table">
+              <caption>What a cagrilintide COA can tell you</caption>
+              <thead><tr><th scope="col">What the report shows</th><th scope="col">What it means</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Batch or lot number</th><td>A generic report or a lot number that differs from the vial gives no batch-specific evidence for that vial.</td></tr>
+                <tr><th scope="row">Identity, amount, or purity</th><td>Each answers a different question about the tested sample. A purity percentage alone does not verify the amount in the vial.</td></tr>
+                <tr><th scope="row">Sterility and bacterial endotoxins</th><td>Look for separate results. Chemical purity does not show whether the sample was free of microbes or whether bacterial toxins were below the test limit.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>What about the CagriSema application?</h3>
+          <p>Novo Nordisk filed the U.S. application for CagriSema, its cagrilintide and semaglutide combination, in December 2025. The November 2026 sponsor update reported the application under review. <a class="ref" href="#source-7" aria-label="Source 7">[7]</a> <a class="ref" href="#source-16" aria-label="Source 16">[16]</a></p>
+        </section>
+
+        <section aria-labelledby="clinical-evidence">
+          <h2 id="clinical-evidence">Clinical Evidence &amp; Research Gaps</h2>
+          <p class="section-answer"><strong>Cagrilintide alone helped adults lose more weight than placebo.</strong> Here are the 68-week averages from the same REDEFINE 1 analysis. The trial enrolled adults without diabetes, and all groups received support with diet and physical activity. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <dl class="facts-grid">
+            <div><dt>Cagrilintide alone</dt><dd>11.5% weight loss</dd></div>
+            <div><dt>Placebo</dt><dd>3.0% weight loss</dd></div>
+            <div><dt>CagriSema</dt><dd>20.4% weight loss</dd></div>
+          </dl>
+          <p class="table-note">At 68 weeks, the calculated gap between cagrilintide alone and placebo was <strong>8.5 percentage points</strong> (11.5% − 3.0%), using the rounded estimates above. <a rel="nofollow noopener" class="ref" href="https://mediacenteratypon.nejmgroup-production.org/NEJMoa2502081.pdf#page=9">[Figure 1A]</a></p>
+          <div class="next-step">
+            <h3 id="research-gaps">What we don’t know yet</h3>
+            <ul class="checklist">
+              <li><strong>Longer-term safety.</strong> REDEFINE 1 assessed outcomes at week 68. Safety beyond the follow-up in the reviewed studies remains uncertain. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></li>
+              <li><strong>Products sold online.</strong> The trial results apply to the product supplied by the study. The reviewed sources do not establish whether powder sold online matches it. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></li>
+            </ul>
+          </div>
+          <h3>Why do some sources say 11.8%?</h3>
+          <p>That’s the estimate for cagrilintide alone if people had continued treatment as planned. Using that same calculation, placebo was 2.3% and CagriSema was 22.7%. Use figures from the same calculation when comparing the drugs. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <details class="supporting">
+            <summary>See the trials and study populations</summary>
+            <div class="supporting-content">
+              <h3>What the human trials measured</h3>
+              <h4>Phase 2 dose-finding trial · 26 weeks</h4>
+              <p>Among 706 adults randomized across all groups, average weight loss ranged from 6.0% to 10.8% across the cagrilintide groups, versus 3.0% with placebo. The calculation assumed people stayed on their assigned treatment. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></p>
+              <h4>REDEFINE 1 · 68 weeks</h4>
+              <p>The cagrilintide-only group had 302 people, and the placebo group had 705. The 11.5% and 3.0% estimates account for people who stopped their assigned treatment. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+              <h4>REIMAGINE 2 · Adults with type 2 diabetes</h4>
+              <p>This trial included a cagrilintide-only group. Side effects were reported in 125 of 152 people (82.2%), versus 105 of 149 on placebo (70.5%). The trial was mainly designed to compare blood sugar results for CagriSema and semaglutide. <a class="ref" href="#source-8" aria-label="Source 8">[8]</a></p>
+              <h4>REDEFINE 9 · Combination studied in adults with overweight or obesity</h4>
+              <p>This November 2026 publication reported greater weight loss with two doses of CagriSema than with placebo at 68 weeks. Both tested doses combined cagrilintide and semaglutide. <a class="ref" href="#source-14" aria-label="Source 14">[14]</a></p>
+              <h3>Which trials are still testing cagrilintide?</h3>
+              <p>The RENEW 1 and 2 trials are designed to measure weight change at week 64, in adults without and with type 2 diabetes respectively. A separate study is testing tolerability in people who stopped a GLP-1 drug because of digestive side effects. These registry entries describe planned measurements. None showed posted results at the time of review. <a class="ref" href="#source-5" aria-label="Source 5">[5]</a> <a class="ref" href="#source-6" aria-label="Source 6">[6]</a> <a class="ref" href="#source-13" aria-label="Source 13">[13]</a></p>
+            </div>
+          </details>
+        </section>
+
+        <section id="calculator">
+          <h2>Reconstitution Calculator</h2>
+          <p class="section-answer"><strong>Use this calculator for general conversions from known values.</strong> REDEFINE 1 used a prefilled cagrilintide study pen. The reviewed sources give no verified mixing instructions for powder sold online. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></p>
+          <Calculators slug="reconstitution-calculator" id="calculator-tool" heading="Calculate concentration, volume and syringe units" headingLevel={3} startWithExample={false} />
+          <noscript><p>Enable JavaScript to calculate, or follow the <a href="#calculator-example">worked example</a>.</p></noscript>
+          <p><a href="/calculators/cagrilintide">Open the standalone Cagrilintide calculator</a></p>
+        </section>
+
+        <section id="protocol" aria-labelledby="dosage">
+          <h2 id="dosage">Dosage Chart &amp; Schedule</h2>
+          <p class="section-answer"><strong>Cagrilintide has no FDA-approved starting dose.</strong> The chart describes study doses and is not individual medical advice. In REDEFINE 1, the assigned target for cagrilintide alone was 2.4 mg once a week by injection under the skin. The earlier 26-week study compared five separate weekly dose groups. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></p>
+          <h3 id="doses-as-studied">As studied in human trials</h3>
+          <h4>When did doses change in the 26-week trial?</h4>
+          <p>The trial schedule kept two groups at their starting doses. It assigned the other three groups to reach their targets at weeks 2, 4 or 6. Week 0 was the start of treatment. <a class="ref" href="#source-17" aria-label="Source 17">[17]</a></p>
+          <figure class="dose-figure">
+            <figcaption>
+              <strong>Cagrilintide dose changes by study week <a class="ref" href="#source-17" aria-label="Source 17">[17]</a> <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></strong>
+              <span>26-week phase 2 trial (Lau et al., 2021) · One injection under the skin per week</span>
+              <span>Adults with overweight or obesity without diabetes</span>
+              <span>Planned doses for the trial groups. Individual doses could differ.</span>
+            </figcaption>
+            <div class="dose-timeline">
+              <svg viewBox="0 0 482 242" role="img" aria-label="Cagrilintide planned trial doses over 26 weeks. Exact values are in the table below.">
+                <text x="48" y="20" class="dose-timeline-axis">Dose per administration (mg)</text>
+                <g>
+                  <line x1="48" x2="411" y1="192" y2="192" class="dose-timeline-grid" />
+                  <text x="40" y="192" dominant-baseline="middle" text-anchor="end">0</text>
+                </g>
+                <g>
+                  <line x1="48" x2="411" y1="139.33333333333334" y2="139.33333333333334" class="dose-timeline-grid" />
+                  <text x="40" y="139.33333333333334" dominant-baseline="middle" text-anchor="end">1.5</text>
+                </g>
+                <g>
+                  <line x1="48" x2="411" y1="86.66666666666667" y2="86.66666666666667" class="dose-timeline-grid" />
+                  <text x="40" y="86.66666666666667" dominant-baseline="middle" text-anchor="end">3</text>
+                </g>
+                <g>
+                  <line x1="48" x2="411" y1="34" y2="34" class="dose-timeline-grid" />
+                  <text x="40" y="34" dominant-baseline="middle" text-anchor="end">4.5</text>
+                </g>
+                <g>
+                  <line x1="48" x2="48" y1="34" y2="192" class="dose-timeline-grid" />
+                  <text x="48" y="211" text-anchor="middle">0</text>
+                </g>
+                <g>
+                  <line x1="75.92307692307692" x2="75.92307692307692" y1="34" y2="192" class="dose-timeline-grid" />
+                  <text x="75.92307692307692" y="211" text-anchor="middle">2</text>
+                </g>
+                <g>
+                  <line x1="103.84615384615384" x2="103.84615384615384" y1="34" y2="192" class="dose-timeline-grid" />
+                  <text x="103.84615384615384" y="211" text-anchor="middle">4</text>
+                </g>
+                <g>
+                  <line x1="131.76923076923077" x2="131.76923076923077" y1="34" y2="192" class="dose-timeline-grid" />
+                  <text x="131.76923076923077" y="211" text-anchor="middle">6</text>
+                </g>
+                <g>
+                  <line x1="411" x2="411" y1="34" y2="192" class="dose-timeline-grid" />
+                  <text x="411" y="211" text-anchor="middle">26</text>
+                </g>
+                <path d="M 48 181.46666666666667  H 411" class="dose-timeline-line" />
+                <path d="M 48 170.93333333333334  H 411" class="dose-timeline-line" />
+                <path d="M 48 170.93333333333334 H 75.92307692307692 V 149.86666666666667 H 411" class="dose-timeline-line" />
+                <path d="M 48 170.93333333333334 H 75.92307692307692 V 149.86666666666667 H 103.84615384615384 V 107.73333333333333 H 411" class="dose-timeline-line" />
+                <path d="M 48 170.93333333333334 H 75.92307692307692 V 149.86666666666667 H 103.84615384615384 V 107.73333333333333 H 131.76923076923077 V 34 H 411" class="dose-timeline-line" />
+                <g>
+                  <circle cx="411" cy="34" r="3.5" class="dose-timeline-end" />
+                  <line x1="411" x2="421" y1="34" y2="34" class="dose-timeline-leader" />
+                  <text x="425" y="34" dominant-baseline="middle" class="dose-timeline-axis">4.5 mg</text>
+                </g>
+                <g>
+                  <circle cx="411" cy="107.73333333333333" r="3.5" class="dose-timeline-end" />
+                  <line x1="411" x2="421" y1="107.73333333333333" y2="107.73333333333333" class="dose-timeline-leader" />
+                  <text x="425" y="107.73333333333333" dominant-baseline="middle" class="dose-timeline-axis">2.4 mg</text>
+                </g>
+                <g>
+                  <circle cx="411" cy="149.86666666666667" r="3.5" class="dose-timeline-end" />
+                  <line x1="411" x2="421" y1="149.86666666666667" y2="149.86666666666667" class="dose-timeline-leader" />
+                  <text x="425" y="149.86666666666667" dominant-baseline="middle" class="dose-timeline-axis">1.2 mg</text>
+                </g>
+                <g>
+                  <circle cx="411" cy="170.93333333333334" r="3.5" class="dose-timeline-end" />
+                  <line x1="411" x2="421" y1="170.93333333333334" y2="170.93333333333334" class="dose-timeline-leader" />
+                  <text x="425" y="170.93333333333334" dominant-baseline="middle" class="dose-timeline-axis">0.6 mg</text>
+                </g>
+                <g>
+                  <circle cx="411" cy="181.46666666666667" r="3.5" class="dose-timeline-end" />
+                  <line x1="411" x2="421" y1="181.46666666666667" y2="187.93333333333334" class="dose-timeline-leader" />
+                  <text x="425" y="187.93333333333334" dominant-baseline="middle" class="dose-timeline-axis">0.3 mg</text>
+                </g>
+                <text x="229.5" y="234" text-anchor="middle" class="dose-timeline-axis">Study week</text>
+              </svg>
+              <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>
+              <table class="dose-timeline-table">
+                <caption>Planned doses by study week (mg)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Assigned target</th>
+                    <th scope="col">Week 0</th>
+                    <th scope="col">Week 2</th>
+                    <th scope="col">Week 4</th>
+                    <th scope="col">Weeks 6–26</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">0.3 mg</th>
+                    <td>0.3</td>
+                    <td>0.3</td>
+                    <td>0.3</td>
+                    <td>0.3</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">0.6 mg</th>
+                    <td>0.6</td>
+                    <td>0.6</td>
+                    <td>0.6</td>
+                    <td>0.6</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">1.2 mg</th>
+                    <td>0.6</td>
+                    <td>1.2</td>
+                    <td>1.2</td>
+                    <td>1.2</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">2.4 mg</th>
+                    <td>0.6</td>
+                    <td>1.2</td>
+                    <td>2.4</td>
+                    <td>2.4</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">4.5 mg</th>
+                    <td>0.6</td>
+                    <td>1.2</td>
+                    <td>2.4</td>
+                    <td>4.5</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </figure>
+          <figure class="dose-chart-image" id="dosage-chart-image">
+            <img src="/images/cagrilintide-dosage-chart.svg" width="720" height="626"
+              alt="Cagrilintide dosage chart showing planned trial doses by group over 26 weeks"
+              loading="lazy" decoding="async">
+            <figcaption>Planned trial doses by group <a class="ref" href="#source-17" aria-label="Source 17">[17]</a> · <a href="/images/cagrilintide-dosage-chart.svg">Open full-size dosage chart</a></figcaption>
+          </figure>
+          <h4>How did outcomes compare across dose groups?</h4>
+          <div class="table-wrap">
+            <table class="numeric-table" aria-describedby="phase2-dose-note">
+              <caption>Cagrilintide doses as studied in the 26-week phase 2 trial <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></caption>
+              <thead><tr><th scope="col">Trial group</th><th scope="col">Average weight loss</th><th scope="col">Digestive side effects</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Cagrilintide 0.3 mg</th><td>6.0%</td><td>41%</td></tr>
+                <tr><th scope="row">Cagrilintide 0.6 mg</th><td>6.8%</td><td>45%</td></tr>
+                <tr><th scope="row">Cagrilintide 1.2 mg</th><td>9.1%</td><td>48%</td></tr>
+                <tr><th scope="row">Cagrilintide 2.4 mg</th><td>9.7%</td><td>51%</td></tr>
+                <tr><th scope="row">Cagrilintide 4.5 mg</th><td>10.8%</td><td>63%</td></tr>
+                <tr><th scope="row">Placebo</th><td>3.0%</td><td>32%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note" id="phase2-dose-note">Each dose is the weekly target for a different group of adults without diabetes. Weight loss is the week-26 estimate assuming people continued their assigned treatment. Side-effect percentages count participants reporting an event during treatment.</p>
+          <h4>How long was the REDEFINE 1 dosing schedule?</h4>
+          <ul class="checklist">
+            <li><strong>The first 16 weeks</strong> were planned for gradual dose increases. Investigators could delay increases or reduce the dose for tolerability. <a class="ref" href="#source-4" aria-label="Source 4">[4]</a> <a class="ref" href="#source-19" aria-label="Source 19">[19]</a></li>
+            <li><strong>The next 52 weeks</strong> were planned for maintenance. At week 68, 249 of 302 people assigned to cagrilintide alone were receiving the target dose (82.5%). <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-4" aria-label="Source 4">[4]</a></li>
+          </ul>
+          <p><a href="/blog/cagrilintide-dosage">See the full study-by-study cagrilintide dosage guide.</a></p>
+          <div class="next-step">
+            <h3 id="community-reported">Community-reported claims</h3>
+            <p><strong>Online starting doses and cycles are unverified.</strong> The trial figures above apply to the products and monitoring used in each study. They don’t establish a starting dose or cycle for powder sold online. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></p>
+          </div>
+        </section>
+
+        <section aria-labelledby="reconstitution">
+          <h2 id="reconstitution" tabindex="-1">Reconstitution &amp; Product Formats</h2>
+          <p class="section-answer"><strong>Leave cagrilintide powder sold online unmixed.</strong> In REDEFINE 1, cagrilintide came as a liquid in a prefilled study pen, so it required no mixing. The FDA says cagrilintide cannot be used in compounding under U.S. federal law. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></p>
+          <h3 id="other-formats">Injectable, oral, nasal &amp; topical formats</h3>
+          <p>The human weight-loss trials summarized here used injections under the skin. The table shows what those trials can tell you about each route. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <div class="table-wrap">
+            <table class="case-table">
+              <caption>Cagrilintide by product and route</caption>
+              <thead><tr><th scope="col">Product or route</th><th scope="col">What to know</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Injectable study pen</th><td>REDEFINE 1 used a prefilled liquid pen. If you’re in a trial, follow your study team’s product-specific instructions. <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></td></tr>
+                <tr><th scope="row">Unmixed powder bought online</th><td><strong>Keep it sealed and unused.</strong> If you need help identifying it or deciding how to dispose of it, show a pharmacist the vial label and packaging. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
+                <tr><th scope="row">Vial already mixed</th><td><strong>Set it aside and leave it unused.</strong> Keep a photo of the label and note what liquid you added and when. See <a href="#storage">storage and handling after mixing</a> and <a href="#troubleshooting">safe disposal of used sharps</a>.</td></tr>
+                <tr><th scope="row">Already injected a vial bought online</th><td><strong>Get advice now.</strong> See <a href="#already-injected">when to call Poison Control or emergency services</a>. Have the label, injection time, and amount ready if you know them. <a class="ref" href="#source-11" aria-label="Source 11">[11]</a></td></tr>
+                <tr><th scope="row">Oral<br><small>Pill, capsule or drops</small></th><td>The reviewed human trials did not establish weight loss from taking cagrilintide by mouth. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></td></tr>
+                <tr><th scope="row">Nasal<br><small>Spray</small></th><td>The reviewed trials did not measure absorption through the nose or weight loss from a cagrilintide spray. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></td></tr>
+                <tr><th scope="row">Topical<br><small>Cream or gel</small></th><td>The reviewed trials did not measure absorption through the skin or weight loss from a cagrilintide cream or gel. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">See <a href="#storage-by-format">storage and shelf life by format</a>.</p>
+          <h3 id="bac-water" tabindex="-1">Can I use bacteriostatic water, and how much?</h3>
+          <p><strong>There’s no verified liquid or amount to add to an online cagrilintide vial.</strong> Bacteriostatic water’s instructions say to use the drug manufacturer’s directions for the type and amount of liquid. The REDEFINE 1 pen came as a liquid. <a class="ref" href="#source-26" aria-label="Source 26">[26]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></p>
+          <h3 id="calculator-example" tabindex="-1">Reconstitution calculator worked example</h3>
+          <p><strong>Practice with a fictional vial.</strong> Enter the first five rows in the <a href="#r-mass">calculator</a>. For mass per draw, select mcg and enter 200, or select mg and enter 0.2. Compare your results with the shaded rows.</p>
+          <div class="table-wrap">
+            <table class="numeric-table" aria-describedby="calculator-scale-note">
+              <caption>Example inputs and expected results</caption>
+              <thead><tr><th scope="col">Calculator field or result</th><th scope="col">Worked example</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Vial size (mass in vial)</th><td>4 mg</td></tr>
+                <tr><th scope="row">Diluent added (volume)</th><td>1 mL</td></tr>
+                <tr><th scope="row">Mass per draw</th><td>200 mcg (0.2 mg)</td></tr>
+                <tr><th scope="row">Syringe scale</th><td>U-100 (100 units/mL)</td></tr>
+                <tr><th scope="row">Syringe capacity</th><td>1 mL</td></tr>
+              </tbody>
+              <tbody class="calculator-example-results">
+                <tr><th scope="row">Concentration</th><td>4 mg &divide; 1 mL = <strong>4 mg/mL</strong></td></tr>
+                <tr><th scope="row">Volume to draw</th><td>0.2 mg &divide; 4 mg/mL = <strong>0.05 mL</strong></td></tr>
+                <tr><th scope="row">Syringe units</th><td>0.05 mL &times; 100 units/mL = <strong>5 units on U-100</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note" id="calculator-scale-note">Syringe units describe the volume on the selected scale. The same 0.05 mL reads 2 units on U-40. <a class="ref" href="#source-27" aria-label="Source 27">[27]</a></p>
+        </section>
+
+        <section aria-labelledby="storage">
+          <h2 id="storage">Storage &amp; Handling</h2>
+          <p class="section-answer"><strong>For a study pen, ask the trial team for its storage instructions.</strong> Our review of public regulator records, trial records and published studies found no product label or stability data that establish a storage temperature or shelf life for cagrilintide tablets, capsules, drops, nasal sprays, creams or gels. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></p>
+          <h3 id="storage-by-format">Storage before and after opening, by format</h3>
+          <div class="table-wrap">
+            <table class="case-table">
+              <caption>Cagrilintide storage by product and condition</caption>
+              <thead><tr><th scope="col">Product or condition</th><th scope="col">Storage and shelf life</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Study pen arrived warm, froze, or was left out</th><td>Set it aside. Tell your study team how long the pen was out and the highest or lowest temperature if known. Ask whether your specific pen can still be used and when it should be discarded after first use. <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></td></tr>
+                <tr><th scope="row">Unopened research powder</th><td>Leave the vial unused. A seller’s temperature range or ship date does not establish how long the contents are stable for human use. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
+                <tr><th scope="row">Research vial already mixed</th><td>Set it aside. Refrigeration and a clear appearance cannot establish that the mixture is sterile or provide a discard date. <a href="#troubleshooting">See what to do with used sharps or after an injection.</a></td></tr>
+                <tr><th scope="row">Oral<br><small>Tablet, capsule or drops</small></th><td><strong>No verified temperature or shelf life.</strong> EMA calls for testing bottled tablets or capsules after opening if existing data suggest they can degrade during use. Any discard date for a multidose liquid should come from tests of that liquid in its own bottle. <a class="ref" href="#source-29" aria-label="Source 29">[29]</a> <a class="ref" href="#source-30" aria-label="Source 30">[30]</a></td></tr>
+                <tr><th scope="row">Nasal<br><small>Spray</small></th><td><strong>No verified temperature or after-opening discard date.</strong> FDA guidance calls for testing how well the formula holds up in its bottle and whether the pump still delivers a consistent spray after storage. <a class="ref" href="#source-31" aria-label="Source 31">[31]</a></td></tr>
+                <tr><th scope="row">Topical<br><small>Cream or gel</small></th><td><strong>No verified temperature or after-opening discard date.</strong> EMA calls for testing the finished cream or gel in its own packaging, including after opening when applicable. <a class="ref" href="#source-32" aria-label="Source 32">[32]</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note"><strong>What would verify a shelf life?</strong> Look for a product label backed by stability tests for the exact formulation and packaging. An unopened expiry and a discard date after opening may differ. The latter depends on how the product holds up during normal use. <a class="ref" href="#source-28" aria-label="Source 28">[28]</a> <a class="ref" href="#source-30" aria-label="Source 30">[30]</a></p>
+        </section>
+
+        <section aria-labelledby="eligibility">
+          <h2 id="eligibility">Indications &amp; Who Should Avoid It</h2>
+          <p class="section-answer"><strong>There is no FDA-approved indication for cagrilintide.</strong> In REDEFINE 1, participants were adults without diabetes who had a BMI of at least 30, or at least 27 with a weight-related health condition. These were enrollment criteria for that trial. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></p>
+          <h3>Does the main weight-loss result apply to me?</h3>
+          <p>If you have type 2 diabetes, the 11.5% headline comes from a different population. RENEW 2 is designed to test cagrilintide alone in adults with type 2 diabetes. If you’re pregnant, planning a pregnancy, or taking other medications, mention that when discussing weight-management options with a clinician. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-6" aria-label="Source 6">[6]</a> <a class="ref" href="#source-9" aria-label="Source 9">[9]</a></p>
+        </section>
+
+        <section aria-labelledby="mechanism">
+          <h2 id="mechanism">What It Is &amp; How It Works</h2>
+          <p class="section-answer">Cagrilintide mimics amylin, a hormone that helps you feel full after eating. Researchers designed it to act for longer than natural amylin. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+        </section>
+
+        <section id="durations" aria-labelledby="timeline">
+          <h2 id="timeline">Timeline &amp; Monitoring</h2>
+          <p class="section-answer"><strong>Human studies reported weight change at 26, 32, and 68 weeks.</strong> Those were measurement points in three different studies. An individual’s results may differ, and there’s no FDA-approved treatment duration for cagrilintide. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-18" aria-label="Source 18">[18]</a></p>
+          <div class="table-wrap">
+            <table class="timeline-table" aria-describedby="timeline-note">
+              <caption>What the cagrilintide trials reported by week</caption>
+              <thead><tr><th scope="col">When</th><th scope="col">Who was studied</th><th scope="col">Average weight loss</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Week 26</th><td>Adults without diabetes, phase 2</td><td><strong>6.0% to 10.8%</strong> across cagrilintide groups vs 3.0% with placebo. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></td></tr>
+                <tr><th scope="row">Week 32</th><td>92 adults with type 2 diabetes, phase 2</td><td><strong>8.1%</strong> with cagrilintide alone, 5.1% with semaglutide alone, and 15.6% with CagriSema. <a class="ref" href="#source-18" aria-label="Source 18">[18]</a></td></tr>
+                <tr><th scope="row">Week 68</th><td>Adults without diabetes, REDEFINE 1</td><td><strong>11.5%</strong> with cagrilintide alone vs 3.0% with placebo. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note" id="timeline-note">Compare numbers within each row. The phase 2 estimates assume participants stayed on treatment. The REDEFINE 1 estimates account for treatment discontinuation.</p>
+          <p><a href="/cycles">Compare study durations across compounds.</a></p>
+          <h3>How should I track progress on an approved treatment?</h3>
+          <ul class="checklist">
+            <li><strong>Progress.</strong> Ask which changes count as progress and when to check in.</li>
+            <li><strong>Side effects.</strong> Ask which symptoms mean you should call sooner.</li>
+            <li><strong>Other medicines.</strong> Bring a list of prescriptions and supplements and ask whether blood sugar or any other tests need closer follow-up. <a class="ref" href="#source-9" aria-label="Source 9">[9]</a></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="troubleshooting">
+          <h2 id="troubleshooting">Troubleshooting</h2>
+          <p class="section-answer">The next step depends on what happened and whether the product came from a clinical trial.</p>
+          <div class="table-wrap">
+            <table class="case-table">
+              <caption>Missed injection, mixed vial, or possible exposure</caption>
+              <thead><tr><th scope="col">What happened?</th><th scope="col">What to do</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Missed a study injection</th><td>Contact your trial team before changing the schedule. Give them your last injection date and the date you missed. Cagrilintide has no FDA-approved missed-dose instructions. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
+                <tr><th scope="row">Vial is cloudy, changed color, or has no clear label</th><td>Leave it unused. For medication supplied by a study, tell the study team what changed or show them the label. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
+                <tr><th scope="row">Mixed a research vial or added the wrong liquid</th><td>Set it aside and leave it unused. Put used needles and syringes into a sharps disposal container and follow local disposal rules. <a class="ref" href="#source-15" aria-label="Source 15">[15]</a></td></tr>
+                <tr><th scope="row">Already injected a vial sold online</th><td><a href="#already-injected">Contact Poison Control or get emergency help as appropriate.</a> Keep the product label and time of injection handy. <a class="ref" href="#source-11" aria-label="Source 11">[11]</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section aria-labelledby="comparisons">
+          <h2 id="comparisons">Comparisons &amp; Related Reading</h2>
+          <p class="section-answer"><strong>Wegovy and Zepbound are FDA-approved for weight management in eligible patients.</strong> Cagrilintide alone and CagriSema are investigational in the U.S. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-20" aria-label="Source 20">[20]</a> <a class="ref" href="#source-21" aria-label="Source 21">[21]</a> <a class="ref" href="#source-22" aria-label="Source 22">[22]</a></p>
+          <h3>Cagrilintide vs. semaglutide, tirzepatide, and retatrutide</h3>
+          <div class="table-wrap">
+            <table class="comparison-table comparison-options">
+              <caption>How cagrilintide and related drugs work and where they stand in the U.S.</caption>
+              <thead><tr><th scope="col">Drug</th><th scope="col">What it targets</th><th scope="col">U.S. weight-management status</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Cagrilintide alone</th><td>Amylin receptors</td><td>Investigational <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-22" aria-label="Source 22">[22]</a></td></tr>
+                <tr><th scope="row"><a href="/compounds/semaglutide">Semaglutide</a></th><td>GLP-1 receptors</td><td>FDA-approved as Wegovy <a class="ref" href="#source-20" aria-label="Source 20">[20]</a></td></tr>
+                <tr><th scope="row"><a href="/compounds/tirzepatide">Tirzepatide</a></th><td>GIP and GLP-1 receptors</td><td>FDA-approved as Zepbound <a class="ref" href="#source-21" aria-label="Source 21">[21]</a></td></tr>
+                <tr><th scope="row"><a href="/compounds/retatrutide">Retatrutide</a></th><td>GIP, GLP-1, and glucagon receptors</td><td>Investigational <a class="ref" href="#source-23" aria-label="Source 23">[23]</a></td></tr>
+                <tr><th scope="row"><a href="/stacks/cagrisema">CagriSema</a></th><td>Amylin and GLP-1 receptors</td><td>Investigational combination <a class="ref" href="#source-22" aria-label="Source 22">[22]</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>How much weight did people lose in the same trial?</h3>
+          <div class="table-wrap">
+            <table class="comparison-table" aria-describedby="comparison-analysis">
+              <caption>REDEFINE 1 at 68 weeks in adults with overweight or obesity and without diabetes <a rel="nofollow noopener" class="ref" href="https://mediacenteratypon.nejmgroup-production.org/NEJMoa2502081.pdf#page=9">[Figure 1A]</a></caption>
+              <thead><tr><th scope="col">Trial group</th><th scope="col">Estimated average weight loss</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Cagrilintide alone</th><td><strong>11.5%</strong></td></tr>
+                <tr><th scope="row">Semaglutide alone</th><td><strong>14.9%</strong></td></tr>
+                <tr><th scope="row">CagriSema (cagrilintide + semaglutide)</th><td><strong>20.4%</strong></td></tr>
+                <tr><th scope="row">Placebo</th><td><strong>3.0%</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note" id="comparison-analysis">The analysis accounts for participants who stopped treatment or received another weight-loss intervention. See the <a href="/compare/cagrilintide-vs-semaglutide">full cagrilintide vs. semaglutide comparison</a>.</p>
+          <h3>Has cagrilintide been compared with tirzepatide?</h3>
+          <p>REDEFINE 4 compared tirzepatide with <strong>CagriSema</strong>, the combination. In sponsor-reported results at 84 weeks, CagriSema fell short of the trial’s goal of showing weight loss within a prespecified margin of tirzepatide. Direct evidence for cagrilintide alone versus tirzepatide remains unavailable in the sources reviewed. <a class="ref" href="#source-24" aria-label="Source 24">[24]</a></p>
+          <p><a href="#interactions-stacking">See what the trials can tell us about combining cagrilintide with other weight-loss medicines.</a></p>
+          <h3>Three questions to take to an appointment</h3>
+          <ol class="checklist">
+            <li>Do I qualify for a weight-management medication?</li>
+            <li>How do my health history and current medicines affect my options?</li>
+            <li>Which side effects should prompt a call, and what will treatment cost?</li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="faq">
+          <h2 id="faq">Frequently Asked Questions</h2>
+          <div class="faq">
+            {faq.map(({ question, answer }) => <Fragment><h3>{question}</h3><p set:html={answer} /></Fragment>)}
+          </div>
+        </section>
+
+        <section aria-labelledby="sources">
+          <h2 id="sources">Sources &amp; Updates</h2>
+          <p class="source-meta">Trial and regulatory sources checked <time datetime="2026-11-30">November 30, 2026</time>. Storage sources checked <time datetime="2026-12-01">December 1, 2026</time>. Phase 2 dose changes verified <time datetime="2026-12-02">December 2, 2026</time>. Trial results come from the original papers and registries. U.S. approval and compounding status come from the FDA. Clinical review of this revised guide is pending.</p>
+          <ol class="sources">
+            <li id="source-1"><a rel="nofollow noopener" href="https://pubmed.ncbi.nlm.nih.gov/34798060/">Lau et al., phase 2 cagrilintide dose-finding trial</a>. <cite>The Lancet</cite>, 2021.</li>
+            <li id="source-2"><a rel="nofollow noopener" href="https://mediacenteratypon.nejmgroup-production.org/NEJMoa2502081.pdf">Garvey et al., REDEFINE 1 randomized trial (PDF)</a>. <cite>New England Journal of Medicine</cite>, 2025.</li>
+            <li id="source-3"><a rel="nofollow noopener" href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss">FDA, concerns with unapproved weight-loss drugs</a>. Includes the U.S. compounding status of cagrilintide.</li>
+            <li id="source-4"><a rel="nofollow noopener" href="https://sciencehub.novonordisk.com/content/dam/sciencehub/global/en/congresses-and-scientific-publications/congresses/easd2025/garvey1/documents/Garvey_EASD25_REDEFINE_1_Cagrilintide_Short_oral_with_disclosures.pdf">Garvey et al., cagrilintide arm of REDEFINE 1</a>. Sponsor-hosted EASD congress presentation, 2025 (PDF).</li>
+            <li id="source-5"><a rel="nofollow noopener" href="https://clinicaltrials.gov/study/NCT07220642">RENEW 1 trial registration</a>. ClinicalTrials.gov.</li>
+            <li id="source-6"><a rel="nofollow noopener" href="https://clinicaltrials.gov/study/NCT07220759">RENEW 2 trial registration</a>. ClinicalTrials.gov.</li>
+            <li id="source-7"><a rel="nofollow noopener" href="https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/financial-results/2026/Q3-2026-full-presentation.pdf">Novo Nordisk Q3 investor presentation</a>. November 2026 (PDF).</li>
+            <li id="source-8"><a rel="nofollow noopener" href="https://pubmed.ncbi.nlm.nih.gov/42251859/">Buse et al., REIMAGINE 2 randomized trial</a>. <cite>The Lancet Diabetes &amp; Endocrinology</cite>, 2026.</li>
+            <li id="source-9"><a rel="nofollow noopener" href="https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity">NIDDK, prescription medications for weight management</a>. Approved options and what to discuss with a clinician.</li>
+            <li id="source-10"><a rel="nofollow noopener" href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/summit-research-peptides-695607-12102024">FDA, warning letter on unapproved products sold for research</a>. Includes products marketed as cagrilintide. December 2024.</li>
+            <li id="source-11"><a rel="nofollow noopener" href="https://www.poison.org/need-immediate-assistance">Poison Control, how to get immediate help</a>. U.S. guidance for a suspected exposure.</li>
+            <li id="source-12"><a rel="nofollow noopener" href="https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005435-75/ES">EU Clinical Trials Register, REDEFINE 1 investigational products</a>. Section D lists the cagrilintide solution and prefilled pen.</li>
+            <li id="source-13"><a rel="nofollow noopener" href="https://clinicaltrials.gov/study/NCT07607587">ClinicalTrials.gov, cagrilintide tolerability study</a>. Registry entry for a trial in adults who stopped GLP-1 treatment due to digestive side effects.</li>
+            <li id="source-14"><a rel="nofollow noopener" href="https://pubmed.ncbi.nlm.nih.gov/43033821/">Wharton et al., REDEFINE 9 randomized trial</a>. <cite>The Lancet Diabetes &amp; Endocrinology</cite>, November 2026.</li>
+            <li id="source-15"><a rel="nofollow noopener" href="https://www.fda.gov/medical-devices/safely-using-sharps-needles-and-syringes-home-work-and-travel/best-way-get-rid-used-needles-and-other-sharps">FDA, how to dispose of used needles and other sharps</a>.</li>
+            <li id="source-16"><a rel="nofollow noopener" href="https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=917138">Novo Nordisk, September 2026 CagriSema update</a>. Includes the December 2025 filing date.</li>
+            <li id="source-17"><a rel="nofollow noopener" href="https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-001945-14/results">EU Clinical Trials Register, phase 2 dose-finding results</a>. Lists each trial group’s dose changes by study week, the formulation and the study injection pen.</li>
+            <li id="source-18"><a rel="nofollow noopener" href="https://pubmed.ncbi.nlm.nih.gov/37364590/">Frias et al., 32-week phase 2 trial in adults with type 2 diabetes</a>. <cite>The Lancet</cite>, 2023.</li>
+            <li id="source-19"><a rel="nofollow noopener" href="https://sciencehub.novonordisk.com/content/dam/sciencehub/global/en/congresses-and-scientific-publications/congresses/easd2025/garvey/documents/EASD25_Garvey_Submission_13Sep25_with-disclosures-slide.pdf">REDEFINE 1 investigator presentation on dose flexibility</a>. EASD, 2025 (PDF).</li>
+            <li id="source-20"><a rel="nofollow noopener" href="https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b">Wegovy U.S. prescribing information</a>. DailyMed.</li>
+            <li id="source-21"><a rel="nofollow noopener" href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b">Zepbound U.S. prescribing information</a>. DailyMed.</li>
+            <li id="source-22"><a rel="nofollow noopener" href="https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920645">Novo Nordisk, CagriSema mechanism and U.S. application status</a>. November 2026.</li>
+            <li id="source-23"><a rel="nofollow noopener" href="https://www.lilly.com/news/stories/what-to-know-about-retatrutide">Eli Lilly, retatrutide mechanism and investigational status</a>.</li>
+            <li id="source-24"><a rel="nofollow noopener" href="https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916501">Novo Nordisk, REDEFINE 4 topline results</a>. February 2026.</li>
+            <li id="source-25"><a rel="nofollow noopener" href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q6a-specifications-test-procedures-and-acceptance-criteria-new-drug-substances-and-new-drug-products">FDA Q6A guidance on drug specifications and testing</a>. See sections 3.2 and 3.3.2 for identity, assay, impurities and distinct parenteral tests.</li>
+            <li id="source-26"><a rel="nofollow noopener" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87d6e9dc-fe3b-4593-ac9a-d7493d1959c7">DailyMed, Bacteriostatic Water for Injection prescribing information</a>. See Precautions for how the drug instructions determine the liquid and amount.</li>
+            <li id="source-27"><a rel="nofollow noopener" href="https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded">FDA, dosing errors with compounded injectable semaglutide</a>. Explains syringe-unit errors and illustrates 0.05 mL on a U-100 scale.</li>
+            <li id="source-28"><a rel="nofollow noopener" href="https://www.fda.gov/media/71707/download#page=19">FDA / ICH Q1A(R2), stability testing and storage labeling</a>. Sections 2.2.4 and 2.2.10 explain testing in the proposed packaging and deriving label storage conditions from stability data.</li>
+            <li id="source-29"><a rel="nofollow noopener" href="https://www.ema.europa.eu/en/human-regulatory-overview/research-development/scientific-guidelines/quality-medicines-questions-answers-introduction/quality-medicines-questions-answers-part-2">EMA, shelf life after opening for tablets or capsules in multidose containers</a>. See the section on in-use shelf life for solid oral dosage forms.</li>
+            <li id="source-30"><a rel="nofollow noopener" href="https://www.ema.europa.eu/en/documents/scientific-guideline/note-guidance-use-stability-testing-human-medicinal-products_en.pdf#page=2">EMA, in-use stability testing for multidose medicines</a>. Describes how testing after opening supports a discard date and any additional storage conditions.</li>
+            <li id="source-31"><a rel="nofollow noopener" href="https://www.fda.gov/media/70857/download#page=32">FDA, nasal spray stability testing</a>. Section III.H covers storage studies on the formulation, bottle and spray device.</li>
+            <li id="source-32"><a rel="nofollow noopener" href="https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-equivalence-locally-applied-locally-acting-cutaneous-products_en.pdf#page=13">EMA, quality of topical medicines</a>. Section 4.4 covers the stability of finished topical products and shelf life during use.</li>
+            <li id="source-33"><a rel="nofollow noopener" href="https://www.accessdata.fda.gov/scripts/cder/daf/">Drugs@FDA, U.S. approved products and labels</a>. Checked for cagrilintide and CagriSema on December 1, 2026.</li>
+          </ol>
+        </section>
+      </article>
+    </div>
+    </div>
+</Base>
+
+<script is:inline>
+    const tocLinks = document.querySelectorAll(".toc a");
+    function updateCurrentSection() {
+      const hash = window.location.hash || "#quick-answer";
+      for (const link of tocLinks) {
+        if (link.hash === hash) {
+          link.setAttribute("aria-current", "location");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      }
+    }
+    window.addEventListener("hashchange", updateCurrentSection);
+    updateCurrentSection();
+    const mobileToc = document.querySelector(".toc-mobile");
+    mobileToc.addEventListener("click", (event) => {
+      const link = event.target.closest("a");
+      if (!link) return;
+      mobileToc.open = false;
+      const target = document.getElementById(link.hash.slice(1));
+      target.setAttribute("tabindex", "-1");
+      target.focus({preventScroll: true});
+    });
+  </script>
