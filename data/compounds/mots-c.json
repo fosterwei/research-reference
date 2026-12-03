@@ -7,24 +7,14 @@
   ],
   "slug": "mots-c",
   "status": "draft",
-  "evidence_tier": "human-clinical-trial",
-  "summary": "MOTS-c is a peptide in the mitochondrial peptides class (mitochondria-derived; AMPK and folate-cycle effects reported). Europe PMC indexes 277 publications naming it or a listed alias in a title or abstract, including 4 randomized controlled trials and 1 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "evidence_tier": "observational-human",
+  "summary": "MOTS-c is a peptide made by mitochondria. Exercise can change the body’s own levels. Research has yet to establish a human weight-loss or performance benefit from taking native MOTS-c.",
   "seo": {
-    "title": "MOTS-c: Evidence, Side Effects and Status",
-    "description": "MOTS-c: the mitochondrial peptide, mouse findings, why human studies only measured levels, side effects, status."
+    "title": "MOTS-c Dosage, Human Evidence, Side Effects and Storage",
+    "description": "See the registered MOTS-c study timeline, human exercise findings, CB4211 comparison, calculator example and product-specific refrigeration instructions."
   },
   "attributes": {
     "routes_studied": [
-      {
-        "value": "Human study, humans, 2024: administration by intravenous route reported. Notably, MOTS-c protein expression declined with ACC progression (stages III and IV) but was unrelated to patient age or sex.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-39201408"
-        ],
-        "source_excerpt": "Notably, MOTS-c protein expression declined with ACC progression (stages III and IV) but was unrelated to patient age or sex.",
-        "drafting": "extractive",
-        "plain": "In a 2024 preliminary study of human adrenal tumor tissue, MOTS-c protein levels fell as adrenocortical cancer advanced (stages III and IV) and were unrelated to age or sex. The excerpt does not describe any route of giving MOTS-c."
-      },
       {
         "value": "Animal study, mice, 2026: administration by intraperitoneal route reported. In vivo , male mice were inoculated with Colon-26 (C26) carcinoma cells and treated daily with MOTS-c (15 mg/kg/2x Day, i.p.) or vehicle.",
         "evidence_label": "animal-preclinical",
@@ -34,16 +24,6 @@
         "source_excerpt": "In vivo , male mice were inoculated with Colon-26 (C26) carcinoma cells and treated daily with MOTS-c (15 mg/kg/2x Day, i.p.) or vehicle.",
         "drafting": "extractive",
         "plain": "In male mice with implanted colon tumors causing muscle wasting (2026), MOTS-c was injected into the belly cavity at 15 mg/kg twice a day, compared with an inactive vehicle."
-      },
-      {
-        "value": "Animal study, mice, n=6, 2026: administration by intraperitoneal route reported. In vivo studies demonstrated that daily intraperitoneal administration of R13A-MOTS-c (5 mg/kg for 2 weeks) effectively mitigated radiation-induced pulmonary inflammation, oxidative stress, and mitochondrial dysfunction in C57BL/6 mice exposed to 20 Gy thoracic irradiation.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42142418"
-        ],
-        "source_excerpt": "In vivo studies demonstrated that daily intraperitoneal administration of R13A-MOTS-c (5 mg/kg for 2 weeks) effectively mitigated radiation-induced pulmonary inflammation, oxidative stress, and mitochondrial dysfunction in C57BL/6 mice exposed to 20 Gy thoracic irradiation.",
-        "drafting": "extractive",
-        "plain": "In mice given 20 Gy chest radiation (2026), a modified MOTS-c (R13A-MOTS-c) injected into the belly cavity daily at 5 mg/kg for 2 weeks reduced lung inflammation, oxidative stress and mitochondrial damage."
       },
       {
         "value": "Animal study, rats, n=16, 2026: administration by subcutaneous route reported. Adult male Wistar rats (n = 16) received continuous MOTS-c (0.1 μmol/24 h) or saline via subcutaneous micro-osmotic pumps for 24 hours.",
@@ -88,16 +68,6 @@
         "plain": "In male mice with implanted colon tumors causing muscle wasting (2026), MOTS-c was given at 15 mg/kg twice daily into the belly cavity, compared with vehicle."
       },
       {
-        "value": "Animal study, mice, n=6, 2026: doses stated in the abstract: 5 mg/kg. In vivo studies demonstrated that daily intraperitoneal administration of R13A-MOTS-c (5 mg/kg for 2 weeks) effectively mitigated radiation-induced pulmonary inflammation, oxidative stress, and mitochondrial dysfunction in C57BL/6 mice exposed to 20 Gy thoracic irradiation.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42142418"
-        ],
-        "source_excerpt": "In vivo studies demonstrated that daily intraperitoneal administration of R13A-MOTS-c (5 mg/kg for 2 weeks) effectively mitigated radiation-induced pulmonary inflammation, oxidative stress, and mitochondrial dysfunction in C57BL/6 mice exposed to 20 Gy thoracic irradiation.",
-        "drafting": "extractive",
-        "plain": "In mice exposed to chest radiation (2026), a modified MOTS-c (R13A-MOTS-c) was given at 5 mg/kg daily into the belly cavity for 2 weeks."
-      },
-      {
         "value": "Animal study, rats, 2026: doses stated in the abstract: 0.25-0.7 mg/kg; 0.5 mg. Isolated Langendorff-perfused rat hearts underwent 30-min global ischemia and 60-min reperfusion with or without MOTS-c (0.25-0.7 mg/kg) delivered via Krebs-Henseleit buffer during the first 10 min of reperfusion.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
@@ -119,12 +89,6 @@
       },
       {
         "value": "Animal study, mice, 2021: doses stated in the abstract: 500 μg. Long-term repeated administration of MOTS-c (500 μg) and PMO at the dose of 12.5 mg/kg/week for 3 weeks followed by 12.5 mg/kg/month for 3 months (PMO-M) induced therapeutic levels of dystrophin expression in peripheral muscles, with up to 25-fold increase in diaphragm of mdx mice over PMO alone.",
-        "calculator_doses": [
-          {
-            "mcg": 500,
-            "arm": "Mouse muscular dystrophy study, intravenous MOTS-c plus PMO arm"
-          }
-        ],
         "evidence_label": "animal-preclinical",
         "source_ids": [
           "pmid-33337582"
@@ -168,18 +132,7 @@
       }
     ],
     "exclusion_criteria": [],
-    "adverse_events": [
-      {
-        "value": "Human study, humans, n=34, 2026: The MIRI group exhibited lower systolic blood pressure, preoperative thrombolysis in myocardial infarction (TIMI) grade, and HDL-C, but higher total ischemic time, door-to-balloon time, culprit vessel stenosis severity, Killip grade and adverse event incidence (all p p Conclusions : Postoperative peripheral serum MOTS-c levels represent an independent protective factor against MIRI in patients with acute myocardial infarction and suggest a potential predictive value for MIRI, although its clinical utility as a standalone predictor requires further validation through dynamic monitoring and larger-scale studies.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-42072458"
-        ],
-        "source_excerpt": "The MIRI group exhibited lower systolic blood pressure, preoperative thrombolysis in myocardial infarction (TIMI) grade, and HDL-C, but higher total ischemic time, door-to-balloon time, culprit vessel stenosis severity, Killip grade and adverse event incidence (all p p Conclusions : Postoperative peripheral serum MOTS-c levels represent an independent protective factor against MIRI in patients with acute myocardial infarction and suggest a potential predictive value for MIRI, although its clinical utility as a standalone predictor requires further validation through dynamic monitoring and larger-scale studies.",
-        "drafting": "extractive",
-        "plain": "In a 2026 observational study of heart attack patients, those with reperfusion injury (damage when blood flow returns) had more complications; higher blood MOTS-c after surgery was linked to lower injury risk. MOTS-c was measured, not given."
-      }
-    ],
+    "adverse_events": [],
     "biomarkers_monitored": [
       {
         "value": "Randomized controlled trial, humans, 2022: MOTS-c mechanisms of action (MoA) involve insulin sensitization, enhanced glucose utilization, suppression of mitochondrial respiration, and targeting of the folate-AICAR-AMPK pathway.",
@@ -232,14 +185,14 @@
         "plain": "Background: A 2026 study in peritoneal dialysis patients notes that MOTS-c is seen as a regulator of muscle health, metabolism and blood vessel function, but its role in kidney failure had not been studied."
       },
       {
-        "value": "Human study, humans, n=34, 2026: The MIRI group exhibited lower systolic blood pressure, preoperative thrombolysis in myocardial infarction (TIMI) grade, and HDL-C, but higher total ischemic time, door-to-balloon time, culprit vessel stenosis severity, Killip grade and adverse event incidence (all p p Conclusions : Postoperative peripheral serum MOTS-c levels represent an independent protective factor against MIRI in patients with acute myocardial infarction and suggest a potential predictive value for MIRI, although its clinical utility as a standalone predictor requires further validation through dynamic monitoring and larger-scale studies.",
+        "value": "Cross-sectional study, humans, n=72, 2026: Seventy-two AMI patients undergoing PCI were enrolled and divided into MIRI (n = 34) and non-MIRI (n = 38) groups.",
         "evidence_label": "observational-human",
         "source_ids": [
           "pmid-42072458"
         ],
-        "source_excerpt": "The MIRI group exhibited lower systolic blood pressure, preoperative thrombolysis in myocardial infarction (TIMI) grade, and HDL-C, but higher total ischemic time, door-to-balloon time, culprit vessel stenosis severity, Killip grade and adverse event incidence (all p p Conclusions : Postoperative peripheral serum MOTS-c levels represent an independent protective factor against MIRI in patients with acute myocardial infarction and suggest a potential predictive value for MIRI, although its clinical utility as a standalone predictor requires further validation through dynamic monitoring and larger-scale studies.",
+        "source_excerpt": "Seventy-two AMI patients undergoing PCI were enrolled and divided into MIRI (n = 34) and non-MIRI (n = 38) groups.",
         "drafting": "extractive",
-        "plain": "In a 2026 observational study of 34 heart attack patients, higher blood MOTS-c after surgery was linked to lower risk of reperfusion injury (damage when blood flow returns); the authors say larger studies are needed."
+        "plain": "Peng and colleagues measured blood MOTS-c in 72 heart attack patients. Of these, 34 experienced injury when blood flow returned and 38 did not. Higher MOTS-c after treatment was associated with a lower risk of this injury."
       }
     ],
     "reported_timelines": [
@@ -256,14 +209,13 @@
     ],
     "storage": [
       {
-        "value": "Animal study, rats, 2025: Thus, the MOTS-C injections during hind limb unloading lead to the normalization of several protein synthesis and degradation processes and support the expression of genes that ensure muscle resistance to fatigue.",
-        "evidence_label": "animal-preclinical",
+        "value": "Empower’s liquid MOTS-c acetate injection requires 2–8 °C and the date on the dispensing label. Cayman specifies −20 °C and at least four years for its laboratory trifluoroacetate solid.",
+        "drafting": "editorial",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-40608240"
-        ],
-        "source_excerpt": "Thus, the MOTS-C injections during hind limb unloading lead to the normalization of several protein synthesis and degradation processes and support the expression of genes that ensure muscle resistance to fatigue.",
-        "drafting": "extractive",
-        "plain": "In rats with hind limbs unloaded (suspended so the legs bear no weight; 2025), MOTS-c injections normalized several muscle protein build-up and breakdown processes and supported genes linked to fatigue resistance."
+          "mots-empower",
+          "mots-cayman"
+        ]
       }
     ],
     "study_durations": [
@@ -330,16 +282,6 @@
         "plain": "In male mice with tumor-driven muscle wasting (2026), MOTS-c was dosed at 15 mg/kg twice daily into the belly cavity."
       },
       {
-        "value": "Animal study, mice, n=6, 2026: weight-normalized doses as published: 5 mg/kg. In vivo studies demonstrated that daily intraperitoneal administration of R13A-MOTS-c (5 mg/kg for 2 weeks) effectively mitigated radiation-induced pulmonary inflammation, oxidative stress, and mitochondrial dysfunction in C57BL/6 mice exposed to 20 Gy thoracic irradiation.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42142418"
-        ],
-        "source_excerpt": "In vivo studies demonstrated that daily intraperitoneal administration of R13A-MOTS-c (5 mg/kg for 2 weeks) effectively mitigated radiation-induced pulmonary inflammation, oxidative stress, and mitochondrial dysfunction in C57BL/6 mice exposed to 20 Gy thoracic irradiation.",
-        "drafting": "extractive",
-        "plain": "In mice exposed to chest radiation (2026), a modified MOTS-c (R13A-MOTS-c) was dosed at 5 mg/kg daily for 2 weeks."
-      },
-      {
         "value": "Animal study, rats, 2026: weight-normalized doses as published: 0.25-0.7 mg/kg. Isolated Langendorff-perfused rat hearts underwent 30-min global ischemia and 60-min reperfusion with or without MOTS-c (0.25-0.7 mg/kg) delivered via Krebs-Henseleit buffer during the first 10 min of reperfusion.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
@@ -372,20 +314,13 @@
         "plain": "The U.S. Anti-Doping Agency states that MOTS-c is banned at all times under section 4.4 (metabolic modulators), 4.4.1 (AMPK activators) of the World Anti-Doping Agency Prohibited List."
       },
       {
-        "value": "U.S. Anti-Doping Agency: not FDA-approved for use in humans or in compounded medications; no completed human clinical trials.",
-        "evidence_label": "approved-label",
-        "source_ids": [
-          "usada-mots-c"
-        ],
-        "source_excerpt": "Currently, MOTS-c is not approved by the Food and Drug Administration (FDA) for use in humans or in compounded medications. Currently, it is unknown under what conditions (if any) it is safe to use MOTS-c because there are no completed human clinical trials.",
-        "drafting": "extractive",
-        "plain": "The U.S. Anti-Doping Agency states that MOTS-c is not FDA-approved for human use or compounded medications, and that its safety conditions are unknown because no human clinical trials have been completed."
-      },
-      {
-        "value": "The synthetic analogue CB4211 completed a phase 1 study in obesity and fatty liver before its developer discontinued the programme; MOTS-c itself has never been administered to people in a registered trial.",
+        "value": "There is no FDA-approved MOTS-c medicine. The HHS interim enforcement policy specifies qualifying single-ingredient MOTS-c acetate products for subcutaneous or intramuscular routes and other conditions.",
+        "drafting": "editorial",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "source_ids": [
+          "mots-hhs",
+          "mots-fda"
+        ]
       }
     ],
     "evidence_table": [
@@ -495,25 +430,25 @@
         "plain": "In a 2026 observational study of peritoneal dialysis patients (Musolino), MOTS-c in dialysis fluid was strongly inversely linked to arterial stiffness (R = -0.717) and blood pressure; higher urine MOTS-c tracked lower oxidative stress."
       },
       {
-        "value": "Human study, humans, n=34, 2026: The MIRI group exhibited lower systolic blood pressure, preoperative thrombolysis in myocardial infarction (TIMI) grade, and HDL-C, but higher total ischemic time, door-to-balloon time, culprit vessel stenosis severity, Killip grade and adverse event incidence (all p p Conclusions : Postoperative peripheral serum MOTS-c levels represent an independent protective factor against MIRI in patients with acute myocardial infarction and suggest a potential predictive value for MIRI, although its clinical utility as a standalone predictor requires further validation through dynamic monitoring and larger-scale studies.",
+        "value": "Cross-sectional study, humans, n=72, 2026: Seventy-two AMI patients undergoing PCI were enrolled and divided into MIRI (n = 34) and non-MIRI (n = 38) groups.",
         "evidence_label": "observational-human",
         "source_ids": [
           "pmid-42072458"
         ],
-        "source_excerpt": "The MIRI group exhibited lower systolic blood pressure, preoperative thrombolysis in myocardial infarction (TIMI) grade, and HDL-C, but higher total ischemic time, door-to-balloon time, culprit vessel stenosis severity, Killip grade and adverse event incidence (all p p Conclusions : Postoperative peripheral serum MOTS-c levels represent an independent protective factor against MIRI in patients with acute myocardial infarction and suggest a potential predictive value for MIRI, although its clinical utility as a standalone predictor requires further validation through dynamic monitoring and larger-scale studies.",
+        "source_excerpt": "Seventy-two AMI patients undergoing PCI were enrolled and divided into MIRI (n = 34) and non-MIRI (n = 38) groups.",
         "drafting": "extractive",
         "fields": {
           "study": "Peng 2026",
           "year": "2026",
           "design": "Human study",
-          "n": 34,
+          "n": 72,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No MOTS-c administered",
+          "route": "Endogenous peptide measured in blood",
           "duration": "not stated in abstract",
-          "outcome": "The MIRI group exhibited lower systolic blood pressure, preoperative thrombolysis in myocardial infarction (TIMI) grade, and HDL-C, but higher total ischemic time, door-to-balloon time, culprit vessel stenosis severity, Killip grade and adverse event incidence (all p p Conclusions : Postoperative peripheral serum MOTS-c levels represent an independent protective factor against MIRI in patients with acute myocardial infarction and suggest a potential predictive value for MIRI, although its clinical utility as a standalone predictor requires further validation through dynamic monitoring and larger-scale studies."
+          "outcome": "Higher postoperative MOTS-c was associated with lower risk of reperfusion injury."
         },
-        "plain": "In a 2026 observational study of 34 heart attack patients (Peng), higher blood MOTS-c after surgery was independently linked to lower risk of reperfusion injury (damage when blood flow returns). MOTS-c was measured, not given."
+        "plain": "Peng and colleagues measured blood MOTS-c in 72 heart attack patients. Of these, 34 experienced injury when blood flow returned and 38 did not. Higher MOTS-c after treatment was associated with a lower risk of this injury."
       },
       {
         "value": "Human study, humans, 2026: The mean serum MOTS-c levels in the PCOS group were higher than in the control group; however, this difference did not reach statistical significance (p = 0.059).",
@@ -929,18 +864,25 @@
         "drafting": "editorial"
       },
       {
-        "value": "In people the evidence is observational: circulating MOTS-c rises with exercise, differs between groups with and without conditions such as polycystic ovary syndrome, hypertension or kidney disease, and correlates with measures of metabolic and vascular health. No trial has administered MOTS-c to people. A synthetic analogue, CB4211, completed a phase 1 study in obesity and fatty liver before its developer discontinued the programme.",
+        "value": "Human exercise studies measured the body’s MOTS-c. A sponsor separately registered a native-peptide study, with no results posted. A four-week trial tested CB4211, an engineered analogue.",
         "evidence_label": "editorial",
-        "source_ids": [],
+        "source_ids": [
+          "mots-reynolds",
+          "mots-registry",
+          "mots-sec"
+        ],
         "drafting": "editorial"
       }
     ],
     "reported_use": [
       {
-        "value": "MOTS-c circulates for fat loss, exercise performance, insulin sensitivity and longevity, injected on a weekly or several-times-weekly schedule in courses of one to two months. Reported effects are more energy in training and modest weight change; the most consistently reported side effect is flushing shortly after injection, with fatigue and injection-site reactions also mentioned. None of this comes from a human study, because no one has been given MOTS-c in a trial. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.",
+        "value": "Circulating claims about energy, weight loss or training do not establish an effective administered human dose. The registered native-peptide study reports no numeric dose or outcomes.",
+        "drafting": "editorial",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "source_ids": [
+          "mots-registry",
+          "mots-fda"
+        ]
       }
     ]
   },
@@ -976,8 +918,8 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports dose-escalation schedules for MOTS-c.",
-    "No study in this record's ledger reports exclusion criteria for MOTS-c."
+    "Does administered native MOTS-c improve insulin sensitivity or clinical outcomes in a controlled human trial?",
+    "What are its human pharmacokinetics and longer-term safety?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -985,68 +927,40 @@
   },
   "faq": [
     {
-      "question": "What is MOTS-c?",
-      "answer": "A 16-amino-acid peptide encoded in the mitochondrial genome, released with exercise and metabolic stress, that activates AMPK and shifts cells toward burning fat and taking up glucose."
+      "question": "What does MOTS-c do in humans?",
+      "answer": "Exercise studies measured the peptide people already make. One group of men showed an increase during cycling. A separate controlled exercise experiment found no significant difference in the change over time across exercise and rest groups. Neither tested weight loss after taking MOTS-c. {{cite:mots-reynolds}} {{cite:pmid-34351816}}"
     },
     {
-      "question": "What does MOTS-c do?",
-      "answer": "In mice it improves insulin sensitivity, prevents diet-induced obesity and improves late-life fitness. In people, circulating levels rise with exercise and track metabolic health; no trial has given it to anyone."
+      "question": "Is there a recommended MOTS-c dose or cycle?",
+      "answer": "No FDA-approved dose is established. A sponsor lists a fixed-dose period of 12 weeks plus four weeks of safety follow-up. It gives no numeric amount and no results. See the <a href=\"#dosage\">study chart</a>. {{cite:mots-registry}} {{cite:mots-fda}}"
     },
     {
-      "question": "Has MOTS-c been tested in humans?",
-      "answer": "Not by administration. Human studies measured the body's own MOTS-c. A synthetic analogue, CB4211, completed phase 1 before development stopped."
+      "question": "Does MOTS-c help with weight loss or anti-aging?",
+      "answer": "Controlled human results demonstrating either benefit for administered native MOTS-c were not identified. CB4211 is a different molecule, and its short phase 1b study described only a trend toward lower weight. {{cite:mots-sec}} {{cite:mots-fda}}"
     },
     {
-      "question": "Is there a MOTS-c dose?",
-      "answer": "No human dose has been studied. Mice received milligrams per kilogram by injection; figures that circulate for people are untested and not reproduced here."
+      "question": "Does MOTS-c have to be refrigerated?",
+      "answer": "Empower instructs patients to keep its acetate injection at 2–8 °C and use the beyond-use date on its dispensing label. Cayman provides different conditions for its laboratory trifluoroacetate salt. The <a href=\"#storage\">storage table</a> identifies each. {{cite:mots-empower}} {{cite:mots-cayman}}"
     },
     {
-      "question": "What are the side effects of MOTS-c?",
-      "answer": "Unknown in people. Community reports describe flushing after injection most consistently, plus fatigue and injection-site reactions."
+      "question": "How many syringe units are in a milligram?",
+      "answer": "A milligram is a mass. Syringe units define a volume for a specified scale. You need a product concentration to relate the two. Open the <a href=\"#calculator\">unit calculator</a> and its fictional worked example."
     },
     {
-      "question": "Why does MOTS-c cause flushing?",
-      "answer": "Unknown. It is the most consistent community report and no study has examined it."
+      "question": "What is the half-life of injected MOTS-c?",
+      "answer": "FDA did not identify human clinical pharmacokinetic data for native MOTS-c. The four-hour sample after cycling tracked endogenous peptide and does not establish how an injected product is cleared. {{cite:mots-fda}} {{cite:mots-reynolds}}"
     },
     {
-      "question": "Is MOTS-c FDA approved?",
-      "answer": "No, and it has never been administered to people in a registered trial."
+      "question": "Can I stack MOTS-c with a GLP-1 drug or retatrutide?",
+      "answer": "The native-peptide registration excludes anyone taking glucose-lowering drugs in the three months before screening, including GLP-1 receptor agonists. No controlled human study establishes that pairing native MOTS-c with retatrutide improves outcomes. {{cite:mots-registry}}"
     },
     {
-      "question": "Is MOTS-c banned in sport?",
-      "answer": "Yes. USADA states it is prohibited at all times under WADA section 4.4, metabolic modulators, as an activator of AMPK."
+      "question": "Is MOTS-c prohibited in sport?",
+      "answer": "Yes. Anti-doping authorities identify MOTS-c under WADA S4.4.1. The prohibition applies in and out of competition. {{cite:usada-mots-c}}"
     },
     {
-      "question": "Does MOTS-c help with weight loss?",
-      "answer": "In mice it prevents fat gain on a high-fat diet. No human study has measured weight change after administration."
-    },
-    {
-      "question": "Does MOTS-c improve exercise performance?",
-      "answer": "In old mice, late-life treatment improved running capacity. In people, the body's own MOTS-c rises with exercise; no one has tested giving it."
-    },
-    {
-      "question": "What is MOTS-c's half-life?",
-      "answer": "Not measured in people after administration. The body's own levels rise and fall around exercise within hours."
-    },
-    {
-      "question": "MOTS-c vs SS-31: what is the difference?",
-      "answer": "Both act on mitochondria, but SS-31 is a synthetic peptide with phase 2 and 3 trials in mitochondrial disease, while MOTS-c is a natural mitochondrial peptide with no human administration studies."
-    },
-    {
-      "question": "Is MOTS-c linked to longevity?",
-      "answer": "A common variant of its gene, more frequent in East Asian populations, is associated with longevity in observational studies. Association is not effect, and no trial exists."
-    },
-    {
-      "question": "How should MOTS-c be stored?",
-      "answer": "Powder refrigerated or frozen away from light; reconstituted solution refrigerated and used within about four weeks."
-    },
-    {
-      "question": "What is CB4211?",
-      "answer": "A synthetic MOTS-c analogue developed by CohBar that completed a phase 1 study in obesity and fatty liver; the company discontinued it."
-    },
-    {
-      "question": "How many MOTS-c studies exist?",
-      "answer": "277 indexed publications; 25 primary studies are tabulated here, 13 of them human and all of those observational."
+      "question": "Can I use oral, nasal or topical MOTS-c instead?",
+      "answer": "The sources checked did not establish effective absorption, a therapeutic dose or a product shelf life for any of those finished formats. The HHS policy names acetate in specified injectable forms. {{cite:mots-fda}} {{cite:mots-hhs}}"
     }
   ],
   "sources": [
@@ -1319,7 +1233,7 @@
     {
       "id": "pmid-34351816",
       "title": "Acute endurance exercise stimulates circulating levels of mitochondrial-derived peptides in humans.",
-      "url": "https://europepmc.org/article/MED/34351816",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12854548/",
       "published": "2021-08-05",
       "kind": "peer-reviewed"
     },
@@ -1364,10 +1278,80 @@
       "url": "https://www.usada.org/spirit-of-sport/what-is-mots-c-peptide/",
       "published": "2026-09-24",
       "kind": "regulatory"
+    },
+    {
+      "id": "mots-fda",
+      "title": "FDA evaluation of MOTS-c free base and acetate, human exposure and safety",
+      "kind": "regulatory",
+      "published": "2026-05-11",
+      "url": "https://www.fda.gov/media/193347/download#page=28"
+    },
+    {
+      "id": "mots-fda-bulk",
+      "title": "FDA evaluation, acetate certificate and bulk material stability",
+      "kind": "regulatory",
+      "published": "2026-05-11",
+      "url": "https://www.fda.gov/media/193347/download#page=16"
+    },
+    {
+      "id": "mots-hhs",
+      "title": "HHS interim compounding policy Appendix B, MOTS-c acetate and eligible routes",
+      "kind": "regulatory",
+      "published": "2026-10-30",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-peptide-enforcement-discretion-appendix-b.pdf#page=6"
+    },
+    {
+      "id": "mots-registry",
+      "title": "NCT07505745, sponsor-registered native MOTS-c study in prediabetes",
+      "kind": "clinical-registry",
+      "published": "2026-04-01",
+      "url": "https://clinicaltrials.gov/study/NCT07505745"
+    },
+    {
+      "id": "mots-reynolds",
+      "title": "Reynolds et al., endogenous MOTS-c during human cycling and separate mouse studies, Figure 1",
+      "kind": "peer-reviewed",
+      "published": "2021-01-20",
+      "url": "https://doi.org/10.1038/s41467-020-20790-0"
+    },
+    {
+      "id": "mots-sec",
+      "title": "CohBar annual filing, CB4211 phase 1a safety and phase 1b summary table",
+      "kind": "manufacturer",
+      "published": "2022-03-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1522602/000121390022015833/f10k2021_cohbarinc.htm"
+    },
+    {
+      "id": "mots-empower",
+      "title": "Empower Pharmacy, MOTS-c acetate finished injection and labeled storage",
+      "kind": "manufacturer",
+      "published": "2026-07-16",
+      "url": "https://www.empowerpharmacy.com/compounding-pharmacy/mots-c-acetate-injection/"
+    },
+    {
+      "id": "mots-cayman",
+      "title": "Cayman Chemical, MOTS-c trifluoroacetate laboratory reference, item 29785",
+      "kind": "manufacturer",
+      "published": "2022-12-15",
+      "url": "https://cdn.caymanchem.com/cdn/insert/29785.pdf"
+    },
+    {
+      "id": "mots-ss31",
+      "title": "FDA Forzinity prescribing information, indication and accelerated approval",
+      "kind": "regulatory",
+      "published": "2025-09-19",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215244s000lbl.pdf"
+    },
+    {
+      "id": "mots-reta",
+      "title": "TRIUMPH-1 trial of retatrutide alone in adults with obesity or overweight",
+      "kind": "peer-reviewed",
+      "published": "2026-11-05",
+      "url": "https://doi.org/10.1056/NEJMoa2604169"
     }
   ],
   "related": [],
-  "uniqueness_pct": 83.8,
+  "uniqueness_pct": 97.6,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1439,52 +1423,175 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Rebuilt the guide with human exercise data, the registered study timeline, CB4211 results, safety, compounding status and product-specific storage. This revision awaits editorial review."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "MOTS-c in two minutes",
-      "html": "<p><strong>What it is.</strong> A small peptide made by mitochondria themselves, released with exercise and metabolic stress, that activates the cell's energy sensor and shifts metabolism toward burning fat and taking up glucose.</p><p><strong>What the research actually shows.</strong> 277 indexed publications. Mice: better insulin sensitivity, resistance to diet-induced obesity, better late-life fitness. People: circulating levels rise with exercise and track metabolic health in observational studies.{{cite:pmid-34351816}}{{cite:pmid-34413391}} No human has been given MOTS-c in a trial; a synthetic analogue completed phase 1 and was dropped.</p><p><strong>Status.</strong> Not approved anywhere; prohibited at all times under WADA S4.4 as an AMPK activator, per USADA.{{cite:usada-mots-c}}</p><p><strong>Where the evidence is thinnest.</strong> Any effect of administering it to a person, at any dose, for anything.</p>"
+      "heading": "MOTS-c benefits, risks and dosage at a glance",
+      "lede": "MOTS-c is a 16-amino-acid signal made by mitochondria. Human exercise studies measured changes in this peptide. No published controlled trial establishes that taking native MOTS-c causes weight loss, boosts endurance or slows aging in people. {{cite:mots-reynolds}} {{cite:mots-fda}}",
+      "html": "<table><caption>Find the answer you need</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">What the evidence supports</th></tr></thead><tbody><tr><th scope=\"row\">Does it work in people?</th><td>Ten men showed a brief rise in circulating MOTS-c while cycling. A second study with exercise and rest groups found no significant difference in the change over time. <a href=\"#clinical-evidence\">Compare the human studies</a>. {{cite:mots-reynolds}} {{cite:pmid-34351816}}</td></tr><tr><th scope=\"row\">What dose is established?</th><td>There is no FDA-approved dose. A sponsor lists a 12-week fixed-dose study but gives no amount or results. <a href=\"#dosage\">See the study timeline</a>. {{cite:mots-registry}} {{cite:mots-fda}}</td></tr><tr><th scope=\"row\">What about my vial?</th><td>Find the pharmacy, formulation and assigned beyond-use date on the label. <a href=\"#storage\">Check storage by product</a>. <a href=\"#calculator\">Try the unit calculator</a>. {{cite:mots-empower}}</td></tr><tr><th scope=\"row\">Can athletes use it?</th><td>MOTS-c is prohibited in and out of competition under WADA S4.4.1. {{cite:usada-mots-c}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "MOTS-c doses in studies",
-      "lede": "Every administered dose is in mice. Human studies measured the body's own MOTS-c; they gave none.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Dose and route</th><th scope=\"col\">Duration</th><th scope=\"col\">Finding</th></tr></thead><tbody><tr><td>Mouse metabolic studies</td><td>5 to 15 mg/kg intraperitoneal, daily</td><td>Days to weeks</td><td>Improved insulin sensitivity; less fat gain; PGC-1α and AMPK activation{{cite:pmid-42266945}}{{cite:pmid-42142418}}</td></tr><tr><td>Old mice, late-life treatment</td><td>Intraperitoneal, intermittent</td><td>Weeks</td><td>Improved running capacity and healthspan measures</td></tr><tr><td>Rat heart injury model</td><td>Intraperitoneal</td><td>Days</td><td>Better post-ischaemic recovery; less oxidative stress{{cite:pmid-42228044}}</td></tr><tr><td>Human observational studies</td><td>None given; blood levels measured</td><td>Cross-sectional or exercise sessions</td><td>Levels rise with exercise; differ by condition{{cite:pmid-34351816}}{{cite:pmid-42278864}}</td></tr><tr><td>CB4211 analogue, phase 1</td><td>Not published in this ledger</td><td>Weeks</td><td>Safety study in obesity and fatty liver; development stopped</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.</p>"
+      "id": "safety",
+      "heading": "MOTS-c side effects, long-term safety and stacking",
+      "lede": "No reliable human side-effect rates or long-term safety outcomes were identified for administered native MOTS-c. FDA specifically identified immune reactions to injected material as a concern. {{cite:mots-fda}}",
+      "html": "<table><caption>Which safety findings apply to which product?</caption><thead><tr><th scope=\"col\">Evidence</th><th scope=\"col\">What was observed</th><th scope=\"col\">How to read it</th></tr></thead><tbody><tr><th scope=\"row\">Native peptide</th><td>FDA found insufficient human exposure and pharmacokinetic data for its assessment. {{cite:mots-fda}}</td><td>No reliable incidence for flushing, fatigue, allergic reactions or organ injury.</td></tr><tr><th scope=\"row\">CB4211, an engineered analogue</th><td>The sponsor reported persistent, generally painless bumps with an earlier formulation. It reported no serious adverse events in the four-week phase 1b study. {{cite:mots-sec}}</td><td>The study was small, short and tested a different molecule.</td></tr><tr><th scope=\"row\">Products labeled “research use”</th><td>FDA raises concerns about aggregates and impurities that may trigger immunity. {{cite:mots-fda}}</td><td>Identity and purity alone do not establish that a finished vial is sterile.</td></tr></tbody></table><h3>Interactions and stacking with retatrutide or other weight-loss medicines</h3><p>No controlled human outcome study of the <a href=\"/stacks/retatrutide-mots-c\">retatrutide and MOTS-c combination</a> was identified. The registered design excludes anyone who used a glucose-lowering drug, including a GLP-1 receptor agonist or metformin, in the three months before screening. The HHS policy describes single-ingredient preparations. Neither source establishes that mixing ingredients is safe. {{cite:mots-registry}} {{cite:mots-hhs}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who MOTS-c is discussed for, and the cautions that recur",
-      "html": "<p><strong>The interest.</strong> Fat loss, exercise capacity, insulin resistance and ageing, each of which has a mouse result behind it.</p><ul><li><strong>Blood sugar medication.</strong> The compound improves glucose uptake in mice; combined with insulin or other glucose-lowering drugs the effect is unstudied.</li><li><strong>Cancer.</strong> Metabolic reprogramming and AMPK activation cut both ways in tumour biology; untested.</li><li><strong>Athletes.</strong> An AMPK activator, within WADA's prohibited metabolic-modulator class.{{cite:usada-mots-c}}</li><li><strong>Flushing.</strong> The most consistent community report; its mechanism is unknown.</li><li><strong>Pregnancy, children.</strong> No data.</li></ul>"
+      "id": "approval",
+      "heading": "Is MOTS-c FDA approved, legal to compound or banned in sport?",
+      "lede": "No FDA-approved MOTS-c drug was identified. U.S. compounding policy changed in October 2026, and the sports prohibition applies year-round. {{cite:mots-hhs}} {{cite:usada-mots-c}}",
+      "html": "<table><caption>MOTS-c status by use</caption><thead><tr><th scope=\"col\">Setting</th><th scope=\"col\">What applies</th></tr></thead><tbody><tr><th scope=\"row\">U.S. compounding</th><td>HHS describes conditional enforcement discretion for qualifying, patient-specific, single-ingredient MOTS-c acetate under section 503A, by subcutaneous or intramuscular injection. The API and the compounder must meet the policy conditions. Free base and mixed stacks fall outside that statement. {{cite:mots-hhs}}</td></tr><tr><th scope=\"row\">Research or retail vial</th><td>A seller’s certificate or “research grade” label alone does not establish pharmacy dispensing, human efficacy or an approved drug. {{cite:mots-fda}} {{cite:mots-hhs}}</td></tr><tr><th scope=\"row\">Tested sport</th><td>MOTS-c is named under WADA S4.4.1 among metabolic modulators. The rule applies during and outside competition. {{cite:usada-mots-c}}</td></tr></tbody></table><h3>How to read a certificate of analysis (COA)</h3><ul><li><strong>Match the lot.</strong> Check the product name, salt and batch number. A generic percentage does not identify the vial in hand. {{cite:mots-hhs}}</li><li><strong>Read what was tested.</strong> A submitted acetate certificate reported 99.2% purity. FDA noted missing evidence on impurities, aggregates, microbial burden and endotoxins. Later, HHS described qualifying manufacturers’ lot-specific testing. {{cite:mots-fda-bulk}} {{cite:mots-hhs}}</li><li><strong>Check the finished product.</strong> A raw-material certificate cannot establish the finished vial’s sterility, concentration after preparation or beyond-use date. Ask the dispensing pharmacy about its label. {{cite:mots-fda}} {{cite:mots-empower}}</li></ul>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Human evidence for MOTS-c, exercise and weight loss",
+      "lede": "The strongest published findings in people separate into exercise measurements and a small trial of the analogue CB4211. The native-peptide registry contains planned outcomes. It has posted no results. {{cite:mots-reynolds}} {{cite:pmid-34351816}} {{cite:mots-sec}} {{cite:mots-registry}}",
+      "html": "<table><caption>What the human studies measured</caption><thead><tr><th scope=\"col\">Study and participants</th><th scope=\"col\">Main finding</th><th scope=\"col\">Limit</th></tr></thead><tbody><tr><th scope=\"row\">Reynolds et al., 10 healthy young men cycling</th><td>Blood levels rose to 1.6 times baseline during exercise and 1.5 times just after. Muscle levels rose 11.9-fold immediately after exercise. {{cite:mots-reynolds}}</td><td>The men exercised. They did not receive MOTS-c. Blood and muscle are different measurements.</td></tr><tr><th scope=\"row\">Randomized exercise experiment, 30 adults</th><td>Endurance exercise, resistance exercise and rest produced no significant group-by-time difference in circulating MOTS-c (P = .17) or muscle MOTS-c (P = .304). {{cite:pmid-34351816}}</td><td>An exercise comparison cannot establish the benefit of taking the peptide.</td></tr><tr><th scope=\"row\">CB4211, adults with obesity and fatty liver, four weeks</th><td>The sponsor reported ALT changing −21% with CB4211 (11 participants) versus +4% with placebo (9). Liver fat fell 5.03 and 4.88 percentage points, respectively. {{cite:mots-sec}}</td><td>Exploratory outcomes for an engineered analogue. Weight change was described as a trend.</td></tr><tr><th scope=\"row\">Native MOTS-c, sponsor registration</th><td>The registry describes estimated enrollment of 120 adults with prediabetes and overweight or obesity. It lists a glucose-tolerance outcome at 12 weeks, without posted results. {{cite:mots-registry}}</td><td>A planned participant count is not confirmed exposure or proof of benefit.</td></tr></tbody></table><h3>What we still need to know</h3><p>No verified controlled results establish weight loss, a performance benefit or longer life after native MOTS-c in people. The body’s own peptide level also has no established treatment target. {{cite:mots-fda}} {{cite:mots-registry}}</p>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "evidence",
+        "evmix-note",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "MOTS-c reconstitution calculator and unit example",
+      "lede": "The calculator converts a known mass and final volume into a concentration and a syringe reading. There is no established MOTS-c target dose. The <a href=\"#calculator-example\">worked example</a> uses a fictional vial.",
+      "html": "<p>If a dispensing label already gives mg/mL, the product already has a stated concentration. A unit result alone cannot tell you whether a different formulation requires mixing. {{cite:mots-empower}}</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "MOTS-c dosage chart and registered study schedule",
+      "lede": "No approved human starting dose, maintenance dose or dose escalation has been established. The publicly registered native-peptide study describes fixed daily exposure for 12 weeks. It does not specify an amount in mg. {{cite:mots-registry}} {{cite:mots-fda}}",
+      "html": "<figure id=\"dosage-chart-image\" class=\"dose-chart-image\"><img src=\"/images/mots-c-study-timeline.svg\" width=\"800\" height=\"390\" loading=\"lazy\" decoding=\"async\" alt=\"Registered native MOTS-c study design: fixed-dose period through week 12 and safety follow-up to week 16. The dose amount and results are unreported.\" style=\"max-width:100%;height:auto\"><figcaption>Planned timing, NCT07505745. No dose change or outcome is reported. <a href=\"/images/mots-c-study-timeline.svg\">Open full-size study chart</a>. {{cite:mots-registry}}</figcaption></figure><table><caption>Native MOTS-c study design as registered</caption><thead><tr><th scope=\"col\">Period</th><th scope=\"col\">MOTS-c and placebo groups</th><th scope=\"col\">What the listing establishes</th></tr></thead><tbody><tr><th scope=\"row\">Screening to baseline</th><td>Up to four weeks for assessment.</td><td>Baseline glucose testing supplies the starting point. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">Treatment through week 12</th><td>A fixed amount once daily under the skin or matching placebo. Both groups receive lifestyle counseling.</td><td>Numeric dose is undisclosed. The endpoint is change in insulin sensitivity on an oral glucose tolerance test. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">After week 12 through week 16</th><td>Four weeks of post-treatment safety follow-up.</td><td>The registry plans to assess adverse events through week 16. It has posted no results. {{cite:mots-registry}}</td></tr></tbody></table><h3>Why other dose numbers appear online</h3><p>Mouse experiments used specific amounts per kilogram. A human trial used CB4211, an analogue. Neither establishes a native MOTS-c dose for a person. The named pharmacy’s concentration in mg/mL states what is in its solution, not how much a reader should take. {{cite:mots-reynolds}} {{cite:mots-sec}} {{cite:mots-empower}}</p>",
+      "legacy_anchors": [
+        "doses",
+        "dosage-chart",
+        "weight",
+        "reported-use"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "MOTS-c reconstitution and product formats",
+      "lede": "First check whether the label describes a finished liquid, dry research material or a trial product. These formats have different purposes. The public registry provides no home preparation instructions. {{cite:mots-empower}} {{cite:mots-cayman}} {{cite:mots-registry}}",
+      "html": "<table><caption>What does the label tell you?</caption><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">What to check</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><th scope=\"row\">Finished pharmacy liquid</th><td>Empower describes its MOTS-c acetate injection as a solution with a concentration in mg/mL. {{cite:mots-empower}}</td><td>Use the actual dispensing label. A concentration printed on a finished liquid is not a vial mass or an instruction to add diluent.</td></tr><tr><th scope=\"row\">Research powder</th><td>Cayman’s item 29785 is a laboratory trifluoroacetate salt. {{cite:mots-cayman}}</td><td>Laboratory handling information applies to that reference material. It supplies no human preparation procedure.</td></tr><tr><th scope=\"row\">Oral, nasal or topical products</th><td>FDA reviewed human exposure across routes and identified no supporting human data for the proposed substances. {{cite:mots-fda}}</td><td>Product name alone supplies no verified route, absorption, preparation directions or shelf life.</td></tr></tbody></table><h3>Which values go in the calculator?</h3><p>Mass means the total amount of substance in a vial. Final volume means the volume of the solution. A U-100 syringe reading represents volume. The table below walks through all three using a fictional product.</p>",
+      "legacy_anchors": [
+        "routes",
+        "method-recon",
+        "method-equipment"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "MOTS-c storage temperature, shelf life and discard dates",
+      "lede": "Empower’s MOTS-c acetate injection is refrigerated at 2–8 °C (36–46 °F). Use its pharmacy-assigned beyond-use date. Laboratory salts have separate specifications, and a research insert cannot extend a pharmacy date. {{cite:mots-empower}} {{cite:mots-cayman}}",
+      "html": "<table><caption>Verified storage by preparation and state</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature</th><th scope=\"col\">Shelf life or action</th></tr></thead><tbody><tr><th scope=\"row\">Empower MOTS-c acetate injection, finished liquid</th><td>2–8 °C (36–46 °F)</td><td>Use until the pharmacy’s assigned beyond-use date. The public page gives no universal number of days or separate after-opening interval. Check the actual vial label. {{cite:mots-empower}}</td></tr><tr><th scope=\"row\">Cayman 29785 dry research reference, trifluoroacetate salt</th><td>−20 °C</td><td>At least four years under the stated conditions. The insert covers this laboratory item only. {{cite:mots-cayman}}</td></tr><tr><th scope=\"row\">Cayman 29785 aqueous lab solution</th><td>The insert gives no solution temperature</td><td>The manufacturer advises storing its research solution no longer than one day. {{cite:mots-cayman}}</td></tr><tr><th scope=\"row\">Bulk acetate in a submitted lot certificate</th><td>Sealed at 2–8 °C</td><td>The submitted certificate describes raw material. These data do not supply a patient-vial expiry. {{cite:mots-fda-bulk}}</td></tr><tr><th scope=\"row\">MedChemExpress HY-P2048A acetate laboratory reference</th><td>−80 °C or −20 °C, sealed and protected from moisture</td><td>At −80 °C the manufacturer lists two years for powder and six months in solvent. At −20 °C it lists one year for powder and one month in solvent. <a rel=\"nofollow noopener\" target=\"_blank\" href=\"https://www.medchemexpress.com/mots-c-human-acetate.html\">Manufacturer’s product specifications</a>. {{cite:mots-fda-bulk}}</td></tr><tr><th scope=\"row\">Trial product</th><td>Specific temperature and shelf life not made public in the registry</td><td>A participant should contact their trial site about a temperature excursion. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">Oral, nasal or topical preparation</th><td>No verified product-specific temperature identified</td><td>No finished-product shelf life could be verified for those routes. Request the instructions for the exact product. {{cite:mots-fda}}</td></tr></tbody></table><h3>What if the vial arrived warm?</h3><p>Keep the packaging, record how long it was out of refrigeration and contact the dispensing pharmacy before relying on the product. Its concentration, container and assigned date matter to that assessment. {{cite:mots-empower}}</p>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was included in MOTS-c studies?",
+      "lede": "The registered eligibility criteria specify ages 18–65, BMI 27–40 and prediabetes at screening. The human exercise studies and the CB4211 fatty-liver trial studied different groups. {{cite:mots-registry}} {{cite:mots-reynolds}} {{cite:mots-sec}}",
+      "html": "<ul><li><strong>Prediabetes and excess weight.</strong> The sponsor’s record describes a planned comparison with placebo and lifestyle counseling in both groups. There are no posted treatment results. {{cite:mots-registry}}</li><li><strong>Healthy athletes.</strong> Exercise-study volunteers provided blood and muscle samples. Those measurements do not establish a performance benefit from external MOTS-c. Tested athletes are subject to the WADA rule. {{cite:mots-reynolds}} {{cite:usada-mots-c}}</li><li><strong>Pregnancy or childhood.</strong> The registration excludes pregnancy, breastfeeding and planned pregnancy. The cited evidence does not establish a pediatric dose. Consult the product’s prescriber about any documented exposure. {{cite:mots-fda}} {{cite:mots-registry}}</li><li><strong>Taking a glucose-lowering medicine.</strong> The protocol excludes people who used glucose-lowering medicines in the preceding three months, including metformin, GLP-1 receptor agonists and SGLT2 inhibitors. Neither it nor the CB4211 biomarker study supplies a validated medication-adjustment or monitoring schedule for native MOTS-c. {{cite:mots-registry}} {{cite:mots-sec}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What MOTS-c is and how it affects metabolism",
+      "lede": "MOTS-c is a mitochondrial peptide linked to the cell’s energy-sensing pathway. Animal experiments support research into glucose handling and exercise capacity. The main human exercise measurements tracked the peptide already present in the body. {{cite:mots-reynolds}} {{cite:mots-fda}}",
+      "html": "<h3>Does it replace exercise or act like an anabolic steroid?</h3><p>MOTS-c is a chain of 16 amino acids. Its biochemical class differs from anabolic steroids. The exercise experiments measured how the body changes peptide levels under physical stress. They did not test an exercise replacement in people. {{cite:mots-reynolds}} {{cite:mots-fda}}</p><h3>Terms used in the studies</h3><dl><dt>Endogenous MOTS-c</dt><dd>The peptide made by the body. A blood level does not tell you the effect of administering it.</dd><dt>Analogue</dt><dd>A related molecule with a different design. CB4211 is an analogue of MOTS-c.</dd><dt>AMPK</dt><dd>A protein that helps cells respond to changes in available energy.</dd><dt>Insulin sensitivity</dt><dd>How strongly the body responds to insulin. A glucose tolerance test can estimate that response.</dd></dl><p>The native-peptide registration studies insulin sensitivity. The CB4211 report describes an engineered analogue, and Reynolds and colleagues studied exercise responses and animal experiments. {{cite:mots-registry}} {{cite:mots-sec}} {{cite:mots-reynolds}}</p>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>In mice, metabolic changes appeared over days to weeks of dosing. In people, the body's own MOTS-c rises within an hour of exercise and falls back.{{cite:pmid-34351816}} Nothing has been measured after administering it to a person.</p>"
+      "heading": "MOTS-c timeline, half-life and what researchers measured",
+      "lede": "After cycling, blood levels approached their starting point within four hours in one study. That observation tracks the body’s own MOTS-c. A human half-life or onset of effect after a native injection has not been established. {{cite:mots-reynolds}} {{cite:mots-fda}}",
+      "html": "<table><caption>When did the measurement change?</caption><thead><tr><th scope=\"col\">Time</th><th scope=\"col\">Sample or study</th><th scope=\"col\">What changed</th></tr></thead><tbody><tr><th scope=\"row\">During cycling</th><td>Blood from 10 healthy young men</td><td>Circulating MOTS-c reached about 1.6 times its pre-exercise level. {{cite:mots-reynolds}}</td></tr><tr><th scope=\"row\">Immediately afterward</th><td>Blood and skeletal muscle sampled separately</td><td>Blood was about 1.5 times baseline. Muscle was 11.9 times baseline. {{cite:mots-reynolds}}</td></tr><tr><th scope=\"row\">Four hours after cycling</th><td>Blood and skeletal muscle</td><td>Circulating MOTS-c returned to baseline. Muscle levels were still elevated. This is an exercise recovery observation. {{cite:mots-reynolds}}</td></tr><tr><th scope=\"row\">At 30 minutes and three hours in another experiment</th><td>Thirty adults assigned endurance exercise, resistance exercise or rest</td><td>Changes over time did not differ significantly among the groups. {{cite:pmid-34351816}}</td></tr><tr><th scope=\"row\">Weeks 12 and 16 in NCT07505745</th><td>Planned native-peptide study</td><td>The registration specifies insulin sensitivity at week 12 and adverse events through week 16. No results are posted. {{cite:mots-registry}}</td></tr></tbody></table><p>An individual’s change in body weight or energy cannot be predicted from either the exercise time course or the analogue’s biomarker results. {{cite:mots-reynolds}} {{cite:mots-sec}}</p>",
+      "legacy_anchors": [
+        "monitoring",
+        "biomarkers",
+        "durations",
+        "timelines"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>Powder refrigerated or frozen away from light; reconstituted solution refrigerated and used within about four weeks. Discard cloudy or discoloured solution.</p>"
+      "id": "troubleshooting",
+      "heading": "How to check MOTS-c claims, labels and calculation errors",
+      "lede": "Start with the exact substance and the question. A number from a different molecule, salt or unit can look precise while answering a different question.",
+      "html": "<table><caption>Common problems and the next check</caption><thead><tr><th scope=\"col\">What you see</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><th scope=\"row\">“Human studies show weight loss”</th><td>Open the study and look for administered native MOTS-c, a comparator and a measured weight outcome. CB4211 is a separate analogue, and its sponsor described a weight trend. {{cite:mots-sec}} {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">A label gives mg/mL but a post quotes “units”</th><td>Match the actual formulation, concentration and syringe scale to the label. Show an unclear prescription or conflicting directions to the dispensing pharmacy. <a href=\"#calculator-example\">See the neutral example</a>. {{cite:mots-empower}}</td></tr><tr><th scope=\"row\">A vial has been stored outside its label range</th><td>Record time and temperature and contact the dispensing pharmacy. Look up the exact <a href=\"#storage\">product row</a>. {{cite:mots-empower}}</td></tr><tr><th scope=\"row\">A fixed daily schedule appears in a registry</th><td>Check the amount field, results status and estimated versus actual enrollment. The native study lists no numeric amount or posted results. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">A batch report gives a purity percentage</th><td>Check the tested lot, identity and separate contamination tests. The policy describes qualifying certificates and applies only under its conditions. {{cite:mots-hhs}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "monitoring",
-      "heading": "What the human studies measured",
-      "lede": "They measured the peptide, not its effects. What follows is what an observational study of MOTS-c typically records.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">Why</th><th scope=\"col\">When</th></tr></thead><tbody><tr><td>Circulating MOTS-c</td><td>The variable under study; rises with exercise{{cite:pmid-34351816}}</td><td>Before and after exercise, or once</td></tr><tr><td>Fasting glucose, insulin, HbA1c</td><td>Associations with metabolic health{{cite:pmid-42278864}}</td><td>Once</td></tr><tr><td>Body composition, fitness</td><td>Correlates in cross-sectional work</td><td>Once</td></tr><tr><td>Blood pressure, vascular stiffness</td><td>Inverse correlations reported in kidney and hypertension cohorts{{cite:pmid-42126770}}</td><td>Once</td></tr></tbody></table></div></div>"
+      "id": "comparisons",
+      "heading": "MOTS-c vs CB4211, SS-31, humanin and retatrutide",
+      "lede": "CB4211 is an engineered analogue of MOTS-c. SS-31 is elamipretide, a different drug with a narrow U.S. indication. Neither its approval nor CB4211’s findings transfers to MOTS-c. {{cite:mots-sec}} {{cite:mots-ss31}}",
+      "html": "<table><caption>Which comparison changes the answer?</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Evidence in people</th><th scope=\"col\">Practical distinction</th></tr></thead><tbody><tr><th scope=\"row\">Native MOTS-c</th><td>Exercise studies measured endogenous peptide. A registered treatment study has no posted results. {{cite:mots-reynolds}} {{cite:mots-registry}}</td><td>No verified human weight-loss, aging or performance outcome from taking native MOTS-c.</td></tr><tr><th scope=\"row\">CB4211</th><td>Sponsor reported exploratory metabolic results in 11 treated adults versus 9 receiving placebo. {{cite:mots-sec}}</td><td>Its dose and adverse events apply to that analogue and formulation.</td></tr><tr><th scope=\"row\">SS-31 (elamipretide)</th><td>Forzinity received accelerated approval to improve muscle strength in adults and children with Barth syndrome who weigh at least 30 kg. {{cite:mots-ss31}}</td><td>Its indication, dose and storage apply to that product.</td></tr><tr><th scope=\"row\">Humanin</th><td>A different mitochondria-derived peptide. Research on endogenous peptide levels does not establish clinical benefit from administering either molecule. {{cite:mots-reynolds}}</td><td>Match each claim to its actual peptide and endpoint.</td></tr><tr><th scope=\"row\">Retatrutide</th><td>A standalone phase 3 trial studied weight change in adults without diabetes. {{cite:mots-reta}}</td><td>The <a href=\"/stacks/retatrutide-mots-c\">combination with MOTS-c</a> has no verified controlled trial.</td></tr></tbody></table><p>Compare the separate <a href=\"/compounds/retatrutide\">retatrutide</a> and <a href=\"/compounds/humanin\">humanin</a> records.</p>",
+      "legacy_anchors": [
+        "compare",
+        "comparison-table",
+        "combination",
+        "related"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how MOTS-c is discussed",
-      "html": "<ul><li><strong>Reading observational human studies as treatment trials.</strong> They measured levels; nobody was given the peptide.</li><li><strong>Reading the mouse fitness study as human anti-ageing evidence.</strong> It was mice, by injection, at doses per kilogram far above anything people use.</li><li><strong>Citing CB4211 as MOTS-c safety data.</strong> A different molecule, phase 1 only, and the programme ended.</li><li><strong>Calling it \"natural\" as if that settles safety.</strong> The body makes it in picograms; injected milligrams are a different exposure.</li></ul>"
+      "id": "faq",
+      "heading": "MOTS-c frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     },
     {
-      "id": "comparison-table",
-      "heading": "MOTS-c vs SS-31 and humanin",
-      "lede": "The three mitochondrial peptides in this reference.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Peptide</th><th scope=\"col\">Origin and mechanism</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td>MOTS-c</td><td>Mitochondrially encoded; AMPK, one-carbon cycle</td><td>Observational only; analogue in phase 1</td><td>Not approved</td></tr><tr><td>SS-31 (elamipretide)</td><td>Synthetic; binds cardiolipin in the inner membrane</td><td>Phase 2 and 3 trials in mitochondrial disease</td><td>Not approved; regulatory review in Barth syndrome</td></tr><tr><td>Humanin</td><td>Mitochondrially encoded; cytoprotective</td><td>Observational; analogues in animals</td><td>Not approved</td></tr></tbody></table></div></div><p>Class records: <a href=\"/compounds/ss-31\">SS-31</a>, <a href=\"/compounds/humanin\">humanin</a>; the <a href=\"/compounds#mitochondrial-peptides\">mitochondrial peptides class page</a> lists them together. The <a href=\"/stacks/retatrutide-mots-c\">retatrutide + MOTS-c</a> stack page covers a combination that no study has tested.</p>"
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-02.1",
+  "evidence_assessment": {
+    "availability": "Human biomarker studies",
+    "strength": "Limited for treatment",
+    "efficacy_label": "No verified native treatment outcome",
+    "efficacy_summary": "Human studies measured endogenous MOTS-c during exercise. The native treatment registration has no posted results. The phase 1b data belong to CB4211.",
+    "limitations": [
+      "Exercise changes a person’s own peptide levels.",
+      "The separate CB4211 trial enrolled small groups with fatty liver.",
+      "Sponsor-estimated enrollment and proposed endpoints are not clinical outcomes."
+    ]
+  }
 }

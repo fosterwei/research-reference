@@ -1237,6 +1237,27 @@
       "url": "https://europepmc.org/article/MED/11371646",
       "published": "2001-05-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "usada-mots-c",
+      "title": "What is the MOTS-c peptide? (U.S. Anti-Doping Agency, accessed 2026-09-24)",
+      "url": "https://www.usada.org/spirit-of-sport/what-is-mots-c-peptide/",
+      "published": "2026-09-24",
+      "kind": "regulatory"
+    },
+    {
+      "id": "mots-registry",
+      "title": "NCT07505745, sponsor-registered native MOTS-c study in prediabetes",
+      "kind": "clinical-registry",
+      "published": "2026-04-01",
+      "url": "https://clinicaltrials.gov/study/NCT07505745"
+    },
+    {
+      "id": "mots-reynolds",
+      "title": "Reynolds et al., endogenous MOTS-c during human cycling and separate mouse studies, Figure 1",
+      "kind": "peer-reviewed",
+      "published": "2021-01-20",
+      "url": "https://doi.org/10.1038/s41467-020-20790-0"
     }
   ],
   "related": [],
@@ -1316,6 +1337,10 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Corrected the MOTS-c comparison row to distinguish human exercise measurements and a native treatment registration with no posted results. This row awaits editorial review."
     }
   ],
   "guide": [
@@ -1359,7 +1384,8 @@
     {
       "id": "comparison-table",
       "heading": "Humanin vs MOTS-c, SS-31 and the other mitochondrial peptides",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Humanin beside the mitochondrial peptides it is sold with, from their own records.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>Humanin / HNG</strong></td><td>24-amino-acid peptide encoded in mitochondrial 16S rRNA; anti-apoptotic</td><td>None as a treatment; seventeen biomarker studies</td><td>Research reagent; not in development</td></tr><tr><td><a href=\"/compounds/mots-c\">MOTS-c</a></td><td>16-amino-acid peptide encoded in mitochondrial 12S rRNA; metabolic; 277 indexed publications</td><td>4 randomized trials; 13 human studies in its ledger</td><td>Not approved; WADA S4.4</td></tr><tr><td><a href=\"/compounds/ss-31\">SS-31 (elamipretide)</a></td><td>Synthetic tetrapeptide binding cardiolipin; 493 indexed publications</td><td>16 randomized trials; approved for Barth syndrome 2025</td><td>Prescription medicine (Forzinity)</td></tr><tr><td>SHLP2, SHLP3, SHMOOSE</td><td>Other small peptides encoded in mitochondrial DNA</td><td>Biomarker studies only</td><td>Research reagents</td></tr><tr><td>NAD+ precursors (NMN, NR)</td><td>Oral supplements raising NAD+</td><td>Small trials of NAD+ levels</td><td>Dietary supplements; no record on this site</td></tr></tbody></table></div></div><p>The 'mitochondrial stack' sold online puts a research reagent with no human data beside a compound with small human studies and an approved orphan drug, and treats them as one class of evidence. They are one class of origin. Only SS-31 has been given to people in controlled trials, and no study has combined any two of the three.</p>"
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Humanin beside the mitochondrial peptides it is sold with, from their own records.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>Humanin / HNG</strong></td><td>24-amino-acid peptide encoded in mitochondrial 16S rRNA; anti-apoptotic</td><td>None as a treatment; seventeen biomarker studies</td><td>Research reagent; not in development</td></tr><tr><td><a href=\"/compounds/mots-c\">MOTS-c</a></td><td>16-amino-acid mitochondrial peptide</td><td>Published exercise studies measured endogenous MOTS-c. A separate sponsor registration has no posted native-treatment results. {{cite:mots-reynolds}} {{cite:mots-registry}}</td><td>No FDA-approved medicine. Prohibited under WADA S4.4.1. {{cite:usada-mots-c}}</td></tr><tr><td><a href=\"/compounds/ss-31\">SS-31 (elamipretide)</a></td><td>Synthetic tetrapeptide binding cardiolipin; 493 indexed publications</td><td>16 randomized trials; approved for Barth syndrome 2025</td><td>Prescription medicine (Forzinity)</td></tr><tr><td>SHLP2, SHLP3, SHMOOSE</td><td>Other small peptides encoded in mitochondrial DNA</td><td>Biomarker studies only</td><td>Research reagents</td></tr><tr><td>NAD+ precursors (NMN, NR)</td><td>Oral supplements raising NAD+</td><td>Small trials of NAD+ levels</td><td>Dietary supplements; no record on this site</td></tr></tbody></table></div></div><p>The 'mitochondrial stack' sold online puts a research reagent with no human data beside a compound with small human studies and an approved orphan drug, and treats them as one class of evidence. They are one class of origin. Only SS-31 has been given to people in controlled trials, and no study has combined any two of the three.</p>",
+      "added_after_review": "2026-12-02"
     }
   ],
   "prose_reviewed": true
