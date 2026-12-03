@@ -15,8 +15,8 @@
     "retatrutide side effects": "Only 4 organic results returned at depth 20: reddit, rapamycin.news, linkedin, x.com. No health publisher holds this query at all, against 7,173 measured clicks and KD 10."
   },
   "demand_findings": "The head term measures 204,176 clickstream searches at KD 57, but its first page is one spam domain, so head-term competition is nominal rather than real. The winnable demand is the long tail: 'retatrutide dosage' at 5,901 clicks and KD 0, 'retatrutide dosing schedule' at 3,205 and KD 0, 'retatrutide side effects' at 7,173 and KD 10 with a four-result SERP, 'retatrutide vs tirzepatide' at 4,273 and KD 0. Every measured query is informational; none is transactional.",
-  "h1": "Retatrutide: the doses used in trials, what the weight-loss numbers actually were, and the trials still running",
-  "dek": "A triple GIP, GLP-1 and glucagon receptor agonist that no regulator has approved. This page tables every registered trial by its ClinicalTrials.gov number as the published paper states it, gives the dose-response from the phase 2 obesity trial at 24 and 48 weeks as published, and separates the doses that were studied from the ones that circulate.",
+  "h1": "Retatrutide dosage chart, weight loss and side effects",
+  "dek": "What the 80-week trials found, how their doses changed and what FDA says about products sold online.",
   "queries": [
     {
       "query": "retatrutide",
@@ -28,8 +28,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What retatrutide is, and why it acts on three receptors instead of one"
+      "section": "mechanism",
+      "heading": "How retatrutide works"
     },
     {
       "query": "retatrutide side effects",
@@ -41,8 +41,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects were reported, and at which doses",
+      "section": "safety",
+      "heading": "Retatrutide side effects and safety",
       "boundary": "These are adverse events recorded in trials, at the doses those trials used. They are not a list of what a person should expect."
     },
     {
@@ -55,8 +55,8 @@
       },
       "intent": "informational",
       "policy": "answer",
-      "section": "protocol",
-      "heading": "Retatrutide dosing guide: starting dose, titration and schedule"
+      "section": "dosage",
+      "heading": "Retatrutide dosage chart and study schedule"
     },
     {
       "query": "retatrutide vs tirzepatide",
@@ -68,8 +68,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "compare",
-      "heading": "Retatrutide and tirzepatide, and why the headline percentages do not compare"
+      "section": "comparisons",
+      "heading": "Retatrutide versus tirzepatide and semaglutide"
     },
     {
       "query": "what is retatrutide",
@@ -82,7 +82,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "quick-answer",
-      "heading": "Retatrutide in two minutes"
+      "heading": "Retatrutide at a glance"
     },
     {
       "query": "retatrutide dosing schedule",
@@ -94,8 +94,8 @@
       },
       "intent": "informational",
       "policy": "answer",
-      "section": "protocol",
-      "heading": "Retatrutide dosing guide: starting dose, titration and schedule"
+      "section": "dosage",
+      "heading": "Retatrutide dosage chart and study schedule"
     },
     {
       "query": "retatrutide reconstitution",
@@ -108,7 +108,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "reconstitution",
-      "heading": "Reconstitution arithmetic, and what the trials say about it"
+      "heading": "Reconstitution and product formats"
     },
     {
       "query": "retatrutide fda approval",
@@ -120,9 +120,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Is retatrutide approved?",
-      "answer": "No regulator has approved retatrutide for any use. It is an investigational molecule in phase 3 trials. Anything sold as retatrutide today is sold outside an approved supply chain."
+      "section": "approval",
+      "heading": "U.S. approval, compounding and product quality",
+      "answer": "FDA has not approved a retatrutide product. FDA says it cannot be used in compounding under federal law."
     },
     {
       "query": "retatrutide vs semaglutide",
@@ -134,7 +134,7 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "compare"
+      "section": "comparisons"
     },
     {
       "query": "retatrutide half life",
@@ -146,8 +146,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "routes_studied",
-      "heading": "How it is given, and how long it stays"
+      "section": "mechanism",
+      "heading": "How retatrutide works"
     },
     {
       "query": "retatrutide mechanism of action",
@@ -160,7 +160,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How retatrutide is thought to work"
+      "heading": "How retatrutide works"
     },
     {
       "query": "retatrutide results",
@@ -172,8 +172,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "trials",
-      "heading": "What the weight-loss numbers were, dose by dose"
+      "section": "clinical-evidence",
+      "heading": "Retatrutide weight loss in human trials"
     },
     {
       "query": "retatrutide weight loss",
@@ -185,7 +185,7 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "trials"
+      "section": "clinical-evidence"
     },
     {
       "query": "retatrutide phase 3",
@@ -197,9 +197,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "registrations",
-      "heading": "The registered trials, and which have reported",
-      "boundary": "Every registration below is quoted from the published paper that declares it. The registry pages themselves were not retrieved."
+      "section": "timeline",
+      "heading": "When were weight and side effects measured?",
+      "boundary": "Week 80 outcomes are published for TRIUMPH-1 and TRIUMPH-2. Trial eligibility was checked against NCT05929066."
     },
     {
       "query": "retatrutide availability",
@@ -211,7 +211,7 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status"
+      "section": "approval"
     },
     {
       "query": "retatrutide clinical trial",
@@ -223,7 +223,7 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "registrations"
+      "section": "timeline"
     },
     {
       "query": "retatrutide 12 mg",
@@ -235,7 +235,7 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "study_doses"
+      "section": "dosage"
     }
   ],
   "competitors": [
@@ -279,54 +279,45 @@
       "source": "fetched 2026-09-30, metrics measured; scored D5 F3 S2 U3"
     }
   ],
-  "information_gain": "The only page that tables every registered retatrutide trial by the ClinicalTrials.gov number the published paper itself declares, alongside phase, enrolment and what the trial reported, so a reader can tell a completed phase 3 from a design paper for trials that have not read out. None of the three scored competitors cites a single registration. It is also the only page giving the phase 2 obesity dose-response as published at both 24 and 48 weeks for all four dose groups against placebo, rather than quoting the single best number; the only one reporting that the starting dose, not the target dose, is what changed the side-effect rate; and the only one carrying the dose-dependent heart-rate increase that peaked at 24 weeks and then declined, which every competitor omits.",
+  "information_gain": "Place the two 80-week populations and their placebo groups together, distinguish the 25.0% and 28.3% analyses, and chart the TRIUMPH-1 targets and dose changes from the trial design.",
   "serp_format_rewarded": "Dosage queries return an AI overview plus listicle-style guides with H3-heavy structure and no tables. A table that names the trial behind each dose is both the format the query wants and the thing no incumbent has. The side-effects query returns four results, none from a health publisher, so a cited adverse-events section can take it outright.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "registrations",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "escalation",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
-    "timeline",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
+    "dosage",
     "reconstitution",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
-    "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
-  ],
-  "suppress": [
     "storage",
-    "escalation"
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
+    "faq",
+    "sources"
   ],
+  "suppress": [],
   "open_actions": [
-    "Trial registry pages on clinicaltrials.gov and the DailyMed label at rank 5 could not be retrieved: the sandbox that built this page reaches Europe PMC but not clinicaltrials.gov, dailymed.nlm.nih.gov or api.fda.gov. Every NCT number here is quoted from the published paper that declares it. Re-verify against the registry from an environment with access before treating the registry as a source in its own right.",
-    "DailyMed carries a retatrutide entry at rank 5 for 'retatrutide dosage'. Retatrutide has no FDA approval, so that listing needs checking: it is most likely an unapproved compounded preparation, which would itself be worth a cited paragraph."
-  ]
+    "Obtain a current, documented human editorial review of this revision.",
+    "Any future consumer storage claim requires a stability source for the exact formulation and package."
+  ],
+  "contract_refresh": {
+    "date": "2026-12-02",
+    "competitor": "https://www.peptidedosingprotocols.com/protocol/retatrutide",
+    "observed": "The competitor surfaces vial calculations and a dosage lookup early. This guide prioritizes the FDA status, matched clinical outcomes, and the study schedule before a separate practice conversion.",
+    "storage_checked": [
+      "retatrutide-phase2-protocol",
+      "fda-unapproved-glp1",
+      "triumph-1-nejm-2026",
+      "pmid-42810372"
+    ],
+    "dose_checked": [
+      "pmid-41090431",
+      "triumph-1-nejm-2026",
+      "lilly-triumph-1-design"
+    ],
+    "human_review": "pending"
+  }
 }
