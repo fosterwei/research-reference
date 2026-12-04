@@ -9,7 +9,6 @@ import Sources from '../components/v2/Sources.astro';
 import { confirmedEditorialReview } from '../lib/editorialReview';
 import { citer } from '../lib/cite';
 import { qualifies as hasCalculatorPage } from '../lib/calculators';
-import { fmtDate } from '../lib/format';
 import { doseFigureGroup, type PClaim } from '../lib/protocol';
 import { SITE_NAME, description, imageObjects, isIndexable, lastmod, title } from '../lib/site';
 import '../styles/cagrilintide.css';
@@ -76,7 +75,7 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
           {hasCalc && s.id === exampleParent && <CalculatorExample />}
           {s.id === 'faq' && faq.map(q => <><h3>{q.question}</h3><p set:html={q.answer} /></>)}
           {s.id === 'sources' && <>
-            <p id="review-details">{credit ? <>Editorial review confirmed on <time datetime={credit.date}>{fmtDate(credit.date)}</time>.</> : 'This revision is awaiting editorial review.'}</p>
+            <p id="review-details">{credit ? <>{credit.monthOnly ? 'Editorial review confirmed in ' : 'Editorial review confirmed on '}<time datetime={credit.date}>{credit.dateLabel}</time>.</> : 'This revision is awaiting editorial review.'}</p>
             <Sources sources={d.sources} />
           </>}
         </section>)}

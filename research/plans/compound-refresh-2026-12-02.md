@@ -42,7 +42,7 @@ Combined preview verified at 23:03 Shanghai time on December 2. All ten guides m
 
 ## December 4 release
 
-The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The completion date for the batch is December 4. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
+The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The batch confirmation date is December 4. Each guide credits Adam with the public review date December 2026. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
 
 ## After the evening batch
 
