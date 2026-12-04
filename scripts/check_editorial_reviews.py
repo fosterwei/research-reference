@@ -2,6 +2,7 @@
 import json
 import re
 import sys
+from datetime import date as iso_date
 from html import unescape
 from pathlib import Path
 
@@ -37,8 +38,18 @@ def audit(record, document):
     if not re.search(r'<a [^>]*href="' + re.escape(expected["sameAs"]) + r'"[^>]*>'
                      + re.escape(expected["name"]) + r'</a>', markup):
         return "linked reviewer name or profile differs from the record"
-    if expected["honorificSuffix"] not in markup or f'<time datetime="{date}">' not in markup:
+    month_only = review.get("review_date_precision") == "month"
+    public_date = date[:7] if month_only else date
+    if expected["honorificSuffix"] not in markup or f'<time datetime="{public_date}">' not in markup:
         return "visible credential or review date differs from the record"
+    if month_only:
+        label = iso_date.fromisoformat(date).strftime("%B %Y")
+        text = " ".join(re.sub(r"<[^>]+>", "", markup).split())
+        if text != f'Reviewed by {expected["name"]}, {expected["honorificSuffix"]} · {label}':
+            return "monthly byline wording differs from the signed record"
+        details = re.search(r'<p id="review-details"[^>]*>(.*?)</p>', document, re.S)
+        if not details or f'Editorial review confirmed in <time datetime="{public_date}">{label}</time>.' not in details[1]:
+            return "review details must use the same month as the byline"
     if article.get("editor") != expected:
         return "Article.editor differs from the visible reviewer"
 

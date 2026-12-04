@@ -1,11 +1,11 @@
 ---
-import { fmtDate } from '../lib/format';
 import type { confirmedEditorialReview } from '../lib/editorialReview';
 interface Props { credit: NonNullable<ReturnType<typeof confirmedEditorialReview>>; details?: string }
 const { credit, details = '#review-details' } = Astro.props;
 ---
 <p class="editorial-review">
-  <a class="review-tag" href={details}>Editorially reviewed</a>
+  <a class="review-tag" href={details}>{credit.monthOnly ? 'Reviewed' : 'Editorially reviewed'}</a>
   <span>by <strong><a href={credit.person.sameAs} rel="nofollow noopener">{credit.person.name}</a></strong>, {credit.person.honorificSuffix}</span>
-  <time datetime={credit.date}>{fmtDate(credit.date)}</time>
+  {credit.monthOnly && <span aria-hidden="true">·</span>}
+  <time datetime={credit.date}>{credit.dateLabel}</time>
 </p>
