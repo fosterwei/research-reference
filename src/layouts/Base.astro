@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import ReadingProgress from '../components/ReadingProgress.astro';
 import { SITE_NAME, OG_IMAGE, OG_IMAGE_ALT, ICON_V, GA_MEASUREMENT_ID } from '../lib/site';
 
 interface Props {
@@ -69,6 +70,7 @@ gtag('config', '${GA_MEASUREMENT_ID}');`} />
     <slot name="head" />
   </head>
   <body>
+    {path.startsWith('/compounds/') && <ReadingProgress />}
     <header class="site-head">
       <div class="wrap">
         <a class="brand" href="/">{SITE_NAME}</a>
