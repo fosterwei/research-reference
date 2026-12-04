@@ -1348,6 +1348,13 @@
       "kind": "peer-reviewed",
       "published": "2026-11-05",
       "url": "https://doi.org/10.1056/NEJMoa2604169"
+    },
+    {
+      "id": "mots-subq-hives",
+      "title": "u/Admirable-Plum4972 on Reddit · firsthand MOTS-c report (subcutaneous injection)",
+      "kind": "community",
+      "published": "2026-09-17",
+      "url": "https://www.reddit.com/r/BodyHackGuide/comments/1wilcqg/mots_replacement/"
     }
   ],
   "related": [],
@@ -1427,6 +1434,10 @@
     {
       "date": "2026-12-02",
       "change": "Rebuilt the guide with human exercise data, the registered study timeline, CB4211 results, safety, compounding status and product-specific storage. This revision awaits editorial review."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Added a dated firsthand injection account beside the registered study schedule, which has no public dose amount."
     }
   ],
   "guide": [
@@ -1487,7 +1498,7 @@
       "id": "dosage",
       "heading": "MOTS-c dosage chart and registered study schedule",
       "lede": "No approved human starting dose, maintenance dose or dose escalation has been established. The publicly registered native-peptide study describes fixed daily exposure for 12 weeks. It does not specify an amount in mg. {{cite:mots-registry}} {{cite:mots-fda}}",
-      "html": "<figure id=\"dosage-chart-image\" class=\"dose-chart-image\"><img src=\"/images/mots-c-study-timeline.svg\" width=\"800\" height=\"390\" loading=\"lazy\" decoding=\"async\" alt=\"Registered native MOTS-c study design: fixed-dose period through week 12 and safety follow-up to week 16. The dose amount and results are unreported.\" style=\"max-width:100%;height:auto\"><figcaption>Planned timing, NCT07505745. No dose change or outcome is reported. <a href=\"/images/mots-c-study-timeline.svg\">Open full-size study chart</a>. {{cite:mots-registry}}</figcaption></figure><table><caption>Native MOTS-c study design as registered</caption><thead><tr><th scope=\"col\">Period</th><th scope=\"col\">MOTS-c and placebo groups</th><th scope=\"col\">What the listing establishes</th></tr></thead><tbody><tr><th scope=\"row\">Screening to baseline</th><td>Up to four weeks for assessment.</td><td>Baseline glucose testing supplies the starting point. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">Treatment through week 12</th><td>A fixed amount once daily under the skin or matching placebo. Both groups receive lifestyle counseling.</td><td>Numeric dose is undisclosed. The endpoint is change in insulin sensitivity on an oral glucose tolerance test. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">After week 12 through week 16</th><td>Four weeks of post-treatment safety follow-up.</td><td>The registry plans to assess adverse events through week 16. It has posted no results. {{cite:mots-registry}}</td></tr></tbody></table><h3>Why other dose numbers appear online</h3><p>Mouse experiments used specific amounts per kilogram. A human trial used CB4211, an analogue. Neither establishes a native MOTS-c dose for a person. The named pharmacy’s concentration in mg/mL states what is in its solution, not how much a reader should take. {{cite:mots-reynolds}} {{cite:mots-sec}} {{cite:mots-empower}}</p>",
+      "html": "<figure id=\"dosage-chart-image\" class=\"dose-chart-image\"><img src=\"/images/mots-c-study-timeline.svg\" width=\"800\" height=\"390\" loading=\"lazy\" decoding=\"async\" alt=\"Registered native MOTS-c study design: fixed-dose period through week 12 and safety follow-up to week 16. The dose amount and results are unreported.\" style=\"max-width:100%;height:auto\"><figcaption>Planned timing, NCT07505745. No dose change or outcome is reported. <a href=\"/images/mots-c-study-timeline.svg\">Open full-size study chart</a>. {{cite:mots-registry}}</figcaption></figure><table><caption>Native MOTS-c study design as registered</caption><thead><tr><th scope=\"col\">Period</th><th scope=\"col\">MOTS-c and placebo groups</th><th scope=\"col\">What the listing establishes</th></tr></thead><tbody><tr><th scope=\"row\">Screening to baseline</th><td>Up to four weeks for assessment.</td><td>Baseline glucose testing supplies the starting point. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">Treatment through week 12</th><td>A fixed amount once daily under the skin or matching placebo. Both groups receive lifestyle counseling.</td><td>Numeric dose is undisclosed. The endpoint is change in insulin sensitivity on an oral glucose tolerance test. {{cite:mots-registry}}</td></tr><tr><th scope=\"row\">After week 12 through week 16</th><td>Four weeks of post-treatment safety follow-up.</td><td>The registry plans to assess adverse events through week 16. It has posted no results. {{cite:mots-registry}}</td></tr></tbody></table><h3>Why other dose numbers appear online</h3><p>Mouse experiments used specific amounts per kilogram. A human trial used CB4211, an analogue. Neither establishes a native MOTS-c dose for a person. The named pharmacy’s concentration in mg/mL states what is in its solution, not how much a reader should take. {{cite:mots-reynolds}} {{cite:mots-sec}} {{cite:mots-empower}}</p><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p class=\"next-step\"><strong>Unverified personal accounts.</strong> The public study record gives a schedule without a milligram amount. The amount below comes from one person who used a product sold as MOTS-c. Their experience cannot establish a safe dose. {{cite:mots-registry}}</p><p><strong>Community self-report · Subcutaneous injection.</strong> The author described two weeks of use, initially 1 mg three times a week and later 2 mg. They did not give the frequency at 2 mg. They reported hives away from the injection site after the last injection. The post cannot verify the product’s contents or what caused the hives. {{cite:mots-subq-hives}}</p><p>Original account by <a href=\"https://www.reddit.com/r/BodyHackGuide/comments/1wilcqg/mots_replacement/\" rel=\"nofollow noopener noreferrer\">u/Admirable-Plum4972, <time datetime=\"2026-09-17\">September 17, 2026</time></a>.</p></aside>",
       "legacy_anchors": [
         "doses",
         "dosage-chart",
@@ -1582,7 +1593,7 @@
   ],
   "prose_reviewed": true,
   "guide_version": 2,
-  "guide_revision": "2026-12-02.1",
+  "guide_revision": "2026-12-04.1",
   "evidence_assessment": {
     "availability": "Human biomarker studies",
     "strength": "Limited for treatment",

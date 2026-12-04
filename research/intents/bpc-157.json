@@ -121,9 +121,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "clinical-evidence",
-      "heading": "Human research on injuries and gut health",
-      "boundary": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}"
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "boundary": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}",
+      "anchor": "community-reported-dosage"
     },
     {
       "query": "bpc-157 vs tb-500",
@@ -452,5 +453,33 @@
     "fda-bpc-safety",
     "pmid-40131143",
     "pmid-42542926"
-  ]
+  ],
+  "community_dose_review": {
+    "checked": "2026-12-04",
+    "routes": [
+      {
+        "route": "Oral tablet in the registry and oral products used for injuries",
+        "official_sources": [
+          "nct02637284",
+          "fda-bpc-assessment"
+        ],
+        "community_sources": [
+          "bpc-community-oral-experience-2025"
+        ],
+        "finding": "The oral registry specifies tablets in planned cohorts but has no posted clinical results. The commercial product account gives an oral amount and duration, changes products and reports other treatment. The finished oral form and actual content were not independently established."
+      },
+      {
+        "route": "Subcutaneous hamstring trial and unsupervised subcutaneous use",
+        "official_sources": [
+          "nct07437547",
+          "pmid-40131143",
+          "hhs-503a-peptides-2026"
+        ],
+        "community_sources": [
+          "bpc-community-injection-log-2024"
+        ],
+        "finding": "The registry gives daily injections for 14 days by study staff without an amount or results. The two-person IV pilot is a different route. The first-person log documents individual, variable exposures and subjective symptoms, not a therapeutic schedule."
+      }
+    ]
+  }
 }

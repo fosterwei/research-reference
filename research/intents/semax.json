@@ -62,8 +62,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "clinical-evidence",
-      "heading": "Human studies on focus and stroke recovery"
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "anchor": "community-reported-dosage"
     },
     {
       "query": "semax vs selank",
@@ -251,5 +252,44 @@
     "https://pubmed.ncbi.nlm.nih.gov/30225715/",
     "https://www.cdc.gov/stroke/signs-symptoms/index.html",
     "https://poisonhelp.hrsa.gov/sites/default/files/poisonhelp/resources/brochure_poison-help-overview.pdf#page=5"
-  ]
+  ],
+  "community_dose_review": {
+    "checked": "2026-12-04",
+    "routes": [
+      {
+        "route": "Registered Russian 0.1% and 1% nasal drops",
+        "official_sources": [
+          "ru-semax-01",
+          "ru-semax-1",
+          "pmid-29798983"
+        ],
+        "community_sources": [],
+        "finding": "The specific licensed drops and relevant human studies have their own indications, droppers, strengths and studied amounts. The chart already addresses their study context."
+      },
+      {
+        "route": "Retail nasal spray for focus",
+        "official_sources": [
+          "ru-semax-01",
+          "ru-semax-1",
+          "pmid-30225715",
+          "fda-semax-review"
+        ],
+        "community_sources": [
+          "semax-community-nasal-spray-2026"
+        ],
+        "finding": "A daily wellness spray dose cannot be transferred from the Russian dropper or single-exposure imaging data. The firsthand correction identifies the package total and author-estimated amount per use; the daily instruction on the bottle was not a stated personal frequency."
+      },
+      {
+        "route": "Subcutaneous use for focus",
+        "official_sources": [
+          "fda-semax-review",
+          "hhs-semax-503a"
+        ],
+        "community_sources": [
+          "semax-community-sc-2026"
+        ],
+        "finding": "The 2026 FDA review found no relevant human subcutaneous safety data, and the cited HHS policy is intranasal only. A single commenter gives an initial amount and approximate duration but no frequency; later syringe markings lack the concentration needed for a mass."
+      }
+    ]
+  }
 }

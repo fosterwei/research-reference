@@ -75,8 +75,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "clinical-evidence",
-      "heading": "Human evidence for wrinkles, hair and wound healing"
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "anchor": "community-reported-dosage"
     },
     {
       "query": "ghk-cu copper peptide",
@@ -270,5 +271,31 @@
     "https://theordinary.com/en-us/faq.html",
     "https://www.naturalorganicskincare.com/products/copper-peptide-regenerating-serum-booster",
     "https://pubmed.ncbi.nlm.nih.gov/20703511/"
-  ]
+  ],
+  "community_dose_review": {
+    "checked": "2026-12-04",
+    "routes": [
+      {
+        "route": "Topical research serum",
+        "official_sources": [
+          "bo-eyebrow-2026",
+          "badenhorst-2016",
+          "ordinary-serum"
+        ],
+        "community_sources": [],
+        "finding": "Human studies supply formulation-specific strengths, timing and sites of application. The published chart already answers the topical question."
+      },
+      {
+        "route": "Single-agent subcutaneous injection",
+        "official_sources": [
+          "ghk-fda-injectable",
+          "ghk-scalp-combination"
+        ],
+        "community_sources": [
+          "ghk-cu-community-swelling-2026"
+        ],
+        "finding": "The FDA injectable safety entry and multi-ingredient scalp study do not establish a single-agent subcutaneous dose. The author reports a first exposure, local symptoms and concurrent retatrutide. A second quantity and later schedule were plans and were excluded."
+      }
+    ]
+  }
 }

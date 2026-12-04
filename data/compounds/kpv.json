@@ -860,6 +860,34 @@
       "kind": "regulatory",
       "published": "2026-12-02",
       "date_basis": "accessed"
+    },
+    {
+      "id": "kpv-community-capsules-2025",
+      "title": "u/Roroforeveer in r/Longcovidgutdysbiosis. Firsthand account of capsule strength and months of oral KPV use",
+      "url": "https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mj4e978/",
+      "published": "2025-03-22",
+      "kind": "community"
+    },
+    {
+      "id": "kpv-community-subcutaneous-2025",
+      "title": "Firsthand r/Longcovidgutdysbiosis comment on subcutaneous KPV for gut symptoms",
+      "url": "https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mb7tpjq/",
+      "published": "2025-02-06",
+      "kind": "community"
+    },
+    {
+      "id": "kpv-community-cream-2025",
+      "title": "u/Longjumping-Box-3714 in r/Biohackers. Firsthand use of a cream containing KPV, GHK-Cu and niacinamide",
+      "url": "https://www.reddit.com/r/Biohackers/comments/1oztmcx/comment/nwbto6c/",
+      "published": "2025-12-28",
+      "kind": "community"
+    },
+    {
+      "id": "kpv-community-combination-followup",
+      "title": "Follow-up from the same r/Longcovidgutdysbiosis commenter identifying concurrent BPC, TB-500 and GHK-Cu",
+      "url": "https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/nhwlpyi/",
+      "published": "2025-10-05",
+      "kind": "community"
     }
   ],
   "related": [],
@@ -923,6 +951,10 @@
     {
       "date": "2026-12-02",
       "change": "Rebuilt the gut and skin guide with the FDA clinical review, October HHS KPV acetate policy, formulation-specific pharmacy storage and the eight-day mouse experiment. Distinguished the human K(D)PT trial from KPV and linked an accessible animal study chart. Current revision awaits editorial review."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Added source-linked reports on oral capsules, subcutaneous use and a multi-ingredient cream. The skin report gives application frequency but leaves the amount of KPV per use unknown."
     }
   ],
   "guide": [
@@ -992,7 +1024,7 @@
       "id": "dosage",
       "heading": "KPV dosage chart and study schedule",
       "lede": "No human KPV dose, escalation schedule or cycle has been established for gut or skin symptoms. The chart shows what a mouse experiment measured at one fixed concentration.",
-      "html": "<h3>As studied in mice</h3><table><caption>Drinking-water experiment in a mouse model of colitis</caption><thead><tr><th scope=\"col\">When</th><th scope=\"col\">Study exposure</th><th scope=\"col\">What researchers checked</th></tr></thead><tbody><tr><th scope=\"row\">Throughout the eight-day experiment</th><td>A fixed concentration of 100 µmol/L KPV in drinking water in the relevant groups. The design included water alone, KPV alone, colitis-inducing DSS alone, and DSS plus KPV.</td><td>Researchers tracked body weight. The concentration describes the water. It does not specify how much an individual mouse consumed. {{cite:pmid-18061177}}</td></tr><tr><th scope=\"row\">Day 8</th><td>The KPV concentration remained the same.</td><td>The DSS plus KPV group lost less weight than the DSS-only group. Colonic myeloperoxidase, an inflammation marker, showed about half the DSS-induced rise. {{cite:pmid-18061177}}</td></tr></tbody></table><figure id=\"dosage-chart-image\"><img src=\"/images/kpv-mouse-study.svg\" alt=\"Animal study only. Mice had water containing a fixed 100 micromoles of KPV per liter over eight days. The day-eight assessment included body weight and a colon inflammation marker.\" width=\"640\" height=\"286\" style=\"width:100%;max-width:640px;height:auto\"><figcaption>Exposure and assessment in the DSS mouse study. The source reports no human dose or escalation.  {{cite:pmid-18061177}} <a href=\"/images/kpv-mouse-study.svg\">Open full-size dosage chart</a>.</figcaption></figure><h3>Community-reported schedules</h3><aside class=\"callout\"><p><b>Unverified human use.</b> Forum amounts and cycles have no clinical benchmark for effectiveness, safety or duration in the cited KPV evidence. A compounding policy and a pharmacy’s product strength cannot supply that benchmark. {{cite:kpv-fda-2026}} {{cite:kpv-hhs-2026}}</p></aside>",
+      "html": "<h3>As studied in mice</h3><table><caption>Drinking-water experiment in a mouse model of colitis</caption><thead><tr><th scope=\"col\">When</th><th scope=\"col\">Study exposure</th><th scope=\"col\">What researchers checked</th></tr></thead><tbody><tr><th scope=\"row\">Throughout the eight-day experiment</th><td>A fixed concentration of 100 µmol/L KPV in drinking water in the relevant groups. The design included water alone, KPV alone, colitis-inducing DSS alone, and DSS plus KPV.</td><td>Researchers tracked body weight. The concentration describes the water. It does not specify how much an individual mouse consumed. {{cite:pmid-18061177}}</td></tr><tr><th scope=\"row\">Day 8</th><td>The KPV concentration remained the same.</td><td>The DSS plus KPV group lost less weight than the DSS-only group. Colonic myeloperoxidase, an inflammation marker, showed about half the DSS-induced rise. {{cite:pmid-18061177}}</td></tr></tbody></table><figure id=\"dosage-chart-image\"><img src=\"/images/kpv-mouse-study.svg\" alt=\"Animal study only. Mice had water containing a fixed 100 micromoles of KPV per liter over eight days. The day-eight assessment included body weight and a colon inflammation marker.\" width=\"640\" height=\"286\" style=\"width:100%;max-width:640px;height:auto\"><figcaption>Exposure and assessment in the DSS mouse study. The source reports no human dose or escalation.  {{cite:pmid-18061177}} <a href=\"/images/kpv-mouse-study.svg\">Open full-size dosage chart</a>.</figcaption></figure><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p class=\"next-step\"><strong>Unverified personal accounts.</strong> These accounts cannot establish a safe or effective dose for gut or skin symptoms. Two writers also used other active ingredients, making it impossible to isolate KPV’s effects.</p><table class=\"case-table\"><caption>Community-reported KPV use by route and formulation</caption><thead><tr><th scope=\"col\">Firsthand account</th><th scope=\"col\">Amount reported and context</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Community self-report · oral capsule</strong></th><td>The commenter reported starting with <strong>one 150 mcg capsule</strong>, later taking three capsules per day and using KPV for several months. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mj4e978/\">Original comment by u/Roroforeveer</a>, <time datetime=\"2025-03-22\">March 22, 2025</time>. {{cite:kpv-community-capsules-2025}}<p>The writer felt better within days. The post gives no dates for the dose changes, identifies no KPV salt and reports no measured clinical outcome.</p></td></tr><tr><th scope=\"row\"><strong>Community self-report · subcutaneous injection</strong></th><td>A different commenter reported using <strong>400 mcg daily</strong> and feeling that it helped their gut. They gave no duration or measured change in symptoms. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mb7tpjq/\">Original r/Longcovidgutdysbiosis comment</a>, <time datetime=\"2025-02-06\">February 6, 2025</time>. {{cite:kpv-community-subcutaneous-2025}}<p>In a later reply the same writer disclosed using BPC, TB-500 and GHK-Cu as well. {{cite:kpv-community-combination-followup}}</p></td></tr><tr><th scope=\"row\"><strong>Community self-report · topical combination cream</strong></th><td>The commenter reported applying the cream <strong>once daily for two weeks</strong>. They gave no KPV concentration or amount per application. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/Biohackers/comments/1oztmcx/comment/nwbto6c/\">Original comment by u/Longjumping-Box-3714</a>, <time datetime=\"2025-12-28\">December 28, 2025</time>. {{cite:kpv-community-cream-2025}}<p>The cream also contained GHK-Cu and niacinamide. The author had previously used tacrolimus and reported less redness. This does not establish an amount or benefit for KPV alone.</p></td></tr></tbody></table><p><strong>How much KPV was in the cream?</strong> No traceable personal report reviewed here gave the quantity applied from a single-ingredient KPV cream. Precision Pharmacy lists the concentration of its own product and directs patients to their dispensing label. {{cite:precision-kpv}}</p></aside>",
       "legacy_anchors": [
         "dosage-chart",
         "duration",
@@ -1089,5 +1121,5 @@
   ],
   "prose_reviewed": true,
   "guide_version": 2,
-  "guide_revision": "2026-12-02.1"
+  "guide_revision": "2026-12-04.1"
 }
