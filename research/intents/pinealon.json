@@ -11,7 +11,8 @@
     "primary-source-full-text",
     "food-supplement-registration",
     "clinicaltrials-gov",
-    "drugs-at-fda"
+    "drugs-at-fda",
+    "firsthand-community-posts"
   ],
   "scope": "Informational intent only. 'where can i buy pinealon' (People also ask) declined as commercial.",
   "thin_serp": false,
@@ -84,8 +85,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "clinical-evidence",
-      "heading": "Human evidence for memory, sleep and brain injury"
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "anchor": "community-reported-dosage"
     },
     {
       "query": "pinealon dosage",
@@ -336,7 +338,7 @@
       "source": "SERP result and snippet; fetch failed (socket hang up)"
     }
   ],
-  "information_gain": "Original human studies distinguish intact capsule counts from active EDR, the 74-person clinic comparison from the often-cited 72-person account, and Pinealon laboratory findings from those for Vesugen. Russian product certificates establish the three-year shelf life and the 10-day opened bottle rule. The clinic capsules contained 0.100 mg active substance per capsule. The 2015 paper instead gives the whole capsule mass.",
+  "information_gain": "Original human studies distinguish intact capsule counts from active EDR, the 74-person clinic comparison from the often-cited 72-person account, and Pinealon laboratory findings from those for Vesugen. Russian product certificates establish the three-year shelf life and the 10-day opened bottle rule. The clinic capsules contained 0.100 mg active substance per capsule. The 2015 paper instead gives the whole capsule mass. Two attributed firsthand accounts address the measured Reddit query. One distinguishes daily amounts from a cumulative total. The other shows how a nasal combination post can be misread as a Pinealon-specific dose.",
   "serp_format_rewarded": "The September SERP snapshot favored a definition and FAQ. The December refresh adds a route-specific evidence table, study-day graphic, storage lookup and a first-screen approval note.",
   "outline": [
     "quick-answer",
@@ -359,7 +361,7 @@
   "open_actions": [
     "Recheck new peer-reviewed controlled trials of memory, insomnia, interactions and long-term safety at the next refresh."
   ],
-  "research_checked": "2026-12-03",
+  "research_checked": "2026-12-04",
   "source_checks": [
     {
       "id": "pinealon-center-report",
@@ -445,6 +447,16 @@
       "id": "pinealon-locomotive-full",
       "url": "https://old.gerontology.ru/PDF_YG/AG_2012-25-01.pdf#page=57",
       "location": "Nazimko et al. 2012 locomotive study, complete journal article. Participants, working conditions and study design, pp. 57–62"
+    },
+    {
+      "id": "pinealon-peptideforum-2024",
+      "url": "https://www.reddit.com/r/PeptideForum/comments/1ficdc1/20_mg_pinealon_experience/",
+      "location": "September 16, 2024. Original post, opening paragraph and observations 1–5. The author later confirms their own use. Separate daily amounts from the intended total and record concurrent tirzepatide."
+    },
+    {
+      "id": "pinealon-biohackers-2026",
+      "url": "https://www.reddit.com/r/Biohackers/comments/1v7ilee/detailed_anecdotal_report_pinealon_semax_for/",
+      "location": "July 26, 2026. Original post, Regimen and Key Effects & Observations. One variable daily spray range for a two-product routine; no Pinealon-specific delivered amount. Semax, shift work and subjective observations."
     }
   ],
   "reader_followups": [
