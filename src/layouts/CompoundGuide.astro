@@ -78,7 +78,6 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
           {s.id === 'sources' && <>
             <p id="review-details">{credit ? <>Editorial review confirmed on <time datetime={credit.date}>{fmtDate(credit.date)}</time>.</> : 'This revision is awaiting editorial review.'}</p>
             <Sources sources={d.sources} />
-            <h3 id="changelog">What changed</h3><ul>{[...d.changelog].reverse().map(c => <li><time datetime={c.date}>{fmtDate(c.date)}</time> · {c.change}</li>)}</ul>
           </>}
         </section>)}
       </div>

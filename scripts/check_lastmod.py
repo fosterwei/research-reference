@@ -19,9 +19,8 @@ After a build this script fingerprints every page again and compares.
   Content unchanged            nothing to do.
   Record page changed          its changelog must carry a newer date than the
                                manifest recorded, otherwise the change is
-                               unrecorded and the build fails. Records print
-                               their own date on the page, so the changelog has
-                               to stay the single source of truth.
+                               unrecorded and the build fails. The changelog
+                               supplies each record's modification date.
   Manifest page changed        homepage, directories, trust pages and per-
                                compound calculators print no date; --write
                                stamps today's date for them.
@@ -50,7 +49,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 MANIFEST = ROOT / "research" / "lastmod.json"
 
-# Pages whose date comes from their own changelog, and which print it.
+# Pages whose modification date comes from their own changelog.
 RECORD_PREFIXES = ("/compounds/", "/stacks/", "/compare/", "/tools/", "/blog/")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
@@ -138,7 +137,7 @@ def main() -> int:
 
         if fp == known.get("hash"):
             if record and mod != known.get("lastmod"):
-                # A changelog entry always renders, so this should be impossible.
+                # Flag a date-only edit when the rendered content fingerprint is identical.
                 problems.append(f"{path}: changelog date moved to {mod} but the page did not change")
             elif not record and not mod:
                 problems.append(f"{path}: tracked date {known.get('lastmod')} missing from the sitemap")

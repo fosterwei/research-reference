@@ -300,13 +300,12 @@ const secs = [
   { id: 'sources', label: `Sources (${d.sources.length})`, group: 'Reference' },
   { id: 'card', label: 'Reference card', group: 'Reference' },
   ...(guides.length + inStacks.length + inComparisons.length + peerEntries.length > 0 ? [{ id: 'related', label: 'Related records', group: 'Reference' }] : []),
-  ...(d.changelog.length > 0 ? [{ id: 'changelog', label: 'What changed', group: 'Reference' }] : []),
 ];
 // Keep TOC order faithful to render order: method entries sit where the band renders.
 const tocBody = body.flatMap((b) => b.kind === 'method'
   ? [{ id: 'method-recon', label: 'Reconstitution mathematics', group: 'Method' }, { id: 'method-equipment', label: 'Equipment described in studies', group: 'Method' }, { id: 'method-coa', label: 'Reading a certificate of analysis', group: 'Method' }]
   : [{ id: b.id, label: b.label, group: b.group }]);
-const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sources', 'card', 'related', 'changelog'].includes(s.id))];
+const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sources', 'card', 'related'].includes(s.id))];
 ---
 <Base title={baseTitle} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={[jsonld, breadcrumbs, ...faqSchema]} siteSuffix={`${baseTitle} | ${SITE_NAME}`.length <= 60}>
   <Fragment slot="head">
@@ -326,9 +325,9 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
         {updated && <span class="pill">Updated <Fragment set:html={timeTag(updated)} /></span>}
         {brandAliases.length > 0 && <span class="pill dashed">Also: {brandAliases.join(', ')}</span>}
       </div>
-      {credit && <EditorialByline credit={credit} details="#changelog" />}
+      {credit && <EditorialByline credit={credit} details="/about#review" />}
       {!d.guide_revision && d.review?.reviewer && (
-        <p class="byline">Reviewed by <b>{d.review.reviewer_url ? <a href={d.review.reviewer_url} rel="nofollow noopener">{d.review.reviewer}</a> : d.review.reviewer}</b>, {d.review.reviewer_credential}<span class="sep">·</span>Last reviewed <Fragment set:html={timeTag(d.review.reviewed_at)} />{updated && updated !== d.review.reviewed_at && <><span class="sep">·</span>Updated <Fragment set:html={timeTag(updated)} /></>}<span class="sep">·</span><a href="#changelog">What changed</a></p>
+        <p class="byline">Reviewed by <b>{d.review.reviewer_url ? <a href={d.review.reviewer_url} rel="nofollow noopener">{d.review.reviewer}</a> : d.review.reviewer}</b>, {d.review.reviewer_credential}<span class="sep">·</span>Last reviewed <Fragment set:html={timeTag(d.review.reviewed_at)} />{updated && updated !== d.review.reviewed_at && <><span class="sep">·</span>Updated <Fragment set:html={timeTag(updated)} /></>}</p>
       )}
       {hasAnyEvidence && <EvidenceMix rows={fullRows} pubs={pubs} name={d.preferred_name} />}
       <aside class="glance-panel" aria-label="At a glance">
@@ -356,7 +355,7 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
             </div>
           )}
         </section>
-        {!d.guide_revision && <StatusBar review={d.review} status={d.status} sources={d.sources.length} updated={updated} />}
+        {!d.guide_revision && <StatusBar showChangelog={false} review={d.review} status={d.status} sources={d.sources.length} updated={updated} />}
         {intent?.decline_notice && <p class="lede">{intent.decline_notice}</p>}
         {quick
           ? <EditorialSection id={quick.id} heading={kwh(quick.heading)} lede={quick.lede} html={guideHtml(quick)} pending={quick.pending} addedAfterReview={(quick as any).added_after_review} />
@@ -453,9 +452,6 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
           </ul>
           <p class="lede">Browse <a href="/compounds">all compounds</a>, <a href="/stacks">stacks</a>, <a href="/compare">comparisons</a> and <a href="/tools">tools</a>.</p></section>
         )}
-        {d.changelog.length > 0 && <section id="changelog"><div><h2>Last reviewed and what changed</h2><p class="lede">Newest first. These are the record's own revision dates, and the same dates feed the sitemap.</p></div>{d.changelog.length > 3
-          ? <><ol class="changelog" reversed start={d.changelog.length}>{[...d.changelog].reverse().slice(0, 3).map((c) => <li><Fragment set:html={timeTag(c.date, c.date)} /> · {c.change}</li>)}</ol><details class="more-rows"><summary>Show all <b>{d.changelog.length}</b> changes</summary><ol class="changelog" reversed start={d.changelog.length - 3}>{[...d.changelog].reverse().slice(3).map((c) => <li><Fragment set:html={timeTag(c.date, c.date)} /> · {c.change}</li>)}</ol></details></>
-          : <ol class="changelog" reversed>{[...d.changelog].reverse().map((c) => <li><Fragment set:html={timeTag(c.date, c.date)} /> · {c.change}</li>)}</ol>}</section>}
       </div>
     </div>
   </article>

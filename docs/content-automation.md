@@ -143,8 +143,8 @@ python3 scripts/check_lastmod.py --write
 
 `check_lastmod.py` fingerprints every page in the sitemap and compares it with
 `research/lastmod.json`. A record page whose content changed needs a dated
-changelog entry, because that entry is its lastmod and is printed on the page;
-a cosmetic change can be accepted with `--trivial "reason"`, which keeps the
+changelog entry. Its date supplies lastmod. Compound pages keep the detailed
+entry in the editorial record. A cosmetic change can be accepted with `--trivial "reason"`, which keeps the
 date and logs why. Pages that print no date of their own, the hubs, trust
 pages and calculators, are stamped with today's date by `--write`. CI runs it
 without `--write` and fails when a page changed and its date did not.
