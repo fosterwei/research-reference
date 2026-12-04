@@ -40,11 +40,10 @@ Here it means:
 > Answer the query **in the searcher's own words**, from the evidence, and
 > state plainly when the evidence-based answer is that nothing was established.
 
-A page that says "no human trial has set an ipamorelin dose; here is what the
-two trials administered, and here is why that is not a recommendation" resolves
-the query better than a vendor's invented number, and it is the only version of
-the answer this site is permitted to publish. That is a content decision, not a
-compliance afterthought, and stages 3 and 5 below encode it.
+For dosage questions, give the route and the amounts the label or human study
+documents. Where those sources leave a priority route unanswered, research
+original community posts. Present any usable personal account or proposal with
+its own citation and visible provenance under [the community dose rules](content-contract.md#community-reported-doses-and-suggestions).
 
 ## Stages at a glance
 

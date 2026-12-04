@@ -272,17 +272,19 @@ def check_unclipped(record: dict, path: pathlib.Path, report: Report) -> None:
 
 
 def check_protocol(record: dict, path: pathlib.Path, report: Report) -> None:
-    """Require each practical row to cite a regulatory source backing a label row."""
+    """Check the provenance of label instructions, studied regimens and practical steps."""
     attributes = record.get("attributes")
     if not isinstance(attributes, dict) or not isinstance(attributes.get("protocol"), list):
         return
     claims = attributes["protocol"]
     sources = record.get("sources")
-    regulatory_ids = {
-        source["id"] for source in (sources if isinstance(sources, list) else [])
-        if isinstance(source, dict) and source.get("kind") == "regulatory"
+    source_kinds = {
+        source["id"]: source.get("kind") for source in (sources if isinstance(sources, list) else [])
+        if isinstance(source, dict)
         and isinstance(source.get("id"), str) and source["id"]
     }
+    regulatory_ids = {sid for sid, kind in source_kinds.items() if kind == "regulatory"}
+    community_ids = {sid for sid, kind in source_kinds.items() if kind == "community"}
     approved_label_ids = set()
     for claim in claims:
         if (isinstance(claim, dict) and claim.get("evidence_label") == "approved-label"
@@ -303,6 +305,8 @@ def check_protocol(record: dict, path: pathlib.Path, report: Report) -> None:
         ev = claim.get("evidence_label")
         refs = claim.get("source_ids")
         refs = {ref for ref in refs if isinstance(ref, str)} if isinstance(refs, list) else set()
+        if refs & community_ids:
+            report.error(path, f"{label} cites a community source; move that account to the community-reported dosage subsection")
         if ev == "editorial":
             if not refs & approved_label_ids:
                 report.error(path, f"{label} practical step or note must cite a regulatory source shared with an approved-label protocol row")
