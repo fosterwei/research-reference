@@ -19,10 +19,10 @@
   @media print { progress { display: none; } }
 </style>
 
-<script>
-  const bar = document.querySelector<HTMLProgressElement>('#reading-progress');
-  const page = document.scrollingElement;
-  if (bar && page) {
+<script is:inline>
+  {
+    const bar = document.getElementById('reading-progress');
+    const page = document.documentElement;
     const update = () => {
       const distance = page.scrollHeight - page.clientHeight;
       bar.hidden = distance <= 0;
