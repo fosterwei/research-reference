@@ -22,6 +22,7 @@ const canonical = new URL(path, Astro.site).toString();
 // Social cards are fetched by crawlers that do not resolve relative URLs.
 const ogImage = new URL(image, Astro.site).toString();
 const pageTitle = title.includes(SITE_NAME) || !siteSuffix ? title : `${title} | ${SITE_NAME}`;
+const showReadingProgress = ['/compounds/', '/compare/', '/stacks/', '/blog/'].some((prefix) => path.startsWith(prefix));
 ---
 <!doctype html>
 <html lang="en">
@@ -70,7 +71,7 @@ gtag('config', '${GA_MEASUREMENT_ID}');`} />
     <slot name="head" />
   </head>
   <body>
-    {path.startsWith('/compounds/') && <ReadingProgress />}
+    {showReadingProgress && <ReadingProgress />}
     <header class="site-head">
       <div class="wrap">
         <a class="brand" href="/">{SITE_NAME}</a>
