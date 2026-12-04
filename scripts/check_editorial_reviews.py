@@ -9,6 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def audit(record, document):
+    history_heading = re.search(r"<h[1-6]\b[^>]*>\s*(?:Last reviewed and )?What changed\s*</h[1-6]>", document, re.I)
+    if history_heading or 'href="#changelog"' in document:
+        return "internal revision history or its navigation is visible on a compound page"
     review = record["review"]
     date = review.get("editorial_review_confirmed_at")
     revision = record.get("guide_revision")

@@ -152,7 +152,6 @@ Order, with the component that renders each part:
 | 14 | Sources | `v2/Sources.astro` | non-empty |
 | 15 | Reference card | `v2/RefCard.astro` | always |
 | 16 | Related records | `.cards` | peers, stacks or comparisons exist |
-| 17 | Last reviewed and what changed | `.list` | changelog non-empty |
 
 The TOC is built from the same `secs` array that gates the sections. Adding a
 section means adding one entry there, nowhere else.
@@ -205,8 +204,7 @@ a value. Footer line states the row count and the dash convention.
 ### Status bar
 
 Full-width, 12 × 16 px padding, 15 px text, an inline SVG info glyph. Draft:
-warn colours, "Not yet reviewed." with the status in `<code>` and a link to
-`#changelog`. Reviewed: ok colours, reviewer name, credential and date. It is
+warn colours, "Not yet reviewed." with the status in `<code>`. Reviewed: ok colours, reviewer name, credential and date. It is
 never hidden; an unreviewed page must say so where a reader will see it.
 
 ### Method band
@@ -629,7 +627,7 @@ Readers should see only information that improves understanding or trust:
 - Limitations and open questions
 - Editorial owner and truthful review status
 - Evidence refresh and review dates
-- Method notes and change history
+- Method notes
 
 ## 12. Unified SEO and answer-engine standard
 
@@ -678,8 +676,8 @@ inference as interpretation rather than presenting it as a source finding.
 
 Use one canonical entity name and store aliases separately. Keep author,
 organization and reviewer identities truthful and consistent across pages.
-Display last evidence refresh, last reviewed date and what changed when those
-dates are available. `dateModified` changes only after a material update; it
+Display evidence refresh and review dates when available. Compound revision
+histories stay in the editorial record. `dateModified` changes only after a material update; it
 must not be refreshed simply to make a page appear new.
 
 ### 12.7 Machine-readable parity and crawlability

@@ -40,7 +40,7 @@ against the incumbent's 96.2% mean.
 | # | Section | Contents | Words | Source | Label |
 |---|---|---|---|---|---|
 | 1 | Snapshot | Reported dose ranges, routes, half-life, study durations, evidence tier | 120 | Per record | yes |
-| 2 | **Reviewed by** NEW | Reviewer name, credential, review date, link to changelog | 60 | Shared | — |
+| 2 | **Reviewed by** NEW | Reviewer name, credential, review date, LinkedIn profile | 60 | Shared | — |
 | 3 | What it is | Identity, class, aliases, what it has been studied for | 350 | Per record | yes |
 | 4 | **What the evidence shows** NEW | Evidence table: study, year, design, n, species, dose, route, duration, outcome, label | 600 | Per record | yes |
 | 5 | Doses reported in studies | Published dose ranges by route, with the study each comes from | 450 | Per record | yes |
@@ -65,7 +65,6 @@ against the incumbent's 96.2% mean.
 | 23 | Sources | Full citations, DOI or PubMed, publication dates | 300 | Per record | — |
 | 24 | **Reference card** NEW | Printable summary, generated not hand-made | 60 | Computed | — |
 | 25 | Related records | Internal links from the entity graph | 100 | Computed | — |
-| 26 | **Last reviewed and what changed** NEW | Revision history with dates | 80 | Per record | — |
 
 Total near 6,300 words when fully populated, against the incumbent's 5,484 on
 their strongest page.
