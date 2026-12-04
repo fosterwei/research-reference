@@ -10,7 +10,7 @@
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "h1": "GHK-Cu: topical evidence, injected use, the doses that circulate, side effects and what copper peptide research shows",
+  "h1": "GHK-Cu for Skin and Hair: Copper Peptide Benefits and Safety",
   "queries": [
     {
       "query": "ghk-cu",
@@ -22,8 +22,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHK-Cu is and how it acts"
+      "section": "quick-answer",
+      "heading": "What can a copper peptide serum do?"
     },
     {
       "query": "ghk-cu peptide",
@@ -35,8 +35,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHK-Cu is and how it acts"
+      "section": "quick-answer",
+      "heading": "What can a copper peptide serum do?"
     },
     {
       "query": "copper peptides",
@@ -48,9 +48,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Reported outcomes, not benefits. Every human study of GHK-Cu is topical; the injected use that dominates searches has no human study at all."
+      "section": "clinical-evidence",
+      "heading": "Human evidence for wrinkles, hair and wound healing"
     },
     {
       "query": "ghk-cu dosage",
@@ -62,9 +61,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "study_doses",
-      "heading": "What doses did studies use?",
-      "boundary": "The only doses in studies are topical concentrations and animal doses. No human study has tested injected GHK-Cu; the 1 to 2 milligram figures that circulate come from communities and clinics."
+      "section": "dosage",
+      "heading": "Dosage chart for topical GHK-Cu studies",
+      "boundary": "Serum concentrations and the fully attributed human study schedules are separate from injection; the calculator performs arithmetic on entered values."
     },
     {
       "query": "ghk-cu reddit",
@@ -76,8 +75,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "Human evidence for wrinkles, hair and wound healing"
     },
     {
       "query": "ghk-cu copper peptide",
@@ -89,8 +88,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHK-Cu is and how it acts"
+      "section": "quick-answer",
+      "heading": "What can a copper peptide serum do?"
     },
     {
       "query": "ghk-cu before and after",
@@ -102,8 +101,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "timeline",
+      "heading": "How long before a visible change?"
     },
     {
       "query": "ghk-cu injection",
@@ -116,7 +115,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "reconstitution",
-      "heading": "Reconstituting GHK-Cu: concentrations for common vial sizes"
+      "heading": "Product formats, serum strengths and reconstitution",
+      "boundary": "Serum concentrations and the fully attributed human study schedules are separate from injection; the calculator performs arithmetic on entered values."
     },
     {
       "query": "ghk-cu serum",
@@ -128,8 +128,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "dosage-chart",
-      "heading": "GHK-Cu dosage chart: topical trials versus injected use"
+      "section": "dosage",
+      "heading": "Dosage chart for topical GHK-Cu studies",
+      "boundary": "Serum concentrations and the fully attributed human study schedules are separate from injection; the calculator performs arithmetic on entered values."
     },
     {
       "query": "ghk-cu side effects",
@@ -141,8 +142,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects have been reported?"
+      "section": "safety",
+      "heading": "Side effects, skin irritation and stacking"
     },
     {
       "query": "ghk-cu benefits",
@@ -154,8 +155,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?"
+      "section": "clinical-evidence",
+      "heading": "Human evidence for wrinkles, hair and wound healing"
     },
     {
       "query": "ghk-cu hair growth",
@@ -168,8 +169,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does GHK-Cu regrow hair?",
-      "answer": "Copper peptides have small topical studies and animal work on follicles; the indexed scalp study measured flaking with GHK-Cu among several ingredients. No trial shows regrowth from injected GHK-Cu."
+      "heading": "Does GHK-Cu regrow scalp hair?"
     },
     {
       "query": "ghk-cu vs bpc-157",
@@ -181,8 +181,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "GHK-Cu vs BPC-157, TB-500 and KPV"
+      "section": "comparisons",
+      "heading": "GHK-Cu vs other peptides and skincare products"
     },
     {
       "query": "ghk-cu injection dosage",
@@ -194,9 +194,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "GHK-Cu dosage chart: topical trials versus injected use",
-      "boundary": "No injected dose has been studied in people."
+      "section": "dosage",
+      "heading": "Dosage chart for topical GHK-Cu studies",
+      "boundary": "Serum concentrations and the fully attributed human study schedules are separate from injection; the calculator performs arithmetic on entered values."
     },
     {
       "query": "ghk-cu half life",
@@ -209,49 +209,27 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What happens after a dose, and what people report over weeks"
+      "heading": "How long before a visible change?"
     }
   ],
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
-    "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
     "reconstitution",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "storage",
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "competitors": [
     {
       "url": "https://www.peptidedosingprotocols.com/protocol/ghk-cu",
@@ -276,6 +254,21 @@
       "source": "SERP top result, not fetched"
     }
   ],
-  "information_gain": "The only page that tabulates GHK-Cu's human studies and shows that every one is topical, sets injected use against that record explicitly, gives the reconstitution arithmetic for the milligram-scale vials people actually buy, and lists the copper-balance measures a repeated injection would call for. The topical-versus-injected distinction is stated in a table, not a paragraph.",
-  "serp_format_rewarded": "Long-form explainer; Wikipedia and one PMC review rank; the injected-use question is answered only by vendors and clinics"
+  "information_gain": "Compares 12-week eyebrow data with facial wrinkle, laser and ulcer outcomes. Separates the 50-person scalp mixture from single-agent systemic injection. Provides storage and compatibility for identifiable cosmetic products.",
+  "serp_format_rewarded": "Long-form explainer; Wikipedia and one PMC review rank; the injected-use question is answered only by vendors and clinics",
+  "updated": "2026-12-02",
+  "sources_checked": [
+    "https://so09.tci-thaijo.org/index.php/PMR/article/download/9318/5826#page=5",
+    "https://doi.org/10.4172/2329-8847.1000166",
+    "https://doi.org/10.1046/j.1524-475X.1994.20406.x",
+    "https://doi.org/10.1111/jocd.70993",
+    "https://clinicaltrials.gov/study/NCT07437586",
+    "https://www.fda.gov/media/94155/download#page=1",
+    "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K953853",
+    "https://theordinary.com/en-us/multi-peptide-copper-peptides-1-serum-100625.html",
+    "https://theordinary.com/en-us/faq.html",
+    "https://www.naturalorganicskincare.com/products/copper-peptide-regenerating-serum-booster",
+    "https://pubmed.ncbi.nlm.nih.gov/20703511/"
+  ]
 }

@@ -3,10 +3,10 @@
   "title": "Selank vs Semax",
   "slug": "selank-vs-semax",
   "status": "draft",
-  "summary": "Selank and semax are Russian peptides built the same way: a short active fragment with the tripeptide Pro-Gly-Pro attached to slow its breakdown. Semax starts from a fragment of ACTH and was tested in acute stroke, optic-nerve disease, motor neurone disease and attention; selank starts from a fragment of the immune peptide tuftsin and was tested in generalised anxiety and neurasthenia, against or alongside a benzodiazepine. The trials are small, run from 27 to 60 people, and have not been replicated outside Russia. One study has given both to the same people: a 2020 functional-MRI study in 52 healthy participants that found shared and distinct effects on amygdala connectivity. Both are registered medicines in Russia and approved nowhere else, and the forms sold in the West, N-acetyl semax amidate and N-acetyl selank amidate, are modified molecules that no trial has tested.",
+  "summary": "Selank and semax are Russian peptides built the same way: a short active fragment with the tripeptide Pro-Gly-Pro attached to slow its breakdown. Semax starts from a fragment of ACTH and was tested in acute stroke, optic-nerve disease, motor neurone disease and attention; selank starts from a fragment of the immune peptide tuftsin and was tested in generalised anxiety and neurasthenia, against or alongside a benzodiazepine. The studies cover different diagnoses. The Semax rehabilitation study enrolled 110 people after stroke. In a separate 2020 brain-scan study, 52 healthy volunteers received either Semax, Selank or placebo. Researchers found shared and distinct changes in brain connectivity. Both are registered medicines in Russia and approved nowhere else, and the forms sold in the West, N-acetyl semax amidate and N-acetyl selank amidate, are modified molecules that no trial has tested.",
   "seo": {
     "title": "Selank vs Semax: Trials, Shared Design, and What Is Sold",
-    "description": "Selank vs semax: one study has given both to the same people. What each was tested for, the design they share, and why the forms sold in the West are untested."
+    "description": "Compare Selank and Semax in clinical studies, including separate groups in a brain-scan study of 52 healthy adults and Semax research in stroke recovery."
   },
   "attributes": {
     "head_to_head": [
@@ -81,14 +81,14 @@
         "plain": "In a 2008 randomized trial of 30 people with anxiety, a blood measure rose during Selank treatment and tracked anxiety more closely, mostly in generalized anxiety disorder. Semax was not tested."
       },
       {
-        "value": "Clinical trial, humans, n=43, 2018: Administration of semax, regardless of the timing of rehabilitation, increased BDNF plasma levels which remained high during the whole study period.",
+        "value": "Gusev and colleagues followed 110 people after ischemic stroke for five months. Blood BDNF rose in participants receiving Semax. The study did not include a Selank group.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-29798983"
         ],
-        "source_excerpt": "Administration of semax, regardless of the timing of rehabilitation, increased BDNF plasma levels which remained high during the whole study period.",
-        "drafting": "extractive",
-        "plain": "In a 2018 clinical trial of 43 patients in rehabilitation after stroke, Semax raised blood BDNF (a nerve growth factor), which stayed high throughout the study. Selank was not tested."
+        "drafting": "editorial",
+        "plain": "Gusev and colleagues followed 110 people after ischemic stroke for five months. Blood BDNF rose in participants receiving Semax. The study did not include a Selank group. The December 2, 2026 cohort correction awaits editorial review.",
+        "added_after_review": "2026-12-02"
       },
       {
         "value": "Randomized controlled trial, humans, n=27, 2007: However, 1% semax significantly improves the total estimate of life quality due to the improvement of emotional state and motivation in MND patients with the maximal effect on day 10.",
@@ -123,7 +123,7 @@
     {
       "id": "pmid-29798983",
       "title": "[Semax in the rehabilitation of patients after ischemic stroke].",
-      "url": "https://europepmc.org/article/MED/29798983",
+      "url": "https://www.mediasphera.ru/issues/zhurnal-nevrologii-i-psikhiatrii-im-s-s-korsakova-2/2018/3-2/1199772982018032061",
       "published": "2018-01-01",
       "kind": "peer-reviewed"
     },
@@ -211,7 +211,7 @@
     },
     {
       "question": "Can you take semax and selank together?",
-      "answer": "No study has given both to the same person. They are sold together as a combined nasal spray and stacked routinely on forums; the rationale is that one calms and one activates. The one relevant consideration nobody discusses is that both end in the same active tripeptide, so taking both means more of that fragment."
+      "answer": "The 2020 imaging study gave each participant Semax, Selank or placebo in separate groups. It did not test taking both together. That leaves the safety and effects of the combination uncertain."
     },
     {
       "question": "Are they legal?",
@@ -231,7 +231,7 @@
     },
     {
       "question": "Does semax raise BDNF?",
-      "answer": "A 2018 study in 43 people undergoing stroke rehabilitation reported that plasma BDNF rose after semax and stayed raised for the whole study period, regardless of when rehabilitation started. That is a blood measurement in people recovering from a stroke; whether it corresponds to anything in a healthy person is untested."
+      "answer": "A 2018 study followed 110 people recovering from ischemic stroke. Participants receiving Semax showed an increase in blood BDNF, a protein involved in nerve-cell growth. These results do not establish a benefit in healthy people. The cohort size was corrected on December 2, 2026, after editorial review."
     },
     {
       "question": "How do they compare with noopept?",
@@ -278,6 +278,10 @@
     {
       "date": "2026-11-08",
       "change": "Added 35 numbered citation marks to the written sections, each linking a stated finding to the paper it comes from. Sentences that are the page's own reasoning, general background or regulatory status remain unmarked."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Corrected the stroke rehabilitation cohort to 110 participants, including 43 men, and clarified that volunteers in the MRI study received Semax, Selank or placebo in separate groups. The corrections to the summary, human study table, evidence card and FAQ await editorial review."
     }
   ],
   "sides": [
@@ -288,13 +292,15 @@
     {
       "id": "quick-answer",
       "heading": "The comparison in two minutes",
-      "html": "<p><strong>Same family, different jobs.</strong> Both were made in Russia by taking a short active fragment of a natural peptide and attaching the tripeptide <b>Pro-Gly-Pro</b> to stop enzymes destroying it.{{cite:pmid-25850296}} Semax starts from a fragment of ACTH; selank from a fragment of the immune peptide tuftsin.</p><p><strong>What each was tested for.</strong> Semax in acute stroke, optic-nerve disease, motor neurone disease and attention.{{cite:pmid-11517472}}{{cite:pmid-10741256}}{{cite:pmid-18379501}} Selank in generalised anxiety and neurasthenia, usually against or alongside a benzodiazepine.{{cite:pmid-18454096}}{{cite:pmid-26356395}} The trials are Russian, small, and run from 27 to 60 people.</p><p><strong>They have been compared once.</strong> A 2020 study gave semax, selank or placebo to <b>52 healthy participants</b> and scanned them.{{cite:pmid-32342318}} It found shared and distinct effects on connectivity between the amygdala and the right temporal cortex.{{cite:pmid-32342318}} It measured brains, not symptoms.</p><p><strong>What people actually buy is not what was studied.</strong> The Western market sells <b>N-acetyl semax amidate</b> and <b>N-acetyl selank amidate</b>, modified versions with no trial evidence of their own.</p><p><strong>Status.</strong> Registered medicines in Russia. Approved nowhere else, and sold elsewhere as research chemicals.</p>"
+      "html": "<p><strong>Same family, different jobs.</strong> Both were made in Russia by taking a short active fragment of a natural peptide and attaching the tripeptide <b>Pro-Gly-Pro</b> to stop enzymes destroying it.{{cite:pmid-25850296}} Semax starts from a fragment of ACTH; selank from a fragment of the immune peptide tuftsin.</p><p><strong>What each was tested for.</strong> Semax in acute stroke, optic-nerve disease, motor neurone disease and attention.{{cite:pmid-11517472}}{{cite:pmid-10741256}}{{cite:pmid-18379501}} Selank in generalised anxiety and neurasthenia, usually against or alongside a benzodiazepine.{{cite:pmid-18454096}}{{cite:pmid-26356395}} The stroke rehabilitation study enrolled 110 people.{{cite:pmid-29798983}}</p><p><strong>They have been compared once.</strong> A 2020 study gave semax, selank or placebo to <b>52 healthy participants</b> and scanned them.{{cite:pmid-32342318}} It found shared and distinct effects on connectivity between the amygdala and the right temporal cortex.{{cite:pmid-32342318}} It measured brains, not symptoms.</p><p><strong>What people actually buy is not what was studied.</strong> The Western market sells <b>N-acetyl semax amidate</b> and <b>N-acetyl selank amidate</b>, modified versions with no trial evidence of their own.</p><p><strong>Status.</strong> Registered medicines in Russia. Approved nowhere else, and sold elsewhere as research chemicals.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "no-head-to-head",
-      "heading": "The one study that gave both to the same people",
-      "lede": "It ranks seventh for this query and no page above it mentions it.",
-      "html": "<p>In 2020 a Russian group gave a single injection of semax, of selank, or of placebo to 52 healthy volunteers and performed resting-state functional MRI three times: before, five minutes after, and twenty minutes after. The regions chosen were the amygdala, which governs anxiety, and the dorsolateral prefrontal cortex, which governs working memory.{{cite:pmid-32342318}}</p><p>The result was a difference in connectivity between the right amygdala and a region spanning the fusiform, inferior and middle temporal and parahippocampal gyri, with what the authors describe as both general and specific effects of the two compounds.{{cite:pmid-32342318}} In plain terms: the two peptides did partly the same thing and partly different things to a brain circuit, within twenty minutes, in healthy people.</p><p>What it does not tell you is whether either helps anyone. Connectivity in a scanner is not anxiety, attention or recovery from a stroke, the study was single-dose, and the participants were healthy. It is the only human comparison that exists, and it is a mechanism study.</p><p>Beyond it, the studies naming both compounds are animal work: a toxicity screen in mouse embryonic stem cells, and a rat study of the shared tripeptide described below.{{cite:pmid-29063333}}{{cite:pmid-25850296}}</p>"
+      "heading": "What did the Semax, Selank and placebo groups show?",
+      "lede": "Researchers compared three separate groups of healthy volunteers during one scanning session.",
+      "html": "<p>In 2020 a Russian group gave one intranasal dose of Semax, Selank or placebo to 52 healthy volunteers and performed resting-state functional MRI three times: before, five minutes after, and twenty minutes after. The regions chosen were the amygdala, which governs anxiety, and the dorsolateral prefrontal cortex, which governs working memory.{{cite:pmid-32342318}}</p><p>The result was a difference in connectivity between the right amygdala and a region spanning the fusiform, inferior and middle temporal and parahippocampal gyri, with what the authors describe as both general and specific effects of the two compounds.{{cite:pmid-32342318}} In plain terms: the two peptides did partly the same thing and partly different things to a brain circuit, within twenty minutes, in healthy people.</p><p>What it does not tell you is whether either helps anyone. Connectivity in a scanner is not anxiety, attention or recovery from a stroke, the study was single-dose, and the participants were healthy. It is the only human comparison that exists, and it is a mechanism study.</p><p>Beyond it, the studies naming both compounds are animal work: a toxicity screen in mouse embryonic stem cells, and a rat study of the shared tripeptide described below.{{cite:pmid-29063333}}{{cite:pmid-25850296}}</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "shared-design",
@@ -305,7 +311,8 @@
       "id": "trials-table",
       "heading": "What each one was tested for, and in whom",
       "lede": "Two literatures that do not overlap, both small, both Russian.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Human studies of each compound in this record's ledger.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Study</th><th scope=\"col\">People</th><th scope=\"col\">Condition</th><th scope=\"col\">Reported result</th></tr></thead><tbody><tr><td><b>Selank</b></td><td>Medvedev 2015, randomised</td><td>30</td><td>Anxiety disorders</td><td>Efficacy and fewer side effects as an add-on to phenazepam, with better quality of life{{cite:pmid-26356395}}</td></tr><tr><td>Selank</td><td>Medvedev 2014</td><td>60</td><td>Anxiety disorders</td><td>Compared with phenazepam for efficacy and tolerability{{cite:pmid-25176261}}</td></tr><tr><td>Selank</td><td>Zozulia 2008, randomised</td><td>30</td><td>Generalised anxiety and neurasthenia</td><td>Effects strongest in generalised anxiety disorder{{cite:pmid-18454096}}</td></tr><tr><td><b>Semax</b></td><td>Gusev 1997, controlled</td><td>30</td><td>Acute ischaemic stroke</td><td>Faster regression of focal neurological deficit{{cite:pmid-11517472}}</td></tr><tr><td>Semax</td><td>Gusev 2018</td><td>43</td><td>Stroke rehabilitation</td><td>Plasma BDNF rose and stayed raised throughout{{cite:pmid-29798983}}</td></tr><tr><td>Semax</td><td>Serdiuk 2007, randomised</td><td>27</td><td>Motor neurone disease</td><td>Better emotional state and motivation, peaking at day 10{{cite:pmid-18379501}}</td></tr><tr><td>Semax</td><td>Polunin 2000, controlled</td><td>Not stated</td><td>Optic-nerve disease</td><td>Faster and greater recovery of visual function{{cite:pmid-10741256}}</td></tr><tr><td><b>Both</b></td><td>Panikratova 2020</td><td>52 healthy</td><td>None; mechanism</td><td>Shared and distinct effects on amygdala connectivity{{cite:pmid-32342318}}</td></tr></tbody></table></div></div><p>A fourth selank row stood here until 2026-09-24, citing a 2012 case series in obsessive-compulsive disorder. The paper behind it is about low-dose lithium augmentation in venlafaxine-resistant depression and does not concern selank; the compound's record had matched it by alias and this page repeated the attribution. Both are corrected, and no study of selank in obsessive-compulsive disorder is indexed.</p><p>Three things are worth noticing. The trials are small, the largest being 60 people. They are almost all Russian, published in Russian-language journals, and have not been replicated elsewhere. And they test conditions almost nobody buying these peptides has: the anxiety trials enrolled diagnosed anxiety disorders, and the semax trials enrolled people who had just had a stroke.</p><p>Each compound's full record, with its dosing detail, is here: <a href=\"/compounds/selank\">selank</a> and <a href=\"/compounds/semax\">semax</a>.</p>"
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Human studies of each compound in this record's ledger.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Study</th><th scope=\"col\">People</th><th scope=\"col\">Condition</th><th scope=\"col\">Reported result</th></tr></thead><tbody><tr><td><b>Selank</b></td><td>Medvedev 2015, randomised</td><td>30</td><td>Anxiety disorders</td><td>Efficacy and fewer side effects as an add-on to phenazepam, with better quality of life{{cite:pmid-26356395}}</td></tr><tr><td>Selank</td><td>Medvedev 2014</td><td>60</td><td>Anxiety disorders</td><td>Compared with phenazepam for efficacy and tolerability{{cite:pmid-25176261}}</td></tr><tr><td>Selank</td><td>Zozulia 2008, randomised</td><td>30</td><td>Generalised anxiety and neurasthenia</td><td>Effects strongest in generalised anxiety disorder{{cite:pmid-18454096}}</td></tr><tr><td><b>Semax</b></td><td>Gusev 1997, controlled</td><td>30</td><td>Acute ischaemic stroke</td><td>Faster regression of focal neurological deficit{{cite:pmid-11517472}}</td></tr><tr><td>Semax</td><td>Gusev 2018</td><td>110 (43 men, 67 women)</td><td>Stroke rehabilitation</td><td>Plasma BDNF rose and stayed raised throughout{{cite:pmid-29798983}}</td></tr><tr><td>Semax</td><td>Serdiuk 2007, randomised</td><td>27</td><td>Motor neurone disease</td><td>Better emotional state and motivation, peaking at day 10{{cite:pmid-18379501}}</td></tr><tr><td>Semax</td><td>Polunin 2000, controlled</td><td>Not stated</td><td>Optic-nerve disease</td><td>Faster and greater recovery of visual function{{cite:pmid-10741256}}</td></tr><tr><td><b>Both</b></td><td>Panikratova 2020</td><td>52 healthy</td><td>None; mechanism</td><td>Shared and distinct effects on amygdala connectivity{{cite:pmid-32342318}}</td></tr></tbody></table></div></div><p>A fourth selank row stood here until 2026-09-24, citing a 2012 case series in obsessive-compulsive disorder. The paper behind it is about low-dose lithium augmentation in venlafaxine-resistant depression and does not concern selank; the compound's record had matched it by alias and this page repeated the attribution. Both are corrected, and no study of selank in obsessive-compulsive disorder is indexed.</p><p>Three things are worth noticing. The trials are small, the largest being 60 people. They are almost all Russian, published in Russian-language journals, and have not been replicated elsewhere. And they test conditions almost nobody buying these peptides has: the anxiety trials enrolled diagnosed anxiety disorders, and the semax trials enrolled people who had just had a stroke.</p><p>Each compound's full record, with its dosing detail, is here: <a href=\"/compounds/selank\">selank</a> and <a href=\"/compounds/semax\">semax</a>.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "forms",

@@ -6,50 +6,40 @@
     "GHK Cu",
     "GHK-copper",
     "copper tripeptide-1",
-    "glycyl-L-histidyl-L-lysine"
+    "glycyl-L-histidyl-L-lysine copper complex"
   ],
   "slug": "ghk-cu",
   "status": "draft",
   "evidence_tier": "human-clinical-trial",
-  "summary": "GHK-Cu is a peptide in the repair & anti inflammatory class (copper-binding tripeptide; wound-healing and gene-expression effects reported). Europe PMC indexes 169 publications naming it or a listed alias in a title or abstract, including 1 randomized controlled trials and 0 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "GHK-Cu, or copper tripeptide-1, is used in topical skincare. Small human studies report changes in facial wrinkles and eyebrow hair counts. Those outcomes depend on the tested formula, body area and duration.",
   "seo": {
-    "title": "GHK-Cu: Topical Evidence, Injected Use, Doses, Side Effects",
-    "description": "GHK-Cu: topical trials versus injected use, doses that circulate, side effects, copper cautions, and comparison with BPC-157 and TB-500."
+    "title": "GHK-Cu for Skin and Hair: Copper Peptide Benefits and Safety",
+    "description": "Compare GHK-Cu studies for wrinkles, brows and scalp hair. Check serum storage, skincare compatibility and the human evidence for copper peptide injections."
   },
   "attributes": {
     "routes_studied": [
       {
-        "value": "Animal study, mice, 2024: administration by intranasal route reported. Male and female 5xFAD transgenic mice on the C57BL/6J background at 4 months of age were given 15 mg/kg GHK-Cu intranasally 3 times per week for 3 months until 7 months of age.",
-        "evidence_label": "animal-preclinical",
+        "value": "Human facial wrinkle and eyebrow studies evaluated topical formulations. A scalp injection series used a mixture of ingredients that included copper tripeptide-1.",
+        "plain": "Human facial wrinkle and eyebrow studies evaluated topical formulations. A scalp injection series used a mixture of ingredients that included copper tripeptide-1.",
         "source_ids": [
-          "pmid-40766919"
+          "bo-eyebrow-2026",
+          "badenhorst-2016",
+          "ghk-scalp-combination"
         ],
-        "source_excerpt": "Male and female 5xFAD transgenic mice on the C57BL/6J background at 4 months of age were given 15 mg/kg GHK-Cu intranasally 3 times per week for 3 months until 7 months of age.",
-        "drafting": "extractive",
-        "plain": "In 5xFAD mice (bred to develop Alzheimer-like changes; 2024), GHK-Cu was given into the nose at 15 mg/kg 3 times a week for 3 months, from 4 to 7 months of age."
-      },
-      {
-        "value": "Animal study, mice, 2024: administration by topical route reported. Copper peptides (GHK-Cu) are a powerful hair growth promoter with minimal side effects when compared with minoxidil and finasteride; however, challenges in delivering GHK-Cu topically limits their non-invasive applications.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-38026438"
-        ],
-        "source_excerpt": "Copper peptides (GHK-Cu) are a powerful hair growth promoter with minimal side effects when compared with minoxidil and finasteride; however, challenges in delivering GHK-Cu topically limits their non-invasive applications.",
-        "drafting": "extractive",
-        "plain": "Background: A 2024 mouse study of a skin-applied microemulsion notes that GHK-Cu is described as a strong hair growth promoter with minimal side effects compared with minoxidil and finasteride, but is hard to deliver through the skin."
-      },
-      {
-        "value": "Animal study, mice, 2022: administration by intraperitoneal route reported. GHK-Cu was injected intraperitoneally at doses of 0.2, 2 and 20 μg/g/day in 100 µl of saline on alternative days from the 1st day after CS exposure.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-35936787"
-        ],
-        "source_excerpt": "GHK-Cu was injected intraperitoneally at doses of 0.2, 2 and 20 μg/g/day in 100 µl of saline on alternative days from the 1st day after CS exposure.",
-        "drafting": "extractive",
-        "plain": "In mice exposed to cigarette smoke (2022), GHK-Cu was injected into the belly cavity at 0.2, 2 or 20 μg/g/day in 100 µl of saline every other day from the first day of exposure."
+        "drafting": "editorial",
+        "evidence_label": "observational-human"
       }
     ],
     "study_doses": [
+      {
+        "value": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
+        "plain": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
+        "source_ids": [
+          "bo-eyebrow-2026"
+        ],
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial"
+      },
       {
         "value": "Animal study, mice, 2024: doses stated in the abstract: 15 mg/kg. Male and female 5xFAD transgenic mice on the C57BL/6J background at 4 months of age were given 15 mg/kg GHK-Cu intranasally 3 times per week for 3 months until 7 months of age.",
         "evidence_label": "animal-preclinical",
@@ -61,168 +51,90 @@
         "plain": "In male and female 5xFAD mice (an Alzheimer model; 2024), GHK-Cu was given into the nose at 15 mg/kg 3 times a week for 3 months."
       }
     ],
-    "escalation_schedules": [
-      {
-        "value": "In vitro study, humans, 1981: The interaction between Cu(II) and the growth-modulating tripeptide glycyl-L-histidyl-L-lysine in the presence and absence of L-histidine was investigated by potentiometric titration and visible-absorption spectrophotometry at 25 degrees C in 0.15 M-NaCl.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-7340824"
-        ],
-        "source_excerpt": "The interaction between Cu(II) and the growth-modulating tripeptide glycyl-L-histidyl-L-lysine in the presence and absence of L-histidine was investigated by potentiometric titration and visible-absorption spectrophotometry at 25 degrees C in 0.15 M-NaCl.",
-        "drafting": "extractive",
-        "plain": "In a 1981 lab chemistry study, researchers measured how copper(II) binds the tripeptide GHK, with and without histidine, at 25 degrees C in 0.15 M salt solution. It reports no dosing schedule."
-      }
-    ],
+    "escalation_schedules": [],
     "interactions": [
       {
-        "value": "Human study, humans, 2026: The present study aims to explore the skin protective effects of a novel extract of ferment in combination with copper tripeptide-1 GHK-Cu from an anti-inflammation perspective.",
-        "evidence_label": "observational-human",
+        "value": "The Ordinary recommends separating its copper peptide serum from retinoids, direct acids and strong antioxidants such as vitamin C in the same routine.",
+        "plain": "The Ordinary recommends separating its copper peptide serum from retinoids, direct acids and strong antioxidants such as vitamin C in the same routine.",
         "source_ids": [
-          "pmid-42573538"
+          "ordinary-serum"
         ],
-        "source_excerpt": "The present study aims to explore the skin protective effects of a novel extract of ferment in combination with copper tripeptide-1 GHK-Cu from an anti-inflammation perspective.",
-        "drafting": "extractive",
-        "plain": "Background: A 2026 study set out to test the skin-protective, anti-inflammatory effects of a bacterial ferment extract combined with GHK-Cu (copper tripeptide-1). The excerpt states the aim, not a result."
-      },
-      {
-        "value": "Animal study, rats, 2026: Three independent reviewers searched the PubMed database using permutations of peptide search terms (BPC-157, TB-500, CJC-1295, MK-677 [ibutamoren], ipamorelin, and GHK-Cu) combined with musculoskeletal tissue search terms (bone, fracture, muscle, tendon, ligament, meniscus, and cartilage) following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42578445"
-        ],
-        "source_excerpt": "Three independent reviewers searched the PubMed database using permutations of peptide search terms (BPC-157, TB-500, CJC-1295, MK-677 [ibutamoren], ipamorelin, and GHK-Cu) combined with musculoskeletal tissue search terms (bone, fracture, muscle, tendon, ligament, meniscus, and cartilage) following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines.",
-        "drafting": "extractive",
-        "plain": "Background: A 2026 systematic review, drawing largely on animal (rat) research, searched PubMed for BPC-157, TB-500, CJC-1295, MK-677, ipamorelin and GHK-Cu in bone, muscle, tendon, ligament and cartilage. The excerpt describes the method only."
-      },
-      {
-        "value": "In vitro study, 2023: Anionic (AL) and cationic (CL) hydrogenated lecithin-based liposomes were obtained as GHK-Cu skin delivery systems using the thin-film hydration method combined with freeze-thaw cycles and the extrusion process.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-37896245"
-        ],
-        "source_excerpt": "Anionic (AL) and cationic (CL) hydrogenated lecithin-based liposomes were obtained as GHK-Cu skin delivery systems using the thin-film hydration method combined with freeze-thaw cycles and the extrusion process.",
-        "drafting": "extractive",
-        "plain": "In a 2023 lab study, researchers made negatively and positively charged lecithin liposomes (tiny fat bubbles) as carriers to deliver GHK-Cu into skin."
-      },
-      {
-        "value": "In vitro study, humans, 1981: The interaction between Cu(II) and the growth-modulating tripeptide glycyl-L-histidyl-L-lysine in the presence and absence of L-histidine was investigated by potentiometric titration and visible-absorption spectrophotometry at 25 degrees C in 0.15 M-NaCl.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-7340824"
-        ],
-        "source_excerpt": "The interaction between Cu(II) and the growth-modulating tripeptide glycyl-L-histidyl-L-lysine in the presence and absence of L-histidine was investigated by potentiometric titration and visible-absorption spectrophotometry at 25 degrees C in 0.15 M-NaCl.",
-        "drafting": "extractive",
-        "plain": "In a 1981 lab chemistry study, researchers measured how copper(II) binds the tripeptide GHK, with and without the amino acid histidine, at 25 degrees C in 0.15 M salt solution."
+        "drafting": "editorial",
+        "evidence_label": "editorial"
       }
     ],
     "exclusion_criteria": [],
     "adverse_events": [
       {
-        "value": "Animal study, mice, 2024: Copper peptides (GHK-Cu) are a powerful hair growth promoter with minimal side effects when compared with minoxidil and finasteride; however, challenges in delivering GHK-Cu topically limits their non-invasive applications.",
-        "evidence_label": "animal-preclinical",
+        "value": "The split-brow study recorded no local skin reactions or adverse events in 18 adults over 12 weeks. This sample is too small to establish the rate of uncommon effects.",
+        "plain": "The split-brow study recorded no local skin reactions or adverse events in 18 adults over 12 weeks. This sample is too small to establish the rate of uncommon effects.",
         "source_ids": [
-          "pmid-38026438"
+          "bo-eyebrow-2026"
         ],
-        "source_excerpt": "Copper peptides (GHK-Cu) are a powerful hair growth promoter with minimal side effects when compared with minoxidil and finasteride; however, challenges in delivering GHK-Cu topically limits their non-invasive applications.",
-        "drafting": "extractive",
-        "plain": "Background: A 2024 mouse study notes that GHK-Cu is described as a hair growth promoter with minimal side effects compared with minoxidil and finasteride. The excerpt gives no measured side-effect data."
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial"
+      },
+      {
+        "value": "FDA identifies potential immune reactions from aggregates and other peptide impurities for injectable GHK-Cu and notes limited human safety information.",
+        "plain": "FDA identifies potential immune reactions from aggregates and other peptide impurities for injectable GHK-Cu and notes limited human safety information.",
+        "source_ids": [
+          "ghk-fda-injectable"
+        ],
+        "drafting": "editorial",
+        "evidence_label": "editorial"
       }
     ],
-    "biomarkers_monitored": [
+    "biomarkers_monitored": [],
+    "reported_timelines": [
       {
-        "value": "Human study, humans, 2026: The combination outperformed TBFE or GHK-Cu alone in inhibiting secretion of inflammatory cytokines by lipopolysaccharide-stimulated macrophages.",
-        "evidence_label": "observational-human",
+        "value": "At baseline and weeks 4, 8 and 12, the brow study photographed the same area. Hair count differed significantly between sides only at the week-12 measurement.",
+        "plain": "At baseline and weeks 4, 8 and 12, the brow study photographed the same area. Hair count differed significantly between sides only at the week-12 measurement.",
         "source_ids": [
-          "pmid-42573538"
+          "bo-eyebrow-2026"
         ],
-        "source_excerpt": "The combination outperformed TBFE or GHK-Cu alone in inhibiting secretion of inflammatory cytokines by lipopolysaccharide-stimulated macrophages.",
-        "drafting": "extractive",
-        "plain": "In a 2026 lab study using immune cells (macrophages) stimulated to cause inflammation, a ferment extract combined with GHK-Cu cut release of inflammatory signals more than either ingredient alone."
-      },
-      {
-        "value": "Human study, humans, 2024: This study aimed to evaluate the safety, efficacy, and tolerability of a novel regimen combining a scalp scrub with hydroxy acid derivatives for exfoliation and dandruff removal, and a serum containing copper tripeptide-1, witch hazel ( Hamamelis virginiana) , hesperidin, hyaluronic acid, and pea protein ( Pisum sativum ) for hydration and scalp health.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-39449909"
-        ],
-        "source_excerpt": "This study aimed to evaluate the safety, efficacy, and tolerability of a novel regimen combining a scalp scrub with hydroxy acid derivatives for exfoliation and dandruff removal, and a serum containing copper tripeptide-1, witch hazel ( Hamamelis virginiana) , hesperidin, hyaluronic acid, and pea protein ( Pisum sativum ) for hydration and scalp health.",
-        "drafting": "extractive",
-        "plain": "In a 2024 study without a control group, researchers assessed a scalp scrub plus a serum containing copper tripeptide-1 with witch hazel, hesperidin, hyaluronic acid and pea protein for tolerability, dandruff and scalp hydration."
-      },
-      {
-        "value": "Animal study, zebrafish, 2026: GHK-Cu notably decreased the migration of neutrophils and macrophages, suppressed the expression of pro-inflammatory cytokines (tnf-a, il-1β, il6) and increased the expression of the anti-inflammatory cytokine il-10.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-41997403"
-        ],
-        "source_excerpt": "GHK-Cu notably decreased the migration of neutrophils and macrophages, suppressed the expression of pro-inflammatory cytokines (tnf-a, il-1β, il6) and increased the expression of the anti-inflammatory cytokine il-10.",
-        "drafting": "extractive",
-        "plain": "In zebrafish with chemically induced inflammation (2026), GHK-Cu reduced migration of immune cells, lowered inflammatory signals (tnf-a, il-1β, il6) and raised the anti-inflammatory signal il-10."
-      },
-      {
-        "value": "Animal study, mice, 2025: GHK-Cu alleviated weight loss, improved the disease activity index (DAI), reduced colonic edema and shortening, attenuated inflammatory damage, increased goblet cell numbers, suppressed inflammatory cytokines such as TNF-α, IL-6, and IL-1β, and promoted mucosal repair.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-40672369"
-        ],
-        "source_excerpt": "GHK-Cu alleviated weight loss, improved the disease activity index (DAI), reduced colonic edema and shortening, attenuated inflammatory damage, increased goblet cell numbers, suppressed inflammatory cytokines such as TNF-α, IL-6, and IL-1β, and promoted mucosal repair.",
-        "drafting": "extractive",
-        "plain": "In mice with chemically induced colitis (2025), GHK-Cu lessened weight loss and disease scores, reduced colon swelling and inflammatory signals (TNF-α, IL-6, IL-1β) and supported gut lining repair."
-      },
-      {
-        "value": "Animal study, mice, 2024: Copper peptides (GHK-Cu) are a powerful hair growth promoter with minimal side effects when compared with minoxidil and finasteride; however, challenges in delivering GHK-Cu topically limits their non-invasive applications.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-38026438"
-        ],
-        "source_excerpt": "Copper peptides (GHK-Cu) are a powerful hair growth promoter with minimal side effects when compared with minoxidil and finasteride; however, challenges in delivering GHK-Cu topically limits their non-invasive applications.",
-        "drafting": "extractive",
-        "plain": "Background: A 2024 mouse study of a skin microemulsion for GHK-Cu notes the peptide is described as a hair growth promoter, but is hard to deliver through skin. The excerpt names no measured marker."
-      },
-      {
-        "value": "Animal study, mice, 2022: GHK-Cu was injected intraperitoneally at doses of 0.2, 2 and 20 μg/g/day in 100 µl of saline on alternative days from the 1st day after CS exposure.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-35936787"
-        ],
-        "source_excerpt": "GHK-Cu was injected intraperitoneally at doses of 0.2, 2 and 20 μg/g/day in 100 µl of saline on alternative days from the 1st day after CS exposure.",
-        "drafting": "extractive",
-        "plain": "In mice exposed to cigarette smoke (2022), GHK-Cu was injected into the belly cavity at 0.2, 2 or 20 μg/g/day every other day; the excerpt describes dosing, not the markers measured."
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial"
       }
     ],
-    "reported_timelines": [],
     "storage": [
       {
-        "value": "In vitro study, 2026: In this study, glycyl-l-histidyl-l-lysine (GHK) was selected as a co-former due to its biocompatibility and multiple functional groups, which were expected to enhance the dissolution and the physical stability of pure amorphous drugs.",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "KBN advises room temperature, protection from direct light and heat, and 12 months after opening for its 1% serum.",
+        "plain": "KBN advises room temperature, protection from direct light and heat, and 12 months after opening for its 1% serum.",
         "source_ids": [
-          "pmid-41771428"
+          "kbn-serum"
         ],
-        "source_excerpt": "In this study, glycyl-l-histidyl-l-lysine (GHK) was selected as a co-former due to its biocompatibility and multiple functional groups, which were expected to enhance the dissolution and the physical stability of pure amorphous drugs.",
-        "drafting": "extractive",
-        "plain": "In a 2026 lab study, GHK was chosen as a partner molecule to help poorly soluble drugs dissolve better and stay stable in a non-crystalline form, because of its compatibility with the body and several chemical groups."
+        "drafting": "editorial",
+        "evidence_label": "editorial"
+      },
+      {
+        "value": "The Ordinary advises a cool, dry place away from sunlight, three years unopened unless marked otherwise, and the pack-specific open-jar symbol after opening.",
+        "plain": "The Ordinary advises a cool, dry place away from sunlight, three years unopened unless marked otherwise, and the pack-specific open-jar symbol after opening.",
+        "source_ids": [
+          "ordinary-storage",
+          "ordinary-serum"
+        ],
+        "drafting": "editorial",
+        "evidence_label": "editorial"
       }
     ],
     "study_durations": [
       {
-        "value": "Randomized controlled trial, humans, 2006: durations stated: 12 weeks. In addition, overall improvement in wrinkles and overall improvement in skin appearance 12 weeks after treatment were assessed.",
-        "evidence_label": "human-clinical-trial",
+        "value": "In a study enrolling 40 women, a GHK-Cu serum in a lipid carrier was compared with control formulations twice daily for eight weeks. Researchers reported a greater reduction in wrinkle volume with the tested formula.",
+        "plain": "In a study enrolling 40 women, a GHK-Cu serum in a lipid carrier was compared with control formulations twice daily for eight weeks. Researchers reported a greater reduction in wrinkle volume with the tested formula.",
         "source_ids": [
-          "pmid-16847171"
+          "badenhorst-2016"
         ],
-        "source_excerpt": "In addition, overall improvement in wrinkles and overall improvement in skin appearance 12 weeks after treatment were assessed.",
-        "drafting": "extractive",
-        "plain": "In a 2006 randomized trial after CO2 laser skin resurfacing, wrinkles and overall skin appearance were assessed 12 weeks after treatment with a copper tripeptide product."
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial"
       },
       {
-        "value": "Human study, humans, 2024: durations stated: 15 day. As per the ASFS scale for adherent scalp flaking, a significant improvement of 61.24% (p Hamamelis virginiana , hesperidin, hyaluronic acid, and pea protein ( Pisum sativum ) for hydration and overall scalp health over the 15-day treatment period.",
-        "evidence_label": "observational-human",
+        "value": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
+        "plain": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
         "source_ids": [
-          "pmid-39449909"
+          "bo-eyebrow-2026"
         ],
-        "source_excerpt": "As per the ASFS scale for adherent scalp flaking, a significant improvement of 61.24% (p Hamamelis virginiana , hesperidin, hyaluronic acid, and pea protein ( Pisum sativum ) for hydration and overall scalp health over the 15-day treatment period.",
-        "drafting": "extractive",
-        "plain": "In a 2024 study without a control group, a scalp regimen whose serum contained copper tripeptide-1 among other ingredients was used for 15 days; scalp flaking improved by 61.24%."
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial"
       }
     ],
     "weight_normalized_doses": [
@@ -239,34 +151,53 @@
     ],
     "regulatory_status": [
       {
-        "value": "GHK-Cu is a cosmetic ingredient (INCI name copper tripeptide-1) permitted in skincare in most jurisdictions, and a copper peptide gel was cleared in the United States in the 1990s as a wound-dressing device. As a drug, in any route, it is not approved anywhere. Injectable products are sold as research chemicals. It is not named on the WADA Prohibited List.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "FDA cleared Iamin Gel as a wound dressing in 1996. Its interim 503A Category 1 entry for GHK-Cu expressly excludes injectable routes.",
+        "plain": "FDA cleared Iamin Gel as a wound dressing in 1996. Its interim 503A Category 1 entry for GHK-Cu expressly excludes injectable routes.",
+        "source_ids": [
+          "iamin-510k",
+          "ghk-fda-bulks",
+          "ghk-fda-injectable"
+        ],
         "drafting": "editorial",
-        "pending_source": true
+        "evidence_label": "editorial"
       }
     ],
     "evidence_table": [
       {
-        "value": "Clinical trial, humans, 2026: Clinically, GHK-Cu improved patient-reported satisfaction after laser resurfacing and significantly reduced wrinkle volume and depth compared with controls.",
-        "evidence_label": "human-clinical-trial",
+        "value": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
+        "plain": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
         "source_ids": [
-          "pmid-42619529"
+          "bo-eyebrow-2026"
         ],
-        "source_excerpt": "Clinically, GHK-Cu improved patient-reported satisfaction after laser resurfacing and significantly reduced wrinkle volume and depth compared with controls.",
-        "drafting": "extractive",
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial",
         "fields": {
-          "study": "Mokhtar 2026",
-          "year": "2026",
-          "design": "Clinical trial",
-          "n": null,
+          "study": "Bo 2026",
+          "n": 18,
+          "design": "Split-brow randomized, double-blind conference report",
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Clinically, GHK-Cu improved patient-reported satisfaction after laser resurfacing and significantly reduced wrinkle volume and depth compared with controls."
-        },
-        "plain": "Background: a 2026 review (Mokhtar) reports that in clinical studies GHK-Cu improved patient satisfaction after laser resurfacing and significantly reduced wrinkle volume and depth compared with controls."
+          "dose": "2% topical serum",
+          "duration": "12 weeks",
+          "outcome": "The active side averaged 1.83 more eyebrow hairs per square centimeter than vehicle at week 12."
+        }
+      },
+      {
+        "value": "In a study enrolling 40 women, a GHK-Cu serum in a lipid carrier was compared with control formulations twice daily for eight weeks. Researchers reported a greater reduction in wrinkle volume with the tested formula.",
+        "plain": "In a study enrolling 40 women, a GHK-Cu serum in a lipid carrier was compared with control formulations twice daily for eight weeks. Researchers reported a greater reduction in wrinkle volume with the tested formula.",
+        "source_ids": [
+          "badenhorst-2016"
+        ],
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial",
+        "fields": {
+          "study": "Badenhorst 2016",
+          "n": 40,
+          "design": "Randomized split-face controlled trial",
+          "species": "Humans",
+          "dose": "Topical carrier serum",
+          "duration": "8 weeks",
+          "outcome": "Reduction in wrinkle volume was 55.8% greater with the studied product than with vehicle."
+        }
       },
       {
         "value": "Randomized controlled trial, humans, 2006: The results of the questionnaire indicated a significant difference in the posttreatment improvement of overall skin quality for patients using GHK-Cu (P = .04).",
@@ -563,27 +494,6 @@
         "plain": "Background: A 2020 review (Dou), drawing on human and animal data, notes GHK occurs naturally in human blood, averaging 200 ng/ml at age 20 and falling to 80 ng/ml by age 60."
       },
       {
-        "value": "Animal study, cattle, 1995: As the pD is increased and the carboxylic acid groups are titrated, chemical shift data indicate that ammonium groups of GHK are hydrogen bonded to heparin carboxylate groups, while the histidyl imidazolium ring occupies the imidazolium-binding site of heparin.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-7498545"
-        ],
-        "source_excerpt": "As the pD is increased and the carboxylic acid groups are titrated, chemical shift data indicate that ammonium groups of GHK are hydrogen bonded to heparin carboxylate groups, while the histidyl imidazolium ring occupies the imidazolium-binding site of heparin.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Rabenstein 1995",
-          "year": "1995",
-          "design": "Animal study",
-          "n": null,
-          "species": "Cattle",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "As the pD is increased and the carboxylic acid groups are titrated, chemical shift data indicate that ammonium groups of GHK are hydrogen bonded to heparin carboxylate groups, while the histidyl imidazolium ring occupies the imidazolium-binding site of heparin."
-        },
-        "plain": "In a 1995 lab chemistry study (Rabenstein) using heparin from cattle, GHK was found to bind heparin through hydrogen bonds and a specific binding site for its histidine ring."
-      },
-      {
         "value": "In vitro study, 2026: In vitro and in vivo evaluations have confirmed that the HCG@CDs hydrogel effectively alleviates radiation-induced oxidative damage and inflammatory responses, significantly accelerating the healing of skin wounds.",
         "evidence_label": "mechanistic-in-vitro",
         "source_ids": [
@@ -624,27 +534,6 @@
           "outcome": "see source"
         },
         "plain": "In a 2026 lab chemistry study (Chen), GHK-Cu was found to act like laccase (an enzyme that oxidizes phenols), which the authors applied to color-based detection of phenols."
-      },
-      {
-        "value": "In vitro study, 2026: The drug-GHK systems exhibited significantly enhanced dissolution performance, including faster dissolution rates, higher drug concentration and sustained supersaturation (up to 1440 min) compared to both the pure crystalline and amorphous drugs.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-41771428"
-        ],
-        "source_excerpt": "The drug-GHK systems exhibited significantly enhanced dissolution performance, including faster dissolution rates, higher drug concentration and sustained supersaturation (up to 1440 min) compared to both the pure crystalline and amorphous drugs.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Huang 2026",
-          "year": "2026",
-          "design": "In vitro study",
-          "n": null,
-          "species": "not indexed",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "The drug-GHK systems exhibited significantly enhanced dissolution performance, including faster dissolution rates, higher drug concentration and sustained supersaturation (up to 1440 min) compared to both the pure crystalline and amorphous drugs."
-        },
-        "plain": "In a 2026 lab study (Huang), drugs combined with GHK dissolved faster and reached higher, longer-lasting concentrations (up to 1440 min) than the drugs alone. This concerns drug formulation, not a health effect."
       },
       {
         "value": "In vitro study, humans, 2025: In recent years, hyaluronic acid (HA) and the natural tripeptide glycyl-l-histidyl-l-lysine (GHK), especially its copper(II) complex (GHK-Cu), individually have been shown to exert helpful properties for bone protection and regeneration.",
@@ -754,36 +643,43 @@
     ],
     "mechanism": [
       {
-        "value": "GHK-Cu is the tripeptide glycyl-L-histidyl-L-lysine bound to a copper(II) ion. Loren Pickart isolated it from human plasma in 1973 while studying why young plasma made liver cells behave more youthfully than old plasma. It occurs naturally in plasma, saliva and urine, and its reported plasma concentration falls with age, from roughly 200 nanograms per millilitre at twenty to about 80 at sixty, a decline that underlies most of the ageing claims made for it.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "Its actions in cell and animal work fall into three groups: delivering copper to enzymes that cross-link collagen and elastin and to antioxidant enzymes; signalling on its own to increase collagen, glycosaminoglycans and growth factors while damping inflammatory signals and tissue-degrading enzymes; and, in computational analyses of gene-expression databases, shifting the activity of a large number of genes toward patterns seen in wound healing and away from those seen in inflammation and some cancers. The gene-expression findings are from database analyses by the compound's discoverer and have not been tested as predictions in people.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "The human evidence is almost entirely topical: creams and gels on skin and scalp, in trials of photo-ageing, post-laser recovery, wound healing and hair. A copper peptide wound gel was cleared in the United States in the 1990s as a medical device for chronic ulcers. Injectable GHK-Cu, which is what most searchers mean by dosage, has no human trial at all; its use rests on the topical record, the plasma-decline story and the animal work.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "value": "GHK-Cu is a tripeptide bound to copper. Delivery studies in excised human skin measured elemental copper and cannot establish whole-body delivery of intact GHK-Cu from a retail serum.",
+        "plain": "GHK-Cu is a tripeptide bound to copper. Delivery studies in excised human skin measured elemental copper and cannot establish whole-body delivery of intact GHK-Cu from a retail serum.",
+        "source_ids": [
+          "pmid-20703511"
+        ],
+        "drafting": "editorial",
+        "evidence_label": "editorial"
       }
     ],
     "reported_use": [
       {
-        "value": "Outside the literature, injectable GHK-Cu circulates at 1 to 2 milligrams by subcutaneous injection daily, or two to three times a week, for four to eight weeks, often near skin or hair the user wants to change; intranasal use appears too, borrowed from a mouse study. Topically, cosmetic serums at 1 to 3 percent are applied once or twice daily, and this is the one form with human trials behind it. The 'GLOW stack' adds BPC-157 and TB-500. None of the injected figures has been tested in a human study.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
+        "value": "A 50-person series for androgenetic alopecia used scalp injections containing copper tripeptide-1 along with growth factors and other ingredients. The design cannot isolate single-agent GHK-Cu efficacy.",
+        "plain": "A 50-person series for androgenetic alopecia used scalp injections containing copper tripeptide-1 along with growth factors and other ingredients. The design cannot isolate single-agent GHK-Cu efficacy.",
+        "source_ids": [
+          "ghk-scalp-combination"
+        ],
+        "drafting": "editorial",
+        "evidence_label": "observational-human"
+      }
+    ],
+    "protocol": [
       {
-        "value": "Effects people report from injection are firmer skin, thicker hair, faster healing of minor injuries and reduced joint discomfort; reported side effects are pain and bruising at the injection site, transient nausea, light-headedness or a drop in blood pressure shortly after injecting, and a metallic taste. Long-term effects of injecting a copper complex, including on copper balance, have not been studied. From topical use, irritation and contact sensitivity are the reported issues.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "value": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
+        "plain": "In an 18-person split-brow study, participants applied a 2% GHK-Cu serum twice daily for 12 weeks to one eyebrow and vehicle to the other. The treated side averaged 30.50 hairs per photographed square centimeter at week 12, compared with 28.67 on the vehicle side.",
+        "source_ids": [
+          "bo-eyebrow-2026"
+        ],
+        "drafting": "editorial",
+        "evidence_label": "human-clinical-trial",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "2%",
+          "frequency": "twice daily",
+          "route": "topical eyebrow serum",
+          "duration": "12 weeks",
+          "population": "18 adults aged 18–40 with sparse eyebrows"
+        }
       }
     ]
   },
@@ -819,7 +715,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports onset or duration of effects for GHK-Cu."
+    "How much of the wrinkle result comes from GHK-Cu alone?",
+    "Does single-agent GHK-Cu improve scalp hair counts?",
+    "What human data establish safety for systemic injectable GHK-Cu?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -827,68 +725,32 @@
   },
   "faq": [
     {
-      "question": "What is GHK-Cu?",
-      "answer": "A three-amino-acid peptide, glycyl-histidyl-lysine, bound to copper, found naturally in human plasma and isolated in 1973. It is the copper peptide of skincare and, more recently, an injected research chemical."
+      "question": "Does GHK-Cu regrow scalp hair?",
+      "answer": "An 18-person study found a small difference in eyebrow hairs at week 12. A scalp injection series used a mixture of ingredients. Neither isolates GHK-Cu as a treatment for scalp hair loss. {{cite:bo-eyebrow-2026}} {{cite:ghk-scalp-combination}}"
     },
     {
-      "question": "What does GHK-Cu do?",
-      "answer": "In cells and animals it delivers copper to collagen-building and antioxidant enzymes, increases collagen and growth factors, damps inflammatory signals, and shifts gene expression in database analyses. In human trials, all topical, it improved skin measurements, post-laser recovery, scars and scalp flaking."
+      "question": "Can I layer my copper peptide serum with retinol or vitamin C?",
+      "answer": "The Ordinary advises against using its Multi-Peptide + Copper Peptides 1% in the same routine as retinoids, direct acids or strong antioxidants such as vitamin C. Check the instructions for your own product. {{cite:ordinary-serum}}"
     },
     {
-      "question": "What is the GHK-Cu injection dose?",
-      "answer": "No human study has tested injected GHK-Cu at any dose. The 1 to 2 milligram daily or thrice-weekly figures that circulate come from communities and clinics."
+      "question": "What percentage of GHK-Cu was used in the eyebrow study?",
+      "answer": "The tested serum contained 2% GHK-Cu and was applied twice daily for 12 weeks to one eyebrow. The other received vehicle. See the <a href=\"#dosage\">study dosage chart</a>. {{cite:bo-eyebrow-2026}}"
     },
     {
-      "question": "Is GHK-Cu better topical or injected?",
-      "answer": "The evidence exists only for topical use. Injection assumes systemic delivery does more, and nothing has tested that assumption."
-    },
-    {
-      "question": "What are the side effects of GHK-Cu?",
-      "answer": "Topically: irritation and contact sensitivity. Injected, per community reports: injection-site pain and bruising, nausea, light-headedness or a drop in blood pressure, metallic taste. Long-term effects of injecting copper, including on copper balance, are unstudied."
+      "question": "What is the GHK-Cu injection dose for skin or injury recovery?",
+      "answer": "The cited human evidence does not establish a single-agent injection dose for these goals. An injectable mixture tested in the scalp cannot answer that question. The <a href=\"#calculator\">volume calculator</a> performs arithmetic only. {{cite:ghk-scalp-combination}} {{cite:ghk-fda-injectable}}"
     },
     {
       "question": "Is GHK-Cu FDA approved?",
-      "answer": "Not as a drug by any route. It is a permitted cosmetic ingredient, and a copper peptide wound gel was cleared as a medical device in the 1990s."
+      "answer": "FDA cleared the specific Iamin Gel wound dressing through its device pathway. This decision does not approve copper peptide injections or turn a retail face serum into a wound treatment. {{cite:iamin-510k}} {{cite:ghk-fda-injectable}}"
     },
     {
-      "question": "Who should avoid GHK-Cu?",
-      "answer": "Anyone with Wilson's disease or another copper-handling disorder, since the compound delivers copper. Beyond that, the cautions are theoretical: copper balance with repeated injection, blood pressure, and unstudied effects in cancer."
+      "question": "Do I need to refrigerate copper peptide serum?",
+      "answer": "Check the manufacturer and the date you opened it. For example, KBN specifies room temperature with its serum capped and a 12-month limit after opening. See the <a href=\"#storage\">storage table</a> for The Ordinary and other formats. {{cite:kbn-serum}} {{cite:ordinary-storage}}"
     },
     {
-      "question": "How is GHK-Cu reconstituted?",
-      "answer": "Powder dissolved in bacteriostatic water; a 50 mg vial in 5 mL gives 10 mg per mL, so 1 mg is 0.1 mL. The solution is blue; a shift to green or brown means the copper has left the complex."
-    },
-    {
-      "question": "How long does GHK-Cu take to work?",
-      "answer": "In topical trials, skin measurements changed over twelve weeks. For injection, nothing is measured; users report skin changes in weeks and hair changes in months, from uncontrolled photographs."
-    },
-    {
-      "question": "Does GHK-Cu regrow hair?",
-      "answer": "Copper peptides have small topical studies and animal work on hair follicles; the one indexed scalp study measured flaking with GHK-Cu among several ingredients. No trial shows hair regrowth from injected GHK-Cu."
-    },
-    {
-      "question": "What is the GLOW stack?",
-      "answer": "A community name for GHK-Cu combined with BPC-157 and TB-500, aimed at skin and healing. No study has tested the combination; the stack page holds what exists for each component."
-    },
-    {
-      "question": "Can GHK-Cu be combined with BPC-157 and TB-500?",
-      "answer": "Communities do. Each component has its own evidence, none of it for the combination."
-    },
-    {
-      "question": "Is GHK-Cu banned in sport?",
-      "answer": "It is not named on the WADA Prohibited List."
-    },
-    {
-      "question": "Does GHK-Cu decline with age?",
-      "answer": "Its reported plasma level falls from about 200 nanograms per millilitre at twenty to about 80 at sixty. That decline is the basis of the ageing claims; whether replacing it by injection does anything has not been tested."
-    },
-    {
-      "question": "Can GHK-Cu be used with vitamin C or retinol?",
-      "answer": "Strong acids and high-dose vitamin C can strip the copper from the peptide on the skin, which is why formulators separate them. Retinol is usually alternated rather than layered, on formulation grounds."
-    },
-    {
-      "question": "How should GHK-Cu be stored?",
-      "answer": "Powder refrigerated or frozen, away from light; reconstituted solution refrigerated and used within about four weeks, discarded if it loses its blue colour or clouds."
+      "question": "Is GHK-Cu a steroid?",
+      "answer": "GHK-Cu is a copper-bound peptide of three amino acids. An experiment with a skin sample can measure copper penetration, but that does not establish a hormonal or anabolic effect in a user. {{cite:pmid-20703511}}"
     }
   ],
   "sources": [
@@ -933,13 +795,6 @@
       "url": "https://europepmc.org/article/MED/42404628",
       "published": "2026-06-26",
       "kind": "peer-reviewed"
-    },
-    {
-      "id": "doi-10-21203-rs-3-rs-9927746-v1",
-      "title": "Self-Assembled Mesoporous Scaffold Enabled Hybrid Hole-Transport Layer for Efficient Perovskite Solar Cells",
-      "url": "https://doi.org/10.21203/rs.3.rs-9927746/v1",
-      "published": "2026-06-11",
-      "kind": "preprint"
     },
     {
       "id": "doi-10-21203-rs-3-rs-9520102-v1",
@@ -1199,10 +1054,108 @@
       "url": "https://europepmc.org/article/MED/7340824",
       "published": "1981-12-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "bo-eyebrow-2026",
+      "title": "Bo and colleagues · randomized split-brow GHK-Cu serum study, conference report and Table 1",
+      "url": "https://so09.tci-thaijo.org/index.php/PMR/article/download/9318/5826#page=5",
+      "kind": "peer-reviewed",
+      "published": "2026-05-22"
+    },
+    {
+      "id": "badenhorst-2016",
+      "title": "Badenhorst and colleagues · GHK-Cu in a lipid carrier and human facial wrinkles",
+      "url": "https://doi.org/10.4172/2329-8847.1000166",
+      "kind": "peer-reviewed",
+      "published": "2016-12-22"
+    },
+    {
+      "id": "mulder-ulcer",
+      "title": "Mulder and colleagues (1994) · topical glycyl-L-histidyl-L-lysine copper in diabetic neuropathic ulcers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17147644/",
+      "kind": "peer-reviewed",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "ghk-scalp-combination",
+      "title": "Köse and colleagues (2026) · multicomponent scalp injections in androgenetic alopecia",
+      "url": "https://doi.org/10.1111/jocd.70993",
+      "kind": "peer-reviewed",
+      "published": "2026-06-19"
+    },
+    {
+      "id": "nct07437586",
+      "title": "CuHeal · registered study of GHK-Cu gel for acute skin wound healing, design and results status",
+      "url": "https://clinicaltrials.gov/study/NCT07437586",
+      "kind": "clinical-registry",
+      "published": "2026-02-27"
+    },
+    {
+      "id": "ghk-fda-bulks",
+      "title": "FDA · bulk substances nominated under Section 503A, May 2026 update on GHK-Cu routes",
+      "url": "https://www.fda.gov/media/94155/download#page=1",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "ghk-fda-injectable",
+      "title": "FDA · safety concerns for GHK-Cu by injectable routes",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "iamin-510k",
+      "title": "FDA · Iamin Gel wound dressing, 510(k) clearance K953853",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K953853",
+      "kind": "regulatory",
+      "published": "1996-02-05"
+    },
+    {
+      "id": "ordinary-serum",
+      "title": "The Ordinary · directions and compatibility for Multi-Peptide + Copper Peptides 1%",
+      "url": "https://theordinary.com/en-us/multi-peptide-copper-peptides-1-serum-100625.html",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "ordinary-storage",
+      "title": "The Ordinary · storage, unopened expiry and period-after-opening guidance",
+      "url": "https://theordinary.com/en-us/faq.html",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "kbn-serum",
+      "title": "KBN · storage and 12-month period after opening for the 1% Copper Peptide Regenerating Serum",
+      "url": "https://www.naturalorganicskincare.com/products/copper-peptide-regenerating-serum-booster",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "pmid-20703511",
+      "title": "Human skin in the laboratory · copper penetration from a copper tripeptide",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20703511/",
+      "kind": "peer-reviewed",
+      "published": "2010-08-13"
+    },
+    {
+      "id": "ordinary-peptide-routine",
+      "title": "The Ordinary · when to use its water-based copper peptide serum in a skincare routine",
+      "url": "https://theordinary.com/en-ca/blog/peptides-skincare-essential-guide.html",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
     }
   ],
   "related": [],
-  "uniqueness_pct": 84.5,
+  "uniqueness_pct": 97.4,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1266,58 +1219,170 @@
     {
       "date": "2026-11-12",
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Added route-specific U.S. regulatory status, fixed topical study regimens, the split-brow trial figure, serum-specific storage and compatibility, and the distinction between scalp injection mixtures and single-agent GHK-Cu."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "GHK-Cu in two minutes",
-      "html": "<p><strong>What it is.</strong> A three-amino-acid peptide bound to copper, found naturally in human plasma, isolated in 1973. Its plasma level falls with age.{{cite:pmid-35083444}} It has been a cosmetic ingredient, the \"copper peptide\" of skincare, since the 1990s.</p><p><strong>What the research actually shows.</strong> 169 indexed publications; one randomized trial and a handful of human studies, all of them topical: skin ageing, recovery after laser treatment, scars, scalp flaking, wound gels.{{cite:pmid-16847171}}{{cite:pmid-41001334}}{{cite:pmid-39449909}} Cell and animal work on collagen, healing and gene expression.{{cite:pmid-29986520}}{{cite:pmid-26236730}} For injected GHK-Cu, which is what the dosage searches are about, there is no human study.</p><p><strong>What people commonly report using.</strong> 1 to 2 milligrams injected daily or a few times a week, or topical serums at 1 to 3 percent. Only the second has trials.</p><p><strong>Status.</strong> Permitted cosmetic ingredient; a cleared wound-dressing device in the 1990s; not an approved drug by any route; not named on the WADA list.</p><p><strong>Where the evidence is thinnest.</strong> Everything about injection: absorption, dose, effect, safety and copper balance.</p>"
+      "heading": "What can a copper peptide serum do?",
+      "lede": "Small human studies found changes in facial wrinkles and eyebrow hair counts with specific topical formulas. Evidence for injecting GHK-Cu alone for hair growth, injury recovery or anti-aging is much thinner. {{cite:badenhorst-2016}} {{cite:bo-eyebrow-2026}} {{cite:ghk-fda-injectable}}",
+      "html": "<ul><li><b>Fine lines.</b> Eight weeks of a particular carrier-based serum improved measured wrinkle volume compared with its vehicle. {{cite:badenhorst-2016}}</li><li><b>Hair.</b> Eighteen participants tested a 2% serum on one eyebrow for 12 weeks. Scalp hair loss is a different condition. {{cite:bo-eyebrow-2026}}</li><li><b>Before using a product.</b> Check the ingredient, intended body area, directions and period-after-opening symbol on the exact pack. {{cite:ordinary-serum}} {{cite:ordinary-storage}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "what",
+        "assessment",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "GHK-Cu dosage chart: topical trials versus injected use",
-      "lede": "The trials are topical. The dosage searches are about injections. The table keeps the two apart.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Source of the figure</th><th scope=\"col\">Dose</th><th scope=\"col\">Schedule</th><th scope=\"col\">What it showed</th></tr></thead><tbody><tr><td>Topical trials in skin ageing (1998 to 2002)</td><td>Creams at about 1 to 2%</td><td>Twice daily, 12 weeks</td><td>Improved skin thickness, density and wrinkle scores versus vehicle in small trials</td></tr><tr><td>Post-laser and scar studies (2025 to 2026)</td><td>Cosmetic formulations</td><td>Daily for weeks</td><td>Faster recovery and reduced scar visibility, per the indexed abstracts{{cite:pmid-41001334}}{{cite:pmid-42619529}}</td></tr><tr><td>Wound gel (1990s device clearance)</td><td>2% copper peptide gel</td><td>Daily dressing</td><td>Diabetic and chronic ulcers; cleared as a device</td></tr><tr><td>Scalp study (2024)</td><td>Topical formulation with other actives</td><td>Daily</td><td>Reduced flaking; GHK-Cu was one of several ingredients{{cite:pmid-39449909}}</td></tr><tr><td>Mouse studies</td><td>15 mg/kg intranasal; 0.2 to 20 µg/g intraperitoneal</td><td>Days to weeks</td><td>Alzheimer-model and healing models{{cite:pmid-40766919}}{{cite:pmid-35936787}}</td></tr><tr><td>Commonly reported, injected</td><td>1 to 2 mg subcutaneous</td><td>Daily or 2 to 3 times weekly, 4 to 8 weeks</td><td>No human study of any injected dose</td></tr><tr><td>Commonly reported, topical</td><td>1 to 3% serum</td><td>Once or twice daily</td><td>Closest to the trial evidence</td></tr></tbody></table></div></div><p>The injected doses that circulate are a thousand times the plasma concentrations the ageing story rests on, delivered by a route no study has used. That is not an argument against them; it is a statement that they came from nowhere in the literature.</p>"
+      "id": "safety",
+      "heading": "Side effects, skin irritation and stacking",
+      "lede": "The eyebrow study recorded no local reactions in 18 people over 12 weeks. A study that small has little chance of detecting uncommon harms. FDA flags separate safety concerns with injectable GHK-Cu. {{cite:bo-eyebrow-2026}} {{cite:ghk-fda-injectable}}",
+      "html": "<table><caption>What to check for your product</caption><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">Practical answer</th></tr></thead><tbody><tr><th scope=\"row\">Stinging, redness or irritation from The Ordinary serum</th><td>The manufacturer advises rinsing it off, stopping use and consulting a physician. It recommends patch testing and applying only to intact skin. {{cite:ordinary-serum}}</td></tr><tr><th scope=\"row\">Injectable GHK-Cu</th><td>FDA cites limited human safety data and possible immune reactions to aggregates or peptide-related impurities. A tolerated serum gives little information on injection safety. {{cite:ghk-fda-injectable}}</td></tr><tr><th scope=\"row\">After a laser procedure or with a diabetic foot ulcer</th><td>Follow the treating clinician’s wound-care plan. The wound trials used specific products in supervised care. A facial serum is labeled for intact skin. {{cite:pmid-16847171}} {{cite:mulder-ulcer}} {{cite:ordinary-serum}}</td></tr></tbody></table><h3 id=\"interactions-stacking\">Can I layer copper peptides with retinol, vitamin C or acids?</h3><p>For The Ordinary Multi-Peptide + Copper Peptides 1%, the maker advises keeping direct acids, retinoids and strong antioxidants such as vitamin C out of the same routine. Use the instructions for your particular formula. The eyebrow and wrinkle studies did not test a combination with BPC-157 or TB-500. {{cite:ordinary-serum}} {{cite:badenhorst-2016}} {{cite:bo-eyebrow-2026}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "combination",
+        "interactions",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "approval",
+      "heading": "FDA status, compounding and product purity",
+      "lede": "The U.S. status depends on the product and route. FDA cleared Iamin Gel as a wound dressing. Its clearance does not establish drug approval for a copper peptide injection. {{cite:iamin-510k}} {{cite:ghk-fda-injectable}}",
+      "html": "<table><caption>What the U.S. records cover</caption><thead><tr><th scope=\"col\">Product or route</th><th scope=\"col\">U.S. record</th></tr></thead><tbody><tr><th scope=\"row\">Iamin Gel wound dressing</th><td>FDA 510(k) K953853 identifies this device by name. The decision concerns this dressing and its intended use. {{cite:iamin-510k}}</td></tr><tr><th scope=\"row\">GHK-Cu except injectable routes</th><td>FDA restored these routes to interim 503A Category 1 in May 2026 while it evaluates the nomination. Interim listing is separate from product approval. {{cite:ghk-fda-bulks}}</td></tr><tr><th scope=\"row\">GHK-Cu injection</th><td>Injectable routes are excluded from that Category 1 entry. FDA identifies possible safety risks and limited human data for injectable GHK-Cu. {{cite:ghk-fda-injectable}} {{cite:ghk-fda-bulks}}</td></tr></tbody></table><h3>What can a certificate of analysis tell me?</h3><p>Match the lot and product name on the certificate to the container and check which tests the laboratory performed. An identity or purity result describes its sample. Sterility, bacterial endotoxins and limits for peptide impurities require their own tests. A bulk certificate cannot establish that a finished vial is appropriate to inject. {{cite:ghk-fda-injectable}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Human evidence for wrinkles, hair and wound healing",
+      "lede": "The outcome changes with the formulation and body area. A brow-hair count, a wrinkle measurement and ulcer area answer three different questions.",
+      "html": "<table><caption>What did people actually experience?</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">Human study</th><th scope=\"col\">Result and limit</th></tr></thead><tbody><tr><th scope=\"row\">Does GHK-Cu improve facial wrinkles?</th><td>40 women aged 40–65 enrolled in an eight-week split-face study of a lipid-carrier serum.</td><td>The reported reduction in wrinkle volume was 55.8% greater than with the control serum. The comparison includes the carrier as well as GHK-Cu. {{cite:badenhorst-2016}}</td></tr><tr><th scope=\"row\">Does it grow eyebrow hair?</th><td>18 adults compared 2% GHK-Cu on one eyebrow with the vehicle on the other for 12 weeks.</td><td>The photographed area averaged 30.50 hairs with serum and 28.67 with vehicle at week 12. This was a conference report about eyebrows. {{cite:bo-eyebrow-2026}}</td></tr><tr><th scope=\"row\">Does GHK-Cu regrow scalp hair?</th><td>50 patients with pattern hair loss received a mixture of copper tripeptide-1, other peptides and vitamins by scalp injection.</td><td>Mean hair density rose from 213.7 to 236.6 hairs/cm² four weeks after the last session. With no control group, this retrospective study could not isolate the copper peptide’s effect. {{cite:ghk-scalp-combination}}</td></tr><tr><th scope=\"row\">Does it help recovery after laser resurfacing?</th><td>13 people completed a small comparison of postoperative skincare regimens.</td><td>Objective redness and wrinkle measures showed no significant advantage, although participants rated their improvement more highly with the copper regimen. {{cite:pmid-16847171}}</td></tr><tr><th scope=\"row\">Can it close diabetic foot ulcers?</th><td>A controlled study compared a gel with vehicle within a specialist wound-care program.</td><td>Among plantar ulcers, the median reduction in ulcer area was 98.5% with gel and 60.8% with vehicle. These percentages describe the change in area. {{cite:mulder-ulcer}}</td></tr></tbody></table><h3 id=\"research-gaps\">What do we still need to know?</h3><p>Whether GHK-Cu alone helps scalp hair regrow, and whether a benefit would persist after treatment stops, remain open questions. The CuHeal topical wound trial has no posted results. {{cite:ghk-scalp-combination}} {{cite:nct07437586}}</p>",
+      "legacy_anchors": [
+        "human-trials",
+        "evidence",
+        "evidence-table",
+        "registrations",
+        "trials",
+        "reported-use"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution calculator and vial units",
+      "lede": "Finished cosmetic serums are ready to use. The calculator below converts a mass and a volume. It cannot turn serum percentages or data from a topical study into an injection dose. {{cite:ordinary-serum}} {{cite:ghk-fda-injectable}}",
+      "html": "<p>For a vial calculation, enter the mass and volume and check the displayed concentration. The <a href=\"#reconstitution\">worked example</a> shows how the three inputs relate to the result using fictional numbers.</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Dosage chart for topical GHK-Cu studies",
+      "lede": "Human studies used fixed concentrations and schedules for a particular product and body area. No verified single-ingredient injection dose for anti-aging or scalp hair growth emerged from these sources. {{cite:bo-eyebrow-2026}} {{cite:badenhorst-2016}} {{cite:ghk-fda-injectable}} {{cite:ghk-scalp-combination}}",
+      "html": "<h3>As studied · concentrations and schedules</h3><table><caption>What each study applied and when</caption><thead><tr><th scope=\"col\">Product and location</th><th scope=\"col\">Schedule studied</th><th scope=\"col\">What was measured</th></tr></thead><tbody><tr><th scope=\"row\">2% research serum on one eyebrow</th><td>Twice daily at the same strength for 12 weeks, versus vehicle on the other eyebrow.</td><td>Photos at baseline and weeks 4, 8 and 12. The between-side difference in hair counts reached statistical significance only at week 12. {{cite:bo-eyebrow-2026}}</td></tr><tr><th scope=\"row\">Nano-carrier facial serum</th><td>Twice daily for eight weeks. The preparation and carrier were part of the intervention.</td><td>Wrinkle volume and depth compared with control serum or a separate peptide serum. {{cite:badenhorst-2016}}</td></tr><tr><th scope=\"row\">0.1% CuHeal gel on a punch-biopsy wound</th><td>Planned once daily for 14 days, with vehicle on a second wound.</td><td>The registry plans to measure time to complete skin coverage within 21 days. Results are pending. {{cite:nct07437586}}</td></tr></tbody></table><figure id=\"dosage-chart-image\"><img src=\"/images/ghk-cu-brow-study.svg\" alt=\"In an 18-person eyebrow study, the serum remained at 2% twice daily over 12 weeks. Photographs were taken at baseline and weeks 4, 8 and 12.\" width=\"640\" height=\"292\" style=\"width:100%;max-width:640px;height:auto\"><figcaption>Fixed application schedule and actual assessment weeks in the split-brow study.  {{cite:bo-eyebrow-2026}} <a href=\"/images/ghk-cu-brow-study.svg\">Open full-size dosage chart</a>.</figcaption></figure><h3>Community-reported injection schedules</h3><aside class=\"callout\"><p><strong>Unverified use.</strong> Online injection routines have no established dose, cycle length or monitoring plan for these goals in the cited human literature. A topical concentration does not supply those missing values. {{cite:ghk-fda-injectable}} {{cite:bo-eyebrow-2026}}</p></aside>",
+      "legacy_anchors": [
+        "dosage-chart",
+        "doses",
+        "protocol",
+        "escalation",
+        "weight",
+        "durations"
+      ]
     },
     {
       "id": "reconstitution",
-      "heading": "Reconstituting GHK-Cu: concentrations for common vial sizes",
-      "lede": "Injectable GHK-Cu is sold as a blue powder dissolved before use. The arithmetic is exact; the choice of what to draw is not made here.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Vial</th><th scope=\"col\">Diluent added</th><th scope=\"col\">Concentration</th><th scope=\"col\">Volume holding 1 mg on a U-100 syringe</th></tr></thead><tbody><tr><td>50 mg</td><td>2 mL</td><td>25,000 µg/mL</td><td>0.04 mL (4 units)</td></tr><tr><td>50 mg</td><td>5 mL</td><td>10,000 µg/mL</td><td>0.10 mL (10 units)</td></tr><tr><td>100 mg</td><td>5 mL</td><td>20,000 µg/mL</td><td>0.05 mL (5 units)</td></tr><tr><td>100 mg</td><td>10 mL</td><td>10,000 µg/mL</td><td>0.10 mL (10 units)</td></tr></tbody></table></div></div><p>Vials are large because the circulating doses are in milligrams, not micrograms; a 50 mg vial at 2 mL gives a very concentrated solution and small volumes that are easy to misread on a syringe. The solution is blue from the copper. A change in colour toward green or brown suggests the copper has come out of the complex. The <a href=\"/tools/reconstitution-calculator\">reconstitution calculator</a> shows its formula.</p>"
+      "heading": "Product formats, serum strengths and reconstitution",
+      "lede": "Check the route before the numbers. A percent on a cosmetic bottle describes the strength of that finished product. It cannot tell you how many syringe units to use. {{cite:ordinary-serum}} {{cite:bo-eyebrow-2026}}",
+      "html": "<table><caption>How to read the package</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">What to look for</th><th scope=\"col\">What follows</th></tr></thead><tbody><tr><th scope=\"row\">Ready-to-use face serum</th><td>Full name, ingredient list and instructions for intact facial skin.</td><td>For The Ordinary Multi-Peptide + Copper Peptides 1%, apply a few drops to intact facial skin after cleansing, morning and evening, before moisturizer. {{cite:ordinary-peptide-routine}} {{cite:ordinary-serum}}</td></tr><tr><th scope=\"row\">Eyebrow study serum</th><td>Specific 2% formulation and targeted brow area.</td><td>The research formula and its paired control cannot supply directions for a face or scalp product. {{cite:bo-eyebrow-2026}}</td></tr><tr><th scope=\"row\">Powder or unverified vial</th><td>Finished-product identity, route, labeled concentration, storage and expiry.</td><td>A mass in milligrams does not verify purity, sterility or fitness for injection. No validated at-home injectable instructions are established here. {{cite:ghk-fda-injectable}}</td></tr><tr><th scope=\"row\">Oral or nasal GHK-Cu</th><td>Human evidence and directions for that exact route and formulation.</td><td>The named human results concerned topical use or a multicomponent scalp procedure. None verifies a comparable oral or nasal product. {{cite:badenhorst-2016}} {{cite:ghk-scalp-combination}} {{cite:ghk-fda-bulks}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "routes",
+        "method",
+        "method-recon",
+        "method-equipment"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who GHK-Cu is discussed for, and the cautions that recur",
-      "html": "<p><strong>The interest.</strong> Skin ageing, hair thinning, scars and healing, on the strength of the topical trials and the plasma-decline story; injection is chosen on the assumption that systemic delivery does more than a serum. Nothing tests that assumption.</p><p><strong>Cautions that recur.</strong></p><ul><li><strong>Wilson's disease and copper-handling disorders.</strong> The compound delivers copper; anyone who cannot excrete it should not add it. This is the one caution every source agrees on.</li><li><strong>Copper balance with repeated injection.</strong> Milligram doses for weeks add measurable copper; no study has measured what that does to serum copper, ceruloplasmin or the liver.</li><li><strong>Blood pressure.</strong> Transient light-headedness after injection is a recurring community report; the mechanism is unknown.</li><li><strong>Cancer.</strong> The gene-expression analyses suggest activity against some cancer-related patterns, and the compound promotes growth factors and blood vessels; both directions are theoretical and untested.</li><li><strong>Topical sensitivity.</strong> Contact irritation with serums, and interactions with vitamin C and acid products that can strip the copper from the peptide.</li></ul>"
+      "id": "storage",
+      "heading": "Storage and shelf life by product",
+      "lede": "For a copper peptide serum, check the printed expiry and the open-jar symbol. Manufacturers publish different instructions for finished formulas. A gray-market vial cannot borrow a serum’s shelf life. {{cite:ordinary-storage}} {{cite:kbn-serum}} {{cite:ghk-fda-injectable}}",
+      "html": "<table><caption>Storage before and after opening</caption><thead><tr><th scope=\"col\">Exact format</th><th scope=\"col\">Conditions</th><th scope=\"col\">How long?</th></tr></thead><tbody><tr><th scope=\"row\">The Ordinary Multi-Peptide + Copper Peptides 1% · unopened</th><td>Brand guidance is a cool, dry location away from direct sunlight at room temperature. No numeric °C range is specified.</td><td>The general unopened shelf life is three years when no separate expiry is printed. Follow a shorter product-specific limit on the pack. {{cite:ordinary-storage}} {{cite:ordinary-serum}}</td></tr><tr><th scope=\"row\">The Ordinary serum · opened</th><td>Close after use and follow the pack directions.</td><td>Read the open-jar symbol for the period applicable to your bottle. Record the date you first opened it. {{cite:ordinary-storage}} {{cite:ordinary-serum}}</td></tr><tr><th scope=\"row\">KBN 1% Copper Peptide Regenerating Serum · opened</th><td>The maker specifies room temperature with the cap closed.</td><td>Use within 12 months of opening. The maker does not specify a numerical temperature range. {{cite:kbn-serum}}</td></tr><tr><th scope=\"row\">Prescription or clinical wound gel</th><td>Use the dispensing or study label applying to that preparation.</td><td>The trial registration gives treatment duration. It supplies no public expiry or applicable home storage temperature. {{cite:nct07437586}}</td></tr><tr><th scope=\"row\">Powder, mixed injectable vial, oral or nasal product</th><td>No verified finished-product temperature was found for these formats in the sources checked.</td><td>No verified unopened or after-mixing shelf life for these formats. A refrigerated time limit from another peptide would be a guess. {{cite:ghk-fda-injectable}} {{cite:ghk-fda-bulks}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and when to seek advice",
+      "lede": "The key studies enrolled adults with particular concerns. Someone with hair loss, recently treated skin or an open wound faces a different decision from someone choosing a face serum. {{cite:bo-eyebrow-2026}} {{cite:pmid-16847171}} {{cite:mulder-ulcer}}",
+      "html": "<ul><li><b>Intact facial skin.</b> Read the manufacturer’s site and body-area directions and patch-test as instructed. A face product is not automatically intended for the lid margins or inside the eye. {{cite:ordinary-serum}}</li><li><b>A nonhealing wound or a diabetic foot ulcer.</b> Contact the clinician managing the wound. The published gel study included standard wound care. {{cite:mulder-ulcer}}</li><li><b>Patchy scalp thinning.</b> The eyebrow trial recruited 18 adults aged 18–40. A clinician can assess the cause of scalp loss and discuss treatments studied for that diagnosis. {{cite:bo-eyebrow-2026}} {{cite:ghk-scalp-combination}}</li></ul>",
+      "legacy_anchors": [
+        "who"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "Copper binding and skin penetration",
+      "lede": "GHK-Cu is a short chain of three amino acids bound to copper. On a cosmetic label, look for Copper Tripeptide-1. A skin-penetration measurement alone cannot predict an improvement in wrinkles or hair density. {{cite:pmid-20703511}} {{cite:ordinary-serum}}",
+      "html": "<h3>What passes through the skin?</h3><p>An experiment measured copper after application to excised human skin. It did not track a serum’s visible cosmetic benefit, whole-body exposure after normal use, or the amount of intact GHK-Cu entering a living person’s bloodstream. {{cite:pmid-20703511}}</p><h3>Two terms in the study tables</h3><p><b>Vehicle</b> means the comparison preparation without the tested active ingredient. In a <b>split-face</b> or split-brow study, each person receives one preparation on each side, so differences can be compared within that person. {{cite:bo-eyebrow-2026}} {{cite:badenhorst-2016}}</p><h3>Terms used in the studies</h3><dl><dt>Vehicle</dt><dd>The comparison serum or gel used as a base. Its ingredients are specified in each study.</dd><dt>Split-brow study</dt><dd>Each participant tries one product on one eyebrow and the comparison product on the other. {{cite:bo-eyebrow-2026}}</dd></dl>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What happens after a dose, and what people report over weeks",
-      "html": "<p><strong>Measured.</strong> In the topical trials, changes in skin measurements appeared over twelve weeks of twice-daily use.{{cite:pmid-16847171}} Nothing is measured after injection in people.</p><p><strong>Commonly reported, untested.</strong> From injection, users describe improved skin texture within two to four weeks and hair changes over two to three months; before-and-after photographs circulate without controls, lighting standards or blinding, in a domain where such photographs are notoriously unreliable.</p>"
+      "heading": "How long before a visible change?",
+      "lede": "The wrinkle study reported its main comparison at eight weeks. In the brow study, the active and vehicle sides first showed a statistically significant difference in hair count at week 12. Neither result predicts a personal timeline. {{cite:badenhorst-2016}} {{cite:bo-eyebrow-2026}}",
+      "html": "<table><caption>Mean eyebrow hairs counted in the same photographed area</caption><thead><tr><th scope=\"col\">Assessment</th><th scope=\"col\">2% GHK-Cu side</th><th scope=\"col\">Vehicle side</th></tr></thead><tbody><tr><th scope=\"row\">Baseline</th><td>28.89</td><td>28.78 {{cite:bo-eyebrow-2026}}</td></tr><tr><th scope=\"row\">Week 4</th><td>28.78</td><td>28.67 {{cite:bo-eyebrow-2026}}</td></tr><tr><th scope=\"row\">Week 8</th><td>29.28</td><td>28.11 {{cite:bo-eyebrow-2026}}</td></tr><tr><th scope=\"row\">Week 12</th><td>30.50</td><td>28.67 {{cite:bo-eyebrow-2026}}</td></tr></tbody></table><p>These were mean counts per photographed square centimeter across 18 people. Differences were small and the week-12 comparison had p = 0.049. Counts after treatment stopped were not reported. {{cite:bo-eyebrow-2026}}</p><h3>What is the human half-life?</h3><p>The human cosmetic studies measured local outcomes. They cannot give a bloodstream half-life for a home injection or a timing rule for redosing. {{cite:bo-eyebrow-2026}} {{cite:badenhorst-2016}} {{cite:ghk-fda-injectable}}</p>",
+      "legacy_anchors": [
+        "timelines",
+        "biomarkers"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>Powder is refrigerated or frozen, protected from light. Reconstituted solution is refrigerated and typically used within about four weeks; the blue colour should persist, and a shift toward green or brown, or any cloudiness, is a reason to discard it. Topical products follow their own labels; copper peptides are unstable alongside strong acids and high-dose vitamin C, which is why formulators separate them.</p>"
+      "id": "troubleshooting",
+      "heading": "Irritation, missed applications and unclear labels",
+      "lede": "Start with the directions for your exact product and the outcome you are trying to assess.",
+      "html": "<table><caption>Common questions about using a serum</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">Next step</th></tr></thead><tbody><tr><th scope=\"row\">My skin stings or stays red.</th><td>For The Ordinary formula, rinse off, stop using it and consult a physician. Patch testing is recommended before first use. {{cite:ordinary-serum}}</td></tr><tr><th scope=\"row\">I missed a serum application.</th><td>The cited studies describe fixed application and follow-up. Neither provides a catch-up rule. Check the instructions supplied with your finished formula. {{cite:bo-eyebrow-2026}} {{cite:badenhorst-2016}}</td></tr><tr><th scope=\"row\">The bottle has no opening date.</th><td>Check the pack symbol or printed expiry. Ask the manufacturer about the specific product and lot if you cannot establish how long the bottle has been open. {{cite:ordinary-storage}} {{cite:kbn-serum}}</td></tr><tr><th scope=\"row\">The syringe calculator shows a number. Can I inject that amount?</th><td>The <a href=\"#calculator\">calculator</a> gives a volume from the inputs you choose. A concentration calculation does not establish dose, sterility or suitability for injection. {{cite:ghk-fda-injectable}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "monitoring",
-      "heading": "Blood tests and monitoring that would be relevant",
-      "lede": "Nothing has been validated for GHK-Cu. Given what it delivers, these are the measures a clinician would consider for repeated injection.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">Why it appears</th><th scope=\"col\">When</th></tr></thead><tbody><tr><td>Serum copper and ceruloplasmin</td><td>The compound delivers copper; excess accumulates in liver and brain</td><td>Baseline and after a course</td></tr><tr><td>Liver enzymes</td><td>Copper is handled by the liver</td><td>Baseline and after a course</td></tr><tr><td>Blood pressure</td><td>Post-injection light-headedness is a recurring report</td><td>Around injections</td></tr><tr><td>Zinc</td><td>Copper and zinc compete for absorption and binding</td><td>Baseline</td></tr></tbody></table></div></div>"
+      "id": "comparisons",
+      "heading": "GHK-Cu vs other peptides and skincare products",
+      "lede": "Choose the comparison that matches the outcome. A contrast between two facial serums measured in the same study is more informative for wrinkles than a comparison across unrelated injury studies.",
+      "html": "<table><caption>Which comparison answers your question?</caption><thead><tr><th scope=\"col\">Comparison</th><th scope=\"col\">What was tested</th><th scope=\"col\">Reader takeaway</th></tr></thead><tbody><tr><th scope=\"row\">GHK-Cu serum vs vehicle</th><td>The eight-week facial trial compared its carrier-based serum with a control lacking GHK-Cu and the carrier.</td><td>The result supports the tested preparation. It cannot identify the independent contribution of each ingredient. {{cite:badenhorst-2016}}</td></tr><tr><th scope=\"row\">GHK-Cu serum vs Matrixyl 3000 product</th><td>The same study reported a 31.6% greater reduction in wrinkle volume with its GHK-Cu product in this comparison.</td><td>The size of that difference applies to the named products, endpoint and period. {{cite:badenhorst-2016}}</td></tr><tr><th scope=\"row\">GHK-Cu vs <a href=\"/compounds/bpc-157\">BPC-157</a> or <a href=\"/compounds/tb-500\">TB-500</a></th><td>The named skin studies did not compare those compounds or test the three together.</td><td>Evidence for one serum cannot rank injury recovery or establish a safe combination. See the <a href=\"/stacks/bpc-157-tb-500-ghk-cu\">three-peptide comparison of the combination evidence</a>. {{cite:bo-eyebrow-2026}} {{cite:badenhorst-2016}}</td></tr><tr><th scope=\"row\">GHK-Cu vs retinol or vitamin C</th><td>The facial trial used a vehicle and a Matrixyl product. It did not test retinol or vitamin C as comparators.</td><td>For layering a particular serum, see <a href=\"#interactions-stacking\">compatibility instructions</a>. {{cite:badenhorst-2016}} {{cite:ordinary-serum}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how GHK-Cu is discussed",
-      "html": "<ul><li><strong>Applying topical evidence to injections.</strong> Every human trial is a cream, gel or serum.</li><li><strong>Reading the gene-expression analyses as clinical results.</strong> They are database computations, largely by the compound's discoverer, and untested as predictions.{{cite:pmid-29986520}}{{cite:pmid-28212278}}</li><li><strong>Treating \"natural\" and \"declines with age\" as proof that replacing it helps.</strong> Many things decline with age; the inference has been tested for none of them by injection.</li><li><strong>Combining it with acids or vitamin C on the skin.</strong> The copper leaves the peptide.</li><li><strong>Assuming the \"GLOW stack\" was studied.</strong> The <a href=\"/stacks/bpc-157-tb-500-ghk-cu\">BPC-157, TB-500 and GHK-Cu</a> combination has no study; each component's evidence is what it is.</li></ul>"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     },
     {
-      "id": "comparison-table",
-      "heading": "GHK-Cu vs BPC-157, TB-500 and KPV",
-      "lede": "The compounds it is combined with in the healing and skin stacks. GHK-Cu is the only one with human trials in its own class, and all of them are topical.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Mechanism (proposed)</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td>GHK-Cu</td><td>Copper-binding tripeptide; collagen, growth factors, gene expression</td><td>Topical trials in skin ageing, scars, wounds, scalp; none injected{{cite:pmid-16847171}}{{cite:pmid-41001334}}{{cite:pmid-39449909}}</td><td>Cosmetic ingredient; wound-device clearance; not a drug</td></tr><tr><td>BPC-157</td><td>Gastric-protein fragment; nitric oxide, growth-factor receptors</td><td>3 uncontrolled pilots; otherwise rats</td><td>Not approved; FDA compounding Category 2; WADA S0</td></tr><tr><td>TB-500</td><td>Thymosin β4 fragment; actin binding, cell migration</td><td>Trials of the parent protein in eyes and wounds</td><td>Not approved; WADA S2</td></tr><tr><td>KPV</td><td>α-MSH fragment; anti-inflammatory</td><td>Animal and cell studies</td><td>Not approved</td></tr></tbody></table></div></div><p>Class peers with their own records: <a href=\"/compounds/bpc-157\">BPC-157</a>, <a href=\"/compounds/tb-500\">TB-500</a>, <a href=\"/compounds/kpv\">KPV</a>; the <a href=\"/compounds#repair-and-anti-inflammatory\">repair and anti-inflammatory class page</a> lists them together.</p>"
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": [
+        "open",
+        "related"
+      ]
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-02.1"
 }

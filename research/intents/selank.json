@@ -10,7 +10,7 @@
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "h1": "Selank: the Russian anxiety trials, how it works, side effects, and how it differs from Semax",
+  "h1": "Selank for Anxiety: Nasal Drops, Dosage and Side Effects",
   "queries": [
     {
       "query": "selank",
@@ -22,8 +22,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Selank is and how it acts"
+      "section": "quick-answer",
+      "heading": "Selank for anxiety at a glance"
     },
     {
       "query": "selank peptide",
@@ -35,8 +35,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Selank is and how it acts"
+      "section": "quick-answer",
+      "heading": "Selank for anxiety at a glance"
     },
     {
       "query": "selank nasal spray",
@@ -48,8 +48,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "dosage-chart",
-      "heading": "Selank doses in studies"
+      "section": "reconstitution",
+      "heading": "Nasal drops, sprays and reconstitution"
     },
     {
       "query": "selank vs semax",
@@ -61,8 +61,8 @@
       },
       "intent": "informational",
       "policy": "redirect",
-      "section": "compare",
-      "heading": "Other compounds in its class",
+      "section": "comparisons",
+      "heading": "Selank vs Semax, benzodiazepines and modified Selank",
       "target": "/compare/selank-vs-semax"
     },
     {
@@ -75,9 +75,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Selank doses in studies",
-      "boundary": "These are the doses in Russian trials and rat studies, and the Russian product's label regimen for its own indications. No trial supports a figure for use elsewhere."
+      "section": "dosage",
+      "heading": "Selank dosage chart and schedule"
     },
     {
       "query": "selank reddit",
@@ -89,8 +88,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "What human anxiety and brain-imaging studies found"
     },
     {
       "query": "what is selank",
@@ -102,8 +101,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Selank is and how it acts"
+      "section": "quick-answer",
+      "heading": "Selank for anxiety at a glance"
     },
     {
       "query": "n-acetyl selank amidate",
@@ -115,8 +114,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "comparisons",
+      "heading": "Selank vs Semax, benzodiazepines and modified Selank"
     },
     {
       "query": "selank side effects",
@@ -128,8 +127,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects have been reported?"
+      "section": "safety",
+      "heading": "Selank side effects, contraindications and stacking"
     },
     {
       "query": "selank benefits",
@@ -141,8 +140,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?"
+      "section": "clinical-evidence",
+      "heading": "What human anxiety and brain-imaging studies found"
     },
     {
       "query": "selank anxiety",
@@ -154,8 +153,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "human-trials",
-      "heading": "What the human studies show"
+      "section": "clinical-evidence",
+      "heading": "What human anxiety and brain-imaging studies found"
     },
     {
       "query": "selank half life",
@@ -168,7 +167,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not"
+      "heading": "Half-life, onset and the study follow-up"
     },
     {
       "query": "selank before and after",
@@ -180,50 +179,28 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "What human anxiety and brain-imaging studies found"
     }
   ],
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "competitors": [
     {
       "url": "https://www.peptidedosingprotocols.com/protocol/selank",
@@ -248,6 +225,7 @@
       "source": "SERP top result, not fetched"
     }
   ],
-  "information_gain": "The only page that lists the indexed Russian trials with designs and sample sizes, states the GABA-A and enkephalin mechanism as animal findings, and separates Semax from Selank by parent peptide and temperament in one table with links to both records and their comparison page.",
-  "serp_format_rewarded": "Explainer; Wikipedia, PMC and treatment centres rank; no authority page"
+  "information_gain": "Compare the 14-day nasal label with the two separate clinical designs, read the actual day-14 and follow-up responder counts, and check the named product’s 15-day opened-bottle clock.",
+  "serp_format_rewarded": "Explainer; Wikipedia, PMC and treatment centres rank; no authority page",
+  "sources_checked_on": "2026-12-02"
 }

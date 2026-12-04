@@ -10,13 +10,22 @@
   "slug": "selank",
   "status": "draft",
   "evidence_tier": "human-clinical-trial",
-  "summary": "Selank is a peptide in the neuropeptides nootropic class (tuftsin analog; GABAergic and cytokine effects reported). Europe PMC indexes 96 publications naming it or a listed alias in a title or abstract, including 2 randomized controlled trials and 2 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "Selank is a synthetic peptide studied in adults with anxiety. Russia registers a ready-to-use 0.15% nasal drop. Small trials compared it with other drugs. The results do not establish whether it works better than placebo.",
   "seo": {
-    "title": "Selank: Anxiety Trials, Side Effects, Status",
-    "description": "Selank: Russian anxiety trials, GABA and enkephalin mechanism, side effects, status outside Russia, and how it differs from Semax."
+    "title": "Selank for Anxiety: Nasal Drops, Dosage and Side Effects",
+    "description": "Read what three human anxiety studies found, how the Russian Selank nasal-drop label describes dosage and storage, and how Selank compares with Semax."
   },
   "attributes": {
     "routes_studied": [
+      {
+        "value": "The Russian registered Selank product is a ready-to-use 0.15% nasal drop for adults. The registered nasal directions do not establish an injectable route.",
+        "plain": "The Russian registered Selank product is a ready-to-use 0.15% nasal drop for adults. The registered nasal directions do not establish an injectable route.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "selank-russian-label"
+        ],
+        "drafting": "editorial"
+      },
       {
         "value": "Animal study, rats, 2022: administration by intraperitoneal route reported. Single intraperitoneal injection of Selank in an anxiolytic dose of 0.3 mg/kg reduced the total index of morphine withdrawal syndrome by 39.6%, significantly (р<0.0001) attenuated convulsive reactions, ptosis, and posture disorders, and 9-fold increased the tactile sensitivity threshold in morphine-dependent rats in comparison with the group of active control; at the same time, Selank was slightly inferior to diazepam in a dose of 2 mg/kg by pharmacological activity (the decrease in total index of morphine withdrawal syndrome by 49.3% and 13-fold increase in sensitivity threshold).",
         "evidence_label": "animal-preclinical",
@@ -69,6 +78,24 @@
       }
     ],
     "study_doses": [
+      {
+        "value": "In the 60-patient anxiety study, 30 adults received Selank 2.7 mg/day for 14 days and 30 received phenazepam alone.",
+        "plain": "In the 60-patient anxiety study, 30 adults received Selank 2.7 mg/day for 14 days and 30 received phenazepam alone.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-25176261"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "The 2015 add-on study gave 40 patients Selank 2.7 mg/day with phenazepam for 14 days. Twenty of these continued Selank alone for seven further days.",
+        "plain": "The 2015 add-on study gave 40 patients Selank 2.7 mg/day with phenazepam for 14 days. Twenty of these continued Selank alone for seven further days.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-26356395"
+        ],
+        "drafting": "editorial"
+      },
       {
         "value": "Animal study, rats, 2022: doses stated in the abstract: 0.3 mg/kg; 2 mg/kg. Single intraperitoneal injection of Selank in an anxiolytic dose of 0.3 mg/kg reduced the total index of morphine withdrawal syndrome by 39.6%, significantly (р<0.0001) attenuated convulsive reactions, ptosis, and posture disorders, and 9-fold increased the tactile sensitivity threshold in morphine-dependent rats in comparison with the group of active control; at the same time, Selank was slightly inferior to diazepam in a dose of 2 mg/kg by pharmacological activity (the decrease in total index of morphine withdrawal syndrome by 49.3% and 13-fold increase in sensitivity threshold).",
         "evidence_label": "animal-preclinical",
@@ -241,24 +268,13 @@
     "reported_timelines": [],
     "storage": [
       {
-        "value": "Animal study, rats, 2010: It was established that selank induces an increase in memory trace stability during 30 days.",
-        "evidence_label": "animal-preclinical",
+        "value": "Peptogen 0.15% nasal drops have a two-year shelf life unopened, protected from light at 2–8 °C without freezing. Once opened, the bottle may be kept at or below 25 °C for at most 15 days.",
+        "plain": "Peptogen 0.15% nasal drops have a two-year shelf life unopened, protected from light at 2–8 °C without freezing. Once opened, the bottle may be kept at or below 25 °C for at most 15 days.",
+        "evidence_label": "approved-label",
         "source_ids": [
-          "pmid-20919548"
+          "selank-russian-label"
         ],
-        "source_excerpt": "It was established that selank induces an increase in memory trace stability during 30 days.",
-        "drafting": "extractive",
-        "plain": "In rats (2010), Selank was reported to make a learned memory more stable over 30 days."
-      },
-      {
-        "value": "In vitro study, humans, 2001: A dose-dependent effect of synthetic heptapeptides Semax (Met-Glu-His-Phe-Pro-Gly-Pro) and Selank (Thr-Lys-Pro-Arg-Pro-Gly-Pro) on the enkephalin-degrading enzymes of human serum was demonstrated.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-11443939"
-        ],
-        "source_excerpt": "A dose-dependent effect of synthetic heptapeptides Semax (Met-Glu-His-Phe-Pro-Gly-Pro) and Selank (Thr-Lys-Pro-Arg-Pro-Gly-Pro) on the enkephalin-degrading enzymes of human serum was demonstrated.",
-        "drafting": "extractive",
-        "plain": "In a 2001 lab study using human blood serum, Semax and Selank inhibited enzymes that break down enkephalins (natural pain-relief peptides), with a larger effect at higher doses."
+        "drafting": "editorial"
       }
     ],
     "study_durations": [
@@ -367,11 +383,15 @@
     ],
     "regulatory_status": [
       {
-        "value": "Russia: a registered intranasal medicine (0.15 percent solution) for generalised anxiety disorder and neurasthenia. United States, European Union, United Kingdom: not approved or licensed; sold as a research chemical. Not named on the WADA Prohibited List.",
+        "value": "Russia registers Peptogen 0.15% Selank nasal drops. No FDA approval under Selank was identified. FDA flags possible immunogenicity and peptide impurities in compounded Selank acetate.",
+        "plain": "Russia registers Peptogen 0.15% Selank nasal drops. No FDA approval under Selank was identified. FDA flags possible immunogenicity and peptide impurities in compounded Selank acetate.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "selank-russian-label",
+          "selank-fda",
+          "selank-us-fda"
+        ],
+        "drafting": "editorial"
       }
     ],
     "evidence_table": [
@@ -776,10 +796,67 @@
     ],
     "reported_use": [
       {
-        "value": "Selank circulates as an anxiolytic nootropic in nasal spray form, and as an acetylated amidate variant with no study of its own. Reported effects are calm without sedation and steadier mood; reported side effects are fatigue in some, nasal irritation, and rarely a flat or muted feeling. The Russian label lists minimal adverse effects. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.",
+        "value": "Published anxiety trials concern Selank. A forum anecdote or an advertisement for a modified peptide cannot establish equivalent dosage, safety or stability.",
+        "plain": "Published anxiety trials concern Selank. A forum anecdote or an advertisement for a modified peptide cannot establish equivalent dosage, safety or stability.",
         "evidence_label": "editorial",
-        "source_ids": [],
+        "source_ids": [
+          "pmid-18454096",
+          "selank-russian-label"
+        ],
         "drafting": "editorial"
+      }
+    ],
+    "protocol": [
+      {
+        "value": "The registered Russian label for the 0.15% Selank nasal drops gives 2 drops per nostril three times a day for 14 days.",
+        "plain": "The registered Russian label for the 0.15% Selank nasal drops gives 2 drops per nostril three times a day for 14 days.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "selank-russian-label"
+        ],
+        "drafting": "editorial",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "2 drops per nostril",
+          "frequency": "three times daily",
+          "route": "intranasal drops",
+          "duration": "14 days",
+          "population": "Adults aged 18 or older within the Russian product indications"
+        }
+      },
+      {
+        "value": "In the 60-patient anxiety study, 30 adults received Selank 2.7 mg/day for 14 days and 30 received phenazepam alone.",
+        "plain": "In the 60-patient anxiety study, 30 adults received Selank 2.7 mg/day for 14 days and 30 received phenazepam alone.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-25176261"
+        ],
+        "drafting": "editorial",
+        "fields": {
+          "phase": "cycle",
+          "dose": "2.7 mg/day",
+          "frequency": "daily total",
+          "route": "not stated in the published treatment methods",
+          "duration": "14 days followed by 7 days off treatment",
+          "population": "Anxiety patients in the Selank-alone group (30 of 60)"
+        }
+      },
+      {
+        "value": "The 2015 add-on study gave 40 patients Selank 2.7 mg/day with phenazepam for 14 days. Twenty of these continued Selank alone for seven further days.",
+        "plain": "The 2015 add-on study gave 40 patients Selank 2.7 mg/day with phenazepam for 14 days. Twenty of these continued Selank alone for seven further days.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-26356395"
+        ],
+        "drafting": "editorial",
+        "fields": {
+          "phase": "cycle",
+          "dose": "2.7 mg/day",
+          "frequency": "daily total in the add-on arm",
+          "route": "not stated in the published treatment methods",
+          "duration": "14 days. A subset continued Selank during days 15–21.",
+          "population": "Participants receiving Selank as an adjunct (40 of 70)"
+        }
       }
     ]
   },
@@ -816,9 +893,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports dose-escalation schedules for Selank.",
-    "No study in this record's ledger reports exclusion criteria for Selank.",
-    "No study in this record's ledger reports onset or duration of effects for Selank."
+    "How do patient outcomes compare with placebo over months?",
+    "What are the rates of rare or long-term adverse effects?",
+    "What clinical effects and storage limits apply to a modified peptide or different delivery device?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -826,68 +903,36 @@
   },
   "faq": [
     {
-      "question": "What is Selank?",
-      "answer": "A stabilised fragment of the immune peptide tuftsin, developed in Moscow and registered in Russia as a nasal medicine for anxiety and neurasthenia. Unlicensed outside Russia."
+      "question": "What does Selank do for anxiety?",
+      "answer": "A study comparing 30 patients on Selank with 32 taking medazepam reported similar anxiety improvement. It had no placebo group. In another comparison, 5/30 Selank patients and 7/30 phenazepam patients met the study’s day-14 response criteria."
     },
     {
-      "question": "What does Selank do?",
-      "answer": "In Russian trials it reduced anxiety comparably to a benzodiazepine with fewer side effects. In rats it modulates GABA-A signalling, inhibits enkephalin breakdown and changes cytokines."
+      "question": "What dosage appears on the Selank nasal drops label?",
+      "answer": "For the Russian 0.15% Peptogen bottle, the adult label gives two drops per nostril three times daily for 14 days. Separate trials report daily study amounts in milligrams. The label does not supply an injection or pump-spray dose."
     },
     {
-      "question": "Is Selank approved?",
-      "answer": "In Russia, as a 0.15 percent nasal solution. Not in the United States, European Union or United Kingdom."
-    },
-    {
-      "question": "Is there a Selank dose?",
-      "answer": "The Russian product has a label regimen for its indications; that is a fact about that product in Russia. No trial supports any figure for use elsewhere, and circulating figures are not reproduced here."
+      "question": "Does Selank need to be refrigerated after opening?",
+      "answer": "The Russian leaflet specifies 2–8 °C and protection from light for the unopened bottle, with a two-year shelf life. After opening the same bottle, it permits storage at no more than 25 °C for up to 15 days."
     },
     {
       "question": "What are the side effects of Selank?",
-      "answer": "The Russian label lists minimal effects. Community reports mention fatigue, nasal irritation and a muted feeling in some. No English-language study reports adverse-event rates."
-    },
-    {
-      "question": "Selank vs Semax: what is the difference?",
-      "answer": "Same stabilising tail, different parent peptides: Selank from tuftsin and calming, Semax from ACTH and alerting."
+      "answer": "The registered nasal drops can cause an unpleasant taste if liquid reaches the throat and can cause allergic reactions, including delayed reactions. The label gives no frequency for either."
     },
     {
       "question": "Can Selank and Semax be taken together?",
-      "answer": "Communities combine them. No study has tested the pair."
+      "answer": "The study often cited for this combination gave Selank, Semax or placebo to separate groups. It did not administer both peptides to the same participant. Its brain scans cannot establish the benefits or risks of a combined spray."
     },
     {
-      "question": "Is Selank a benzodiazepine?",
-      "answer": "No. It modulates GABA-A signalling by a different route and is not sedating in the trials; it is not a controlled substance."
+      "question": "What is the half-life of Selank?",
+      "answer": "The product leaflet describes levels declining over 5–5.5 minutes after rapid absorption. It does not give an elimination half-life or a time at which anxiety relief should begin."
     },
     {
-      "question": "How fast does Selank work?",
-      "answer": "Users report effects within an hour of a nasal dose. In the Russian trials, anxiety scores fell over two weeks."
+      "question": "Does N-acetyl Selank amidate have the same dose or shelf life?",
+      "answer": "No equivalent dose or shelf life was established in the sources checked. A modified peptide and a metered spray each need their own verified formulation, delivery and stability information."
     },
     {
-      "question": "What is N-acetyl Selank amidate?",
-      "answer": "A vendor-modified variant with no study of its own."
-    },
-    {
-      "question": "Is Selank banned in sport?",
-      "answer": "It is not named on the WADA Prohibited List."
-    },
-    {
-      "question": "Does Selank cause dependence?",
-      "answer": "The Russian trials reported none over two weeks, and it does not act like a benzodiazepine at the receptor. Long-term use has not been studied."
-    },
-    {
-      "question": "How many human studies of Selank exist?",
-      "answer": "Two indexed randomized trials and a handful of other Russian clinical studies; more exist in Russian-language journals this site's indexes do not cover."
-    },
-    {
-      "question": "Does Selank affect the immune system?",
-      "answer": "It derives from an immune peptide and changes cytokine expression in animals; clinical relevance is unknown."
-    },
-    {
-      "question": "How should Selank be stored?",
-      "answer": "Refrigerated, upright, away from light; opened solution used within a few weeks."
-    },
-    {
-      "question": "Can Selank be injected?",
-      "answer": "Some users do; the Russian medicine and its trials are intranasal, and no study compares routes."
+      "question": "Do Reddit experiences predict what will happen to me?",
+      "answer": "An account can describe one person’s experience but cannot confirm the product or isolate its effect. In the clinical reports, participants and time points were predefined. Individual benefits and risks remain uncertain."
     }
   ],
   "sources": [
@@ -896,13 +941,6 @@
       "title": "Therapeutic Peptides in Orthopaedics: Applications, Challenges, and Future Directions.",
       "url": "https://europepmc.org/article/MED/41490200",
       "published": "2026-01-02",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-37677054",
-      "title": "Atrial fibrillation-associated electrical remodelling in human induced pluripotent stem cell-derived atrial cardiomyocytes: a novel pathway for antiarrhythmic therapy development.",
-      "url": "https://europepmc.org/article/MED/37677054",
-      "published": "2023-12-01",
       "kind": "peer-reviewed"
     },
     {
@@ -929,7 +967,7 @@
     {
       "id": "pmid-32342318",
       "title": "Functional Connectomic Approach to Studying Selank and Semax Effects.",
-      "url": "https://europepmc.org/article/MED/32342318",
+      "url": "https://doi.org/10.1134/S001249662001007X",
       "published": "2020-01-01",
       "kind": "peer-reviewed"
     },
@@ -1006,14 +1044,14 @@
     {
       "id": "pmid-26356395",
       "title": "[Optimization of the treatment of anxiety disorders with selank].",
-      "url": "https://europepmc.org/article/MED/26356395",
+      "url": "https://www.mediasphera.ru/issues/zhurnal-nevrologii-i-psikhiatrii-im-s-s-korsakova/2015/6/391997-72982015065",
       "published": "2015-01-01",
       "kind": "peer-reviewed"
     },
     {
       "id": "pmid-25176261",
       "title": "[A comparison of the anxiolytic effect and tolerability of selank and phenazepam in the treatment of anxiety disorders].",
-      "url": "https://europepmc.org/article/MED/25176261",
+      "url": "https://www.mediasphera.ru/issues/zhurnal-nevrologii-i-psikhiatrii-im-s-s-korsakova/2014/7/031997-7298201473",
       "published": "2014-01-01",
       "kind": "peer-reviewed"
     },
@@ -1041,7 +1079,7 @@
     {
       "id": "pmid-18454096",
       "title": "[Efficacy and possible mechanisms of action of a new peptide anxiolytic selank in the therapy of generalized anxiety disorders and neurasthenia].",
-      "url": "https://europepmc.org/article/MED/18454096",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18454096/",
       "published": "2008-01-01",
       "kind": "peer-reviewed"
     },
@@ -1079,10 +1117,47 @@
       "url": "https://europepmc.org/article/MED/11443939",
       "published": "2001-05-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "selank-russian-label",
+      "title": "Russian registered Selank 0.15% nasal drops · directions, adverse effects and storage",
+      "url": "https://files.dev.lsgeotar.ru/public/qrKcpEfh8H8FnO7ar2GSoQ.pdf",
+      "kind": "regulatory",
+      "published": "2025-07-15"
+    },
+    {
+      "id": "selank-fda",
+      "title": "FDA · Selank acetate (TP-7), nominated and withdrawn substances with potential significant safety risks",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "selank-hhs",
+      "title": "HHS · October 2026 enforcement discretion appendix and named bulk substances",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-peptide-enforcement-discretion-appendix-b.pdf",
+      "kind": "regulatory",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "selank-us-fda",
+      "title": "Drugs@FDA · database of U.S. drug approvals",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "selank-warning-letter",
+      "title": "FDA · warning letter to Advanced Nutriceuticals concerning compounded preparations including Selank",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/advanced-nutriceuticals-llc-dba-guyer-institute-molecular-medicine-615908-11102021",
+      "kind": "regulatory",
+      "published": "2021-11-10"
     }
   ],
   "related": [],
-  "uniqueness_pct": 81.3,
+  "uniqueness_pct": 97.2,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1091,10 +1166,6 @@
     "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
-    {
-      "date": "2026-11-20",
-      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
-    },
     {
       "date": "2026-09-14",
       "change": "Evidence fetched from Europe PMC and ChEMBL by scripts/fetch_evidence.py; claims not yet written."
@@ -1152,51 +1223,173 @@
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
     },
     {
+      "date": "2026-11-20",
+      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
+    },
+    {
       "date": "2026-11-24",
       "change": "Added mg/mcg switching, selectable syringe capacity, and a volume-first result with a fill gauge to the calculator."
     },
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Added the registered Russian nasal product, direct trial outcomes and a study phase chart, FDA compounding context, product-specific storage and a Semax comparison. This revision awaits editorial review."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "Selank in two minutes",
-      "html": "<p><strong>What it is.</strong> A stabilised fragment of an immune peptide, developed in Moscow alongside Semax and registered in Russia as a nasal medicine for anxiety and neurasthenia. Unlicensed elsewhere.</p><p><strong>What the research actually shows.</strong> 96 indexed publications; two small Russian randomized trials in generalised anxiety disorder comparing it with a benzodiazepine{{cite:pmid-18454096}}{{cite:pmid-25176261}}, plus rat work on GABA signalling, enkephalins and BDNF.{{cite:pmid-26924987}}{{cite:pmid-11443939}}{{cite:pmid-31625062}} Nothing placebo-controlled in English.</p><p><strong>Status.</strong> Registered medicine in Russia; unapproved elsewhere; not named on the WADA list.</p><p><strong>Where the evidence is thinnest.</strong> Independent replication outside Russia; anything on the acetylated variant; long-term use.</p>"
+      "heading": "Selank for anxiety at a glance",
+      "lede": "Selank is a synthetic peptide related to tuftsin. Russia registers a 0.15% nasal-drop product for adults with anxiety and stress-related conditions. Small human studies reported improvements, but they leave uncertainty about how much Selank itself helps.",
+      "html": "<ul><li><p><b>Does it work?</b> In a 60-person study, 5 of 30 taking Selank and 7 of 30 taking phenazepam met the study’s response criteria at day 14. Both groups received active treatment. {{cite:pmid-25176261}}</p></li><li><p><b>Which form?</b> The Russian product is a ready-to-use liquid with a dropper. Its label gives an adult course of 14 days. It does not tell you how to use a nasal pump or injectable vial. {{cite:selank-russian-label}}</p></li><li><p><b>How is it stored?</b> Keep the unopened labeled bottle at 2–8 °C. Once opened, its label permits up to 15 days at 25 °C or below. {{cite:selank-russian-label}}</p></li></ul><p><a href=\"#dosage\">See the dosage chart</a> or <a href=\"#safety\">check side effects and who should avoid the drops</a>.</p>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Selank doses in studies",
-      "lede": "Russian clinical trials and rat studies. The label regimen for the Russian product is a regulatory fact about that product.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Dose and route</th><th scope=\"col\">Duration</th><th scope=\"col\">Finding</th></tr></thead><tbody><tr><td>Russian RCT, generalised anxiety (Zozulia 2008)</td><td>Intranasal 0.15% solution, label regimen</td><td>2 weeks</td><td>Anxiety reduction comparable to medazepam{{cite:pmid-18454096}}; fewer side effects reported</td></tr><tr><td>Russian RCT, anxiety, Selank added to phenazepam (Medvedev 2015)</td><td>Intranasal, label regimen</td><td>Weeks</td><td>Better quality of life, with fewer side effects, reported{{cite:pmid-26356395}}</td></tr><tr><td>Rat anxiolytic dose</td><td>0.3 mg/kg intraperitoneal</td><td>Single</td><td>Anxiolytic-like behaviour{{cite:pmid-36322304}}</td></tr><tr><td>Rat chronic dosing</td><td>100 µg/kg/day</td><td>Weeks</td><td>Lower inflammatory cytokines{{cite:pmid-32621722}}; BDNF changes</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered. The acetylated amidate variant has no study at any dose.</p>"
+      "id": "safety",
+      "heading": "Selank side effects, contraindications and stacking",
+      "lede": "The Russian label lists an unpleasant taste and allergic reactions, including delayed reactions. It gives no frequency for either. The studies are too small and short to estimate rare or long-term risks.",
+      "html": "<table><caption>Safety questions for the Russian 0.15% nasal drops</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">What can cause the taste?</th><td>The label describes an unpleasant taste if liquid reaches the back of the throat. It also identifies its preservative, methylparaben, as a possible cause of allergic reactions. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">Who should avoid this product?</th><td>The label lists pregnancy, breastfeeding, age under 18 and allergy to an ingredient as contraindications. Contact a clinician if an adverse effect worsens or an unexpected reaction appears. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">Can it cause dependence or hormonal changes?</th><td>The product label reports no habituation or drug dependence. The short anxiety trials cannot settle long-term withdrawal risk, organ effects or hormone changes in other users or routes. {{cite:selank-russian-label}} {{cite:pmid-25176261}} {{cite:pmid-26356395}}</td></tr></tbody></table><h3>Interactions and stacking</h3><p>A 70-person study examined Selank added to phenazepam under supervision. A separate brain-scan study gave healthy volunteers Selank, Semax or placebo in different groups. Neither establishes a safe home stack or a way to stop a prescribed benzodiazepine. Tell the prescriber which medicines and nasal products you are taking. {{cite:pmid-26356395}} {{cite:pmid-32342318}} {{cite:selank-russian-label}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions",
+        "combination"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who Selank is discussed for, and the cautions that recur",
-      "html": "<p><strong>The interest.</strong> Anxiety without sedation or dependence, which is what the Russian trials against a benzodiazepine describe.</p><ul><li><strong>Other psychiatric medication.</strong> GABA-A and enkephalin effects could interact with benzodiazepines, antidepressants and opioids; the Russian trials used it alongside antidepressants but nothing else is studied.</li><li><strong>Fatigue and flattening.</strong> The most common reasons given for stopping in community reports.</li><li><strong>Pregnancy and children.</strong> No data.</li><li><strong>The acetylated variant.</strong> No study; every claim is borrowed from Selank.</li></ul>"
+      "id": "approval",
+      "heading": "Approval, U.S. compounding and batch purity",
+      "lede": "Russian registration applies to Peptogen’s finished nasal drops. No U.S. FDA approval was identified for Selank. The FDA flags specific concerns about compounded Selank acetate.",
+      "html": "<table><caption>What the different records establish</caption><thead><tr><th scope=\"col\">Record</th><th scope=\"col\">Practical meaning</th></tr></thead><tbody><tr><th scope=\"row\">Russian product registration</th><td>Match Selank, strength 0.15%, a 3 mL bottle and registration ЛП-№(010951)-(РГ-RU) to the supplied leaflet. The registered route is nasal drops. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">U.S. regulatory status</th><td>FDA describes possible immune reactions from peptide aggregation or impurities with some routes and insufficient safety information for compounded Selank acetate. Selank is absent from the six-substance October 2026 HHS enforcement policy, which includes Semax. {{cite:selank-fda}} {{cite:selank-hhs}} {{cite:selank-us-fda}}</td></tr><tr><th scope=\"row\">Certificate of analysis (COA)</th><td>A COA should identify the batch, methods and identity of the material tested. A purity percentage cannot establish sterility, endotoxin testing, delivered spray volume or equivalence to Peptogen’s medicine. Forensic researchers have examined peptides in seized products. {{cite:pmid-31667971}} {{cite:selank-fda}}</td></tr></tbody></table><p>For a U.S. example, the FDA identified Selank in a warning letter to a facility that compounded drugs. The letter describes the findings at that facility. {{cite:selank-warning-letter}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "What human anxiety and brain-imaging studies found",
+      "lede": "Human evidence includes small Russian studies of people with anxiety disorders and a short brain-imaging experiment in healthy adults. The comparisons, outcomes and participants differ.",
+      "html": "<table><caption>Which question did each study answer?</caption><thead><tr><th scope=\"col\">Participants and comparison</th><th scope=\"col\">Result</th><th scope=\"col\">Limitation</th></tr></thead><tbody><tr><th scope=\"row\">62 patients with generalized anxiety disorder or neurasthenia · Selank 30, medazepam 32</th><td>Both groups improved on anxiety measures. The authors described similar antianxiety effects.</td><td>The abstract gives no between-group effect size or interval. Similar scores in a small study do not prove equivalence. {{cite:pmid-18454096}}</td></tr><tr><th scope=\"row\">60 adults · Selank 30, phenazepam 30</th><td>At day 14, 5 of 30 Selank patients and 7 of 30 phenazepam patients met the authors’ threshold of a 50% or greater drop in the total anxiety-and-depression symptom score.</td><td>Neither group received placebo. This provides little precision about the difference between treatments. {{cite:pmid-25176261}}</td></tr><tr><th scope=\"row\">70 patients · Selank plus phenazepam 40, phenazepam alone 30</th><td>Day-14 responders were 40% with both drugs and 23% with phenazepam alone (p = 0.14).</td><td>Open-label study. The difference was statistically inconclusive, and there was no Selank-only arm during these two weeks. {{cite:pmid-26356395}}</td></tr><tr><th scope=\"row\">52 healthy volunteers · Selank, Semax or placebo in separate groups</th><td>Investigators measured changes in connectivity between brain regions 5 and 20 minutes after administration.</td><td>A scan cannot establish anxiety relief, better memory or the effects of taking both peptides together. {{cite:pmid-32342318}}</td></tr></tbody></table><h3>What remains unknown</h3><p>Which patients benefit more than they would on placebo, how often serious effects occur and what happens with prolonged use remain uncertain. Personal before-and-after reports also lack a comparator. <a href=\"/about#tiers\">How we classify evidence</a>. {{cite:pmid-18454096}} {{cite:pmid-25176261}} {{cite:pmid-26356395}}</p>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "human-trials",
+        "evidence",
+        "evmix-note",
+        "reported-use",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution calculator and unit example",
+      "lede": "Peptogen’s nasal drops come ready to use. The concentration calculator is for readers checking generic vial arithmetic. It cannot convert the label’s drops into sprays or determine a human injection dose.",
+      "html": "<p>The <a href=\"#calculator-example\">fictional worked example</a> shows mass, volume and syringe units in one table. For the instructions that actually apply to the Russian nasal bottle, use the <a href=\"#dosage\">product label row</a>. {{cite:selank-russian-label}}</p>",
+      "legacy_anchors": [
+        "calculator-tool",
+        "method-equipment"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Selank dosage chart and schedule",
+      "lede": "The Russian 0.15% product label specifies two drops in each nostril three times a day for 14 days in adults. Clinical studies also report amounts in mg/day. Each figure applies to its named product or study arm.",
+      "html": "<h3>Russian registered product · Ready-to-use nasal drops</h3><table><caption>Peptogen 0.15% Selank, 3 mL bottle</caption><thead><tr><th scope=\"col\">When</th><th scope=\"col\">What the registered instructions say</th></tr></thead><tbody><tr><th scope=\"row\">Days 1–14</th><td>Two drops in each nostril three times daily. There is no step-up phase in the leaflet. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">If another course is being considered</th><td>The leaflet allows a repeat after 1–3 weeks if needed, following consultation with a physician. {{cite:selank-russian-label}}</td></tr></tbody></table><h3>As studied · Selank with or without phenazepam</h3><table><caption>Actual groups in two anxiety trials</caption><thead><tr><th scope=\"col\">Study and period</th><th scope=\"col\">Exposure and comparator</th></tr></thead><tbody><tr><th scope=\"row\">2014 · Days 1–14</th><td>30 adults received Selank 2.7 mg/day alone and 30 received phenazepam 2 mg/day alone. Day 21 was a follow-up after treatment stopped. {{cite:pmid-25176261}}</td></tr><tr><th scope=\"row\">2015 · Days 1–14</th><td>40 participants received Selank 2.7 mg/day plus phenazepam 2 mg/day. The other 30 received phenazepam 2 mg/day alone. {{cite:pmid-26356395}}</td></tr><tr><th scope=\"row\">2015 · Days 15–21</th><td>20 of the original 40 continued Selank alone for a further week. The other 50 stopped study treatment at day 14. {{cite:pmid-26356395}}</td></tr></tbody></table><figure id=\"dosage-chart-image\"><img src=\"/images/selank-anxiety-study.svg\" alt=\"Selank study schedule. For days 1–14, 40 people received both drugs and 30 phenazepam alone. From days 15–21, only 20 continued Selank alone.\" width=\"640\" height=\"290\" style=\"width:100%;max-width:640px;height:auto\"><figcaption>Daily amounts and planned phases in a 70-person open-label trial. <a href=\"/images/selank-anxiety-study.svg\">Open full-size dosage chart</a>. {{cite:pmid-26356395}}</figcaption></figure><h3>Community-reported schedules</h3><aside class=\"callout\"><p><b>Unverified routes and devices.</b> A dose quoted for injections, a metered spray or N-acetyl Selank amidate has no validated conversion from this label’s nasal drops. {{cite:selank-russian-label}} {{cite:selank-fda}}</p></aside>",
+      "legacy_anchors": [
+        "dosage-chart",
+        "doses",
+        "weight"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Nasal drops, sprays and reconstitution",
+      "lede": "The registered Peptogen bottle contains 1.5 mg/mL of Selank solution. Its 3 mL contents are ready to use. Drop count, pump actuation and syringe units are different measurements.",
+      "html": "<table><caption>Match the format to its directions</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">Which instructions apply?</th></tr></thead><tbody><tr><th scope=\"row\">0.15% Peptogen nasal drops</th><td>Use the dropper supplied with the bottle. The leaflet directs users to clear excess nasal secretions first, then administer the labeled number of drops while seated. No diluent is added. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">A nasal spray or modified peptide</th><td>A metered spray needs the delivered volume per actuation and a verified concentration for that particular formula. A bottle labeled “N-acetyl Selank amidate” identifies a modified peptide. The Russian drop schedule cannot validate either product. {{cite:selank-russian-label}} {{cite:pmid-31667971}}</td></tr><tr><th scope=\"row\">A research vial or an injectable listing</th><td>FDA’s compound-specific warning concerns compounded Selank acetate. No approved U.S. injectable formulation or product-specific mixing instructions were identified. <a href=\"#calculator\">Calculator arithmetic</a> cannot supply a diluent or establish sterility. {{cite:selank-fda}} {{cite:selank-us-fda}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "routes",
+        "method-recon"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage temperature and shelf life by Selank format",
+      "lede": "For Peptogen’s registered 0.15% nasal drops, the labeled shelf life is two years unopened. Opening the bottle starts a shorter 15-day clock. Write the opening date on the carton.",
+      "html": "<table><caption>Use the row for the exact bottle and state</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature</th><th scope=\"col\">Shelf life or next check</th></tr></thead><tbody><tr><th scope=\"row\">Peptogen nasal drops · unopened</th><td>2–8 °C, protected from light. Do not freeze.</td><td>2 years unopened. Observe the printed expiry date. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">Same bottle · after first opening</th><td>No higher than 25 °C.</td><td>Up to 15 days after opening. The unopened shelf life cannot extend this window. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">Metered nasal spray or N-acetyl variant</th><td>No verified temperature for these finished formulations in the sources checked.</td><td>Use the actual dispensing label or manufacturer’s product-specific stability data. The Peptogen 15-day period applies to its own drops. {{cite:selank-russian-label}} {{cite:pmid-31667971}}</td></tr><tr><th scope=\"row\">Research powder or mixed vial</th><td>No validated patient injectable storage condition identified.</td><td>No verified post-mixing shelf life or generic 28-day rule. Ask the dispensing pharmacist about any named preparation. {{cite:selank-fda}} {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">Oral or topical preparation</th><td>No verified finished-product label found for these routes.</td><td>The dropper manufacturer’s shelf life cannot establish a capsule or cream expiry. {{cite:selank-us-fda}} {{cite:selank-russian-label}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who should avoid Selank?",
+      "lede": "The Russian label covers adults aged 18 or older with anxiety states and for prevention or treatment of stress-related disorders. Its scope differs from the small patient cohorts and the healthy volunteers in imaging studies.",
+      "html": "<ul><li><b>Adults with anxiety symptoms.</b> The trials enrolled people with defined anxiety diagnoses. One study also enrolled patients with neurasthenia, a diagnostic term used in the paper for fatigue-related symptoms. {{cite:pmid-18454096}} {{cite:pmid-25176261}}</li><li><b>Healthy adults seeking focus.</b> A functional MRI experiment measured brain connectivity. It did not measure work performance or establish a treatment for anxiety in healthy users. {{cite:pmid-32342318}}</li><li><b>Children, pregnancy and breastfeeding.</b> The product label lists these groups and ingredient hypersensitivity as contraindications. It notes the absence of clinical studies in those groups. {{cite:selank-russian-label}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What Selank does in laboratory studies",
+      "lede": "Selank is a seven-amino-acid analogue of tuftsin, a peptide involved in immune signaling. Laboratory experiments have explored GABA-related signaling and the breakdown of enkephalins, naturally occurring peptides.",
+      "html": "<p>A cell-line study examined genes involved in GABA signaling. The 62-person anxiety study also measured the breakdown of leu-enkephalin in serum alongside anxiety scores. These measurements cannot tell whether an individual will benefit from Selank or when they will feel a change. {{cite:pmid-28293190}} {{cite:pmid-18454096}}</p><h3>Terms in the clinical reports</h3><dl><dt>Active comparator</dt><dd>Another drug used as the comparison treatment.</dd><dt>Functional connectivity</dt><dd>A measure of how closely brain regions’ activity varies together during a scan.</dd><dt>Open-label</dt><dd>The researcher and participant know which treatment is being given.</dd></dl>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>In the Russian trials, anxiety scores fell over two weeks of dosing. Users describe an effect within an hour of a nasal dose lasting several hours. Duration of benefit after stopping, and tolerance, have not been studied.</p>"
+      "heading": "Half-life, onset and the study follow-up",
+      "lede": "The Russian label describes detection in plasma after 30 seconds and declining levels over 5–5.5 minutes. It does not report those 5–5.5 minutes as an elimination half-life. Neither number establishes when anxiety improves.",
+      "html": "<table><caption>Keep each time point with its outcome</caption><thead><tr><th scope=\"col\">Time or visit</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><th scope=\"row\">30 seconds to 5–5.5 minutes</th><td>The label describes detection and declining concentration. It does not identify a clinical threshold for symptom relief. {{cite:selank-russian-label}}</td></tr><tr><th scope=\"row\">5 and 20 minutes</th><td>The imaging study repeated scans in healthy volunteers. It measured connectivity rather than anxiety symptoms. {{cite:pmid-32342318}}</td></tr><tr><th scope=\"row\">Days 14 and 21</th><td>In the 60-person monotherapy comparison, 5/30 on Selank and 7/30 on phenazepam met response criteria at day 14. Seven days after both groups stopped, the counts were 17/30 and 9/30 (p = 0.037). Follow-up beyond that week was not established by these results. {{cite:pmid-25176261}}</td></tr><tr><th scope=\"row\">Days 15–21 in the add-on trial</th><td>At day 21, 75% of the 20 patients who continued Selank met the response threshold, compared with 25% of the 20 who stopped both drugs and 30% of the 30 initially assigned phenazepam alone. The paper does not describe separate random assignment for continuation. {{cite:pmid-26356395}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "durations",
+        "biomarkers"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>Solutions refrigerated, upright, away from light, and usually described as usable for a few weeks after opening; powder refrigerated or frozen. Discard cloudy or discoloured solution.</p>"
+      "id": "troubleshooting",
+      "heading": "Bitter taste, missed doses and unclear product labels",
+      "lede": "For the Russian dropper bottle, first check the product name, opening date and supplied instructions. A nasal pump or a modified peptide needs its own directions.",
+      "html": "<ol><li><p><b>Unpleasant taste.</b> Liquid reaching the throat can produce a bad taste. The leaflet advises speaking with a clinician about worsening or unexpected effects, including suspected allergy. {{cite:selank-russian-label}}</p></li><li><p><b>Missed a dose.</b> The checked Russian leaflet gives no specific catch-up schedule. Ask the pharmacist about the named product before changing its scheduled amount. {{cite:selank-russian-label}}</p></li><li><p><b>The bottle was left out.</b> The opened-bottle limit is 25 °C and 15 days. If either limit or the opening date is uncertain, ask the pharmacist using the actual bottle and its temperature history. {{cite:selank-russian-label}}</p></li><li><p><b>The label says “spray” or “amidate.”</b> Confirm the active ingredient, concentration and delivered amount with its source. A pump actuation cannot be counted as a Peptogen drop. {{cite:selank-russian-label}} {{cite:pmid-31667971}}</p></li></ol>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how Selank is discussed",
-      "html": "<ul><li><strong>Calling it a benzodiazepine alternative on the strength of two small trials.</strong> The comparisons were short, Russian, and unreplicated.</li><li><strong>Treating Semax and Selank as one thing.</strong> Same tail, different parents, opposite temperaments.</li><li><strong>Treating the acetylated variant as studied.</strong> It is not.</li><li><strong>Reading \"registered in Russia\" as proof.</strong> It rests on trials most readers cannot access.</li></ul>"
+      "id": "comparisons",
+      "heading": "Selank vs Semax, benzodiazepines and modified Selank",
+      "lede": "Selank’s anxiety trials used benzodiazepines as active comparators. Semax has a different starting peptide and a different set of trials. A modified Selank product needs evidence for that exact molecule and route.",
+      "html": "<table><caption>What readers can compare directly</caption><thead><tr><th scope=\"col\">Comparison</th><th scope=\"col\">Clinical evidence</th><th scope=\"col\">Decision the evidence can support</th></tr></thead><tbody><tr><th scope=\"row\">Selank vs medazepam or phenazepam</th><td>Studies in anxiety patients compared these therapies directly. The 60-person trial assessed response after two weeks and again a week after stopping.</td><td>A small active-comparator study can describe outcomes in its participants. It cannot establish interchangeability or guide stopping an existing medicine. {{cite:pmid-18454096}} {{cite:pmid-25176261}}</td></tr><tr><th scope=\"row\">Selank vs <a href=\"/compounds/semax\">Semax</a></th><td>In a study of 52 healthy volunteers, each participant received one of the two peptides or placebo.</td><td>The scans document overlapping and distinct connectivity findings. They do not rank anxiety treatments or test coadministration. <a href=\"/compare/selank-vs-semax\">Full head-to-head comparison</a> · <a href=\"/stacks/selank-semax\">Combination evidence</a>. {{cite:pmid-32342318}}</td></tr><tr><th scope=\"row\">Selank vs N-acetyl Selank amidate</th><td>The registered nasal product and the cited clinical studies concern Selank. No human comparative trial of the N-acetyl amidate was identified here.</td><td>Avoid borrowing the parent compound’s duration, dose or room-temperature shelf life for a derivative. {{cite:selank-russian-label}} {{cite:pmid-18454096}} {{cite:pmid-26356395}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "compare",
+        "comparison-table",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "Selank vs Semax",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Peptide</th><th scope=\"col\">Origin</th><th scope=\"col\">Proposed action</th><th scope=\"col\">Russian indications</th><th scope=\"col\">Indexed human evidence</th></tr></thead><tbody><tr><td>Selank</td><td>Tuftsin fragment + Pro-Gly-Pro</td><td>GABA-A modulation, enkephalins, cytokines; calming</td><td>Anxiety and neurasthenia</td><td>2 indexed RCTs</td></tr><tr><td>Semax</td><td>ACTH(4-7) + Pro-Gly-Pro</td><td>BDNF, monoamines; alerting</td><td>Stroke, optic nerve, cognition</td><td>1 indexed RCT, several Russian studies</td></tr></tbody></table></div></div><p>The <a href=\"/compare/selank-vs-semax\">Selank vs Semax</a> page lines up both records; the <a href=\"/stacks/selank-semax\">Selank + Semax</a> stack page covers the combination people search for. <a href=\"/compounds/semax\">Semax</a> and <a href=\"/compounds/dsip\">DSIP</a> are the class peers.</p>"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-02.1"
 }

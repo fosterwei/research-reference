@@ -1563,6 +1563,27 @@
       "url": "https://europepmc.org/article/MED/19076459",
       "published": "2008-12-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "usada-mots-c",
+      "title": "What is the MOTS-c peptide? (U.S. Anti-Doping Agency, accessed 2026-09-24)",
+      "url": "https://www.usada.org/spirit-of-sport/what-is-mots-c-peptide/",
+      "published": "2026-09-24",
+      "kind": "regulatory"
+    },
+    {
+      "id": "mots-registry",
+      "title": "NCT07505745, sponsor-registered native MOTS-c study in prediabetes",
+      "kind": "clinical-registry",
+      "published": "2026-04-01",
+      "url": "https://clinicaltrials.gov/study/NCT07505745"
+    },
+    {
+      "id": "mots-reynolds",
+      "title": "Reynolds et al., endogenous MOTS-c during human cycling and separate mouse studies, Figure 1",
+      "kind": "peer-reviewed",
+      "published": "2021-01-20",
+      "url": "https://doi.org/10.1038/s41467-020-20790-0"
     }
   ],
   "related": [],
@@ -1658,6 +1679,10 @@
     {
       "date": "2026-11-30",
       "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Corrected the MOTS-c comparison row to distinguish human exercise measurements and a native treatment registration with no posted results. This row awaits editorial review."
     }
   ],
   "guide": [
@@ -1701,7 +1726,8 @@
     {
       "id": "comparison-table",
       "heading": "SS-31 vs MOTS-c, humanin, NAD+ precursors and CoQ10",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>SS-31 beside the compounds it is paired or compared with in mitochondrial discussions.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>SS-31 (elamipretide)</strong></td><td>Synthetic tetrapeptide binding cardiolipin</td><td>Randomized trials; approved for Barth syndrome 2025</td><td>Prescription medicine (Forzinity); unapproved as a research chemical</td></tr><tr><td><a href=\"/compounds/mots-c\">MOTS-c</a></td><td>16-amino-acid peptide encoded in mitochondrial DNA, acting on metabolism; 277 indexed publications</td><td>4 randomized trials; 13 human studies in its ledger</td><td>Not approved; WADA S4.4</td></tr><tr><td><a href=\"/compounds/humanin\">Humanin</a></td><td>24-amino-acid mitochondrial-derived peptide; 589 indexed publications</td><td>5 randomized trials; 17 human studies in its ledger</td><td>Not approved; research only</td></tr><tr><td>NAD+ precursors (NMN, NR)</td><td>Oral supplements raising the coenzyme NAD+</td><td>Small randomized trials of NAD+ levels; no disease approval</td><td>Dietary supplements; no record on this site</td></tr><tr><td>Coenzyme Q10</td><td>Electron carrier in the respiratory chain</td><td>Many small trials in mitochondrial disease with inconsistent results</td><td>Dietary supplement; no record on this site</td></tr></tbody></table></div></div><p>The pairing with MOTS-c that drives the comparison demand has no study behind it; the site's <a href=\"/compare\">comparison pages</a> list every pair that has been examined. One 2026 mouse study combined SS-31 with NMN after brain ischaemia, which is the only combination evidence in the ledger;{{cite:pmid-42443448}} it is quoted in the combination section if that section is present, and it is not a human result.</p>"
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>SS-31 beside the compounds it is paired or compared with in mitochondrial discussions.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>SS-31 (elamipretide)</strong></td><td>Synthetic tetrapeptide binding cardiolipin</td><td>Randomized trials; approved for Barth syndrome 2025</td><td>Prescription medicine (Forzinity); unapproved as a research chemical</td></tr><tr><td><a href=\"/compounds/mots-c\">MOTS-c</a></td><td>16-amino-acid mitochondrial peptide</td><td>Published exercise studies measured endogenous MOTS-c. A separate sponsor registration has no posted native-treatment results. {{cite:mots-reynolds}} {{cite:mots-registry}}</td><td>No FDA-approved medicine. Prohibited under WADA S4.4.1. {{cite:usada-mots-c}}</td></tr><tr><td><a href=\"/compounds/humanin\">Humanin</a></td><td>24-amino-acid mitochondrial-derived peptide; 589 indexed publications</td><td>5 randomized trials; 17 human studies in its ledger</td><td>Not approved; research only</td></tr><tr><td>NAD+ precursors (NMN, NR)</td><td>Oral supplements raising the coenzyme NAD+</td><td>Small randomized trials of NAD+ levels; no disease approval</td><td>Dietary supplements; no record on this site</td></tr><tr><td>Coenzyme Q10</td><td>Electron carrier in the respiratory chain</td><td>Many small trials in mitochondrial disease with inconsistent results</td><td>Dietary supplement; no record on this site</td></tr></tbody></table></div></div><p>The pairing with MOTS-c that drives the comparison demand has no study behind it; the site's <a href=\"/compare\">comparison pages</a> list every pair that has been examined. One 2026 mouse study combined SS-31 with NMN after brain ischaemia, which is the only combination evidence in the ledger;{{cite:pmid-42443448}} it is quoted in the combination section if that section is present, and it is not a human result.</p>",
+      "added_after_review": "2026-12-02"
     }
   ],
   "prose_reviewed": true

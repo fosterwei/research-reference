@@ -10,7 +10,7 @@
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "h1": "KPV peptide: what the animal studies show, why no human dose exists, and how it compares",
+  "h1": "KPV Peptide for Gut and Skin: Benefits, Dosage and Safety",
   "queries": [
     {
       "query": "kpv peptide",
@@ -22,8 +22,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What KPV is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does KPV help gut or skin inflammation?"
     },
     {
       "query": "kpv",
@@ -35,8 +35,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What KPV is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does KPV help gut or skin inflammation?"
     },
     {
       "query": "kpv peptide benefits",
@@ -48,9 +48,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Reported outcomes in mice and cells, not benefits in people. No human study exists."
+      "section": "clinical-evidence",
+      "heading": "Human evidence for gut health, skin and weight"
     },
     {
       "query": "what is kpv peptide",
@@ -62,8 +61,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What KPV is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does KPV help gut or skin inflammation?"
     },
     {
       "query": "kpv peptide reddit",
@@ -75,8 +74,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "Human evidence for gut health, skin and weight"
     },
     {
       "query": "kpv peptide dosage",
@@ -88,9 +87,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "KPV doses in studies",
-      "boundary": "No human dose has been studied."
+      "section": "dosage",
+      "heading": "KPV dosage chart and study schedule"
     },
     {
       "query": "kpv peptide side effects",
@@ -104,7 +102,7 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "What are the side effects of KPV?",
-      "answer": "Unknown: no human study exists. Community reports describe few effects beyond injection-site reactions."
+      "answer": "Reliable human rates of side effects have not been established. FDA found no KPV administration studies in people that could quantify the risk of a particular dose or route."
     },
     {
       "query": "kpv oral",
@@ -116,8 +114,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "routes_studied",
-      "heading": "Oral and other routes in the studies"
+      "section": "reconstitution",
+      "heading": "Oral capsules, topical cream and reconstitution"
     },
     {
       "query": "kpv peptide gut",
@@ -130,7 +128,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How KPV is thought to work"
+      "heading": "How KPV affected gut inflammation in experiments"
     },
     {
       "query": "kpv vs bpc-157",
@@ -142,8 +140,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "KPV vs BPC-157, TB-500 and GHK-Cu"
+      "section": "comparisons",
+      "heading": "KPV vs K(D)PT, BPC-157 and peptide blends"
     },
     {
       "query": "kpv peptide half life",
@@ -156,7 +154,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not"
+      "heading": "Onset, study duration and half-life"
     },
     {
       "query": "kpv peptide inflammation",
@@ -169,48 +167,27 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How KPV is thought to work"
+      "heading": "How KPV affected gut inflammation in experiments"
     }
   ],
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "competitors": [
     {
       "url": "https://www.peptidedosingprotocols.com/protocol/kpv",
@@ -235,6 +212,7 @@
       "source": "SERP top result, not fetched"
     }
   ],
-  "information_gain": "The only page that tabulates every KPV study by model and route, showing the reader that the gut reputation rests on one 2008 mouse study and that no human study of any kind exists, and that says why the oral-dosing idea arose (PepT1 uptake in mice) without turning it into a human claim.",
-  "serp_format_rewarded": "Explainer; SERP is thin and mixed with unrelated 'KP' antimicrobial peptide papers, so a clear definitional page fits"
+  "information_gain": "Show the drinking-water concentration and eight-day endpoint from the original mouse colitis experiment, with no inferred daily dose. Distinguish clinical research on K(D)PT from KPV, the passive excised-skin detection limit from treatment efficacy, and raw KPV acetate storage from finished oral capsules and cream.",
+  "serp_format_rewarded": "Explainer; SERP is thin and mixed with unrelated 'KP' antimicrobial peptide papers, so a clear definitional page fits",
+  "sources_checked_on": "2026-12-02"
 }
