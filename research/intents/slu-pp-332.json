@@ -10,7 +10,7 @@
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "h1": "SLU-PP-332: what the mouse studies show, why no human data exists, and what the exercise-mimetic label means",
+  "h1": "SLU-PP-332 Dosage, Mouse Results and Human Safety",
   "queries": [
     {
       "query": "slu-pp-332",
@@ -22,8 +22,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What SLU-PP-332 is and how it acts"
+      "section": "quick-answer",
+      "heading": "SLU-PP-332 at a glance"
     },
     {
       "query": "slu pp 332",
@@ -35,8 +35,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What SLU-PP-332 is and how it acts"
+      "section": "quick-answer",
+      "heading": "SLU-PP-332 at a glance"
     },
     {
       "query": "slu-pp-332 dosage",
@@ -48,9 +48,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "SLU-PP-332 doses in studies",
-      "boundary": "No human dose has been studied."
+      "section": "dosage",
+      "heading": "SLU-PP-332 dosage chart and study schedule"
     },
     {
       "query": "slu-pp-332 reddit",
@@ -62,8 +61,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "Human evidence and results in mice"
     },
     {
       "query": "slu-pp-332 benefits",
@@ -75,9 +74,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Reported outcomes in mice, not benefits in people."
+      "section": "clinical-evidence",
+      "heading": "Human evidence and results in mice"
     },
     {
       "query": "slu-pp-332 side effects",
@@ -89,8 +87,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "who",
-      "heading": "Who SLU-PP-332 is discussed for, and the cautions that recur"
+      "section": "safety",
+      "heading": "Side effects, hormone effects and stacking"
     },
     {
       "query": "what is slu-pp-332",
@@ -102,8 +100,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What SLU-PP-332 is and how it acts"
+      "section": "quick-answer",
+      "heading": "SLU-PP-332 at a glance"
     },
     {
       "query": "slu-pp-332 before and after",
@@ -115,8 +113,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "Human evidence and results in mice"
     },
     {
       "query": "slu-pp-332 results",
@@ -128,8 +126,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?"
+      "section": "clinical-evidence",
+      "heading": "Human evidence and results in mice"
     },
     {
       "query": "slu-pp-332 half life",
@@ -142,7 +140,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not"
+      "heading": "SLU-PP-332 half-life and results timeline"
     },
     {
       "query": "slu-pp-332 exercise mimetic",
@@ -155,7 +153,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How SLU-PP-332 works"
+      "heading": "How an exercise mimetic works"
     },
     {
       "query": "slu-pp-332 vs retatrutide",
@@ -167,8 +165,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "SLU-PP-332 vs other metabolic compounds in this reference"
+      "section": "comparisons",
+      "heading": "SLU-PP-332 vs SLU-PP-915 and retatrutide"
     },
     {
       "query": "slu-pp-332 oral",
@@ -180,49 +178,28 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "routes_studied",
-      "heading": "Routes used in the studies"
+      "section": "reconstitution",
+      "heading": "Product formats, oral use and reconstitution"
     }
   ],
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "competitors": [
     {
       "url": "https://www.peptidedosingprotocols.com/protocol/slu-pp-332",
@@ -247,6 +224,30 @@
       "source": "SERP top result, not fetched"
     }
   ],
-  "information_gain": "The only page that says in its first line that SLU-PP-332 is a small molecule rather than a peptide, tabulates the four mouse studies by dose, route and duration, and places it against WADA's metabolic-modulator class with the reasoning rather than an assertion.",
-  "serp_format_rewarded": "Explainer; chemical-vendor catalogue pages and Wikipedia rank, so a page that resolves 'what is it and is there any human data' fits"
+  "information_gain": "Get the treated-versus-control mouse weight result, separate treadmill time from distance, and check the source of the 31.3-minute half-life. Compare exact storage by product and the current sports status.",
+  "serp_format_rewarded": "Explainer; chemical-vendor catalogue pages and Wikipedia rank, so a page that resolves 'what is it and is there any human data' fits",
+  "sources_checked_on": "2026-12-02",
+  "community_dosage_check": {
+    "checked_on": "2026-12-04",
+    "finding": "The exact-name ClinicalTrials.gov search returned zero studies. Billon et al. administered the compound to mice. Original posts were checked for oral and subcutaneous human use.",
+    "official_source_ids": [
+      "slu-trial-registry",
+      "pmid-37739806"
+    ],
+    "reports": [
+      {
+        "source_id": "slu-oral-rustygains",
+        "permalink": "https://www.reddit.com/r/BodyHackGuide/comments/1qcwfgj/comment/nzohz0b/",
+        "published": "2026-01-15",
+        "route": "Oral use"
+      },
+      {
+        "source_id": "slu-subq-pazman",
+        "permalink": "https://www.reddit.com/r/BodyHackGuide/comments/1r1xp1i/comment/o4sr9l8/",
+        "published": "2026-02-11",
+        "route": "Subcutaneous injection"
+      }
+    ],
+    "section": "community-reported-dosage"
+  }
 }

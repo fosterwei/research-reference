@@ -20,7 +20,7 @@ Identity and taxonomy live here. Evidence claims never do; a half-life or a dose
 | 1 | `sermorelin` | ghrh-analogs | GHRH receptor agonist, GHRH(1-29) | peptide | 29 | 579 | 39 | 71 | `approved-label` | CHEMBL1201490 | 4 | draft |
 | 1 | `ss-31` | mitochondrial-peptides | cardiolipin-binding, inner-membrane targeted | peptide | 4 | 493 | 16 | 14 | `human-clinical-trial` | CHEMBL3833370 | 3 | draft |
 | 1 | `survodutide` | incretin-and-amylin-analogs | glucagon and GLP-1 receptor dual agonist | peptide | ? | 91 | 10 | 15 | `human-clinical-trial` | CHEMBL5314776 | 3 | draft |
-| 1 | `tb-500` | repair-and-anti-inflammatory | thymosin beta-4 fragment; actin sequestration, angiogenesis | peptide | ? | 1,257 | 7 | 6 | `human-clinical-trial` | — | — | draft |
+| 1 | `tb-500` | repair-and-anti-inflammatory | N-acetylated fragment of thymosin beta-4 residues 17–23 | peptide | 7 | 36 | 0 | 0 | `animal-preclinical` | — | — | draft |
 | 1 | `tesamorelin` | ghrh-analogs | GHRH receptor agonist, stabilised GHRH analog | peptide | 44 | 115 | 22 | 7 | `approved-label` | CHEMBL1237026 | 4 | draft |
 | 1 | `thymosin-alpha-1` | immunomodulators-and-host-defense | thymic peptide; TLR-mediated immunomodulation | peptide | 28 | 1,079 | 65 | 61 | `human-clinical-trial` | CHEMBL2103979 | 3 | draft |
 | 1 | `tirzepatide` | incretin-and-amylin-analogs | GIP and GLP-1 receptor dual agonist | peptide | 39 | 2,756 | 131 | 109 | `approved-label` | CHEMBL4297839 | 4 | draft |
@@ -64,11 +64,11 @@ Identity and taxonomy live here. Evidence claims never do; a half-life or a dose
 
 | Wave | Stack | Components | Component tiers | Rationale |
 |---|---|---|---|---|
-| 1 | `bpc-157-tb-500` | `bpc-157`, `tb-500` | `observational-human`, `human-clinical-trial` | Highest search demand of any stack; a 2026 rat study tested the combination directly. |
+| 1 | `bpc-157-tb-500` | `bpc-157`, `tb-500` | `observational-human`, `animal-preclinical` | Highest search demand of any stack; a 2026 rat study tested the combination directly. |
 | 1 | `cagrisema` | `cagrilintide`, `semaglutide` | `human-clinical-trial`, `approved-label` | The one combination on the list tested in its own phase 3 programme; combination evidence exists. |
 | 1 | `cjc-1295-ipamorelin` | `cjc-1295`, `ipamorelin` | `human-clinical-trial`, `human-clinical-trial` | High demand; the GHRH-plus-secretagogue rationale has literature even where the specific pair does not. |
-| 2 | `bpc-157-tb-500-ghk-cu` | `bpc-157`, `tb-500`, `ghk-cu` | `observational-human`, `human-clinical-trial`, `human-clinical-trial` | Widely circulated; no combination study expected. The page's job is to say so. |
-| 2 | `ghk-cu-kpv-bpc-157-tb-500` | `ghk-cu`, `kpv`, `bpc-157`, `tb-500` | `human-clinical-trial`, `animal-preclinical`, `observational-human`, `human-clinical-trial` | Widely circulated four-way stack; component matrix will be entirely animal-tier. |
+| 2 | `bpc-157-tb-500-ghk-cu` | `bpc-157`, `tb-500`, `ghk-cu` | `observational-human`, `animal-preclinical`, `human-clinical-trial` | Widely circulated; no combination study expected. The page's job is to say so. |
+| 2 | `ghk-cu-kpv-bpc-157-tb-500` | `ghk-cu`, `kpv`, `bpc-157`, `tb-500` | `human-clinical-trial`, `animal-preclinical`, `observational-human`, `animal-preclinical` | Widely circulated four-way stack; component matrix will be entirely animal-tier. |
 | 2 | `selank-semax` | `selank`, `semax` | `human-clinical-trial`, `human-clinical-trial` | Common pairing; both have small human literatures. |
 | 2 | `tesamorelin-ipamorelin` | `tesamorelin`, `ipamorelin` | `approved-label`, `human-clinical-trial` | Same rationale as above with the approved GHRH analog. |
 | 3 | `retatrutide-mots-c` | `retatrutide`, `mots-c` | `human-clinical-trial`, `human-clinical-trial` | Demand-driven only; hold unless wave 2 indexation is healthy. |

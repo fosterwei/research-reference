@@ -13,10 +13,10 @@
   "slug": "ipamorelin",
   "status": "draft",
   "evidence_tier": "human-clinical-trial",
-  "summary": "Ipamorelin is a peptide in the ghrelin mimetics class (ghrelin receptor, or GHS-R1a, agonist) studied in human and preclinical research. Europe PMC indexes 63 publications naming Ipamorelin or a listed alias in a title or abstract as of 2026-09-14. The current ledger contains 2 human clinical studies, both randomized, alongside animal, analytical, and in-vitro records. That publication count is a discovery measure, not proof of efficacy or safety. The cited human evidence is limited and mixed: one postoperative-ileus trial reported no significant difference from placebo in its key efficacy analyses. This page reports what the studies state, sentence by sentence, with each statement tied to its source and labeled by evidence type. It does not recommend use or translate study doses into personal instructions.",
+  "summary": "Ipamorelin prompted a brief growth hormone pulse in healthy men. In a randomized trial after bowel surgery, patients given IV ipamorelin did not tolerate solid meals significantly sooner than patients given placebo. No FDA-approved ipamorelin dose exists.",
   "seo": {
-    "title": "Ipamorelin Dosing, Side Effects, Half-Life & Research Review",
-    "description": "Ipamorelin explained: doses used in studies vs what circulates, side effects, two-hour half-life, how it works, FDA and WADA status, full evidence table."
+    "title": "Ipamorelin Dosage, Side Effects, Half-Life and Human Trials",
+    "description": "Find the hospital trial dosage chart, growth hormone timing, postoperative side effects, storage by format and evidence for CJC-1295 combinations."
   },
   "evidence_assessment": {
     "availability": "Human clinical research",
@@ -95,6 +95,16 @@
     ],
     "study_doses": [
       {
+        "value": "Randomized controlled trial, humans, n=114, 2014: administration by intravenous route reported. The intervention was intravenous infusions of 0.03-mg/kg ipamorelin vs placebo twice daily, on postoperative day 1 to 7 or hospital discharge.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-25331030"
+        ],
+        "source_excerpt": "The intervention was intravenous infusions of 0.03-mg/kg ipamorelin vs placebo twice daily, on postoperative day 1 to 7 or hospital discharge.",
+        "drafting": "extractive",
+        "plain": "In a 2014 proof-of-concept trial after bowel surgery (Beck), patients received ipamorelin 0.03 mg/kg or placebo by infusion into a vein twice daily from day 1 after surgery to day 7 or discharge."
+      },
+      {
         "value": "Animal study, 2024: doses stated in the abstract: 1-3 mg/kg. In other experiments, ferrets were administered anamorelin (1-3 mg/kg), ipamorelin (1-3 mg/kg), or vehicle intraperitoneally (i.p.) 30 s before cisplatin (5 mg/kg, i.p.) and then every 24 h, and their behaviour was recorded for up to 72 h.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
@@ -127,14 +137,13 @@
     ],
     "escalation_schedules": [
       {
-        "value": "Randomized controlled trial, humans, 1999: A trial was conducted with a dose escalation design comprising 5 different infusion rates (4.21, 14.02, 42.13, 84.27 and 140.45 nmol/kg over 15 minutes) with eight healthy male subjects at each dose level.",
-        "evidence_label": "human-clinical-trial",
+        "value": "The five dose levels in the healthy-male study were separate single-infusion groups. They did not form a titration schedule for an individual.",
+        "plain": "The five dose levels in the healthy-male study were separate single-infusion groups. They did not form a titration schedule for an individual.",
+        "drafting": "editorial",
+        "evidence_label": "editorial",
         "source_ids": [
           "pmid-10496658"
-        ],
-        "source_excerpt": "A trial was conducted with a dose escalation design comprising 5 different infusion rates (4.21, 14.02, 42.13, 84.27 and 140.45 nmol/kg over 15 minutes) with eight healthy male subjects at each dose level.",
-        "drafting": "extractive",
-        "plain": "A 1999 study in healthy men (Gobburu) gave ipamorelin as 15-minute infusions at 5 rising rates, from 4.21 to 140.45 nmol/kg, with eight men at each dose level."
+        ]
       }
     ],
     "interactions": [
@@ -248,17 +257,26 @@
     ],
     "storage": [
       {
-        "value": "Analytical method, humans, 2017: The spray-coated chemical stabilization mixture was tested against microorganism elimination and steroid glucuronide degradation, as well as enzymatic breakdown of proteins, such as intact hCG, recombinant erythropoietin and small peptides (GHRPs, ipamorelin), induced by proteolytic enzymes.",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "Cayman specifies −20 °C and at least four years for solid acetate reference material 39813. Its separate laboratory solution recommendation is no more than one day.",
+        "plain": "Cayman specifies −20 °C and at least four years for solid acetate reference material 39813. Its separate laboratory solution recommendation is no more than one day.",
+        "drafting": "editorial",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-27497113"
-        ],
-        "source_excerpt": "The spray-coated chemical stabilization mixture was tested against microorganism elimination and steroid glucuronide degradation, as well as enzymatic breakdown of proteins, such as intact hCG, recombinant erythropoietin and small peptides (GHRPs, ipamorelin), induced by proteolytic enzymes.",
-        "drafting": "extractive",
-        "plain": "Background: a lab pilot study of a urine container for doping tests checked whether a coating could stop bacteria and enzyme breakdown of proteins and small peptides, including ipamorelin."
+          "ipa-cayman"
+        ]
       }
     ],
     "study_durations": [
+      {
+        "value": "Randomized controlled trial, humans, n=114, 2014: administration by intravenous route reported. The intervention was intravenous infusions of 0.03-mg/kg ipamorelin vs placebo twice daily, on postoperative day 1 to 7 or hospital discharge.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-25331030"
+        ],
+        "source_excerpt": "The intervention was intravenous infusions of 0.03-mg/kg ipamorelin vs placebo twice daily, on postoperative day 1 to 7 or hospital discharge.",
+        "drafting": "extractive",
+        "plain": "In a 2014 proof-of-concept trial after bowel surgery (Beck), patients received ipamorelin 0.03 mg/kg or placebo by infusion into a vein twice daily from day 1 after surgery to day 7 or discharge."
+      },
       {
         "value": "Animal study, 2024: durations stated: 21 days. The administration of either 5 or 30 µg of IPA for 21 days led to a significant and dose-dependent rise in food intake concomitant with a significant increase in the numbers of primary spermatocytes, secondary spermatocytes, and early spermatids compared to the control group.",
         "evidence_label": "animal-preclinical",
@@ -282,6 +300,16 @@
     ],
     "weight_normalized_doses": [
       {
+        "value": "Randomized controlled trial, humans, n=114, 2014: administration by intravenous route reported. The intervention was intravenous infusions of 0.03-mg/kg ipamorelin vs placebo twice daily, on postoperative day 1 to 7 or hospital discharge.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-25331030"
+        ],
+        "source_excerpt": "The intervention was intravenous infusions of 0.03-mg/kg ipamorelin vs placebo twice daily, on postoperative day 1 to 7 or hospital discharge.",
+        "drafting": "extractive",
+        "plain": "In a 2014 proof-of-concept trial after bowel surgery (Beck), patients received ipamorelin 0.03 mg/kg or placebo by infusion into a vein twice daily from day 1 after surgery to day 7 or discharge."
+      },
+      {
         "value": "Animal study, 2024: weight-normalized doses as published: 1-3 mg/kg. In other experiments, ferrets were administered anamorelin (1-3 mg/kg), ipamorelin (1-3 mg/kg), or vehicle intraperitoneally (i.p.) 30 s before cisplatin (5 mg/kg, i.p.) and then every 24 h, and their behaviour was recorded for up to 72 h.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
@@ -304,23 +332,23 @@
     ],
     "regulatory_status": [
       {
-        "value": "ChEMBL CHEMBL58547: maximum clinical phase 2. Jurisdiction-level status pending human review.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": []
+        "value": "No FDA-approved ipamorelin product. FDA separately lists acetate under 503B Category 2. The 2024 advisory vote concerned the proposed 503A list.",
+        "plain": "No FDA-approved ipamorelin product. FDA separately lists acetate under 503B Category 2. The 2024 advisory vote concerned the proposed 503A list.",
+        "drafting": "editorial",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "ipa-risk",
+          "ipa-vote"
+        ]
       },
       {
-        "value": "United States: ipamorelin is not approved by the FDA for any use. It was nominated for the FDA's list of bulk drug substances that may be used in compounding under section 503A, and has appeared in Category 2 of the interim list, the category for substances FDA considers to raise significant safety concerns and which may not be compounded while under evaluation. The Pharmacy Compounding Advisory Committee discussed ipamorelin in 2024, and nominations have since been withdrawn and re-reviewed, so the current category should be checked against FDA's live list.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "Ipamorelin is prohibited at all times in tested sport under WADA S2.2.4.",
+        "plain": "Ipamorelin is prohibited at all times in tested sport under WADA S2.2.4.",
         "drafting": "editorial",
-        "pending_source": true
-      },
-      {
-        "value": "Sport: the World Anti-Doping Agency's Prohibited List names ipamorelin among growth hormone secretagogues under section S2 (peptide hormones, growth factors, related substances and mimetics). Substances in S2 are prohibited at all times, in and out of competition.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "ipa-wada"
+        ]
       }
     ],
     "evidence_table": [
@@ -789,38 +817,29 @@
     ],
     "mechanism": [
       {
-        "value": "Ipamorelin is a synthetic pentapeptide (Aib-His-D-2-Nal-D-Phe-Lys-NH2) developed at Novo Nordisk in the 1990s as a growth hormone secretagogue. It acts as an agonist at the ghrelin receptor, GHS-R1a, on pituitary somatotrophs and in the hypothalamus, and the result is a pulse of growth hormone release rather than a sustained rise; in the human pharmacokinetic study the pulse peaked at about 40 minutes and had faded within hours.",
+        "value": "The ghrelin receptor agonist ipamorelin stimulated a brief growth hormone response after IV exposure in healthy men.",
+        "plain": "The ghrelin receptor agonist ipamorelin stimulated a brief growth hormone response after IV exposure in healthy men.",
+        "drafting": "editorial",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "Its distinguishing property in early pharmacology was selectivity. At growth-hormone-releasing doses it did not meaningfully raise ACTH, cortisol or prolactin in the way the earlier secretagogues GHRP-6 and GHRP-2 do. The biomarker measurements quoted on this page are the published basis for that description; selectivity in animals and healthy volunteers is not the same as a demonstrated benefit.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "Development history: after Novo Nordisk's characterisation in 1998 and 1999, ipamorelin was taken into a phase 2 programme by Helsinn for postoperative ileus after bowel surgery. The 2014 randomized trial found no significant difference from placebo on its efficacy measures, and clinical development stopped. It is not an approved medicine in any jurisdiction.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "source_ids": [
+          "pmid-10496658",
+          "ipa-fda"
+        ]
       }
     ],
     "reported_use": [
       {
-        "value": "Outside the literature, ipamorelin is most often discussed at 100 to 300 micrograms per subcutaneous injection, one to three times a day, frequently alongside CJC-1295 (modified GRF 1-29), with an evening injection favoured on the reasoning that it coincides with the natural nocturnal growth hormone pulse. These figures circulate in user communities and in compounding-clinic marketing. No clinical trial has tested them for any outcome, and they are reported here so a reader knows what the figures are and where they come from, not as a suggestion.",
+        "value": "Muscle growth, improved sleep, fat loss and exercise recovery remain unproven human benefits. The postoperative trial tested return of bowel function.",
+        "plain": "Muscle growth, improved sleep, fat loss and exercise recovery remain unproven human benefits. The postoperative trial tested return of bowel function.",
+        "drafting": "editorial",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "The effects most often reported in those communities are improved sleep, faster recovery and changes in body composition; the side effects most often reported are transient flushing or warmth after injection, headache, water retention and increased hunger. None of these has been measured in a controlled study of ipamorelin. The only human trials measured growth hormone release in volunteers and a surgical recovery outcome.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "source_ids": [
+          "pmid-25331030",
+          "ipa-fda"
+        ]
       }
-    ]
+    ],
+    "protocol": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-14",
@@ -871,7 +890,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports exclusion criteria for Ipamorelin."
+    "Does subcutaneous ipamorelin produce meaningful improvements in sleep, body composition or muscle strength?",
+    "How do long-term adverse events compare with placebo?",
+    "What effects would the exact CJC-1295 combination have in a controlled human trial?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -880,67 +901,39 @@
   "faq": [
     {
       "question": "What is ipamorelin used for?",
-      "answer": "It has no approved use. It was developed to release growth hormone and tested for post-surgical gut recovery, where it failed. Outside the literature it is used for body composition, recovery and sleep, none of which has been measured in a human trial."
+      "answer": "Researchers studied growth hormone release and recovery of bowel function after surgery. Ipamorelin has no FDA-approved indication. {{cite:pmid-25331030}} {{cite:pmid-10496658}} {{cite:ipa-fda}}"
     },
     {
-      "question": "How long is ipamorelin's half-life?",
-      "answer": "About two hours in the human pharmacokinetic study, with growth hormone peaking around 40 minutes after dosing. Each injection produces one pulse."
+      "question": "What is the correct ipamorelin dose?",
+      "answer": "There is no FDA-approved home dose. The <a href=\"#dosage\">hospital study chart</a> shows the IV dose studied, how often it was given, and when it stopped. The study found no significant benefit for its main outcome. {{cite:pmid-25331030}}"
     },
     {
-      "question": "What dose of ipamorelin did studies use?",
-      "answer": "Healthy volunteers received single intravenous infusions from 4.2 to 140 nmol/kg; surgical patients received 0.03 mg/kg intravenously twice daily for up to a week. Neither was chosen to optimise an outcome in healthy people. The 100 to 300 µg subcutaneous figures that circulate come from communities, not trials."
+      "question": "Does it help with sleep, muscle or weight loss?",
+      "answer": "A healthy-volunteer study measured a growth hormone pulse after an infusion. It did not measure better sleep, muscle growth or fat loss. No controlled human result verifying those benefits was identified. {{cite:pmid-10496658}} {{cite:ipa-fda}}"
     },
     {
-      "question": "What are the side effects of ipamorelin?",
-      "answer": "The surgical trial reported it as tolerated with no signal distinguishing it from placebo over a week. Community reports describe flushing, headache, hunger, water retention and injection-site redness. Long-term effects, and effects on blood glucose and IGF-1 with repeated use, have not been studied."
+      "question": "How long is the half-life of ipamorelin?",
+      "answer": "The IV pharmacokinetic study estimated about two hours for the drug’s terminal half-life. Growth hormone peaked earlier, at about 40 minutes. There is no established home dosing interval from these results. {{cite:pmid-10496658}}"
+    },
+    {
+      "question": "Is it safe to take ipamorelin with CJC-1295?",
+      "answer": "No controlled human trial of that exact mixture was identified. Both affect the growth hormone system, and there are no established adverse-event rates for the combination. <a href=\"#safety\">Check interaction evidence</a>. {{cite:ipa-fda}}"
     },
     {
       "question": "Does ipamorelin raise cortisol?",
-      "answer": "In the 1998 animal work that gave it its reputation, it released growth hormone without the cortisol and ACTH rise seen with GHRP-6 and GHRP-2. That is the selectivity claim; it has not been tested in a long-term human study."
+      "answer": "In awake pigs, ipamorelin produced ACTH and cortisol responses comparable to growth hormone-releasing hormone control. GHRP-2 and GHRP-6 stimulated both hormones. It cannot predict a person’s cortisol level during ongoing use. {{cite:pmid-9849822}}"
     },
     {
-      "question": "Ipamorelin vs CJC-1295: what is the difference?",
-      "answer": "Different receptors. Ipamorelin acts on the ghrelin receptor; CJC-1295 is a GHRH analogue. Both drive growth hormone release, which is why they are commonly combined. Three indexed papers mention both; none tested the combination for a user-relevant outcome."
+      "question": "How much water should be added to a vial?",
+      "answer": "No approved ipamorelin patient instructions supply a home mixing volume. The <a href=\"#calculator\">calculator</a> checks arithmetic for known inputs and shows a fictional example. It cannot identify the proper formulation. {{cite:ipa-fda}}"
     },
     {
-      "question": "Ipamorelin vs sermorelin?",
-      "answer": "Sermorelin is a GHRH analogue with a half-life of minutes that was once approved for children with growth hormone deficiency; ipamorelin acts on the ghrelin receptor with a two-hour half-life and was never approved. They are different classes, not alternatives within one."
+      "question": "How long does it last after mixing?",
+      "answer": "Cayman’s research insert advises against keeping its aqueous laboratory solution longer than one day. That is specific to its research material. No general human-vial discard date was verified. <a href=\"#storage\">Check storage by format</a>. {{cite:ipa-cayman}}"
     },
     {
-      "question": "Is ipamorelin FDA approved?",
-      "answer": "No. It has appeared on FDA's interim list of compounding bulk substances in the category flagged for significant safety concerns, and was discussed by FDA's compounding advisory committee in 2024. Its current category should be checked on FDA's live list."
-    },
-    {
-      "question": "Is ipamorelin banned in sport?",
-      "answer": "Yes. WADA lists growth hormone secretagogues, ipamorelin among them, under S2, prohibited at all times."
-    },
-    {
-      "question": "How long does ipamorelin take to work?",
-      "answer": "The growth hormone pulse is measured within the hour. Anything reported over weeks, sleep, recovery, body composition, is self-report from communities and has not been measured against placebo."
-    },
-    {
-      "question": "Does ipamorelin build muscle or burn fat?",
-      "answer": "No human trial has measured either. Growth hormone can do both in deficiency states; whether pulses from a secretagogue do so in healthy adults is unknown for ipamorelin."
-    },
-    {
-      "question": "Can ipamorelin be taken orally?",
-      "answer": "It is a peptide and is degraded in the gut; studies used intravenous infusion and communities use subcutaneous injection. An orally active secretagogue exists (ibutamoren), with a different profile."
-    },
-    {
-      "question": "How should ipamorelin be stored?",
-      "answer": "As a powder, refrigerated or frozen away from light; once dissolved in bacteriostatic water, commonly refrigerated and used within about four weeks. Discard cloudy or discoloured solution."
-    },
-    {
-      "question": "What blood tests are relevant?",
-      "answer": "IGF-1 as the downstream marker; fasting glucose and HbA1c because growth hormone opposes insulin; cortisol and prolactin to check the selectivity claim; thyroid and lipids as with any growth hormone exposure. No schedule has been validated for ipamorelin."
-    },
-    {
-      "question": "Has ipamorelin been tested in humans?",
-      "answer": "Twice: a pharmacokinetic study in healthy volunteers (1999) and a randomized phase 2 trial in 114 surgical patients (2014). Both are quoted on this page."
-    },
-    {
-      "question": "Which species has ipamorelin been studied in?",
-      "answer": "Humans, rats and pigs in the indexed literature, plus cell work. Findings do not transfer between species, and weight-normalised doses in particular do not scale linearly."
+      "question": "Can an athlete use ipamorelin outside competition?",
+      "answer": "WADA names ipamorelin in S2.2.4. Its prohibition applies both in and out of competition. {{cite:ipa-wada}}"
     }
   ],
   "sources": [
@@ -1052,7 +1045,7 @@
     {
       "id": "pmid-25331030",
       "title": "Prospective, randomized, controlled, proof-of-concept study of the Ghrelin mimetic ipamorelin for the management of postoperative ileus in bowel resection patients.",
-      "url": "https://europepmc.org/article/MED/25331030",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25331030/",
       "published": "2014-10-21",
       "kind": "peer-reviewed"
     },
@@ -1136,7 +1129,7 @@
     {
       "id": "pmid-10496658",
       "title": "Pharmacokinetic-pharmacodynamic modeling of ipamorelin, a growth hormone releasing peptide, in human volunteers.",
-      "url": "https://europepmc.org/article/MED/10496658",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10496658/",
       "published": "1999-09-01",
       "kind": "peer-reviewed"
     },
@@ -1153,10 +1146,115 @@
       "url": "https://europepmc.org/article/MED/9879640",
       "published": "1998-11-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "ipa-fda",
+      "title": "FDA review of ipamorelin free base and acetate, clinical evidence and postoperative safety",
+      "url": "https://www.fda.gov/media/182088/download#page=37",
+      "kind": "regulatory",
+      "published": "2024-10-29"
+    },
+    {
+      "id": "ipa-vote",
+      "title": "FDA Pharmacy Compounding Advisory Committee minutes, October 29, 2024, votes on pages 7–8",
+      "url": "https://www.fda.gov/media/185412/download#page=7",
+      "kind": "regulatory",
+      "published": "2024-10-29"
+    },
+    {
+      "id": "ipa-risk",
+      "title": "FDA compounding substances that may present significant safety risks",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "kind": "regulatory",
+      "published": "2026-12-02"
+    },
+    {
+      "id": "ipa-nct",
+      "title": "NCT01280344, postoperative IV dose-finding study",
+      "url": "https://clinicaltrials.gov/study/NCT01280344",
+      "kind": "clinical-registry",
+      "published": "2011-01-20"
+    },
+    {
+      "id": "ipa-wada",
+      "title": "World Anti-Doping Agency 2026 Prohibited List, section S2.2.4",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+      "kind": "regulatory",
+      "published": "2026-01-01"
+    },
+    {
+      "id": "ipa-cayman",
+      "title": "Cayman Chemical product information for solid ipamorelin acetate, item 39813",
+      "url": "https://cdn.caymanchem.com/cdn/insert/39813.pdf",
+      "kind": "manufacturer",
+      "published": "2023-10-30"
+    },
+    {
+      "id": "ipa-fda-storage",
+      "title": "FDA review of bulk ipamorelin acetate characteristics, storage section",
+      "url": "https://www.fda.gov/media/183017/download#page=33",
+      "kind": "regulatory",
+      "published": "2024-10-29"
+    },
+    {
+      "id": "ipa-hhs",
+      "title": "October 2026 HHS interim compounding policy, eligible substances",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-peptide-enforcement-discretion-appendix-b.pdf",
+      "kind": "regulatory",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "ipa-egrifta",
+      "title": "Egrifta WR prescribing information, indication and product-specific directions",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+      "kind": "regulatory",
+      "published": "2025-03-01"
+    },
+    {
+      "id": "pmid-25869809",
+      "title": "Human nasal exposure and urinary detection of growth hormone-releasing peptides",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25869809/",
+      "kind": "peer-reviewed",
+      "published": "2015-04-13"
+    },
+    {
+      "id": "pmid-9849822",
+      "title": "Raun et al., ipamorelin and comparative hormonal effects in awake pigs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9849822/",
+      "kind": "peer-reviewed",
+      "published": "1998-11-01"
+    },
+    {
+      "id": "ipa-beck-registry",
+      "title": "NCT00672074, eligibility and design of the postoperative proof-of-concept study",
+      "url": "https://clinicaltrials.gov/study/NCT00672074",
+      "kind": "clinical-registry",
+      "published": "2008-05-06"
+    },
+    {
+      "id": "ipa-prospec",
+      "title": "ProSpec, lyophilized laboratory ipamorelin reference material and solution stability",
+      "url": "https://prospecbio.com/products/ipamorelin",
+      "kind": "manufacturer",
+      "published": "2026-03-03"
+    },
+    {
+      "id": "ipa-subq-fearless",
+      "title": "u/Fearless-Excuse-963 on Reddit · firsthand Ipamorelin report (subcutaneous injection with cjc-1295)",
+      "kind": "community",
+      "published": "2026-03-03",
+      "url": "https://www.reddit.com/r/BodyHackGuide/comments/1rjjec1/cjc1295ipamorelin_experience/"
+    },
+    {
+      "id": "ipa-subq-bassfeeling",
+      "title": "u/BassFeeling3799 on Reddit · firsthand Ipamorelin report (subcutaneous blend)",
+      "kind": "community",
+      "published": "2026-01-19",
+      "url": "https://www.reddit.com/r/PeptideForum/comments/1qh9j2c/cjc1295ipa_side_effect_q/"
     }
   ],
   "related": [],
-  "uniqueness_pct": 86.8,
+  "uniqueness_pct": 97.2,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1240,60 +1338,169 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Rebuilt the guide around the randomized postoperative trial, healthy-volunteer hormone response, dose chart, serious events, product-specific storage and U.S. regulatory status. This revision awaits editorial review."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Added two firsthand reports on subcutaneous CJC-1295 with ipamorelin and distinguished the individual amount from a blend total."
     }
   ],
   "prose_reviewed": true,
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "Ipamorelin in two minutes",
-      "html": "<p><strong>What it is.</strong> A synthetic five-amino-acid peptide that makes the pituitary release a short pulse of growth hormone by acting on the ghrelin receptor. Developed by Novo Nordisk in the 1990s; taken into a phase 2 trial for post-surgical gut recovery, where it did not beat placebo;{{cite:pmid-25331030}} never approved anywhere.</p><p><strong>What the research actually shows.</strong> Two human trials exist (<a href=\"#human-trials\">quoted below</a>). One measured how the body handles it in healthy volunteers: a two-hour half-life and a growth hormone peak about 40 minutes after dosing.{{cite:pmid-10496658}} The other, in 114 surgical patients, found no benefit.{{cite:pmid-25331030}} No trial has measured muscle, fat, sleep, recovery or ageing outcomes in people. Animal and cell work shows growth hormone release with little effect on cortisol or prolactin, which is the basis of its reputation for selectivity.</p><p><strong>What people commonly report using.</strong> 100 to 300 micrograms by subcutaneous injection, one to three times daily, usually paired with <a href=\"/stacks/cjc-1295-ipamorelin\">CJC-1295</a>, often at night. Those figures come from communities and clinics, not trials.</p><p><strong>Status.</strong> Not FDA-approved; on FDA's compounding watch list with safety concerns flagged; prohibited in sport at all times under WADA's S2 category (see <a href=\"#regulatory\">regulatory status</a>).{{cite:pmid-26578461}}</p><p><strong>Where the evidence is thinnest.</strong> Long-term safety, effects on blood sugar and IGF-1 with repeated use, interactions, and any human outcome anyone is actually buying it for.</p>"
+      "heading": "Ipamorelin at a glance",
+      "lede": "Ipamorelin briefly raised growth hormone in healthy men. In a surgical trial, patients given IV ipamorelin did not tolerate solid food significantly sooner than those given placebo. No verified clinical outcome establishes that it builds muscle, improves sleep or reduces body fat. {{cite:pmid-10496658}} {{cite:pmid-25331030}} {{cite:ipa-fda}}",
+      "html": "<table><caption>Find the answer for your goal</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">Answer</th></tr></thead><tbody><tr><th scope=\"row\">Does it work?</th><td>The <a href=\"#clinical-evidence\">human evidence</a> measures hormone release and recovery after surgery.</td></tr><tr><th scope=\"row\">Is there an approved dose?</th><td>There is no FDA-approved ipamorelin product. The <a href=\"#dosage\">hospital study chart</a> identifies the route, dose and stop day.</td></tr><tr><th scope=\"row\">Is it safe to inject under the skin?</th><td>FDA identified a lack of clinical safety data for that proposed route. See <a href=\"#safety\">side effects</a> or <a href=\"#approval\">compounding and sports status</a>.</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card",
+        "what"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Ipamorelin dosage chart: studies versus what circulates",
-      "lede": "Two very different kinds of figure appear when people search for an ipamorelin dose. This table keeps them apart.",
-      "html": "<p>Everything in the first two rows was administered in a study to answer a research question; nothing in the lower rows has been tested for the purposes it is used for. Body-weight doses from animals do not convert to people by simple arithmetic (<a href=\"#weight\">the published figures</a>).</p><div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Source of the figure</th><th scope=\"col\">Dose</th><th scope=\"col\">Frequency and duration</th><th scope=\"col\">What it was for</th></tr></thead><tbody><tr><td>Human pharmacokinetic study (1999)</td><td>Five intravenous infusion rates, 4.2 to 140 nmol/kg over 15 minutes</td><td>Single doses</td><td>Healthy volunteers; measured GH release and clearance{{cite:pmid-10496658}}</td></tr><tr><td>Human phase 2 trial (2014)</td><td>0.03 mg/kg intravenously, twice daily</td><td>Up to 7 days</td><td>114 patients after bowel surgery; no benefit over placebo{{cite:pmid-25331030}}</td></tr><tr><td>Animal studies</td><td>10 to 300 µg/kg, various routes</td><td>Days to weeks</td><td>Growth hormone release, bone growth, gut motility in rats and pigs{{cite:pmid-10373343}}{{cite:pmid-19289567}}</td></tr><tr><td>Commonly reported (communities, clinics)</td><td>100 to 300 µg subcutaneously</td><td>1 to 3 times daily, often 8 to 12 weeks</td><td>Untested for these uses; frequently combined with <a href=\"/stacks/cjc-1295-ipamorelin\">CJC-1295</a></td></tr><tr><td>Commonly reported timing</td><td>Fasted, before bed or after training</td><td>—</td><td>Reasoning: avoid blunting the GH pulse with a glucose rise; untested</td></tr></tbody></table></div></div><p>The most common misreading is treating the study doses as a validated human range. They were chosen to characterise the drug or to test a surgical outcome, not to optimise anything a healthy person wants. The commonly reported figures, in turn, have never been measured against any outcome, and their consistency across websites reflects copying, not evidence.</p>"
+      "id": "safety",
+      "heading": "Ipamorelin side effects and interactions",
+      "lede": "The clearest human safety data come from 114 adults recovering from bowel surgery. Serious events occurred in 10 of 56 IV ipamorelin patients and 9 of 58 placebo patients. Two ipamorelin recipients died after serious postoperative complications. The available evidence leaves the drug’s contribution uncertain. {{cite:pmid-25331030}} {{cite:ipa-fda}}",
+      "html": "<table><caption>Events in the randomized postoperative trial</caption><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">Ipamorelin, n = 56</th><th scope=\"col\">Placebo, n = 58</th></tr></thead><tbody><tr><th scope=\"row\">Any event during treatment</th><td>87.5%</td><td>94.8%</td></tr><tr><th scope=\"row\">Any serious event</th><td>17.9%</td><td>15.5%</td></tr><tr><th scope=\"row\">Low potassium</th><td>12.5%</td><td>3.4%</td></tr><tr><th scope=\"row\">Insomnia</th><td>10.7%</td><td>5.2%</td></tr><tr><th scope=\"row\">Elevated blood glucose at discharge</th><td>14.3%</td><td>8.6%</td></tr></tbody></table><p>These percentages include events that happened after treatment began, regardless of cause. Postoperative rates cannot establish a risk percentage for a healthy person using a different route. {{cite:ipa-fda}}</p><h3>Stacking with CJC-1295 or other hormones</h3><p>CJC-1295 and ipamorelin stimulate growth hormone through different receptors. No controlled human trial of the exact pair was identified. A study of either substance on its own does not tell us the combined effect on blood sugar or adverse events. See the <a href=\"/stacks/cjc-1295-ipamorelin\">combination evidence</a>. {{cite:ipa-fda}}</p>",
+      "legacy_anchors": [
+        "adverse-events",
+        "combination",
+        "reported-use"
+      ]
+    },
+    {
+      "id": "approval",
+      "heading": "FDA status, compounding and competitive sport",
+      "lede": "Ipamorelin has no FDA-approved human indication. FDA identifies ipamorelin acetate as a compounding substance with potential significant safety risks, including concerns about immune reactions and peptide impurities. WADA names ipamorelin as prohibited at all times. {{cite:ipa-risk}} {{cite:ipa-wada}}",
+      "html": "<table><caption>Which rule applies?</caption><thead><tr><th scope=\"col\">Setting</th><th scope=\"col\">What the source says</th></tr></thead><tbody><tr><th scope=\"row\">U.S. compounding</th><td>The 2024 advisory committee voted against adding the free base or acetate to the 503A list. FDA separately lists the acetate in Category 2 for 503B outsourcing facilities. The October 2026 HHS interim policy names six other substances. {{cite:ipa-vote}} {{cite:ipa-risk}} {{cite:ipa-hhs}}</td></tr><tr><th scope=\"row\">Competitive sport</th><td>WADA S2.2.4 explicitly names ipamorelin among growth hormone secretagogues. The prohibition covers competition and training. {{cite:ipa-wada}}</td></tr></tbody></table><h3>How to read a certificate of analysis</h3><ul><li>Match the compound, salt, lot number and identity test to the exact product. A certificate for bulk powder cannot confirm the contents of a different vial.</li><li>Look separately for the tests actually performed. A purity value alone cannot establish sterility, endotoxin control, dose accuracy or an after-opening shelf life for a finished injection. {{cite:ipa-fda}}</li></ul>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "What human studies found about ipamorelin",
+      "lede": "One randomized trial measured the return of normal eating after bowel surgery. A separate healthy-volunteer study measured the growth hormone response to an infusion. They answer different questions. {{cite:pmid-25331030}} {{cite:pmid-10496658}}",
+      "html": "<table><caption>What was measured in people?</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">Population and result</th><th scope=\"col\">What it establishes</th></tr></thead><tbody><tr><th scope=\"row\">Faster recovery after bowel surgery?</th><td>Of 117 enrolled, 114 received treatment. Median time from first dose to the first tolerated solid meal was 25.3 hours with ipamorelin and 32.6 with placebo (P = .15). {{cite:pmid-25331030}}</td><td>The difference did not meet the trial’s threshold for statistical significance.</td></tr><tr><th scope=\"row\">Does it raise growth hormone?</th><td>Healthy male volunteers received a single 15-minute infusion or placebo. Growth hormone peaked about 40 minutes after the start. {{cite:pmid-10496658}}</td><td>A short-lived hormone response. Researchers did not measure muscle growth, sleep improvement or weight loss.</td></tr><tr><th scope=\"row\">What about the 320-person trial?</th><td>A separate dose-finding study in surgical patients is listed as completed. The registry reports 320 participants and has no posted summary results. {{cite:ipa-nct}}</td><td>Registration confirms the design and enrollment. It supplies no efficacy result to pool with the smaller trial.</td></tr></tbody></table><h3>What we still do not know</h3><p>Published human evidence does not establish a safe long-term subcutaneous dose, a bodybuilding benefit, recovery from sports injury or improved sleep. The available IV data cannot answer those questions. {{cite:ipa-fda}}</p>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "evidence",
+        "more-findings",
+        "evmix-note",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Ipamorelin reconstitution calculator",
+      "lede": "Enter a vial amount, final volume and target mass to check concentration and volume arithmetic. The calculator starts blank. It cannot choose a safe dose, diluent, injection route or storage life. {{cite:ipa-fda}}",
+      "html": "<p>For a walk-through, use the <a href=\"#calculator-example\">fictional example table</a>. It has no connection to the dose used in the postoperative study.</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Ipamorelin dosage chart and hospital study schedule",
+      "lede": "There is no FDA-approved human starting dose or home titration schedule. In Beck’s postoperative trial, one group was assigned 0.03 mg/kg intravenously twice a day, beginning on the first day after surgery. Treatment ended on day 7 or at earlier discharge. {{cite:pmid-25331030}}",
+      "html": "<figure class=\"dose-chart-image\" id=\"dosage-chart-image\"><img src=\"/images/ipamorelin-hospital-study.svg\" width=\"760\" height=\"320\" style=\"display:block;width:100%;height:auto\" loading=\"lazy\" alt=\"Postoperative study: bowel surgery on day 0, then a fixed IV dose from day 1 through discharge or day 7. No dose increase.\"/><figcaption>Assigned hospital regimen in the randomized postoperative trial.  {{cite:pmid-25331030}} <a href=\"/images/ipamorelin-hospital-study.svg\">Open the full-size study chart</a>.</figcaption></figure><table><caption>As studied in hospitalized patients</caption><thead><tr><th scope=\"col\">When</th><th scope=\"col\">Ipamorelin group</th><th scope=\"col\">Placebo group</th></tr></thead><tbody><tr><th scope=\"row\">Surgery day</th><td>Bowel resection, before the first study dose.</td><td>Same setting.</td></tr><tr><th scope=\"row\">Postoperative days 1–7</th><td>0.03 mg/kg IV twice daily. The assigned dose stayed fixed.</td><td>Matched placebo twice daily.</td></tr><tr><th scope=\"row\">Discharge or day 7</th><td>Study treatment ended at the earlier of these points. Actual treatment length could differ by patient.</td><td>Same stopping rule.</td></tr></tbody></table><p>A second trial registered three parallel IV groups, 0.03 mg/kg twice daily, 0.06 mg/kg twice daily, or 0.06 mg/kg three times daily, plus placebo. Moving from the first row to the next was never an escalation plan for one patient. {{cite:ipa-nct}}</p><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p class=\"next-step\"><strong>Unverified personal accounts.</strong> The hospital studies used intravenous ipamorelin. The accounts below involve CJC-1295 and injections under the skin. They do not establish a safe home regimen or identify which compound caused a symptom. {{cite:pmid-25331030}} {{cite:ipa-fda}}</p><table class=\"case-table\"><caption>Community-reported Ipamorelin doses</caption><thead><tr><th scope=\"col\">Firsthand account</th><th scope=\"col\">What the writer reported</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · Subcutaneous injection with CJC-1295<br><a href=\"https://www.reddit.com/r/BodyHackGuide/comments/1rjjec1/cjc1295ipamorelin_experience/\" rel=\"nofollow noopener noreferrer\">u/Fearless-Excuse-963, <time datetime=\"2026-03-03\">March 3, 2026</time></a></th><td>The author listed 150 mcg of ipamorelin and 150 mcg of CJC-1295 per injection, twice daily. They had used the pair for less than one week at posting. Eight weeks was the intended duration. They also tried an intramuscular injection and reported dizziness and warmth, without stating that injection’s dose. {{cite:ipa-subq-fearless}}</td></tr><tr><th scope=\"row\">Community self-report · Subcutaneous blend<br><a href=\"https://www.reddit.com/r/PeptideForum/comments/1qh9j2c/cjc1295ipa_side_effect_q/\" rel=\"nofollow noopener noreferrer\">u/BassFeeling3799, <time datetime=\"2026-01-19\">January 19, 2026</time></a></th><td>The author clarified that their initial 300 mcg injection contained 180 mcg of ipamorelin and 120 mcg of CJC-1295. They reported four injections a week and later 400 mcg of the blend per injection. The author reported flushing, palpitations and raised welts after the larger blend amount. The post does not confirm the product’s composition. {{cite:ipa-subq-bassfeeling}}</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "dosage-chart",
+        "doses",
+        "escalation",
+        "weight"
+      ]
     },
     {
       "id": "reconstitution",
-      "heading": "Reconstituting ipamorelin: concentrations for common vial sizes",
-      "lede": "Ipamorelin is sold as a freeze-dried powder that is dissolved before use. The arithmetic below is exact; the choice of what to draw is not made here.",
-      "html": "<p>Concentration is mass divided by volume. Adding <strong>2 mL</strong> of bacteriostatic water to a vial gives the concentrations in the table; the last column is the volume that would contain 100 µg, purely as a worked example of the arithmetic.</p><div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Vial</th><th scope=\"col\">Diluent added</th><th scope=\"col\">Concentration</th><th scope=\"col\">Volume holding 100 µg on a U-100 syringe</th></tr></thead><tbody><tr><td>2 mg</td><td>2 mL</td><td>1,000 µg/mL</td><td>0.10 mL (10 units)</td></tr><tr><td>5 mg</td><td>2 mL</td><td>2,500 µg/mL</td><td>0.04 mL (4 units)</td></tr><tr><td>5 mg</td><td>2.5 mL</td><td>2,000 µg/mL</td><td>0.05 mL (5 units)</td></tr><tr><td>10 mg</td><td>2 mL</td><td>5,000 µg/mL</td><td>0.02 mL (2 units)</td></tr></tbody></table></div></div><p>Points people commonly get wrong: reading a 5 mg vial as 5 <em>mL</em>; assuming the vial's stated mass is all peptide when a certificate of analysis may show 80 to 90 percent net peptide content; and using sterile rather than bacteriostatic water for a multi-dose vial, which has no preservative against bacterial growth over the days the vial is in use. The <a href=\"/tools/reconstitution-calculator\">reconstitution calculator</a> does the division with the formula shown.</p>"
+      "heading": "Ipamorelin product formats and reconstitution",
+      "lede": "The hospital trials used research preparations for intravenous administration. No FDA-approved ipamorelin patient leaflet specifies how to mix a powder at home. A vial’s mass alone cannot tell you its identity, the proper diluent, final concentration or beyond-use date. {{cite:ipa-fda}} {{cite:pmid-25331030}}",
+      "html": "<table><caption>What do the different formats mean?</caption><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">Reader check</th></tr></thead><tbody><tr><th scope=\"row\">Hospital IV study drug</th><td>The route, treatment period and outcome in the <a href=\"#dosage\">study table</a> belong to the trial preparation.</td></tr><tr><th scope=\"row\">Powder or a CJC-1295 blend</th><td>Determine exactly which active ingredients and strengths the label lists. The arithmetic in the fictional example assumes one substance and cannot determine suitability for injection. {{cite:ipa-fda}}</td></tr><tr><th scope=\"row\">Nasal, oral and skin products</th><td>A human nasal anti-doping experiment measured urinary detection. It did not validate a therapeutic nasal product. No product-specific oral or topical treatment directions were verified here. {{cite:pmid-25869809}} {{cite:ipa-fda}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "routes",
+        "method-recon",
+        "method-equipment"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who ipamorelin is discussed for, and who is commonly advised to avoid it",
-      "lede": "There is no approved indication, so there is no approved patient. What follows is the pharmacological reasoning that appears in the literature on growth hormone secretagogues generally.",
-      "html": "<p><strong>The interest.</strong> Because it raises growth hormone in a pulse rather than supplying growth hormone directly, ipamorelin is discussed by people seeking the effects associated with growth hormone, body composition, recovery, sleep quality, while avoiding the feedback suppression and cost of injected growth hormone. That reasoning is plausible and untested in any human trial.</p><p><strong>Reasons for caution that recur in the secretagogue literature.</strong></p><ul><li><strong>Active or recent cancer.</strong> Growth hormone and IGF-1 promote cell growth; secretagogues are generally regarded as inappropriate where a growth-hormone-sensitive tumour may be present.</li><li><strong>Diabetes and impaired glucose tolerance.</strong> Growth hormone raises blood glucose and opposes insulin; small rises in fasting glucose and HbA1c are reported with several secretagogues, notably the oral agent ibutamoren; the site's <a href=\"/compounds#ghrelin-mimetics\">ghrelin-mimetics class page</a> lists the compounds this reasoning applies to.</li><li><strong>Pregnancy and breastfeeding.</strong> No data at all.</li><li><strong>Adolescents.</strong> Growth plates respond to growth hormone; the rat bone-growth study is the reason this appears on every caution list.{{cite:pmid-10373343}}</li><li><strong>Acromegaly, pituitary disease, and uncontrolled thyroid disease.</strong> The axis being stimulated is already abnormal.</li><li><strong>Competitive athletes</strong> subject to anti-doping rules, for whom detection methods exist{{cite:pmid-21298258}}{{cite:pmid-26578461}} and a positive test is a four-year default sanction; see <a href=\"/about#tiers\">how evidence is tiered here</a> for why community reports are labelled as such.</li></ul><p>None of these is specific to ipamorelin; they follow from what growth hormone does. Their absence from many marketing pages is a gap in those pages, not evidence of safety.</p>"
+      "id": "storage",
+      "heading": "How to store ipamorelin by product and format",
+      "lede": "Storage depends on the specific formulation and container. A laboratory reference standard, an IV study preparation and a consumer vial can have different stability. Apply a temperature or discard date only to the product whose documentation supplies it. {{cite:ipa-cayman}} {{cite:ipa-fda}}",
+      "html": "<table><caption>Ipamorelin temperature and shelf life by format</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature</th><th scope=\"col\">Verified shelf life or next check</th></tr></thead><tbody><tr><th scope=\"row\">Cayman item 39813, solid acetate reference material</th><td>−20 °C</td><td>At least four years under the conditions in its research insert. {{cite:ipa-cayman}}</td></tr><tr><th scope=\"row\">Cayman item 39813 in aqueous solution</th><td>No solution temperature stated</td><td>The manufacturer advises against keeping its laboratory solution more than one day. {{cite:ipa-cayman}}</td></tr><tr><th scope=\"row\">ProSpec lyophilized lab reference, dry</th><td>Store dry below −18 °C</td><td>Three weeks at room temperature. A frozen shelf life is not specified. {{cite:ipa-prospec}}</td></tr><tr><th scope=\"row\">ProSpec laboratory reference, reconstituted</th><td>4 °C</td><td>Two to seven days for this reference material. {{cite:ipa-prospec}}</td></tr><tr><th scope=\"row\">Bulk acetate from manufacturers reviewed by FDA</th><td>Some suppliers identified sealed storage at 2–8 °C</td><td>The FDA review concerns bulk material. These conditions provide no finished-vial expiry. {{cite:ipa-fda-storage}}</td></tr><tr><th scope=\"row\">Hospital IV preparation or individual patient vial</th><td>Check the specific study or dispensing label</td><td>No general patient-vial shelf life was verified. A dispensing pharmacy can assess the exact product and a temperature excursion. {{cite:ipa-fda}}</td></tr><tr><th scope=\"row\">Nasal, oral or topical finished product</th><td>Product-specific conditions unverified</td><td>The nasal assay supplies no therapeutic spray shelf life. The FDA review does not provide an approved oral or topical product label. {{cite:pmid-25869809}} {{cite:ipa-fda}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who needs particular caution?",
+      "lede": "The main efficacy trial enrolled adults undergoing bowel resection, and the acute hormone study enrolled healthy men. Neither population establishes benefit or long-term safety for someone seeking better sleep, fitness or body composition. {{cite:pmid-25331030}} {{cite:pmid-10496658}}",
+      "html": "<ul><li><strong>After major surgery.</strong> The trial excluded clinically unstable patients, people with significant liver disease, and pregnancy. Participants were monitored in hospital. {{cite:ipa-beck-registry}} Its time-to-meal result cannot establish faster recovery from a sports injury. {{cite:pmid-25331030}}</li><li><strong>Diabetes or a glucose-lowering medicine.</strong> The surgical trial recorded elevated glucose in both groups. Discuss the actual product and current medicines with a clinician. No validated self-monitoring schedule for wellness use was identified. {{cite:ipa-fda}}</li><li><strong>Pregnancy, breastfeeding or childhood.</strong> The cited adult studies cannot establish fetal, infant or pediatric safety. {{cite:pmid-25331030}} {{cite:pmid-10496658}}</li><li><strong>Tested athletes.</strong> WADA lists ipamorelin throughout the year. {{cite:ipa-wada}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "How ipamorelin affects growth hormone and cortisol",
+      "lede": "Ipamorelin is a synthetic five-amino-acid peptide that activates the ghrelin receptor. Human IV research measured a brief release of growth hormone. A brief hormone pulse does not measure changes in lean mass, sleep quality or recovery. {{cite:pmid-10496658}} {{cite:ipa-fda}}",
+      "html": "<h3>Does it raise cortisol?</h3><p>In awake pigs, ACTH and cortisol after ipamorelin were comparable to the growth hormone-releasing hormone control. GHRP-2 and GHRP-6 increased both hormones. Those results cannot establish how cortisol responds to repeated subcutaneous ipamorelin in people. {{cite:pmid-9849822}}</p><h3>Terms in the clinical studies</h3><dl><dt>Secretagogue</dt><dd>A substance that prompts the body to release a hormone.</dd><dt>Terminal half-life</dt><dd>The time for the measured drug concentration to fall by half during the final phase of clearance.</dd><dt>Placebo</dt><dd>A comparison treatment without the active drug.</dd></dl>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What happens after a dose, and what people report over weeks",
-      "lede": "Minutes and hours are measured; weeks and months are reported. The two should not be read in the same voice.",
-      "html": "<p><strong>Measured.</strong> In healthy volunteers, growth hormone rose to a single peak about 40 minutes after an infusion and returned toward baseline over the following hours; the drug's own half-life was about two hours.{{cite:pmid-10496658}} That is one pulse per injection, which is why the compound is discussed as mimicking the body's natural pattern rather than flattening it.</p><p><strong>Commonly reported, untested.</strong> Users describe warmth or flushing and sometimes a headache within minutes of injection, hunger within an hour, subjectively deeper sleep within the first week or two, and changes in recovery and body composition described over eight to twelve weeks. Injection-site redness and water retention are mentioned. None of this has been measured against placebo, and expectancy effects in self-report over that timescale are large.</p><p><strong>What would change the picture.</strong> A placebo-controlled trial measuring IGF-1, body composition and sleep architecture over three months. None has been registered; the <a href=\"#open\">open questions</a> section tracks this.</p>"
+      "heading": "Ipamorelin half-life and time to results",
+      "lede": "The healthy-volunteer infusion study estimated a terminal drug half-life of about two hours. Growth hormone peaked at about 40 minutes. Neither measurement tells us how long a home injection works or when body composition would change. {{cite:pmid-10496658}}",
+      "html": "<table><caption>What the time measurements refer to</caption><thead><tr><th scope=\"col\">Time</th><th scope=\"col\">Outcome</th></tr></thead><tbody><tr><th scope=\"row\">15 minutes</th><td>Duration of one IV infusion in the healthy-volunteer study. {{cite:pmid-10496658}}</td></tr><tr><th scope=\"row\">About 40 minutes</th><td>Peak of the growth hormone response to IV ipamorelin. {{cite:pmid-10496658}}</td></tr><tr><th scope=\"row\">About 2 hours</th><td>Terminal half-life of the drug measured after IV administration. {{cite:pmid-10496658}}</td></tr><tr><th scope=\"row\">25.3 vs 32.6 hours</th><td>Median times to a tolerated solid meal with ipamorelin and placebo after surgery. The difference was not statistically significant. {{cite:pmid-25331030}}</td></tr><tr><th scope=\"row\">Weeks to months</th><td>No verified clinical timeline for muscle, sleep, fat loss or injury recovery. {{cite:ipa-fda}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "durations",
+        "monitoring",
+        "biomarkers"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>As a freeze-dried powder, peptides of this size are typically kept refrigerated at 2 to 8 °C for months or frozen at −20 °C for longer, protected from light and moisture; suppliers' own stability statements vary and a <a href=\"#method-coa\">certificate of analysis</a> dated close to purchase matters more than a generic figure. Once dissolved in bacteriostatic water, a vial is commonly kept refrigerated and used within about four weeks; repeated warming, agitation and sunlight degrade peptide solutions faster than time alone. Cloudiness, colour or particles in a solution that was clear are reasons to discard it. The one published stability finding in this record's ledger concerns detection in urine for anti-doping, not shelf life.{{cite:pmid-27497113}}</p>"
+      "id": "troubleshooting",
+      "heading": "How to check ipamorelin claims and dosing errors",
+      "lede": "Start with the molecule, route and outcome. A hormone concentration at 40 minutes, an IV dose after surgery, and a seller’s wellness claim each answer a different question. {{cite:pmid-10496658}} {{cite:pmid-25331030}}",
+      "html": "<ol><li><strong>A claim promises muscle or fat loss.</strong> Look for a controlled human study of ipamorelin measuring lean mass or fat mass. A growth hormone peak alone cannot substantiate it. {{cite:pmid-10496658}}</li><li><strong>A label lists several compounds.</strong> Verify each ingredient and strength. A single-substance calculator cannot confirm the composition, combined safety or storage life of a blend. {{cite:ipa-fda}}</li><li><strong>A vial was warm or the label is unclear.</strong> Set it aside and contact the dispenser with the exact label, lot, time and temperature. A storage instruction for a research standard cannot decide whether a patient product remains usable. {{cite:ipa-cayman}}</li></ol>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "monitoring",
-      "heading": "Blood tests and monitoring that appear in the literature",
-      "lede": "A clinician following a growth hormone secretagogue would look at the axis it stimulates and the metabolic cost of stimulating it.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">Why it appears</th><th scope=\"col\">When it is typically drawn</th></tr></thead><tbody><tr><td>IGF-1</td><td>The stable downstream marker of growth hormone exposure</td><td>Baseline, then after 6 to 8 weeks</td></tr><tr><td>Fasting glucose and HbA1c</td><td>Growth hormone opposes insulin</td><td>Baseline and periodically</td></tr><tr><td>Cortisol and prolactin</td><td>The selectivity claim: ipamorelin is reported not to raise them</td><td>Baseline; the 1998 animal study is the origin of the claim</td></tr><tr><td>Thyroid panel</td><td>Growth hormone alters T4 to T3 conversion</td><td>Baseline</td></tr><tr><td>Lipids and blood pressure</td><td>Fluid retention and metabolic shifts with GH</td><td>Baseline and periodically</td></tr></tbody></table></div></div><p>No monitoring schedule has been validated for ipamorelin specifically; the table reflects what is monitored for growth hormone therapy and for other secretagogues.</p>"
+      "id": "comparisons",
+      "heading": "Ipamorelin vs CJC-1295, GHRP-6, sermorelin and tesamorelin",
+      "lede": "These compounds act on the growth hormone system through different mechanisms or have evidence for different purposes. A proven indication for one cannot establish benefit from the others. {{cite:ipa-fda}} {{cite:ipa-egrifta}}",
+      "html": "<table><caption>Which comparison answers your question?</caption><thead><tr><th scope=\"col\">Comparison</th><th scope=\"col\">Practical difference</th><th scope=\"col\">More detail</th></tr></thead><tbody><tr><th scope=\"row\">CJC-1295 plus ipamorelin</th><td>CJC-1295 is a growth hormone-releasing hormone analogue. Ipamorelin activates the ghrelin receptor. No controlled human trial of the exact blend was identified.</td><td><a href=\"/stacks/cjc-1295-ipamorelin\">Evidence for the pair</a></td></tr><tr><th scope=\"row\">GHRP-6</th><td>Comparative cortisol and ACTH selectivity was shown in pigs. It does not give comparative human safety rates. {{cite:pmid-9849822}}</td><td><a href=\"/compare/ipamorelin-vs-ghrp-6\">GHRP-6 comparison</a></td></tr><tr><th scope=\"row\">Sermorelin</th><td>Sermorelin is a growth hormone-releasing hormone analogue. A response to one receptor does not demonstrate the same clinical outcome through the other. {{cite:ipa-fda}}</td><td><a href=\"/compare/ipamorelin-vs-sermorelin\">Sermorelin comparison</a></td></tr><tr><th scope=\"row\">Tesamorelin</th><td>Egrifta WR is labeled to reduce excess abdominal fat in adults with HIV-associated lipodystrophy. No corresponding ipamorelin indication exists. {{cite:ipa-egrifta}} {{cite:ipa-fda}}</td><td><a href=\"/compare/ipamorelin-vs-tesamorelin\">Tesamorelin comparison</a></td></tr></tbody></table><p>For each compound’s own human studies, see <a href=\"/compounds/ghrp-6\">GHRP-6</a>, <a href=\"/compounds/sermorelin\">sermorelin</a> and <a href=\"/compounds/tesamorelin\">tesamorelin</a>.</p>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how ipamorelin is discussed",
-      "html": "<ul><li><strong>Reading the two human trials as efficacy evidence.</strong> One measured pharmacokinetics; the other failed its endpoint.{{cite:pmid-10496658}}{{cite:pmid-25331030}} Neither supports the uses it is sold for.</li><li><strong>Treating 'selective' as 'safe'.</strong> Selectivity means less cortisol and prolactin release than <a href=\"/compounds/ghrp-6\">GHRP-6</a>; it says nothing about glucose, IGF-1 or long-term effects.</li><li><strong>Converting animal doses by body weight.</strong> A µg/kg figure from rats is a fact about rats. Allometric scaling is not linear, and no human dose was ever derived this way in a trial.</li><li><strong>Assuming the vial contains what the label says.</strong> Unregulated products vary in identity, purity and net peptide content; a <a href=\"#method-coa\">certificate from an independent laboratory</a>, matched to the batch, is the only check.</li><li><strong>Stacking on the assumption the combination was studied.</strong> Three indexed papers mention <a href=\"/stacks/cjc-1295-ipamorelin\">ipamorelin and CJC-1295</a> together; none tested the pair for a body-composition or recovery outcome.</li><li><strong>Calling it legal because it is sold.</strong> Sale as a 'research chemical' is not approval, and in sport it is prohibited at all times.{{cite:pmid-26578461}}</li></ul>"
+      "id": "faq",
+      "heading": "Ipamorelin frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     },
     {
-      "id": "comparison-table",
-      "heading": "Ipamorelin vs CJC-1295, sermorelin, tesamorelin and GHRP-6",
-      "lede": "These are the comparisons people search for. Only sermorelin and tesamorelin have ever been approved medicines, and only tesamorelin still is, for one narrow indication.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Mechanism</th><th scope=\"col\">Half-life (reported)</th><th scope=\"col\">Selectivity for GH</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td>Ipamorelin</td><td>Ghrelin receptor agonist (GHS-R1a)</td><td>~2 h{{cite:pmid-10496658}}</td><td>High: little cortisol or prolactin rise</td><td>Two trials; no efficacy shown{{cite:pmid-10496658}}{{cite:pmid-25331030}}</td><td>Not approved; WADA S2</td></tr><tr><td>CJC-1295 (modified GRF 1-29)</td><td>GHRH analogue; with DAC, days-long half-life</td><td>Minutes (no DAC) to ~6 to 8 days (DAC)</td><td>Not applicable (different receptor)</td><td>Phase 1 to 2 data; development stopped</td><td>Not approved; WADA S2</td></tr><tr><td>Sermorelin</td><td>GHRH analogue (GHRH 1-29)</td><td>~10 to 20 min</td><td>Not applicable</td><td>Approved for paediatric GH deficiency (US, 1997), later withdrawn commercially</td><td>Withdrawn; WADA S2</td></tr><tr><td>Tesamorelin</td><td>GHRH analogue</td><td>~30 min</td><td>Not applicable</td><td>Phase 3 trials; approved for HIV-associated abdominal fat</td><td>Approved (US, 2010) for one indication; WADA S2</td></tr><tr><td>GHRP-6</td><td>Ghrelin receptor agonist</td><td>~20 to 30 min</td><td>Low: raises cortisol, prolactin and hunger</td><td>Early human pharmacology only</td><td>Not approved; WADA S2</td></tr></tbody></table></div></div><p>The structural point behind every 'stack' is that a GHRH analogue and a ghrelin receptor agonist act on two different receptors that together drive the same growth hormone pulse, so combining them is pharmacologically coherent. Coherent is not the same as tested: no trial has measured any combination of these compounds for the outcomes users pursue. Head-to-head pages: <a href=\"/compare/ipamorelin-vs-ghrp-6\">ipamorelin vs GHRP-6</a>; <a href=\"/compounds/sermorelin\">sermorelin</a>, <a href=\"/compounds/tesamorelin\">tesamorelin</a> and <a href=\"/compounds/cjc-1295\">CJC-1295</a> have their own records, and the <a href=\"/compare\">comparison directory</a> lists every head-to-head page.</p>"
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "Read the original randomized study for the postoperative result, the IV study for hormone timing, and the FDA briefing for the complete safety context.",
+      "html": "",
+      "legacy_anchors": []
     }
-  ]
+  ],
+  "guide_version": 2,
+  "guide_revision": "2026-12-04.1"
 }

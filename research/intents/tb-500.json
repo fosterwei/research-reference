@@ -10,7 +10,7 @@
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "h1": "TB-500: what the thymosin beta-4 trials show, what the injected fragment has never been tested for, and its status",
+  "h1": "TB-500 Dosage, Side Effects and Tendon Healing Evidence",
   "queries": [
     {
       "query": "tb-500",
@@ -22,8 +22,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What TB-500 is and how it acts"
+      "section": "quick-answer",
+      "heading": "TB-500 at a glance"
     },
     {
       "query": "tb500",
@@ -35,8 +35,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What TB-500 is and how it acts"
+      "section": "quick-answer",
+      "heading": "TB-500 at a glance"
     },
     {
       "query": "tb-500 peptide",
@@ -48,8 +48,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What TB-500 is and how it acts"
+      "section": "quick-answer",
+      "heading": "TB-500 at a glance"
     },
     {
       "query": "tb-500 dosage",
@@ -61,9 +61,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "TB-500 and thymosin beta-4 doses in studies",
-      "boundary": "Every human figure here is for the full protein by eye drop, gel or infusion. No human study has tested an injected TB-500 fragment dose; circulating figures are untested and not reproduced."
+      "section": "dosage",
+      "heading": "TB-500 dosage chart and the 30-day rat study"
     },
     {
       "query": "what is tb-500",
@@ -75,8 +74,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What TB-500 is and how it acts"
+      "section": "quick-answer",
+      "heading": "TB-500 at a glance"
     },
     {
       "query": "tb-500 benefits",
@@ -88,9 +87,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Reported outcomes, almost all for the full protein. The injected fragment has one rat study."
+      "section": "clinical-evidence",
+      "heading": "Does TB-500 work in humans?"
     },
     {
       "query": "tb-500 side effects",
@@ -102,9 +100,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What are the side effects of TB-500?",
-      "answer": "The intravenous phase 1 study of the full protein found no dose-limiting toxicity over two weeks. Community reports of the fragment describe injection-site reactions, fatigue and headache. Long-term effects are unknown."
+      "section": "safety",
+      "heading": "TB-500 side effects, interactions and stacking"
     },
     {
       "query": "tb-500 reddit",
@@ -116,8 +113,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "troubleshooting",
+      "heading": "How to check conflicting TB-500 claims"
     },
     {
       "query": "tb-500 before and after",
@@ -129,8 +126,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "troubleshooting",
+      "heading": "How to check conflicting TB-500 claims"
     },
     {
       "query": "tb-500 half life",
@@ -143,7 +140,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not"
+      "heading": "TB-500 half-life and healing timeline"
     },
     {
       "query": "tb-500 thymosin beta 4",
@@ -156,7 +153,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How TB-500 and thymosin beta-4 work"
+      "heading": "How the TB-500 fragment differs from thymosin beta-4"
     },
     {
       "query": "tb-500 injection",
@@ -168,8 +165,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "routes_studied",
-      "heading": "Routes used in the studies"
+      "section": "reconstitution",
+      "heading": "TB-500 product formats and reconstitution"
     },
     {
       "query": "tb-500 hair",
@@ -182,8 +179,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does TB-500 help hair growth?",
-      "answer": "Thymosin beta-4 promotes hair follicle cell migration in mice. No human study of TB-500 or the protein for hair exists."
+      "heading": "TB-500 frequently asked questions"
     },
     {
       "query": "tb-500 heart",
@@ -195,51 +191,29 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
+      "section": "clinical-evidence",
+      "heading": "Does TB-500 work in humans?",
       "note": "Remapped from human-trials: this record has more than twelve human rows, so the evidence table carries them."
     }
   ],
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "competitors": [
     {
       "url": "https://www.peptidedosingprotocols.com/protocol/tb-500",
@@ -264,6 +238,31 @@
       "source": "SERP top result, not fetched"
     }
   ],
-  "information_gain": "The only page that draws the fragment-versus-full-protein line through every section: which human trials exist and for which molecule and route, that the injected fragment has one rat study, and that 1,257 publications are mostly cell biology of a ubiquitous protein. Competitors either conflate the two or mention the distinction once.",
-  "serp_format_rewarded": "Explainer; Wikipedia, one PubMed primer and clinics rank; FDA compounding news drives interest"
+  "information_gain": "A sequence-specific comparison separates the rat tendon study, the registered cardiovascular example, completed full-length protein studies and exact storage instructions for two different products.",
+  "serp_format_rewarded": "Explainer; Wikipedia, one PubMed primer and clinics rank; FDA compounding news drives interest",
+  "sources_checked_on": "2026-12-02",
+  "community_dosage_check": {
+    "checked_on": "2026-12-04",
+    "finding": "Checked FDA’s assessment of the seven-residue fragment, the original sponsor registry entry and the rat study. Searched original human injection logs and distinguished nominal TB-500 per administration from BPC-157, blended quantities and full-length thymosin beta-4.",
+    "official_source_ids": [
+      "tb500-fda-briefing",
+      "nct07487363-original",
+      "pmid-42542926"
+    ],
+    "reports": [
+      {
+        "source_id": "tb500-subq-atlantic",
+        "permalink": "https://www.reddit.com/r/Peptides/comments/1cnx3vj/bpc_157_tb_500_tendinitis_experience/",
+        "published": "2024-05-09",
+        "route": "Subcutaneous injection with BPC-157"
+      },
+      {
+        "source_id": "tb500-subq-introverted",
+        "permalink": "https://www.reddit.com/r/bpc_157/comments/1qb0qo5/my_final_take_on_bpc_157_tb_500_after_3_months/",
+        "published": "2026-01-12",
+        "route": "Subcutaneous injection from separate vials"
+      }
+    ],
+    "section": "community-reported-dosage"
+  }
 }

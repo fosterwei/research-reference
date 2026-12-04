@@ -8,25 +8,35 @@
   "slug": "slu-pp-332",
   "status": "draft",
   "evidence_tier": "animal-preclinical",
-  "summary": "SLU-PP-332 is a small molecule in the metabolic other class (ERR pan-agonist, exercise mimetic). Europe PMC indexes 12 publications naming it or a listed alias in a title or abstract, including 0 randomized controlled trials and 0 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is observational human studies, with no indexed randomized trial. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "SLU-PP-332 is an experimental, nonpeptide small molecule. It improved endurance in mice. How much a person could safely take, whether it works by mouth and whether it changes body weight in people are unknown.",
   "seo": {
-    "title": "SLU-PP-332: What the Mouse Studies Show, Status, Cautions",
-    "description": "SLU-PP-332 explained: the exercise-mimetic small molecule, what the mouse studies show, why no human data exists, cautions, sport status, and how it compares."
+    "title": "SLU-PP-332 Dosage, Mouse Results and Human Safety",
+    "description": "Compare SLU-PP-332 mouse dosage and results with the human evidence. Check oral claims, half-life, side effects, sports rules and product-specific storage."
   },
   "attributes": {
     "routes_studied": [
       {
-        "value": "Animal study, mice, 2026: administration by oral route reported. We previously developed an ERR pan-agonist, SLU-PP-332 (332), which improves aerobic performance in mice but lacks oral bioavailability.",
+        "value": "The metabolic study administered SLU-PP-332 by intraperitoneal injection to mice. A later paper by the same research group used a different molecule, SLU-PP-915, for its oral mouse study.",
+        "plain": "The metabolic study administered SLU-PP-332 by intraperitoneal injection to mice. A later paper by the same research group used a different molecule, SLU-PP-915, for its oral mouse study.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
+          "pmid-37739806",
           "pmid-41421047"
         ],
-        "source_excerpt": "We previously developed an ERR pan-agonist, SLU-PP-332 (332), which improves aerobic performance in mice but lacks oral bioavailability.",
-        "drafting": "extractive",
-        "plain": "Background: a 2026 mouse study (Billon) notes SLU-PP-332 improved aerobic performance in mice but is not well absorbed by mouth, which led to the newer oral compound SLU-PP-915."
+        "drafting": "editorial"
       }
     ],
-    "study_doses": [],
+    "study_doses": [
+      {
+        "value": "In male mice with diet-induced obesity, Billon and colleagues administered SLU-PP-332 into the abdominal cavity at 50 mg/kg twice daily for 28 days. No human treatment schedule was established.",
+        "plain": "In male mice with diet-induced obesity, Billon and colleagues administered SLU-PP-332 into the abdominal cavity at 50 mg/kg twice daily for 28 days. No human treatment schedule was established.",
+        "evidence_label": "animal-preclinical",
+        "source_ids": [
+          "pmid-37739806"
+        ],
+        "drafting": "editorial"
+      }
+    ],
     "escalation_schedules": [],
     "interactions": [],
     "exclusion_criteria": [],
@@ -46,14 +56,14 @@
     "reported_timelines": [],
     "storage": [
       {
-        "value": "In vitro study, humans, 2026: While SLU-PP-332 remains a strong benchmark for ERR activation, several analogues achieve comparable or context-dependent transcriptional responses while exhibiting improved ligand efficiency, solubility, or metabolic stability.",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "Cayman item 41719, a research solid, is specified at −20 °C for at least 4 years. MedChemExpress gives 3 years at −20 °C for its own research powder.",
+        "plain": "Cayman item 41719, a research solid, is specified at −20 °C for at least 4 years. MedChemExpress gives 3 years at −20 °C for its own research powder.",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-41850449"
+          "cayman-41719",
+          "mce-slu"
         ],
-        "source_excerpt": "While SLU-PP-332 remains a strong benchmark for ERR activation, several analogues achieve comparable or context-dependent transcriptional responses while exhibiting improved ligand efficiency, solubility, or metabolic stability.",
-        "drafting": "extractive",
-        "plain": "In 2026 lab chemistry work (Okda), several modified versions of SLU-PP-332 matched its effect on its target receptors while showing better solubility or metabolic stability."
+        "drafting": "editorial"
       }
     ],
     "study_durations": [
@@ -71,11 +81,14 @@
     "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere and never tested in a human trial. WADA's Prohibited List bans metabolic modulators that activate the same exercise-related pathways (class S4.4, which names compounds such as GW1516); whether SLU-PP-332 falls within that class turns on the list's wording, and an athlete should treat it as prohibited until told otherwise.",
+        "value": "Drugs@FDA has no approved product under SLU-PP-332. UK Anti-Doping identifies it as already prohibited in sport. The 2027 Prohibited List explicitly names it.",
+        "plain": "Drugs@FDA has no approved product under SLU-PP-332. UK Anti-Doping identifies it as already prohibited in sport. The 2027 Prohibited List explicitly names it.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "slu-fda-database",
+          "slu-ukad-2027"
+        ],
+        "drafting": "editorial"
       }
     ],
     "evidence_table": [
@@ -136,7 +149,7 @@
           "n": null,
           "species": "Mice",
           "dose": "not stated in abstract",
-          "route": "oral",
+          "route": "Oral exposure belongs to SLU-PP-915",
           "duration": "not stated in abstract",
           "outcome": "We previously developed an ERR pan-agonist, SLU-PP-332 (332), which improves aerobic performance in mice but lacks oral bioavailability."
         },
@@ -218,7 +231,7 @@
           "year": "2026",
           "design": "Analytical method",
           "n": null,
-          "species": "Humans",
+          "species": "Cell-free laboratory system",
           "dose": "not stated in abstract",
           "route": "not stated in abstract",
           "duration": "not stated in abstract",
@@ -239,7 +252,7 @@
           "year": "2026",
           "design": "In vitro study",
           "n": null,
-          "species": "Humans",
+          "species": "Cell-free laboratory system",
           "dose": "not stated in abstract",
           "route": "not stated in abstract",
           "duration": "not stated in abstract",
@@ -250,32 +263,27 @@
     ],
     "mechanism": [
       {
-        "value": "SLU-PP-332 is a small synthetic molecule, not a peptide, developed at Saint Louis University as an agonist of all three estrogen-related receptors (ERRα, β and γ). Those receptors are transcription factors that switch on genes for mitochondrial biogenesis and fatty-acid oxidation, the same programme that endurance exercise switches on, which is why the compound is described as an exercise mimetic.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "In mice it increased running endurance, raised energy expenditure and fat oxidation, reduced fat gain on a high-fat diet without reducing food intake, and improved heart function in a heart-failure model. These are mouse findings from one research group and its collaborators, using intraperitoneal dosing, over two to four weeks.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "No human trial exists and none is registered. The two indexed human entries are small studies of human tissue or cells, not treatment. A pharmaceutical company is developing successor ERR agonists; SLU-PP-332 itself is a research tool that reached the grey market from the papers.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "SLU-PP-332 is a synthetic small molecule that activates three estrogen-related receptors, with greatest potency for ERRα in the original assays. These proteins help regulate genes involved in energy use.",
+        "plain": "SLU-PP-332 is a synthetic small molecule that activates three estrogen-related receptors, with greatest potency for ERRα in the original assays. These proteins help regulate genes involved in energy use.",
+        "evidence_label": "mechanistic-in-vitro",
+        "source_ids": [
+          "pmid-36988910"
+        ],
         "drafting": "editorial"
       }
     ],
     "reported_use": [
       {
-        "value": "SLU-PP-332 circulates for fat loss and endurance as tablets or capsules and as a powder for injection. Reported effects are stamina and fat loss; reported side effects are headache, fatigue and a yellow colour in reconstituted solution, which is the compound's own colour rather than degradation. None of this comes from a human study. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.",
+        "value": "The clinical registry search identified no SLU-PP-332 study in which people were treated. A forum account or a before-and-after picture cannot establish the product, dose or causation.",
+        "plain": "The clinical registry search identified no SLU-PP-332 study in which people were treated. A forum account or a before-and-after picture cannot establish the product, dose or causation.",
         "evidence_label": "editorial",
-        "source_ids": [],
+        "source_ids": [
+          "slu-trial-registry"
+        ],
         "drafting": "editorial"
       }
-    ]
+    ],
+    "protocol": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-14",
@@ -309,14 +317,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports doses used for SLU-PP-332.",
-    "No study in this record's ledger reports weight-normalized doses for SLU-PP-332.",
-    "No study in this record's ledger reports dose-escalation schedules for SLU-PP-332.",
-    "No study in this record's ledger reports interactions with other agents for SLU-PP-332.",
-    "No study in this record's ledger reports exclusion criteria for SLU-PP-332.",
-    "No study in this record's ledger reports adverse events or their frequency for SLU-PP-332.",
-    "No study in this record's ledger reports onset or duration of effects for SLU-PP-332.",
-    "No randomized controlled trial of SLU-PP-332 is indexed in Europe PMC."
+    "What effects or risks would a human dosing study find?",
+    "How long would SLU-PP-332 persist in human plasma?",
+    "Can any finished oral product deliver a measured exposure in people?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -324,68 +327,36 @@
   },
   "faq": [
     {
-      "question": "What is SLU-PP-332?",
-      "answer": "A small synthetic molecule that activates the estrogen-related receptors, transcription factors controlling mitochondrial and fat-oxidation genes. Developed at Saint Louis University as a research tool and described as an exercise mimetic."
+      "question": "Is SLU-PP-332 a peptide, steroid or hormone?",
+      "answer": "It is a synthetic small molecule. It activates estrogen-related receptors involved in metabolism. Human effects on sex hormone concentrations have not been established."
     },
     {
-      "question": "Is SLU-PP-332 a peptide?",
-      "answer": "No. It is a small molecule, which is why it is sold as tablets as well as powder and is more stable than peptides."
+      "question": "Does SLU-PP-332 work for weight loss or endurance?",
+      "answer": "In separate studies, mice ran about 70% longer and about 45% farther, and mice with diet-induced obesity weighed about 12% less than controls at day 28. Human weight loss and endurance have not been demonstrated."
     },
     {
-      "question": "Has SLU-PP-332 been tested in humans?",
-      "answer": "No. No trial exists or is registered. The human entries in the evidence table are tissue and cell studies."
+      "question": "What SLU-PP-332 dosage has been tested in humans?",
+      "answer": "No study identified in the clinical registry or published sources administered it to people. The exposure in the mouse chart cannot establish a human dose, cycle or injection schedule."
     },
     {
-      "question": "What does SLU-PP-332 do?",
-      "answer": "In mice: longer endurance, higher energy expenditure, less fat gain on a high-fat diet, and better heart function in a disease model."
+      "question": "Is SLU-PP-332 effective as an oral capsule?",
+      "answer": "The developers described poor oral availability for SLU-PP-332 in preclinical work. Their oral exercise study used a different compound, SLU-PP-915, in mice. There is no clinical capsule dose or efficacy result for 332."
     },
     {
-      "question": "Is there a SLU-PP-332 dose?",
-      "answer": "No human dose has been studied. Mice received tens of milligrams per kilogram by injection; figures that circulate for people have not been tested and are not reproduced here."
+      "question": "What is the half-life of SLU-PP-332?",
+      "answer": "The reported 31.3 minutes is a laboratory half-life measured in human liver microsomes. Human plasma half-life, onset and a dosing interval have not been determined."
     },
     {
-      "question": "What are the side effects of SLU-PP-332?",
-      "answer": "Unknown in people. Community reports mention headache and fatigue. The receptors it activates are involved in cancer biology, which is the theoretical concern."
+      "question": "Is SLU-PP-332 banned for competitive athletes?",
+      "answer": "Yes. UK Anti-Doping confirms SLU-PP-332 is already prohibited. The list taking effect January 1, 2027 explicitly names both SLU-PP-332 and SLU-PP-915."
     },
     {
-      "question": "Is SLU-PP-332 FDA approved?",
-      "answer": "No, and it has never been in a clinical trial."
+      "question": "What can Reddit reports or before-and-after photos show?",
+      "answer": "A post may describe a person’s experience. It cannot verify the product identity, isolate the effect of SLU-PP-332, or estimate the frequency of side effects. Published human work on 332 includes lab-treated donor cells."
     },
     {
-      "question": "Is SLU-PP-332 banned in sport?",
-      "answer": "Likely, under WADA's metabolic modulator class S4.4, which bans activators of the exercise pathways it targets. The list's wording decides; athletes should assume it is prohibited."
-    },
-    {
-      "question": "Why is SLU-PP-332 solution yellow?",
-      "answer": "It is the compound's own colour, not a sign of degradation."
-    },
-    {
-      "question": "SLU-PP-332 vs retatrutide?",
-      "answer": "Not comparable: retatrutide is a triple hormone agonist with phase 3 trials and about 24 percent weight loss in phase 2; SLU-PP-332 has mouse data only."
-    },
-    {
-      "question": "Does SLU-PP-332 build muscle?",
-      "answer": "In mice it increased oxidative muscle fibres, the endurance type, not muscle size. Nothing in people."
-    },
-    {
-      "question": "How long does SLU-PP-332 take to work?",
-      "answer": "Mouse studies ran two to four weeks. Nothing has been measured in a person."
-    },
-    {
-      "question": "What is an exercise mimetic?",
-      "answer": "A compound that switches on some of the gene programmes exercise does, here through the estrogen-related receptors. The phrase describes mechanism in animals, not a result in people."
-    },
-    {
-      "question": "Who developed SLU-PP-332?",
-      "answer": "Thomas Burris's laboratory at Saint Louis University; successor compounds are being developed commercially."
-    },
-    {
-      "question": "How should SLU-PP-332 be stored?",
-      "answer": "Powder away from light at room or fridge temperature; solutions refrigerated."
-    },
-    {
-      "question": "How many SLU-PP-332 studies exist?",
-      "answer": "Twelve indexed publications, mostly from one group; eight primary studies are tabulated on this page."
+      "question": "How should SLU-PP-332 powder be stored?",
+      "answer": "Cayman item 41719 is specified at −20 °C for at least 4 years as a research solid. MedChemExpress gives 3 years at −20 °C for its powder. The product and material state determine which figure applies."
     }
   ],
   "sources": [
@@ -399,7 +370,7 @@
     {
       "id": "pmid-41850449",
       "title": "Chemical optimization of the exercise mimetic SLU-PP-332 enables insight into estrogen-related receptor signaling.",
-      "url": "https://europepmc.org/article/MED/41850449",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13112601/",
       "published": "2026-03-16",
       "kind": "peer-reviewed"
     },
@@ -413,21 +384,21 @@
     {
       "id": "pmid-41421047",
       "title": "An orally active estrogen receptor-related receptor agonist, SLU-PP-915, enhances aerobic exercise capacity.",
-      "url": "https://europepmc.org/article/MED/41421047",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41421047/",
       "published": "2025-12-01",
       "kind": "peer-reviewed"
     },
     {
       "id": "pmid-40692696",
       "title": "Targeting ERRs to counteract age-related muscle atrophy associated with physical inactivity: a pilot study.",
-      "url": "https://europepmc.org/article/MED/40692696",
+      "url": "https://doi.org/10.3389/fphys.2025.1616693",
       "published": "2025-07-07",
       "kind": "peer-reviewed"
     },
     {
       "id": "pmid-37739806",
       "title": "A Synthetic ERR Agonist Alleviates Metabolic Syndrome.",
-      "url": "https://europepmc.org/article/MED/37739806",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801787/",
       "published": "2024-01-17",
       "kind": "peer-reviewed"
     },
@@ -448,13 +419,80 @@
     {
       "id": "pmid-36988910",
       "title": "Synthetic ERRα/β/γ Agonist Induces an ERRα-Dependent Acute Aerobic Exercise Response and Enhances Exercise Capacity.",
-      "url": "https://europepmc.org/article/MED/36988910",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11584170/",
       "published": "2023-03-29",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "slu-trial-registry",
+      "title": "ClinicalTrials.gov search for SLU-PP-332",
+      "url": "https://clinicaltrials.gov/search?term=SLU-PP-332",
+      "kind": "clinical-registry",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "slu-fda-database",
+      "title": "FDA Drugs@FDA database of approved human drug products",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "slu-ukad-2027",
+      "title": "UK Anti-Doping · 2027 Prohibited List, additional examples already prohibited",
+      "url": "https://www.ukad.org.uk/news/2027-prohibited-list-summary-changes",
+      "kind": "regulatory",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "slu-usada-2027",
+      "title": "USADA athlete advisory · 2027 Prohibited List and metabolic modulators",
+      "url": "https://www.usada.org/spirit-of-sport/athlete-advisory-2027-prohibited-list/",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "cayman-41719",
+      "title": "Cayman Chemical · SLU-PP-332 product information, item 41719",
+      "url": "https://cdn.caymanchem.com/cdn/insert/41719.pdf",
+      "kind": "manufacturer",
+      "published": "2024-10-07"
+    },
+    {
+      "id": "mce-slu",
+      "title": "MedChemExpress · SLU-PP-332 chemical information and research storage",
+      "url": "https://www.medchemexpress.com/us/en/slu-pp-332.html",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "pmid-37366315",
+      "title": "Jastreboff et al. · Retatrutide for obesity, a randomized phase 2 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37366315/",
+      "kind": "peer-reviewed",
+      "published": "2023-06-26"
+    },
+    {
+      "id": "slu-oral-rustygains",
+      "title": "u/RustyGains on Reddit · firsthand SLU-PP-332 report (oral use)",
+      "kind": "community",
+      "published": "2026-01-15",
+      "url": "https://www.reddit.com/r/BodyHackGuide/comments/1qcwfgj/comment/nzohz0b/"
+    },
+    {
+      "id": "slu-subq-pazman",
+      "title": "u/pazman2000 on Reddit · firsthand SLU-PP-332 report (subcutaneous injection)",
+      "kind": "community",
+      "published": "2026-02-11",
+      "url": "https://www.reddit.com/r/BodyHackGuide/comments/1r1xp1i/comment/o4sr9l8/"
     }
   ],
   "related": [],
-  "uniqueness_pct": 74.0,
+  "uniqueness_pct": 96.8,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -514,45 +552,160 @@
     {
       "date": "2026-11-12",
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Rebuilt the compound guide with animal-only dose and outcome charts, human donor-cell findings, verified sports status, laboratory half-life, format-specific reagent storage and comparisons. This revision awaits editorial review."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Added two dated firsthand accounts of oral and injected SLU-PP-332 below the mouse study chart."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "SLU-PP-332 in two minutes",
-      "html": "<p><strong>What it is.</strong> A small molecule, not a peptide, that switches on the estrogen-related receptors controlling mitochondrial and fat-burning genes: the programme exercise turns on. Made at Saint Louis University as a research tool.</p><p><strong>What the research actually shows.</strong> Twelve indexed publications. In mice: more endurance, more energy expenditure, less fat gain, better heart function in a disease model.{{cite:pmid-36988910}}{{cite:pmid-37739806}}{{cite:pmid-37961903}} In people: nothing. No human trial exists or is registered.</p><p><strong>Status.</strong> Not approved anywhere; likely within WADA's prohibited metabolic-modulator class.</p><p><strong>Where the evidence is thinnest.</strong> All of it, in people: dose, absorption, effect, safety, and long-term effects of switching on a receptor family involved in cancer biology.</p>"
+      "heading": "SLU-PP-332 at a glance",
+      "lede": "SLU-PP-332 is an experimental small molecule that activates receptors involved in muscle energy use. Mice ran for longer after treatment. No human dosing study was identified, so the effect on a person’s endurance, body weight or health remains unknown.",
+      "html": "<ul><li><p><b>For endurance.</b> Treated mice ran about 70% longer in time and covered about 45% more distance than mice given the vehicle alone. {{cite:pmid-36988910}}</p></li><li><p><b>For weight loss.</b> In a separate experiment with diet-induced obesity, treated mice weighed about 12% less than the control mice after 28 days. This compares groups at the end of the experiment. {{cite:pmid-37739806}}</p></li><li><p><b>For athletes.</b> UK Anti-Doping says SLU-PP-332 is already prohibited. The 2027 list explicitly names it from January 1, 2027. {{cite:slu-ukad-2027}}</p></li></ul><p><a href=\"#clinical-evidence\">Read the human evidence</a> or <a href=\"#dosage\">see exactly what the mouse dosing chart describes</a>.</p>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "SLU-PP-332 doses in studies",
-      "lede": "Every figure was given to mice by injection into the abdomen. No human dose exists.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Model</th><th scope=\"col\">Dose and route</th><th scope=\"col\">Duration</th><th scope=\"col\">Finding</th></tr></thead><tbody><tr><td>Mouse endurance study (2023)</td><td>25 mg/kg intraperitoneal, daily</td><td>15 days</td><td>Longer treadmill running; more oxidative muscle fibres{{cite:pmid-36988910}}</td></tr><tr><td>Mouse metabolic study (2024)</td><td>50 mg/kg intraperitoneal, twice daily</td><td>28 days</td><td>Higher energy expenditure; less fat gain on high-fat diet{{cite:pmid-37739806}}</td></tr><tr><td>Mouse heart-failure model (2024)</td><td>Intraperitoneal</td><td>Weeks</td><td>Improved ejection fraction, less fibrosis{{cite:pmid-37961903}}</td></tr><tr><td>Mouse study (2026)</td><td>Not by mouth: the authors note SLU-PP-332 is poorly absorbed orally, which is why they made the oral successor SLU-PP-915{{cite:pmid-41421047}}</td><td>Weeks</td><td>Aerobic performance</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered. The mouse doses are tens of milligrams per kilogram; scaling them to a person is not arithmetic, and no one has done it in a trial.</p>"
+      "id": "safety",
+      "heading": "Side effects, hormone effects and stacking",
+      "lede": "There are no human treatment data here to estimate how often side effects occur, which organs might be affected or whether taking SLU-PP-332 with other drugs is safe.",
+      "html": "<table><caption>Common safety questions</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">What the evidence supports</th></tr></thead><tbody><tr><th scope=\"row\">Is it an anabolic steroid?</th><td>SLU-PP-332 is a synthetic small molecule that activates estrogen-related receptors. Those are a separate family from estrogen receptors. The compound’s name and target do not establish effects on testosterone, fertility or estrogen levels in people. {{cite:pmid-36988910}}</td></tr><tr><th scope=\"row\">Could it strain the heart, liver or kidneys?</th><td>Mouse studies have examined heart failure and kidney aging. Changes in diseased mice cannot set safe exposure limits or predict organ injury in people. {{cite:pmid-37961903}} {{cite:pmid-37717940}}</td></tr><tr><th scope=\"row\">Are the side effects mild?</th><td>The muscle-cell and liver-fraction studies did not give the compound to participants or monitor patients for adverse effects. A percent risk cannot be calculated from either experiment. {{cite:pmid-40692696}} {{cite:pmid-41588687}}</td></tr></tbody></table><h3>Interactions and stacking</h3><p>No clinical interaction study was identified for SLU-PP-332 with stimulants, GLP-1 medicines or other performance products. If you have already taken a product, keep the packaging, note the amount and time, and show these details with your usual medicines to a clinician. {{cite:slu-trial-registry}}</p>",
+      "legacy_anchors": [
+        "biomarkers"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who SLU-PP-332 is discussed for, and the cautions that recur",
-      "html": "<p><strong>The interest.</strong> Fat loss and endurance without exercise, which is exactly what the mouse papers describe.</p><ul><li><strong>Cancer.</strong> Estrogen-related receptors are implicated in several cancers; agonists of this family have not been studied for long enough in anything to know what chronic activation does.</li><li><strong>Heart.</strong> The heart-failure benefit in mice is a reason for interest and a reason for caution: the compound changes cardiac metabolism.{{cite:pmid-37961903}}</li><li><strong>Athletes.</strong> Likely prohibited under WADA S4.4; the class exists because of an earlier exercise mimetic, GW1516, whose development stopped over cancers in rodents.</li><li><strong>Anyone.</strong> This is a research chemical with zero human exposure data.</li></ul>"
+      "id": "approval",
+      "heading": "FDA approval, sports rules and product purity",
+      "lede": "SLU-PP-332 has no identified FDA-approved human drug label. For tested athletes, UK Anti-Doping explicitly identifies it among substances already prohibited.",
+      "html": "<table><caption>Which record answers which question?</caption><thead><tr><th scope=\"col\">Reader question</th><th scope=\"col\">Where to check</th></tr></thead><tbody><tr><th scope=\"row\">Is there a U.S. prescription dose?</th><td>A Drugs@FDA search under the research code found no approved drug. ClinicalTrials.gov also returned no study under this name on December 2, 2026. {{cite:slu-fda-database}} {{cite:slu-trial-registry}}</td></tr><tr><th scope=\"row\">Is it banned in sport today?</th><td>Yes. UK Anti-Doping lists SLU-PP-332 and SLU-PP-915 as already prohibited examples. USADA places them among metabolic modulators in the list effective January 1, 2027. {{cite:slu-ukad-2027}} {{cite:slu-usada-2027}}</td></tr><tr><th scope=\"row\">Does a certificate of analysis (COA) establish safety?</th><td>Match the product code and lot on the certificate to the container. The Cayman insert distinguishes its general purity specification from batch-specific test results. Assay purity alone cannot establish sterile manufacture, endotoxin testing or suitability for injection. {{cite:cayman-41719}}</td></tr></tbody></table><p><b>Research grade.</b> The named supplier labels its solid for laboratory use. A chemical identifier and batch certificate do not provide a human prescription, directions or expiry for a finished medicine. {{cite:cayman-41719}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Human evidence and results in mice",
+      "lede": "No published study identified here administered SLU-PP-332 to people. Human muscle obtained during surgery has been studied in a laboratory, while endurance and body-weight outcomes come from mice.",
+      "html": "<table><caption>What each experiment actually measured</caption><thead><tr><th scope=\"col\">Study population</th><th scope=\"col\">Result</th><th scope=\"col\">What it tells a reader</th></tr></thead><tbody><tr><th scope=\"row\">20 women undergoing hip replacement</th><td>Bonanni and colleagues enrolled 10 active and 10 inactive women. They exposed cultured muscle cells from the inactive group to SLU-PP-332 and observed changes in markers of cellular stress.</td><td>The women donated tissue. Their fitness and weight after drug treatment were never tested. {{cite:pmid-40692696}}</td></tr><tr><th scope=\"row\">Male mice, 6 per group, treadmill study</th><td>After repeated dosing, treated mice ran about 70% longer and 45% farther than vehicle-treated mice.</td><td>Time and distance are different endpoints. The study cannot predict gains in a runner. {{cite:pmid-36988910}}</td></tr><tr><th scope=\"row\">Male mice with diet-induced obesity, 7 per group</th><td>After 28 days, treated mice weighed about 12% less than controls. The controls gained about 5 g of fat, while treated mice gained under 0.5 g. Food intake was similar.</td><td>The 12% figure compares final weights between groups. Lean mice on standard chow had no significant final weight difference. {{cite:pmid-37739806}}</td></tr></tbody></table><h3>What remains unknown</h3><p>Human endurance, fat loss, adverse-event rates and long-term outcomes need a trial in which people receive the compound. A Reddit account or before-and-after photograph cannot identify what was taken or separate its effect from diet and training. {{cite:slu-trial-registry}}</p><p>See <a href=\"/about#tiers\">how animal, laboratory and clinical evidence are classified</a>.</p>",
+      "legacy_anchors": [
+        "evidence",
+        "assessment",
+        "assessment-title",
+        "evmix-note",
+        "reported-use",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Concentration and unit calculator",
+      "lede": "Use the blank calculator to check unit arithmetic. No validated human SLU-PP-332 dose, diluent or injectable formulation was identified.",
+      "html": "<p><a href=\"#calculator-example\">Open the worked vial-to-units example</a> to see the inputs and result for a fictional substance.</p><p>A reported mouse exposure in mg/kg does not supply a personal target for this tool. Keep a laboratory product’s mass, volume and concentration separate from the <a href=\"#dosage\">animal study schedule</a>. {{cite:pmid-37739806}} {{cite:cayman-41719}}</p><p>For a mass or volume conversion alone, use the <a href=\"/tools/unit-converter\">unit converter</a>.</p>",
+      "legacy_anchors": [
+        "method-equipment"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "SLU-PP-332 dosage chart and study schedule",
+      "lede": "There is no established human starting dose, maintenance dose or cycle for SLU-PP-332. The chart shows a fixed exposure used in mice with diet-induced obesity. The investigators never escalated the dose in this experiment.",
+      "html": "<table><caption>As studied in mice · Billon and colleagues, Figure 3</caption><thead><tr><th scope=\"col\">Period and group</th><th scope=\"col\">Route and amount</th><th scope=\"col\">Outcome assessed</th></tr></thead><tbody><tr><th scope=\"row\">Days 1–28, SLU-PP-332</th><td>50 mg/kg per administration, twice daily, by intraperitoneal injection (into the abdominal cavity).</td><td>Body weight and fat mass in male mice. The same exposure was used throughout. {{cite:pmid-37739806}}</td></tr><tr><th scope=\"row\">Days 1–28, comparator</th><td>Vehicle without SLU-PP-332.</td><td>The investigators compared the treated and control groups at the same time point. {{cite:pmid-37739806}}</td></tr></tbody></table><figure id=\"dosage-chart-image\"><img src=\"/images/slu-pp-332-mouse-study.svg\" alt=\"SLU-PP-332 mouse study. Seven mice per group received a fixed exposure of 50 mg/kg twice daily or vehicle for 28 days, without dose escalation.\" width=\"640\" height=\"298\" style=\"width:100%;max-width:640px;height:auto\"><figcaption>SLU-PP-332 exposure in the diet-induced obesity mouse experiment. Both arms were followed for 28 days. <a href=\"/images/slu-pp-332-mouse-study.svg\">Open full-size study chart</a>. {{cite:pmid-37739806}}</figcaption></figure><h3>Can this be turned into a person’s dose?</h3><p>No human exposure study in the checked record establishes absorption, safe starting amounts or dosing intervals. Scaling the mouse amount by body weight would leave all three unknown. {{cite:slu-trial-registry}} {{cite:pmid-37739806}}</p><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p class=\"next-step\"><strong>Unverified personal accounts.</strong> The human trial registry search returned no study of SLU-PP-332. Two forum participants described different routes. Neither post verified what the product contained or established a safe human dose. {{cite:slu-trial-registry}}</p><table class=\"case-table\"><caption>Community-reported SLU-PP-332 doses</caption><thead><tr><th scope=\"col\">Firsthand account</th><th scope=\"col\">What the writer reported</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · Oral use<br><a href=\"https://www.reddit.com/r/BodyHackGuide/comments/1qcwfgj/comment/nzohz0b/\" rel=\"nofollow noopener noreferrer\">u/RustyGains, <time datetime=\"2026-01-15\">January 15, 2026</time></a></th><td>The author reported taking 250 mcg by mouth three times daily for six weeks. They added MOTS-c near the end. Their description of having more energy cannot isolate the effect of SLU-PP-332. {{cite:slu-oral-rustygains}}</td></tr><tr><th scope=\"row\">Community self-report · Subcutaneous injection<br><a href=\"https://www.reddit.com/r/BodyHackGuide/comments/1r1xp1i/comment/o4sr9l8/\" rel=\"nofollow noopener noreferrer\">u/pazman2000, <time datetime=\"2026-02-11\">February 11, 2026</time></a></th><td>The author reported 500–750 mcg per injection, twice daily, over eight weeks. They described feeling warmer and having more stamina during training. The post gives no measured temperature or comparison group. {{cite:slu-subq-pazman}}</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "dosage-chart"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Product formats, oral use and reconstitution",
+      "lede": "No approved oral tablet or sterile injectable SLU-PP-332 formulation was identified. The oral exercise study often cited in product listings tested a different molecule, SLU-PP-915.",
+      "html": "<table><caption>Read the format before using a figure</caption><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">What has been established</th></tr></thead><tbody><tr><th scope=\"row\">Research solid</th><td>Cayman item 41719 is a solid laboratory chemical. Its insert addresses lab handling and provides no human injectable formulation or validated bacteriostatic-water setup. {{cite:cayman-41719}}</td></tr><tr><th scope=\"row\">Oral products</th><td>Developers reported that 332 lacks oral bioavailability in their preclinical work. They developed and tested 915 by mouth in mice. Capsule milligrams in an advertisement do not establish absorbed drug in people. {{cite:pmid-41421047}}</td></tr><tr><th scope=\"row\">Nasal, topical or injectable consumer products</th><td>The approval and trial records reviewed here contain no verified human presentation, diluent or product-specific preparation instructions for these routes. {{cite:slu-fda-database}} {{cite:slu-trial-registry}}</td></tr></tbody></table><p>The <a href=\"#calculator\">working calculator</a> takes an amount and volume as inputs. Its fictional example demonstrates unit conversion only. No mixture can be validated by arithmetic.</p>",
+      "legacy_anchors": [
+        "routes",
+        "method-recon"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage temperatures and shelf life by format",
+      "lede": "Two manufacturers give different storage periods for their research solids. Read the matching item sheet, material state and lot documentation before applying a temperature or date.",
+      "html": "<table><caption>Manufacturer-specific storage and expiry</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature</th><th scope=\"col\">Shelf life or limit</th></tr></thead><tbody><tr><th scope=\"row\">Cayman item 41719, supplied solid</th><td>−20 °C</td><td>At least 4 years under the specified conditions. This figure belongs to Cayman’s research solid. {{cite:cayman-41719}}</td></tr><tr><th scope=\"row\">MedChemExpress SLU-PP-332 powder</th><td>−20 °C</td><td>3 years according to this supplier’s chemical information. {{cite:mce-slu}}</td></tr><tr><th scope=\"row\">MedChemExpress laboratory stock in solvent</th><td>−80 °C or −20 °C</td><td>6 months at −80 °C or 1 month at −20 °C. The stated dates apply to the laboratory preparation defined by the supplier. {{cite:mce-slu}}</td></tr><tr><th scope=\"row\">Oral, nasal, topical or injectable finished product</th><td>No verified product-specific temperature identified</td><td>No labeled consumer shelf life or after-opening date identified. Research-powder and solvent stability cannot set a discard date for these forms. {{cite:slu-fda-database}} {{cite:cayman-41719}} {{cite:mce-slu}}</td></tr></tbody></table><p><b>Mixed or unknown material.</b> Use the written specifications for the actual item and state. A generic peptide refrigerator rule cannot establish stability or sterility for this small molecule. {{cite:cayman-41719}}</p>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied, and who was excluded?",
+      "lede": "The human muscle study recruited women undergoing hip replacement to donate tissue. Nobody in that study received SLU-PP-332. There are no established patient eligibility criteria or clinical monitoring thresholds for this compound.",
+      "html": "<ul><li><b>Muscle aging.</b> Researchers compared active and inactive donors and treated cultured cells from inactive donors. The study did not assess whether patients recovered mobility. {{cite:pmid-40692696}}</li><li><b>Obesity or exercise goals.</b> The principal weight and treadmill findings come from different groups of male mice. Neither study establishes a person’s eligibility by BMI, age or training level. {{cite:pmid-36988910}} {{cite:pmid-37739806}}</li><li><b>Competitive athletes.</b> UK Anti-Doping identifies SLU-PP-332 as prohibited. The donor and animal research changes no athlete’s eligibility to use it. {{cite:slu-ukad-2027}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "How an exercise mimetic works",
+      "lede": "SLU-PP-332 activates three estrogen-related receptors, ERRα, ERRβ and ERRγ, with the highest potency for ERRα in the original assays. These proteins help regulate genes that muscle uses to produce energy.",
+      "html": "<p>In cells and mice, researchers saw changes in pathways involved in using fatty acids and producing energy in mitochondria. The treadmill experiment tested whether this translated to endurance in mice. Researchers have yet to show that the compound improves human fitness. {{cite:pmid-36988910}} {{cite:pmid-37739806}}</p><h3>Terms used in the studies</h3><dl><dt>Exercise mimetic</dt><dd>A compound that reproduces selected biological responses to exercise in a test system.</dd><dt>Bioavailability</dt><dd>The amount of a dose that reaches the circulation in a usable form.</dd><dt>Vehicle</dt><dd>The preparation used to deliver the experimental substance. The control group receives it without the active compound.</dd></dl><p>For other terms used in research reports, see the <a href=\"/glossary\">research glossary</a>.</p>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>Mouse studies ran two to four weeks. Nothing has been measured in a person over any period.</p>"
+      "heading": "SLU-PP-332 half-life and results timeline",
+      "lede": "The published 31.3-minute figure comes from human liver microsomes in a laboratory. Researchers have not established how long SLU-PP-332 stays in a person’s blood, when it might produce a benefit, or how long an effect would last.",
+      "html": "<table><caption>Which clock does the source measure?</caption><thead><tr><th scope=\"col\">Time scale</th><th scope=\"col\">What was actually measured</th></tr></thead><tbody><tr><th scope=\"row\">31.3 minutes in a lab assay</th><td>Time for the parent compound to fall by half in isolated human liver enzyme preparations. Table 6 reports a microsomal half-life. A living person absorbs, distributes and eliminates substances through additional processes. {{cite:pmid-41850449}}</td></tr><tr><th scope=\"row\">About one week, mouse treadmill study</th><td>The results describe seven days of treatment, while the methods specify six days before testing. Six male mice per group ran to exhaustion. The observation cannot identify an onset of action in a person. {{cite:pmid-36988910}}</td></tr><tr><th scope=\"row\">28 days, mouse obesity study</th><td>Body weight differed by about 12% between the two groups at the end of the experiment. This single comparison does not establish a human before-and-after trajectory. {{cite:pmid-37739806}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "durations"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>As a small molecule it is more stable than a peptide: powder at room temperature or refrigerated, away from light; solutions refrigerated. Reconstituted solution is yellow, which is the compound's colour.</p>"
+      "id": "troubleshooting",
+      "heading": "How to check a dosage, results or product claim",
+      "lede": "Start with the chemical code, the subject who received it and the comparison used for the headline. Those three details resolve many conflicting claims about SLU-PP-332.",
+      "html": "<ol><li><b>A capsule claims published oral results.</b> Look for “915” in the paper title. Its oral mouse data concern a separate compound. {{cite:pmid-41421047}}</li><li><b>A post claims 12% weight loss.</b> Check the denominator. The original figure compares the treated mice with control mice at day 28. It does not report a demonstrated 12% loss in people. {{cite:pmid-37739806}}</li><li><b>A chart uses a 31-minute dosing interval.</b> Check the sample type. The published number describes isolated human liver microsomes. No clinical interval follows from that test. {{cite:pmid-41850449}}</li><li><b>A vial has no matching lot or storage data.</b> Confirm its identity and labelling with the named supplier. The expiry in a different manufacturer’s insert belongs to that manufacturer’s material. {{cite:cayman-41719}} {{cite:mce-slu}}</li></ol>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how SLU-PP-332 is discussed",
-      "html": "<ul><li><strong>Calling it a peptide.</strong> It is a small molecule; that changes stability, absorption and how it should be thought about.</li><li><strong>Reading mouse endurance as human fat loss.</strong> Twelve papers, one group, no people.</li><li><strong>Comparing it with retatrutide.</strong> One is a research tool with no human data; the other has phase 3 trials.</li><li><strong>Treating \"exercise in a pill\" as a description rather than a hypothesis.</strong> The phrase describes which genes switch on in mice.</li></ul>"
+      "id": "comparisons",
+      "heading": "SLU-PP-332 vs SLU-PP-915 and retatrutide",
+      "lede": "The first two compounds target estrogen-related receptors. Retatrutide acts on three different hormone receptors and has been tested in people with obesity. The studies cannot rank their effects head-to-head.",
+      "html": "<table><caption>Mechanism, route and strongest relevant evidence</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">What was tested</th><th scope=\"col\">What can be concluded</th></tr></thead><tbody><tr><th scope=\"row\">SLU-PP-332</th><td>Injected in mice to study endurance and body weight. Human donor cells were exposed in a laboratory.</td><td>No measured clinical effect on endurance or weight in people was identified. {{cite:pmid-36988910}} {{cite:pmid-37739806}} {{cite:pmid-40692696}}</td></tr><tr><th scope=\"row\">SLU-PP-915</th><td>A distinct, orally active experimental ERR agonist studied in mice.</td><td>The oral performance data belong to 915. They do not establish oral efficacy for 332. {{cite:pmid-41421047}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/retatrutide\">Retatrutide</a></th><td>A GIP, GLP-1 and glucagon receptor agonist. For example, a randomized phase 2 trial enrolled 338 adults.</td><td>Human trial outcomes can inform questions about retatrutide. No direct comparison with SLU-PP-332 was identified. {{cite:pmid-37366315}} {{cite:slu-trial-registry}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "SLU-PP-332 vs other metabolic compounds in this reference",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Type and mechanism</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td>SLU-PP-332</td><td>Small molecule; ERR pan-agonist</td><td>None</td><td>Not approved</td></tr><tr><td>Tesofensine</td><td>Small molecule; triple monoamine reuptake inhibitor</td><td>Phase 2 and 3 trials</td><td>Not approved in most jurisdictions</td></tr><tr><td>AOD-9604</td><td>Growth hormone fragment</td><td>Phase 2 trials; failed</td><td>Not approved</td></tr><tr><td>MOTS-c</td><td>Mitochondrial peptide; AMPK</td><td>Observational human studies; analogue in phase 1</td><td>Not approved</td></tr></tbody></table></div></div><p>Class records: <a href=\"/compounds/tesofensine\">tesofensine</a>, <a href=\"/compounds/aod-9604\">AOD-9604</a>; <a href=\"/compounds/mots-c\">MOTS-c</a> and <a href=\"/compounds/retatrutide\">retatrutide</a> are the compounds it is most often compared with online.</p>"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-04.1"
 }

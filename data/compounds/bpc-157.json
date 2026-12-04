@@ -13,10 +13,10 @@
   "slug": "bpc-157",
   "status": "draft",
   "evidence_tier": "observational-human",
-  "summary": "BPC-157 is a peptide in the repair & anti inflammatory class (unclear; NO-system and growth-factor pathways proposed). Europe PMC indexes 228 publications naming it or a listed alias in a title or abstract, including 0 randomized controlled trials and 0 clinical trials of any design, as of 2026-09-09. The strongest evidence tier in that literature is observational human studies, with no indexed randomized trial. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "BPC-157 is an experimental peptide studied for injury recovery. Learn what the knee and bladder studies measured, what remains unknown about safety, and how FDA, HHS and WADA treat it.",
   "seo": {
-    "title": "BPC-157 Dosing, Side Effects, Wolverine Stack & Research",
-    "description": "BPC-157 explained: doses used in studies vs what circulates, side effects, the Wolverine stack with TB-500, FDA and WADA status, and the full evidence table."
+    "title": "BPC-157 for Injury Recovery, Dosage and Side Effects",
+    "description": "See what human studies found for BPC-157, the IV pilot’s day-by-day dosage chart, product storage, the 2026 U.S. compounding policy and WADA’s sports ban."
   },
   "attributes": {
     "routes_studied": [
@@ -155,20 +155,20 @@
     ],
     "protocol": [
       {
-        "value": "Pilot safety study, 2 healthy adults, 2025: Intravenous infusion of up to 20 mg of BPC-157 in 2 healthy adults showed no adverse effects and was well-tolerated.",
+        "value": "Two previously exposed healthy adults received 10 mg intravenously on day 1 and 20 mg on day 2. Day 3 was follow-up testing.",
+        "plain": "Two previously exposed healthy adults received 10 mg intravenously on day 1 and 20 mg on day 2. Day 3 was follow-up testing.",
         "evidence_label": "observational-human",
         "source_ids": [
           "pmid-40131143"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "Intravenous infusion of up to 20 mg of BPC-157 in 2 healthy adults showed no adverse effects and was well-tolerated.",
+        "drafting": "editorial",
         "fields": {
           "phase": "single",
-          "dose": "20 mg (stated as up to 20 mg)",
-          "frequency": "not stated in abstract",
+          "dose": "10 mg on day 1, then 20 mg on day 2",
+          "frequency": "two infusions on consecutive days",
           "route": "intravenous infusion",
-          "duration": "not stated in abstract",
-          "population": "2 healthy adults"
+          "duration": "follow-up on day 3",
+          "population": "2 previously exposed healthy adults"
         }
       }
     ],
@@ -303,14 +303,13 @@
     "reported_timelines": [],
     "storage": [
       {
-        "value": "In vitro study, humans, 2022: In this paper, we summarize the evidence of the native cytoprotective gastric pentadecapeptide BPC 157, which is stable in the human gastric juice, is a membrane stabilizer and counteracts gut-leaky syndrome.",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "FDA distinguishes the storage of bulk free base and acetate from that of finished injectable, oral, nasal and topical formulations. Finished-product temperature and expiry require product-specific data.",
+        "plain": "FDA distinguishes the storage of bulk free base and acetate from that of finished injectable, oral, nasal and topical formulations. Finished-product temperature and expiry require product-specific data.",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-35125818"
+          "fda-bpc-assessment"
         ],
-        "source_excerpt": "In this paper, we summarize the evidence of the native cytoprotective gastric pentadecapeptide BPC 157, which is stable in the human gastric juice, is a membrane stabilizer and counteracts gut-leaky syndrome.",
-        "drafting": "extractive",
-        "plain": "Background: a 2022 review by the BPC 157 research group describes it as stable in human gastric juice (tested in lab samples), a membrane stabilizer, and active against leaky gut."
+        "drafting": "editorial"
       }
     ],
     "study_durations": [
@@ -419,36 +418,23 @@
     ],
     "regulatory_status": [
       {
-        "value": "ChEMBL CHEMBL4297358: maximum clinical phase 1. Jurisdiction-level status pending human review.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": []
-      },
-      {
-        "value": "U.S. Anti-Doping Agency: BPC-157 is prohibited under the S0 Non-Approved Substances category of the WADA Prohibited List, which applies at all times.",
-        "evidence_label": "approved-label",
-        "source_ids": [
-          "usada-bpc-157-prohibited"
-        ],
-        "source_excerpt": "BPC-157 is prohibited under the S0 Non-Approved Substances category of the List.",
-        "drafting": "extractive",
-        "plain": "The U.S. Anti-Doping Agency states that BPC-157 is prohibited under the S0 Non-Approved Substances category of the WADA Prohibited List."
-      },
-      {
-        "value": "U.S. Anti-Doping Agency: not approved for human clinical use by the FDA or any other health authority, and no human clinical trials establish efficacy for any diagnosis or treatment.",
-        "evidence_label": "approved-label",
-        "source_ids": [
-          "usada-bpc-157-prohibited"
-        ],
-        "source_excerpt": "This substance is not approved for human clinical use by the U.S. Food and Drug Administration (FDA) or any other global health authority. There are no human clinical trials establishing efficacy for the use of BPC-157 for any diagnosis or treatment.",
-        "drafting": "extractive",
-        "plain": "The U.S. Anti-Doping Agency states that BPC-157 is not approved for human use by the FDA or any other health authority, and no human trials establish it works for any condition."
-      },
-      {
-        "value": "United States compounding: in September 2023 the FDA placed BPC-157 in Category 2 of its interim list of bulk drug substances nominated for compounding under section 503A, the category for substances with significant safety concerns, citing immunogenicity risk, peptide-related impurities and the absence of human safety data. Category 2 substances may not be used in compounding while under evaluation. Sale as a 'research chemical' is not approval and does not make personal use lawful in every jurisdiction.",
+        "value": "BPC-157 lacks FDA approval. The October 2026 HHS interim 503A policy describes conditional non-enforcement for certain patient-specific compounded BPC-157 acetate products.",
+        "plain": "BPC-157 lacks FDA approval. The October 2026 HHS interim 503A policy describes conditional non-enforcement for certain patient-specific compounded BPC-157 acetate products.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "hhs-503a-peptides-2026",
+          "fr-503a-2026"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "WADA lists BPC-157 under S0, prohibited both in and out of competition.",
+        "plain": "WADA lists BPC-157 under S0, prohibited both in and out of competition.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "wada-2026-s0"
+        ],
+        "drafting": "editorial"
       }
     ],
     "evidence_table": [
@@ -979,15 +965,13 @@
     ],
     "reported_use": [
       {
-        "value": "Outside the literature, BPC-157 is most often discussed at 200 to 500 micrograms by subcutaneous injection once or twice daily, commonly near the site of an injury, for four to six weeks, or as oral capsules of similar mass for gut complaints on the reasoning that the peptide survives stomach acid. The 'Wolverine stack' pairs it with TB-500, typically at 2 to 2.5 milligrams of TB-500 twice weekly. These figures circulate in forums, on Reddit and in clinic marketing; no trial has tested any of them for any outcome, and their consistency across sites reflects copying rather than evidence.",
+        "value": "Online injury schedules and multi-peptide combinations have no validated home regimen in the cited human studies. The knee chart review named thymosin beta-4. It did not establish safety for stacking the shorter TB-500 fragment.",
+        "plain": "Online injury schedules and multi-peptide combinations have no validated home regimen in the cited human studies. The knee chart review named thymosin beta-4. It did not establish safety for stacking the shorter TB-500 fragment.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "Effects people report are faster recovery from tendon and ligament injuries, reduced joint pain within one to two weeks, and improvement in gut symptoms; reported side effects are injection-site redness, transient dizziness, nausea, fatigue and headache. Before-and-after accounts are uncontrolled self-report over a timescale in which most soft-tissue injuries improve on their own. The two-person intravenous pilot is the only human safety measurement, and it reported no side effects over a 24-hour observation.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "source_ids": [
+          "pmid-34324435",
+          "hhs-503a-peptides-2026"
+        ],
         "drafting": "editorial"
       }
     ]
@@ -1050,71 +1034,109 @@
   },
   "faq": [
     {
-      "question": "What is BPC-157?",
-      "answer": "A synthetic 15-amino-acid fragment of a protein found in human gastric juice, studied since the 1990s mostly in rats for healing of tendon, muscle, bone, gut and nerve injury. It is not an approved medicine."
+      "question": "Does BPC-157 heal tendons or ligaments?",
+      "answer": "The knee chart review measured reported pain. The randomized hamstring study has no posted results. A rat Achilles tendon experiment cannot establish tissue repair or return to play in people. {{cite:pmid-34324435}} {{cite:nct07437547}} {{cite:pmid-42542926}}"
     },
     {
-      "question": "What does BPC-157 do?",
-      "answer": "In rats it speeds healing in many injury models and modulates blood pressure through the nitric oxide system. In people, three small uncontrolled pilots from one clinic report tolerability and symptom improvement; no controlled trial has measured any effect."
+      "question": "Is there a BPC-157 starting dose for an injury?",
+      "answer": "There is no FDA-approved injury dose. The IV pilot observed two previously exposed adults for three days, and the knee report used joint injections. Neither establishes a starting dose or weekly injury cycle. {{cite:pmid-40131143}} {{cite:pmid-34324435}} {{cite:fda-bpc-assessment}}"
     },
     {
-      "question": "What is the Wolverine stack?",
-      "answer": "The community name for BPC-157 combined with TB-500. One 2026 rat study tested the pair on Achilles tendon healing; no human study has. The stack page holds what exists."
+      "question": "What is the human half-life of BPC-157?",
+      "answer": "The IV safety pilot did not establish a reliable human half-life for injected or oral BPC-157. The registered oral trial has no posted results to answer the question. {{cite:pmid-40131143}} {{cite:nct02637284}}"
     },
     {
-      "question": "What dose of BPC-157 did studies use?",
-      "answer": "Rat studies mostly used 10 micrograms or 10 nanograms per kilogram. The only human dosing data are a two-person intravenous pilot at 10 and 20 milligrams and local injections in two small case series. The 200 to 500 microgram figures that circulate did not come from any study."
+      "question": "Does oral BPC-157 work for gut symptoms?",
+      "answer": "No posted results in the oral volunteer study establish clinical benefit. FDA found insufficient evidence of effectiveness for ulcerative colitis. The bladder injection study answers a different question. {{cite:nct02637284}} {{cite:fda-bpc-assessment}} {{cite:pmid-39325560}}"
     },
     {
-      "question": "What are the side effects of BPC-157?",
-      "answer": "The two-person infusion pilot reported none over 24 hours. Community reports describe injection-site redness, dizziness, nausea, fatigue and headache. Long-term safety, and the theoretical concern about promoting blood-vessel growth near a tumour, have not been studied."
+      "question": "Does a COA guarantee that a vial is sterile?",
+      "answer": "A certificate describes tests on a named sample or batch. A bulk ingredient purity result cannot establish the sterility or potency of a finished vial. Check the product, lot and tests with the dispensing pharmacy. {{cite:hhs-503a-peptides-2026}} {{cite:fda-bpc-assessment}}"
     },
     {
-      "question": "Is BPC-157 FDA approved?",
-      "answer": "No. In 2023 the FDA placed it in Category 2 of its compounding bulk-substances list, the category for significant safety concerns, citing immunogenicity, impurities and the lack of human safety data."
+      "question": "How many syringe units equal a given BPC-157 dose?",
+      "answer": "U-100 markings measure volume. The mass at each marking depends on the prepared concentration. The <a href=\"#calculator\">working calculator</a> and <a href=\"#calculator-example\">fictional example</a> show the conversion. They cannot determine a suitable dose. {{cite:fda-bpc-assessment}}"
     },
     {
-      "question": "Is BPC-157 banned in sport?",
-      "answer": "Yes. USADA states it is prohibited under WADA category S0, non-approved substances, at all times."
-    },
-    {
-      "question": "Can BPC-157 be taken orally?",
-      "answer": "Animal studies used intragastric dosing and drinking water, relying on the peptide's stability in stomach acid. Whether oral doses reach injured tissue in people has not been measured; there is no human absorption study."
-    },
-    {
-      "question": "How long is BPC-157's half-life?",
-      "answer": "Unmeasured in people. The infusion pilot found plasma levels back to baseline within 24 hours, which bounds it. The four-hour figure that circulates has no published source."
-    },
-    {
-      "question": "How long does BPC-157 take to work?",
-      "answer": "No human study has measured onset. Community reports describe pain changes within one to two weeks and courses of four to six weeks, a period over which most soft-tissue injuries improve on their own."
-    },
-    {
-      "question": "BPC-157 vs TB-500: which is better?",
-      "answer": "They act by different proposed mechanisms and neither has controlled human evidence for healing. TB-500's parent molecule, thymosin β4, has been in human trials; BPC-157 has not. The comparison page lines up what each record states."
-    },
-    {
-      "question": "Does BPC-157 cause cancer?",
-      "answer": "Unknown in either direction. It promotes new blood-vessel growth and growth-factor signalling in animals, which is why the concern exists; no study has tested it in the presence of a tumour."
-    },
-    {
-      "question": "Does BPC-157 affect blood pressure?",
-      "answer": "In rats it counteracts both induced hypertension and hypotension through the nitric oxide system. In the two-person human pilot, cardiovascular markers were unchanged over 24 hours. Interactions with blood-pressure drugs are unstudied."
-    },
-    {
-      "question": "How should BPC-157 be stored?",
-      "answer": "As a powder, refrigerated or frozen away from light; once dissolved in bacteriostatic water, commonly refrigerated and used within about four weeks. Discard cloudy or discoloured solution."
-    },
-    {
-      "question": "How many human studies of BPC-157 exist?",
-      "answer": "Three, all from one clinic in Orlando, all uncontrolled: a 2021 knee injection series, a 2024 series of 12 women with interstitial cystitis, and a 2025 infusion safety pilot in two adults. About 26 people in total."
-    },
-    {
-      "question": "Why is almost all BPC-157 research from one laboratory?",
-      "answer": "The compound was developed and has been studied for three decades principally by a group in Zagreb, which accounts for most of the 228 publications. Independent replication is limited, and recent reviews name that concentration as a limitation of the evidence base."
+      "question": "Is BPC-157 banned in sport outside competition?",
+      "answer": "Yes. WADA lists BPC-157 under S0, a category prohibited at all times. The U.S. compounding policy does not change WADA rules. {{cite:wada-2026-s0}} {{cite:hhs-503a-peptides-2026}}"
     }
   ],
   "sources": [
+    {
+      "id": "pmid-34324435",
+      "title": "Lee and Padgett · Intra-Articular Injection of BPC 157 for Multiple Types of Knee Pain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34324435/",
+      "published": "2021-07-01",
+      "kind": "peer-reviewed",
+      "date_precision": "month"
+    },
+    {
+      "id": "pmid-39325560",
+      "title": "Lee et al. · Effect of BPC-157 on Symptoms in Patients with Interstitial Cystitis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39325560/",
+      "published": "2024-10-01",
+      "kind": "peer-reviewed",
+      "date_precision": "month"
+    },
+    {
+      "id": "nct07437547",
+      "title": "ClinicalTrials.gov · BPC-157 for grade II hamstring strain, study registration and results status",
+      "url": "https://clinicaltrials.gov/study/NCT07437547",
+      "published": "2026-02-27",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "nct02637284",
+      "title": "ClinicalTrials.gov · Safety and pharmacokinetics of oral BPC-157 in healthy volunteers, registered protocol",
+      "url": "https://clinicaltrials.gov/study/NCT02637284",
+      "published": "2015-12-22",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "fda-bpc-assessment",
+      "title": "FDA · BPC-157 free base and acetate, quality, safety and evidence review for the Pharmacy Compounding Advisory Committee",
+      "url": "https://www.fda.gov/media/193343/download",
+      "published": "2026-05-11",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hhs-503a-peptides-2026",
+      "title": "HHS · Interim section 503A peptide compounding enforcement policy, conditions and Appendix B",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy-appendix-b.pdf",
+      "published": "2026-10-30",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fr-503a-2026",
+      "title": "Federal Register · HHS enforcement policy for compounding certain peptide bulk drug substances",
+      "url": "https://www.federalregister.gov/d/2026-22192",
+      "published": "2026-10-30",
+      "kind": "regulatory"
+    },
+    {
+      "id": "wada-2026-s0",
+      "title": "World Anti-Doping Agency · The 2026 Prohibited List, S0 (effective January 1, 2026)",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=4",
+      "published": "2026-01-01",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-bpc-safety",
+      "title": "FDA · Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks (accessed December 2, 2026)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "published": "2026-12-02",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "hrsa-poison-help",
+      "title": "HRSA Poison Help · What to do after a suspected exposure (accessed December 2, 2026)",
+      "url": "https://poisonhelp.hrsa.gov/sites/default/files/poisonhelp/resources/brochure_poison-help-overview.pdf#page=5",
+      "published": "2026-12-02",
+      "date_basis": "accessed",
+      "kind": "regulatory"
+    },
     {
       "id": "pmid-42578445",
       "title": "Peptide Supplements and Their Therapeutic Applications in Sports Medicine.",
@@ -1174,7 +1196,7 @@
     {
       "id": "pmid-40131143",
       "title": "Safety of Intravenous Infusion of BPC157 in Humans: A Pilot Study.",
-      "url": "https://europepmc.org/article/MED/40131143",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40131143/",
       "published": "2025-09-01",
       "kind": "peer-reviewed"
     },
@@ -1190,13 +1212,6 @@
       "title": "Stable Gastric Pentadecapeptide BPC 157 as Therapy After Surgical Detachment of the Quadriceps Muscle from Its Attachments for Muscle-to-Bone Reattachment in Rats.",
       "url": "https://europepmc.org/article/MED/39861766",
       "published": "2025-01-16",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-39776466",
-      "title": "Compounded glucagon-like peptide-1 receptor agonists for weight loss: the direct-to-consumer market in Colorado.",
-      "url": "https://europepmc.org/article/MED/39776466",
-      "published": "2024-12-24",
       "kind": "peer-reviewed"
     },
     {
@@ -1366,10 +1381,24 @@
       "url": "https://www.usada.org/spirit-of-sport/bpc-157-peptide-prohibited/",
       "published": "2026-09-24",
       "kind": "regulatory"
+    },
+    {
+      "id": "bpc-community-oral-experience-2025",
+      "title": "u/Fill-Monster89 in r/bpc_157. Firsthand oral BPC-157 experience for shoulder and elbow pain",
+      "url": "https://www.reddit.com/r/bpc_157/comments/1mir7yr/my_experience/",
+      "published": "2025-08-06",
+      "kind": "community"
+    },
+    {
+      "id": "bpc-community-injection-log-2024",
+      "title": "u/GotOffMyJohnson in r/bpc_157. Firsthand subcutaneous injection log and reported heart-rate change",
+      "url": "https://www.reddit.com/r/bpc_157/comments/1h4hx6m/bpc157_first_time_reaction_continued/",
+      "published": "2024-12-02",
+      "kind": "community"
     }
   ],
   "related": [],
-  "uniqueness_pct": 87.7,
+  "uniqueness_pct": 97.5,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1378,10 +1407,6 @@
     "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
-    {
-      "date": "2026-11-20",
-      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
-    },
     {
       "date": "2026-09-09",
       "change": "Evidence fetched from Europe PMC and ChEMBL by scripts/fetch_evidence.py; claims not yet written."
@@ -1459,6 +1484,10 @@
       "change": "Corrected the 2025 infusion pilot's duration: the abstract states the two participants' ages (58 and 68), not a treatment length, so the durations row and the evidence table now say not stated."
     },
     {
+      "date": "2026-11-20",
+      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
+    },
+    {
       "date": "2026-11-24",
       "change": "Added mg/mcg switching, selectable syringe capacity, and a volume-first result with a fill gauge to the calculator."
     },
@@ -1469,60 +1498,173 @@
     {
       "date": "2026-12-02",
       "change": "Added a dosage evidence figure showing the route and sample size in the cited human observational study."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Updated BPC-157 human knee, bladder and IV evidence, day-by-day exposure chart, registered hamstring and oral trials, 2026 HHS compounding policy, WADA status, lot testing, storage by format and practical comparisons."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Added the planned oral tablet and hamstring study schedules, both without posted results, and linked separate firsthand reports of oral and subcutaneous use below the clinical chart."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "BPC-157 in two minutes",
-      "html": "<p><strong>What it is.</strong> A 15-amino-acid fragment of a protein found in human gastric juice, synthesised in a laboratory. Studied since the early 1990s, almost entirely in rats and almost entirely by one group in Zagreb, for healing of tendon, muscle, bone, gut and nerve injury.</p><p><strong>What the research actually shows.</strong> 228 indexed publications and zero randomized trials. Three human studies exist, all small uncontrolled pilots from one clinic in Orlando: a 2021 retrospective series of knee injections, a 2024 series of 12 women with bladder pain, and a 2025 safety infusion in two healthy adults.{{cite:pmid-40131143}} Together they involve about 26 people and none had a placebo group. The animal literature is large and consistent in reporting faster healing;{{cite:pmid-29998800}} how far that transfers to people is unknown.</p><p><strong>What people commonly report using.</strong> 200 to 500 micrograms injected once or twice daily near an injury for four to six weeks, or oral capsules for gut complaints; the \"Wolverine stack\" adds TB-500. None of it has been tested.</p><p><strong>Status.</strong> Not approved anywhere.{{cite:usada-bpc-157-prohibited}} Prohibited in sport at all times under WADA category S0.{{cite:usada-bpc-157-prohibited}} Placed by the FDA in Category 2 of its compounding bulk-substances list in 2023 for safety concerns.</p><p><strong>Where the evidence is thinnest.</strong> Any controlled human outcome; long-term safety; whether its blood-vessel-promoting activity matters in the presence of a tumour; whether oral dosing reaches the tissues injections reach.</p>"
+      "heading": "Does BPC-157 help injuries heal?",
+      "lede": "BPC-157 is an experimental 15-amino-acid peptide. In one knee-pain study, 11 of 12 people who received BPC-157 alone reported improvement. The study had no control group and did not measure tendon repair. {{cite:pmid-34324435}}",
+      "html": "<ul><li><b>For a hamstring injury</b> · A randomized trial is investigating recovery. Its registry has no results posted. {{cite:nct07437547}}</li><li><b>For safety and dosing</b> · An IV pilot followed two adults through day 3. There is no FDA-approved dose or injury schedule. {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}</li><li><b>For athletes</b> · WADA prohibits BPC-157 both in and out of competition. {{cite:wada-2026-s0}}</li></ul>",
+      "legacy_anchors": [
+        "what",
+        "glance",
+        "assessment",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "BPC-157 dosage chart: studies versus what circulates",
-      "lede": "Two kinds of figure appear when people search for a BPC-157 dose. This table keeps them apart.",
-      "html": "<p>Only the first two rows were administered to people, and neither was chosen to treat anything. Body-weight doses from rats do not convert to people by arithmetic.</p><div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Source of the figure</th><th scope=\"col\">Dose</th><th scope=\"col\">Frequency and duration</th><th scope=\"col\">What it was for</th></tr></thead><tbody><tr><td>Human intravenous safety pilot (2025)</td><td>10 mg and 20 mg, single infusion</td><td>Once, 24-hour observation</td><td>2 healthy adults; tolerated; plasma back to baseline within 24 h{{cite:pmid-40131143}}</td></tr><tr><td>Human knee series (2021) and bladder series (2024)</td><td>Local injection; doses as stated in the papers</td><td>Single or few injections</td><td>Uncontrolled series from one clinic, about 24 people in total; not in this ledger yet</td></tr><tr><td>Rat studies (the bulk of the literature)</td><td>10 µg/kg and 10 ng/kg, the group's standard pair</td><td>Single doses to several weeks</td><td>Intraperitoneal, intragastric or in drinking water; healing, gut, blood-pressure and behavioural models{{cite:pmid-38004420}}{{cite:pmid-39861766}}</td></tr><tr><td>Commonly reported (communities, clinics)</td><td>200 to 500 µg subcutaneously, often near the injury</td><td>Once or twice daily, 4 to 6 weeks</td><td>Untested for these uses</td></tr><tr><td>Commonly reported, oral</td><td>250 to 500 µg capsules</td><td>Once or twice daily</td><td>Rests on the gastric-stability finding in animals; no human absorption data</td></tr><tr><td>Commonly reported, 'Wolverine stack'</td><td>BPC-157 as above plus TB-500 2 to 2.5 mg</td><td>TB-500 twice weekly</td><td>One 2026 rat study tested the pair on tendon healing; nothing in people{{cite:pmid-42542926}}</td></tr></tbody></table></div></div><p>The rat doses are notable for how small they are: 10 nanograms per kilogram is a thousand times below the common human figure per kilogram of body weight. That gap is one reason the community figures cannot be called derived from the studies; they were not.</p>"
+      "id": "safety",
+      "heading": "Side effects, interactions and stacking",
+      "lede": "Two previously exposed adults reported no adverse effects in a short IV study. Two people followed through day 3 cannot tell us how often reactions occur, who is at risk, or what happens with repeated courses. {{cite:pmid-40131143}}",
+      "html": "<h3>Which risks have researchers checked?</h3><table><caption>What the safety evidence can answer</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">Evidence and practical meaning</th></tr></thead><tbody><tr><th scope=\"row\">Blood pressure, liver and kidney effects</th><td>Researchers measured vital signs and checked blood tests around two infusions. The small sample and short follow-up leave longer-term organ effects uncertain. {{cite:pmid-40131143}}</td></tr><tr><th scope=\"row\">Immune reactions</th><td>FDA flags a possible immune response to the peptide or its impurities. Available studies cannot give a reliable event rate. {{cite:fda-bpc-safety}}</td></tr><tr><th scope=\"row\">Hormones and cancer</th><td>BPC-157 is a peptide, chemically distinct from anabolic steroids. Its human studies do not establish long-term hormone or cancer effects. Blood-vessel experiments cannot quantify a patient’s risk. {{cite:fda-bpc-assessment}} {{cite:pmid-42123221}}</td></tr></tbody></table><h3 id=\"interactions-stacking\">Can you stack BPC-157 with TB-500 or medications?</h3><p>Four knee patients received BPC-157 with thymosin beta-4. The authors named the parent peptide. TB-500 in the U.S. compounding policy is a shorter fragment. The knee study cannot establish the benefits or risks of the “Wolverine stack.” Bring the exact ingredients and medication list to your clinician. {{cite:pmid-34324435}} {{cite:hhs-503a-peptides-2026}}</p><p><a href=\"/stacks/bpc-157-tb-500\">Read about the BPC-157 and TB-500 stack</a>.</p><h3>What if the amount or contents are unknown?</h3><p>In the U.S., call Poison Help at <b>1-800-222-1222</b> promptly about a possible exposure. Have the package and time of use ready. Call <b>911</b> if someone collapses or has trouble breathing. {{cite:hrsa-poison-help}}</p>",
+      "legacy_anchors": [
+        "combination",
+        "adverse",
+        "interactions",
+        "monitoring",
+        "biomarkers"
+      ]
+    },
+    {
+      "id": "approval",
+      "heading": "FDA status, WADA and product purity",
+      "lede": "No BPC-157 product has FDA approval. On October 30, 2026, HHS announced an interim policy for certain patient-specific compounded products. Athletes remain subject to WADA’s separate prohibition. {{cite:fr-503a-2026}} {{cite:hhs-503a-peptides-2026}} {{cite:wada-2026-s0}}",
+      "html": "<h3>What changed for U.S. compounding?</h3><p>HHS describes when it intends to exercise enforcement discretion for qualified U.S. compounders using BPC-157 acetate. Appendix B names subcutaneous, intramuscular, oral and topical forms. <b>IV infusions</b> in the safety pilot and <b>intra-articular injections</b> in the knee series fall outside those four listed routes. {{cite:pmid-40131143}} {{cite:pmid-34324435}} Conditions include a <b>patient-specific prescription</b>, a single active ingredient and lot-level testing. The policy does not put BPC-157 on the final section 503A bulks list or authorize retail research vials for human use. {{cite:hhs-503a-peptides-2026}}</p><h3 id=\"purity-coa\">How to read a certificate of analysis (COA)</h3><ul><li><b>Match the lot and material.</b> Check the name, salt form, batch number, laboratory and date. A generic certificate cannot identify your particular vial. {{cite:hhs-503a-peptides-2026}}</li><li><b>Look at what was measured.</b> Identity, amount and related impurities answer different questions. A purity percentage alone cannot establish the dose in a finished product. {{cite:fda-bpc-assessment}} {{cite:hhs-503a-peptides-2026}}</li><li><b>Ask about finished-product tests.</b> A bulk ingredient certificate cannot establish sterility or endotoxin levels in a finished injection. Ask the pharmacy which tests apply to the dispensed batch. {{cite:hhs-503a-peptides-2026}} {{cite:fda-bpc-assessment}}</li></ul><h3>Can a tested athlete use BPC-157?</h3><p>WADA names BPC-157 under S0. The prohibition applies both during and outside competition. {{cite:wada-2026-s0}}</p>",
+      "legacy_anchors": [
+        "method-coa",
+        "regulatory"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Human research on injuries and gut health",
+      "lede": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}",
+      "html": "<table><caption>What each human study measured</caption><thead><tr><th scope=\"col\">Condition and participants</th><th scope=\"col\">Result</th><th scope=\"col\">What remains open</th></tr></thead><tbody><tr><th scope=\"row\">Knee pain · 17 charts, 16 people reached</th><td>11 of 12 receiving BPC-157 alone reported improved knee pain. Four others received a combination. {{cite:pmid-34324435}}</td><td>Retrospective telephone reports. No placebo comparator or imaging confirmation of healing.</td></tr><tr><th scope=\"row\">Bladder pain · 12 women</th><td>After one procedure involving injections around bladder inflammation, 10 reported complete symptom relief and two reported partial relief. {{cite:pmid-39325560}}</td><td>One uncontrolled clinic study. It did not test a gut, joint or tendon treatment.</td></tr><tr><th scope=\"row\">Grade II hamstring strain · 120 adults planned</th><td>The registered trial compares BPC-157 with placebo in adults with MRI-confirmed injury. No results posted. {{cite:nct07437547}}</td><td>Planned enrollment tells us the intended size of a study.</td></tr><tr><th scope=\"row\">Oral tablets · healthy volunteers</th><td>An early study proposed evaluating oral BPC-157. No results are posted in the registry. {{cite:nct02637284}}</td><td>The record cannot establish oral absorption, injury recovery or gut symptom benefit.</td></tr></tbody></table><h3 id=\"research-gaps\">What do we still need to know?</h3><p>The hamstring study has yet to report results that could estimate <b>time saved</b>, reinjury risk or return to sport. FDA also found insufficient evidence of effectiveness for ulcerative colitis. Online before-and-after accounts cannot separate an effect of the peptide from normal recovery or rehabilitation. {{cite:nct07437547}} {{cite:fda-bpc-assessment}}</p><p>To interpret a registry entry, see <a href=\"/glossary#randomized-controlled-trial\">how a randomized controlled trial works</a>.</p>",
+      "legacy_anchors": [
+        "human-trials",
+        "evidence",
+        "reported-use",
+        "registrations",
+        "trials",
+        "evidence-table"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution calculator",
+      "lede": "Use the calculator to check arithmetic from a stated mass and volume. A retail research vial has no FDA-approved BPC-157 mixing volume, target dose or injection directions. {{cite:fda-bpc-assessment}}",
+      "html": "<p>Enter the vial mass in mg, known liquid volume in mL and target mass in the units shown. Read the concentration, draw volume and U-100 markings together. Leave an unknown value blank. <a href=\"#calculator-example\">Try the fictional worked example</a>.</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "BPC-157 dosage chart and study schedule",
+      "lede": "There is no FDA-approved starting dose, titration or weekly cycle. This chart follows the same two adults in an IV safety pilot. It cannot establish a dose for an injury, an oral capsule or a subcutaneous injection. {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}",
+      "html": "<h3>As studied · Two-person IV safety pilot</h3><table><caption>Actual daily exposure in the 2025 pilot</caption><thead><tr><th scope=\"col\">Study day</th><th scope=\"col\">BPC-157 exposure</th><th scope=\"col\">What happened</th></tr></thead><tbody><tr><th scope=\"row\">Day 1</th><td>10 mg</td><td>IV infusion in the two participants.</td></tr><tr><th scope=\"row\">Day 2</th><td>20 mg</td><td>Second IV infusion in the same two people.</td></tr><tr><th scope=\"row\">Day 3</th><td>No infusion reported</td><td>Follow-up testing.</td></tr></tbody></table><p><b>Both participants</b> had taken BPC-157 before enrollment. Researchers observed responses to two infusions. The study did not test whether either dose healed an injury. {{cite:pmid-40131143}}</p><figure id=\"dosage-chart-image\"><img src=\"/images/bpc-157-iv-pilot.svg\" width=\"580\" height=\"340\" style=\"width:100%;max-width:580px;height:auto\" alt=\"The same two adults received 10 mg intravenously on day 1 and 20 mg on day 2. Day 3 was follow-up.\"><figcaption>Exposure and follow-up in the IV pilot.  {{cite:pmid-40131143}} <a href=\"/images/bpc-157-iv-pilot.svg\">Open full-size dosage chart</a>.</figcaption></figure><h3>What did the oral and hamstring studies plan?</h3><ul><li><strong>Oral tablets.</strong> The healthy-volunteer registry lists 1 mg Bepecin tablets. The sponsor planned a single dose of one, three or six tablets in separate groups. A further group was scheduled to take three tablets every eight hours for two weeks. The registry provides no results on absorption or benefit. {{cite:nct02637284}}</li><li><strong>Subcutaneous injection.</strong> The hamstring study lists a staff-administered injection once daily for 14 days with standardized rehabilitation. The record gives neither the amount per injection nor results. {{cite:nct07437547}}</li></ul><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p class=\"next-step\"><strong>Unverified personal accounts.</strong> Two people described different experiences with BPC-157. Their reports cannot establish a safe or effective dose or show whether BPC-157 relieved pain or caused symptoms.</p><table class=\"case-table\"><caption>Community-reported BPC-157 amounts by route</caption><thead><tr><th scope=\"col\">Firsthand account</th><th scope=\"col\">Amount reported and context</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Community self-report · oral use</strong></th><td>The writer reported taking <strong>500 mcg by mouth twice a day for a month</strong> with no pain relief. They described slight relief after switching products at the same stated amount. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/bpc_157/comments/1mir7yr/my_experience/\">Original post by u/Fill-Monster89</a>, <time datetime=\"2025-08-06\">August 6, 2025</time>. {{cite:bpc-community-oral-experience-2025}}<p>The writer also described light physical therapy and later switching to injections. Neither oral product’s contents were verified.</p></td></tr><tr><th scope=\"row\"><strong>Community self-report · subcutaneous injection</strong></th><td>One entry in the writer’s log records <strong>250 mcg on December 1</strong>. The author reported a heart rate of 145 beats per minute about five minutes later, with the episode lasting roughly half an hour. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/bpc_157/comments/1h4hx6m/bpc157_first_time_reaction_continued/\">Original post by u/GotOffMyJohnson</a>, <time datetime=\"2024-12-02\">December 2, 2024</time>. {{cite:bpc-community-injection-log-2024}}<p>Other entries in the log list different amounts. The author stopped using the product. Its identity and the cause of the episode were unconfirmed.</p></td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "dosage-chart",
+        "doses",
+        "protocol",
+        "durations",
+        "weight"
+      ]
     },
     {
       "id": "reconstitution",
-      "heading": "Reconstituting BPC-157: concentrations for common vial sizes",
-      "lede": "BPC-157 is sold as a freeze-dried powder dissolved before injection. The arithmetic is exact; the choice of what to draw is not made here.",
-      "html": "<p>Concentration is mass divided by volume. Adding bacteriostatic water to a vial gives the concentrations below; the last column is the volume that would contain 250 µg, purely as a worked example.</p><div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Vial</th><th scope=\"col\">Diluent added</th><th scope=\"col\">Concentration</th><th scope=\"col\">Volume holding 250 µg on a U-100 syringe</th></tr></thead><tbody><tr><td>5 mg</td><td>2 mL</td><td>2,500 µg/mL</td><td>0.10 mL (10 units)</td></tr><tr><td>5 mg</td><td>2.5 mL</td><td>2,000 µg/mL</td><td>0.125 mL (12.5 units)</td></tr><tr><td>10 mg</td><td>2 mL</td><td>5,000 µg/mL</td><td>0.05 mL (5 units)</td></tr><tr><td>10 mg</td><td>4 mL</td><td>2,500 µg/mL</td><td>0.10 mL (10 units)</td></tr></tbody></table></div></div><p>Frequent errors: reading 5 mg as 5 mL; assuming the labelled mass is all peptide when certificates commonly show 80 to 95 percent net peptide content; using sterile rather than bacteriostatic water in a vial that will be drawn from for weeks. The <a href=\"/tools/reconstitution-calculator\">reconstitution calculator</a> shows its formula.</p>"
+      "heading": "Product formats and reconstitution",
+      "lede": "Check the exact product and route before using preparation information. The published IV and knee procedures cannot establish a home dilution or syringe setting for a vial bought online. {{cite:pmid-34324435}} {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}",
+      "html": "<table><caption>Which directions apply to which form?</caption><thead><tr><th scope=\"col\">Form</th><th scope=\"col\">What can be verified</th></tr></thead><tbody><tr><th scope=\"row\">Pharmacy-prepared injection</th><td>Ask whether it was dispensed ready to use. Obtain the product’s concentration, instructions and beyond-use date from the dispensing pharmacy. {{cite:hhs-503a-peptides-2026}}</td></tr><tr><th scope=\"row\">Online freeze-dried powder</th><td>FDA’s assessment supplies no patient mixing volume, diluent or post-mixing lifetime for an unidentified retail vial. {{cite:fda-bpc-assessment}}</td></tr><tr><th scope=\"row\">Oral tablets, nasal sprays and topical creams</th><td>Oral tablets have a separate trial registration. FDA identifies formulation questions for sprays and creams. These products cannot be converted into an injectable dose. {{cite:nct02637284}} {{cite:fda-bpc-assessment}}</td></tr></tbody></table><h3>Read the units on a vial example</h3><p>Start with the labeled mass and known volume. Concentration is mass per mL. A U-100 syringe measures volume at 100 markings per mL. The mass at each marking depends on the concentration.</p><p>See <a href=\"/glossary#reconstitution\">the definition of reconstitution</a> and <a href=\"#storage\">storage by product format</a>.</p>",
+      "legacy_anchors": [
+        "routes",
+        "method-recon",
+        "method-equipment",
+        "method"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who BPC-157 is discussed for, and the cautions that recur",
-      "lede": "There is no approved indication and no approved patient. What follows is the reasoning that appears in reviews and regulatory statements.",
-      "html": "<p><strong>The interest.</strong> Tendon, ligament and muscle injuries, post-surgical recovery, and inflammatory gut conditions, because that is where the rat studies report effects and because injection near an injury is easy to do. Athletes, who make up much of the audience, are the group for whom it is explicitly prohibited.</p><p><strong>Cautions that recur.</strong></p><ul><li><strong>Cancer, active or recent.</strong> The compound promotes new blood-vessel growth and upregulates growth-factor signalling in animals.{{cite:pmid-20388964}} Whether that matters in a person with a tumour is untested in either direction, and every serious review lists it first.</li><li><strong>Blood pressure medication and nitric-oxide-active drugs.</strong> BPC-157 alters nitric-oxide signalling and shifts blood pressure in rats in both directions;{{cite:pmid-23755725}}{{cite:pmid-41155565}} interactions with antihypertensives, nitrates or PDE-5 inhibitors have not been studied.</li><li><strong>Pregnancy and breastfeeding.</strong> No data.</li><li><strong>Immunogenicity and impurities.</strong> The FDA's stated reasons for the Category 2 listing: a peptide of this size can provoke an immune response, and unregulated products carry unknown impurities.</li><li><strong>Anyone subject to anti-doping rules.</strong> S0, prohibited at all times, detectable.{{cite:usada-bpc-157-prohibited}}{{cite:pmid-37959764}}</li></ul><p>None of these is an observed harm in a person; all follow from the mechanism or from the absence of data. Their absence from marketing pages is a gap in those pages, not evidence of safety.</p>"
+      "id": "storage",
+      "heading": "Storage temperatures and shelf life by format",
+      "lede": "A temperature for bulk laboratory material cannot tell you how long a finished injection, capsule, spray or cream lasts. For a prescription, check the formulation, storage instructions and beyond-use date with the dispensing pharmacy. {{cite:fda-bpc-assessment}} {{cite:hhs-503a-peptides-2026}}",
+      "html": "<table><caption>Storage by product and condition</caption><thead><tr><th scope=\"col\">Format or state</th><th scope=\"col\">Verified temperature and shelf life</th><th scope=\"col\">Where to check</th></tr></thead><tbody><tr><th scope=\"row\">Study supply</th><td>No general patient temperature or shelf life in the cited registry.</td><td>The trial site supplies the instructions for its presentation. {{cite:nct07437547}}</td></tr><tr><th scope=\"row\">Pharmacy injection, unopened or opened</th><td>Formulation-specific. A common temperature and beyond-use date are unverified.</td><td>Check the dispensing label. Ask about first opening and time outside the stated conditions. {{cite:hhs-503a-peptides-2026}} {{cite:fda-bpc-assessment}}</td></tr><tr><th scope=\"row\">Online powder or mixed vial</th><td>No verified finished-vial temperature or after-mixing lifetime for an unidentified product.</td><td>A bulk COA cannot give the product a discard date. {{cite:fda-bpc-assessment}}</td></tr><tr><th scope=\"row\">Oral tablet or capsule</th><td>No consumer shelf life or temperature in the oral registry.</td><td>Check the precise dispensing label and lot. {{cite:nct02637284}} {{cite:fda-bpc-assessment}}</td></tr><tr><th scope=\"row\">Nasal spray</th><td>No verified finished spray temperature or after-opening duration in the FDA assessment.</td><td>A spray’s formulation and container affect the answer. {{cite:fda-bpc-assessment}}</td></tr><tr><th scope=\"row\">Topical cream</th><td>No verified general cream temperature or shelf life in the reviewed assessment.</td><td>Check the specific formulation and pharmacy-assigned date. {{cite:fda-bpc-assessment}} {{cite:hhs-503a-peptides-2026}}</td></tr></tbody></table><h3>Why bulk-powder temperatures differ</h3><p>FDA’s briefing gives expected storage below −18 °C for bulk BPC-157 free base and below −20 °C for bulk BPC-157 acetate. Both figures apply to <b>raw material</b>. Neither gives an expiry date for a finished product in the table. {{cite:fda-bpc-assessment}}</p>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was included in the studies?",
+      "lede": "The registered hamstring trial is designed for adults with an MRI-confirmed grade II strain. The knee chart review involved people who had received joint injections. Neither study defines who should take BPC-157 for a suspected tendon injury. {{cite:nct07437547}} {{cite:pmid-34324435}}",
+      "html": "<h3>Which risks were left out?</h3><p>A two-person pilot cannot settle questions about pregnancy, fertility, cancer recurrence, kidney disease or multiple medications. If one applies, bring the precise product and reason for considering it to your treating clinician. For an injury, distinguish pain relief, strength, tendon integrity and return to play. {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}</p>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "How could BPC-157 affect tissue repair?",
+      "lede": "BPC-157 has been studied in animals with injured tendons and in experiments on blood-vessel signaling. Those experiments can suggest mechanisms. They cannot predict a person’s recovery time or identify an effective dose. {{cite:pmid-42542926}} {{cite:pmid-42123221}}",
+      "html": "<h3>Terms used in the human studies</h3><dl><dt>Intravenous (IV)</dt><dd>An infusion into a vein.</dd><dt>Intra-articular</dt><dd>An injection into a joint, the route studied in the knee report.</dd><dt><a href=\"/glossary#bioavailability\">Bioavailability</a></dt><dd>How much of a substance reaches the bloodstream after a particular route and formulation.</dd></dl>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What happens after a dose, and what people report over weeks",
-      "lede": "Hours are partly measured; weeks are reported. They should not be read in the same voice.",
-      "html": "<p><strong>Measured.</strong> After intravenous infusion in two adults, plasma levels returned to baseline within 24 hours and cardiac, liver, kidney and thyroid markers did not change.{{cite:pmid-40131143}} That is the whole of the human pharmacokinetic record. In rats, healing effects are reported over days to weeks depending on the tissue model.{{cite:pmid-34829776}}</p><p><strong>Commonly reported, untested.</strong> Users describe reduced pain at an injury within one to two weeks, gut symptom changes over similar timescales, and a course of four to six weeks. Most soft-tissue injuries improve over exactly that period without treatment, which is what a control group would have shown and why none of these accounts can be read as effect.</p><p><strong>What would change the picture.</strong> A placebo-controlled trial in a defined injury with an objective endpoint. None has been registered.</p>"
+      "heading": "Recovery timeline and monitoring",
+      "lede": "The IV pilot ended on day 3. The knee series collected later pain reports without a comparison group. Neither supplies a week when an injured tendon should heal or an athlete should return to sport. {{cite:pmid-40131143}} {{cite:pmid-34324435}}",
+      "html": "<table><caption>Which timeline answers your question?</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">What the source measured</th></tr></thead><tbody><tr><th scope=\"row\">What happened after IV exposure?</th><td>The pilot tracked short-term symptoms, vital signs and blood tests around two infusions. {{cite:pmid-40131143}}</td></tr><tr><th scope=\"row\">When did knee pain improve?</th><td>Most knee patients had received their injection <b>6 to 12 months</b> before the telephone survey. That is the interview window. It cannot identify when relief began, how long it lasted for a typical patient, or whether the peptide accelerated healing. {{cite:pmid-34324435}}</td></tr><tr><th scope=\"row\">When can someone resume sport?</th><td>The registered hamstring study has no posted results and cannot yet supply a return-to-sport estimate. {{cite:nct07437547}}</td></tr></tbody></table><p>When discussing recovery, bring the diagnosis, dates, and changes in pain and function. Pain relief alone cannot demonstrate structural repair. {{cite:pmid-34324435}}</p>",
+      "legacy_anchors": [
+        "timelines"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>As a powder, refrigerated at 2 to 8 °C or frozen at −20 °C, away from light and moisture; suppliers' stability statements vary, and a certificate of analysis dated near purchase matters more than a generic figure. Once dissolved in bacteriostatic water, commonly refrigerated and used within about four weeks. The \"stable gastric\" property in the compound's name describes survival in stomach acid,{{cite:pmid-35125818}} which is a statement about the molecule in vivo, not about a vial on a shelf. Cloudiness, colour or particles in a solution that was clear are reasons to discard it.</p>"
+      "id": "troubleshooting",
+      "heading": "Vial labels, missed doses and product problems",
+      "lede": "If a label is missing or a product was left outside its stated conditions, keep the container and lot number and contact the dispensing pharmacy before use. An online calculation cannot identify the substance or establish its shelf life. {{cite:fda-bpc-assessment}} {{cite:hhs-503a-peptides-2026}}",
+      "html": "<ul><li><b>Missing strength or mixing volume?</b> Ask the dispensing pharmacy for the prescribed formulation. A vial weight alone cannot establish the prepared concentration. {{cite:hhs-503a-peptides-2026}}</li><li><b>Missed a study dose?</b> Contact your study team. The published studies supply no universal catch-up schedule. {{cite:nct07437547}}</li><li><b>Unexpected symptoms after use?</b> Tell a clinician what you took, when and by which route. Keep the packaging and report a suspected product problem to <a target=\"_blank\" rel=\"nofollow noopener\" href=\"https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program\">FDA MedWatch</a>. {{cite:hhs-503a-peptides-2026}}</li></ul>",
+      "legacy_anchors": [
+        "mistakes",
+        "open"
+      ]
     },
     {
-      "id": "monitoring",
-      "heading": "Blood tests and monitoring that appear in the literature",
-      "lede": "Nothing has been validated for BPC-157. This is what the one human safety study measured and what reviews suggest watching, given the mechanism.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">Why it appears</th><th scope=\"col\">When it is typically drawn</th></tr></thead><tbody><tr><td>Cardiac, liver, kidney and thyroid panels</td><td>Measured in the 2025 infusion pilot; unchanged over 24 hours{{cite:pmid-40131143}}</td><td>Baseline, and after a course</td></tr><tr><td>Blood pressure</td><td>The nitric-oxide mechanism shifts it in rats{{cite:pmid-23755725}}</td><td>Baseline and periodically</td></tr><tr><td>Fasting glucose</td><td>Measured in the pilot; unchanged{{cite:pmid-40131143}}</td><td>Baseline</td></tr><tr><td>Complete blood count</td><td>General surveillance for an unregulated injectable</td><td>Baseline</td></tr><tr><td>Imaging or function of the injured tissue</td><td>The only way a healing claim could be checked</td><td>Before and after, if it is to mean anything</td></tr></tbody></table></div></div>"
+      "id": "comparisons",
+      "heading": "BPC-157 compared with TB-500 and other forms",
+      "lede": "No head-to-head human study in these sources establishes that BPC-157 or TB-500 speeds recovery from a tendon injury. Compare the exact substance, route and outcome researchers measured. {{cite:pmid-34324435}} {{cite:pmid-42542926}} {{cite:hhs-503a-peptides-2026}}",
+      "html": "<table><caption>What can you compare?</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">What was studied</th><th scope=\"col\">What a reader can conclude</th></tr></thead><tbody><tr><th scope=\"row\">BPC-157 alone</th><td>Small human knee-pain series and a registered hamstring trial. {{cite:pmid-34324435}} {{cite:nct07437547}}</td><td>Pain relief was reported. Controlled injury-recovery results are pending.</td></tr><tr><th scope=\"row\">BPC-157 plus thymosin beta-4</th><td>Four knee patients received this combination as described by the authors. {{cite:pmid-34324435}}</td><td>Too few to judge a combination advantage. The paper names the parent peptide.</td></tr><tr><th scope=\"row\">TB-500 fragment or “Wolverine stack”</th><td>A rat Achilles study included BPC-157 and TB-500. HHS identifies TB-500 as a fragment. {{cite:pmid-42542926}} {{cite:hhs-503a-peptides-2026}}</td><td>The rat study cannot establish a human head-to-head result or a safe stack.</td></tr><tr><th scope=\"row\">Oral versus injected BPC-157</th><td>An oral study is registered. Knee and bladder studies involved local procedures. {{cite:nct02637284}} {{cite:pmid-34324435}} {{cite:pmid-39325560}}</td><td>A result with one route cannot predict absorption or benefit with another.</td></tr></tbody></table><p><a href=\"/compare/bpc-157-vs-tb-500\">Compare BPC-157 with TB-500 in detail</a> or <a href=\"/compounds/tb-500\">look up TB-500</a>. For combined use, read <a href=\"#interactions-stacking\">interactions and stacking</a>.</p>",
+      "legacy_anchors": [
+        "compare",
+        "comparison-table",
+        "related"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how BPC-157 is discussed",
-      "html": "<ul><li><strong>Counting publications as evidence.</strong> 228 papers sounds substantial; zero are randomized trials and the human total is about 26 people without a control group.</li><li><strong>Calling the pilots \"trials\".</strong> They are case series from one clinic. Their results are hypotheses, not findings.</li><li><strong>Treating gastric stability as oral efficacy.</strong> Surviving acid says nothing about reaching a tendon.</li><li><strong>Deriving the human dose from the rat dose.</strong> The rat figures are nanograms to micrograms per kilogram; the human figures are orders of magnitude higher and came from nowhere in particular.</li><li><strong>Assuming the <a href=\"/stacks/bpc-157-tb-500\">Wolverine stack</a> was studied in people.</strong> One rat tendon study tested the pair in 2026.{{cite:pmid-42542926}} That is the entire combination evidence.</li><li><strong>Calling it legal because it is sold.</strong> Not approved, restricted for compounding, prohibited in sport.{{cite:usada-bpc-157-prohibited}}</li><li><strong>Assuming the vial contains what the label says.</strong> An independent certificate of analysis matched to the batch is the only check.</li></ul>"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     },
     {
-      "id": "comparison-table",
-      "heading": "BPC-157 vs TB-500, GHK-Cu and KPV",
-      "lede": "The compounds it is most often compared with and stacked with. None is approved for these uses.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Mechanism (proposed)</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td>BPC-157</td><td>Gastric-juice protein fragment; NO system, growth-factor receptors, angiogenesis</td><td>Rats, extensively; 3 uncontrolled human pilots</td><td>Not approved; FDA 503A Category 2; WADA S0{{cite:usada-bpc-157-prohibited}}</td></tr><tr><td>TB-500 (thymosin β4 fragment)</td><td>Actin-binding; cell migration and angiogenesis</td><td>Human trials of thymosin β4 in wound and eye conditions; TB-500 fragment itself less studied</td><td>Not approved; WADA S2</td></tr><tr><td>GHK-Cu</td><td>Copper-binding tripeptide; gene-expression modulation, collagen synthesis</td><td>Human trials mostly topical, in skin</td><td>Cosmetic use; not approved as a drug; not prohibited by name</td></tr><tr><td>KPV</td><td>α-MSH fragment; anti-inflammatory via melanocortin signalling</td><td>Animal and cell studies; no human trials</td><td>Not approved</td></tr></tbody></table></div></div><p>The head-to-head page for <a href=\"/compare/bpc-157-vs-tb-500\">BPC-157 vs TB-500</a> holds the one animal study that tested them together.{{cite:pmid-42542926}} <a href=\"/compounds/ghk-cu\">GHK-Cu</a>, <a href=\"/compounds/kpv\">KPV</a> and <a href=\"/compounds/tb-500\">TB-500</a> have their own records; the <a href=\"/compounds#repair-and-anti-inflammatory\">repair and anti-inflammatory class page</a> lists them all.</p>"
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "Evidence and trial registries checked December 2, 2026. The study reports, registries and regulator documents are linked below.",
+      "html": "",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-04.1"
 }

@@ -2,50 +2,28 @@
   "type": "compound",
   "preferred_name": "TB-500",
   "aliases": [
-    "thymosin beta 4",
-    "thymosin beta-4",
-    "thymosin beta4",
-    "timbetasin"
+    "TB500",
+    "Ac-LKKTETQ",
+    "thymosin beta-4 fragment 17–23"
   ],
   "slug": "tb-500",
   "status": "draft",
-  "evidence_tier": "human-clinical-trial",
-  "summary": "TB-500 is a peptide in the repair & anti inflammatory class (thymosin beta-4 fragment; actin sequestration, angiogenesis). Europe PMC indexes 1,257 publications naming it or a listed alias in a title or abstract, including 7 randomized controlled trials and 6 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "evidence_tier": "animal-preclinical",
+  "summary": "TB-500 usually refers to a seven-amino-acid fragment. A rat tendon study reported stronger repairs with material labeled TB-500, but did not confirm its sequence. No published human result establishes a healing benefit, a safe dose or a loading schedule for the fragment.",
   "seo": {
-    "title": "TB-500: Thymosin β4 Trials, Fragment Evidence, Side Effects",
-    "description": "TB-500: the fragment vs full thymosin beta-4, which human trials exist, the one rat study of injected TB-500, side effects and status."
+    "title": "TB-500 Dosage, Side Effects and Tendon Healing Evidence",
+    "description": "Does TB-500 heal tendons? See the rat study timeline, what human trials tested, side-effect evidence, U.S. compounding conditions and storage by formulation."
   },
   "attributes": {
     "routes_studied": [
       {
-        "value": "Randomized controlled trial, humans, 2021: administration by intravenous route reported. The study evaluated the safety, tolerability, pharmacokinetics (PK) and anti-drug antibody (ADA) of the recombinant human thymosin β4 (NL005) for single and multiple intravenous injections in healthy subjects.",
-        "evidence_label": "human-clinical-trial",
+        "value": "The rat tendon study administered the supplier-labeled material intraperitoneally (into the abdomen). The paper did not verify its sequence.",
+        "plain": "The rat tendon study administered the supplier-labeled material intraperitoneally (into the abdomen). The paper did not verify its sequence.",
+        "evidence_label": "editorial",
+        "drafting": "editorial",
         "source_ids": [
-          "pmid-34346165"
-        ],
-        "source_excerpt": "The study evaluated the safety, tolerability, pharmacokinetics (PK) and anti-drug antibody (ADA) of the recombinant human thymosin β4 (NL005) for single and multiple intravenous injections in healthy subjects.",
-        "drafting": "extractive",
-        "plain": "A 2021 first-in-human phase 1 trial in healthy Chinese volunteers gave recombinant human thymosin β4 (NL005, the full natural protein) into a vein, as single and multiple doses."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=72, 2007: administration by topical route reported. The objective of this double-blind, placebo-controlled, dose-escalation study is to evaluate safety, tolerability, and enhancement on healing of thymosin beta-4 (Tbeta-4) administered topically in patients with venous ulcers.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17495250"
-        ],
-        "source_excerpt": "The objective of this double-blind, placebo-controlled, dose-escalation study is to evaluate safety, tolerability, and enhancement on healing of thymosin beta-4 (Tbeta-4) administered topically in patients with venous ulcers.",
-        "drafting": "extractive",
-        "plain": "A 2007 randomized, placebo-controlled, dose-rising trial applied thymosin beta-4 (the full natural protein) to the skin of people with venous leg ulcers."
-      },
-      {
-        "value": "Animal study, mice, 2026: administration by oral route reported. Conversely, oral administration of recombinant human Tβ4 (rhTβ4) significantly improved survival, alleviated body weight loss, reduced epithelial injury, and suppressed inflammatory cytokine production in both prophylactic and therapeutic colitis models.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42606759"
-        ],
-        "source_excerpt": "Conversely, oral administration of recombinant human Tβ4 (rhTβ4) significantly improved survival, alleviated body weight loss, reduced epithelial injury, and suppressed inflammatory cytokine production in both prophylactic and therapeutic colitis models.",
-        "drafting": "extractive",
-        "plain": "In mice with colitis (gut inflammation), recombinant human thymosin β4 given by mouth significantly improved survival, reduced weight loss and gut lining injury, and lowered inflammatory signals."
+          "pmid-42542926"
+        ]
       }
     ],
     "study_doses": [
@@ -57,139 +35,55 @@
         ],
         "source_excerpt": "Thirty-two male Sprague-Dawley rats, each aged 12 weeks and weighing approximately 330 g, underwent standardized Achilles tendon transection and repair and were randomly assigned to four groups, with eight rats in each group: control, BPC-157 (10 µg/kg/day), TB-500 (60 µg/kg/day), and combined BPC-157 + TB-500 (BPC + TB).",
         "drafting": "extractive",
-        "plain": "In thirty-two male rats after Achilles tendon repair, groups of eight received TB-500 at 60 µg/kg/day, BPC-157 at 10 µg/kg/day, both, or no treatment."
+        "plain": "In rats after tendon repair, the study compared supplier-labeled TB-500 at 60 µg/kg/day, BPC-157 at 10 µg/kg/day, both, and control. The supplier material’s sequence was unverified."
       }
     ],
-    "escalation_schedules": [
-      {
-        "value": "Randomized controlled trial, humans, n=72, 2007: The objective of this double-blind, placebo-controlled, dose-escalation study is to evaluate safety, tolerability, and enhancement on healing of thymosin beta-4 (Tbeta-4) administered topically in patients with venous ulcers.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17495250"
-        ],
-        "source_excerpt": "The objective of this double-blind, placebo-controlled, dose-escalation study is to evaluate safety, tolerability, and enhancement on healing of thymosin beta-4 (Tbeta-4) administered topically in patients with venous ulcers.",
-        "drafting": "extractive",
-        "plain": "A 2007 double-blind, placebo-controlled trial in venous leg ulcers tested rising doses of thymosin beta-4 (the full natural protein) applied to the skin, for safety and healing."
-      }
-    ],
+    "escalation_schedules": [],
     "interactions": [
       {
-        "value": "Animal study, rats, 2026: Three independent reviewers searched the PubMed database using permutations of peptide search terms (BPC-157, TB-500, CJC-1295, MK-677 [ibutamoren], ipamorelin, and GHK-Cu) combined with musculoskeletal tissue search terms (bone, fracture, muscle, tendon, ligament, meniscus, and cartilage) following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines.",
-        "evidence_label": "animal-preclinical",
+        "value": "No human study establishes combination safety for verified TB-500 and BPC-157. The rat experiment measured tendon repair, and the retrospective human knee series called its second product thymosin beta-4.",
+        "plain": "No human study establishes combination safety for verified TB-500 and BPC-157. The rat experiment measured tendon repair, and the retrospective human knee series called its second product thymosin beta-4.",
+        "evidence_label": "editorial",
+        "drafting": "editorial",
         "source_ids": [
-          "pmid-42578445"
-        ],
-        "source_excerpt": "Three independent reviewers searched the PubMed database using permutations of peptide search terms (BPC-157, TB-500, CJC-1295, MK-677 [ibutamoren], ipamorelin, and GHK-Cu) combined with musculoskeletal tissue search terms (bone, fracture, muscle, tendon, ligament, meniscus, and cartilage) following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines.",
-        "drafting": "extractive",
-        "plain": "Background: a 2026 review describes searching PubMed for BPC-157, TB-500, CJC-1295, MK-677, ipamorelin and GHK-Cu in bone, muscle, tendon, ligament and cartilage; the excerpt gives no findings in rats or people."
+          "pmid-42542926",
+          "pmid-34324435"
+        ]
       }
     ],
     "exclusion_criteria": [],
     "adverse_events": [],
-    "biomarkers_monitored": [
+    "biomarkers_monitored": [],
+    "reported_timelines": [],
+    "storage": [
       {
-        "value": "Human study, humans, 2026: Among the proteins secreted in significantly higher amounts by resistant cells (compared to the control group), which may be potential biomarkers or therapeutic targets in melanoma, plasminogen activator inhibitor 1, thymosin beta-4, clusterin, interleukin-6, superoxide dismutase, and selected matrix metalloproteinases can be distinguished.",
-        "evidence_label": "observational-human",
+        "value": "Empower directs patients to refrigerate its compounded acetate injection at 2–8 °C and follow the beyond-use date on the dispensed label.",
+        "plain": "Empower directs patients to refrigerate its compounded acetate injection at 2–8 °C and follow the beyond-use date on the dispensed label.",
+        "evidence_label": "editorial",
+        "drafting": "editorial",
         "source_ids": [
-          "pmid-41742019"
-        ],
-        "source_excerpt": "Among the proteins secreted in significantly higher amounts by resistant cells (compared to the control group), which may be potential biomarkers or therapeutic targets in melanoma, plasminogen activator inhibitor 1, thymosin beta-4, clusterin, interleukin-6, superoxide dismutase, and selected matrix metalloproteinases can be distinguished.",
-        "drafting": "extractive",
-        "plain": "Background: in a 2026 lab study of melanoma cells grown in a dish, drug-resistant cells released more of several proteins, including thymosin beta-4; this concerns cancer markers, not treatment with the peptide."
+          "tb500-empower"
+        ]
       },
       {
-        "value": "Human study, humans, n=43, 2025: Although thymosin beta 4 has shown cardioprotective effects in preclinical MI models, its impact on chronic cardiac functional recovery post ischemia/reperfusion (I/R), especially in STEMI, warrants further investigation.",
-        "evidence_label": "observational-human",
+        "value": "Cayman lists −20 °C and at least four years for its research solid. Its recommendation for solutions applies only to laboratory material.",
+        "plain": "Cayman lists −20 °C and at least four years for its research solid. Its recommendation for solutions applies only to laboratory material.",
+        "evidence_label": "editorial",
+        "drafting": "editorial",
         "source_ids": [
-          "pmid-41229390"
-        ],
-        "source_excerpt": "Although thymosin beta 4 has shown cardioprotective effects in preclinical MI models, its impact on chronic cardiac functional recovery post ischemia/reperfusion (I/R), especially in STEMI, warrants further investigation.",
-        "drafting": "extractive",
-        "plain": "Background: a 2025 paper on recombinant thymosin beta 4 after heart attack notes it protected the heart in preclinical models, but its effect on long-term heart recovery in people needed study."
-      },
-      {
-        "value": "In vitro study, human donor cells (adipose-derived stem cells), 2024: In previous studies, it was confirmed that thymosin beta 4 (Tβ4) could enhance fat survival in vivo, although the precise mechanism remains unclear.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-38409346"
-        ],
-        "source_excerpt": "In previous studies, it was confirmed that thymosin beta 4 (Tβ4) could enhance fat survival in vivo, although the precise mechanism remains unclear.",
-        "drafting": "extractive",
-        "plain": "Background: in a 2024 lab study of human fat-derived stem cells, the authors note earlier work showed thymosin beta 4 improved survival of grafted fat, with the mechanism unclear."
-      },
-      {
-        "value": "Animal study, mice, 2021: Tmsb4x (thymosin beta-4 X-linked), Hmox1, Ifitm3, Ldhb, and Itgb7 were identified as strong candidate genes that promote metastasis.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-34081824"
-        ],
-        "source_excerpt": "Tmsb4x (thymosin beta-4 X-linked), Hmox1, Ifitm3, Ldhb, and Itgb7 were identified as strong candidate genes that promote metastasis.",
-        "drafting": "extractive",
-        "plain": "In mice, a 2021 gene-knockout screen identified Tmsb4x, the gene for thymosin beta-4, among strong candidate genes that promote spread of a type of stomach cancer. This concerns the body's own gene, not treatment with the peptide."
+          "tb500-cayman"
+        ]
       }
     ],
-    "reported_timelines": [],
-    "storage": [],
     "study_durations": [
       {
-        "value": "Randomized controlled trial, humans, 2021: durations stated: 10 days; 28 days. A total of 30 healthy subjects were randomly enrolled in the multiple-dose trial, and 3 cohorts (0.5, 2.0 and 5.0 μg/kg) were administered once human thymosin β4 daily for 10 days and observed for 28 days.",
-        "evidence_label": "human-clinical-trial",
+        "value": "The methods of the rat experiment specify a fixed daily exposure for 30 days after Achilles tendon repair.",
+        "plain": "The methods of the rat experiment specify a fixed daily exposure for 30 days after Achilles tendon repair.",
+        "evidence_label": "editorial",
+        "drafting": "editorial",
         "source_ids": [
-          "pmid-34346165"
-        ],
-        "source_excerpt": "A total of 30 healthy subjects were randomly enrolled in the multiple-dose trial, and 3 cohorts (0.5, 2.0 and 5.0 μg/kg) were administered once human thymosin β4 daily for 10 days and observed for 28 days.",
-        "drafting": "extractive",
-        "plain": "In a 2021 phase 1 trial, 30 healthy volunteers received thymosin β4 into a vein once daily for 10 days at 0.5, 2.0 or 5.0 μg/kg and were observed for 28 days."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=5, 2016: durations stated: 6 months. After 6 months of follow-up, the average 6-min walking distance was increased by 38.2 m (from 263 ± 42 m to 302 ± 34 m) in the control group and 75.7 m (from 264 ± 42 m to 340 ± 44 m) in the experimental group; the average difference of the 6-min walking distance was 37.5 m (95% confidence interval [CI], 28.7-56.3 m; P Discussion Our pilot study suggested that Tβ4-optimized EPC transplantation appeared to be feasible and safe, and might have beneficial effects on exercise capacity and left ventricular function in patients with STEMI.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-27288307"
-        ],
-        "source_excerpt": "After 6 months of follow-up, the average 6-min walking distance was increased by 38.2 m (from 263 ± 42 m to 302 ± 34 m) in the control group and 75.7 m (from 264 ± 42 m to 340 ± 44 m) in the experimental group; the average difference of the 6-min walking distance was 37.5 m (95% confidence interval [CI], 28.7-56.3 m; P Discussion Our pilot study suggested that Tβ4-optimized EPC transplantation appeared to be feasible and safe, and might have beneficial effects on exercise capacity and left ventricular function in patients with STEMI.",
-        "drafting": "extractive",
-        "plain": "In a 2016 pilot trial in heart attack patients given their own stem cells pre-treated with thymosin β4, 6-minute walk distance rose 75.7 m versus 38.2 m in controls after 6 months."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2015: durations stated: 56 day; 28 day; 28 days. A small, multicenter, randomized, double-masked, placebo-controlled 56-day phase 2 clinical trial including a 28-day follow-up at 2 US sites.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-25826322"
-        ],
-        "source_excerpt": "A small, multicenter, randomized, double-masked, placebo-controlled 56-day phase 2 clinical trial including a 28-day follow-up at 2 US sites.",
-        "drafting": "extractive",
-        "plain": "A small 2015 phase 2 randomized, placebo-controlled trial of thymosin β4 eye drops in severe dry eye ran 56 days, including 28 days of follow-up, at 2 US sites."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2010: durations stated: 14 days. Following safety review, subjects were given the same dose regimen daily for 14 days.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-20536472"
-        ],
-        "source_excerpt": "Following safety review, subjects were given the same dose regimen daily for 14 days.",
-        "drafting": "extractive",
-        "plain": "In a 2010 placebo-controlled study in healthy volunteers, after a safety review, people received the same dose of thymosin beta4 into a vein daily for 14 days."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=72, 2007: durations stated: 84 days; 14 days. So, the study design comprehends 72 patients treated for 84 days and followed for 14 days at the end of treatment.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17495250"
-        ],
-        "source_excerpt": "So, the study design comprehends 72 patients treated for 84 days and followed for 14 days at the end of treatment.",
-        "drafting": "extractive",
-        "plain": "A 2007 venous ulcer trial of thymosin beta-4 on the skin was designed to treat 72 patients for 84 days and follow them for 14 days after treatment."
-      },
-      {
-        "value": "Animal study, mice, 2025: durations stated: 7 day; 28 days; 1 day. Methods and results In C57BL/6J mice, 7-day rhTB4 treatment prevented cardiac dysfunction and fibrosis 28 days post-I/R surgery and significantly reduced plasma NT-proBNP levels at both 1 day and 28 days post-I/R.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-41229390"
-        ],
-        "source_excerpt": "Methods and results In C57BL/6J mice, 7-day rhTB4 treatment prevented cardiac dysfunction and fibrosis 28 days post-I/R surgery and significantly reduced plasma NT-proBNP levels at both 1 day and 28 days post-I/R.",
-        "drafting": "extractive",
-        "plain": "In mice, 7 days of recombinant thymosin beta 4 after a heart attack-like injury prevented heart dysfunction and scarring at 28 days and lowered NT-proBNP (a heart strain marker) at 1 and 28 days."
+          "pmid-42542926"
+        ]
       }
     ],
     "weight_normalized_doses": [
@@ -201,313 +95,24 @@
         ],
         "source_excerpt": "Thirty-two male Sprague-Dawley rats, each aged 12 weeks and weighing approximately 330 g, underwent standardized Achilles tendon transection and repair and were randomly assigned to four groups, with eight rats in each group: control, BPC-157 (10 µg/kg/day), TB-500 (60 µg/kg/day), and combined BPC-157 + TB-500 (BPC + TB).",
         "drafting": "extractive",
-        "plain": "In thirty-two male rats after Achilles tendon repair, TB-500 was given at 60 µg/kg/day; other groups got BPC-157 at 10 µg/kg/day, both, or no treatment."
+        "plain": "In rats after tendon repair, the study compared supplier-labeled TB-500 at 60 µg/kg/day, BPC-157 at 10 µg/kg/day, both, and control. The supplier material’s sequence was unverified."
       }
     ],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere: neither the fragment nor the full protein has a marketing authorisation. Thymosin beta-4 products reached phase 2 and 3 trials in eye and wound conditions without approval. TB-500 is named on the WADA Prohibited List under S2 (peptide hormones, growth factors, related substances and mimetics), prohibited at all times. TB-500 was among the peptides scheduled for FDA's Pharmacy Compounding Advisory Committee in July 2026; secondary reports say the committee recommended adding it to the compounding list; that is unverified here until FDA's own record is in the ledger, and it does not make TB-500 prescribable yet.",
+        "value": "The U.S. has no FDA-approved TB-500 drug. The October 2026 HHS policy conditionally covers patient-specific compounded TB-500 acetate for two injection routes. WADA prohibits TB-500 in and out of competition.",
+        "plain": "The U.S. has no FDA-approved TB-500 drug. The October 2026 HHS policy conditionally covers patient-specific compounded TB-500 acetate for two injection routes. WADA prohibits TB-500 in and out of competition.",
         "evidence_label": "editorial",
-        "source_ids": [],
         "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "tb500-hhs-appendix",
+          "tb500-hhs-policy",
+          "tb500-wada",
+          "tb500-fda-briefing"
+        ]
       }
     ],
     "evidence_table": [
-      {
-        "value": "Randomized controlled trial, humans, 2021: The plasma concentration, maximum peak concentration (C max ) and AUC of each dose group increased with the increase in the dose.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-34346165"
-        ],
-        "source_excerpt": "The plasma concentration, maximum peak concentration (C max ) and AUC of each dose group increased with the increase in the dose.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Wang 2021",
-          "year": "2021",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "intravenous",
-          "duration": "10 days; 28 days",
-          "outcome": "The plasma concentration, maximum peak concentration (C max ) and AUC of each dose group increased with the increase in the dose."
-        },
-        "plain": "In a 2021 phase 1 trial in healthy volunteers (Wang), blood levels, peak concentration and total exposure of recombinant thymosin β4 rose as the dose increased."
-      },
-      {
-        "value": "Clinical trial, humans, 2020: A subset model of 4 variables (kerosene uses, ventilation, workplace, and gender) based on significant AOR was adjudged acceptable for estimating the probability of TB incidences.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-33318598"
-        ],
-        "source_excerpt": "A subset model of 4 variables (kerosene uses, ventilation, workplace, and gender) based on significant AOR was adjudged acceptable for estimating the probability of TB incidences.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Pathak 2020",
-          "year": "2020",
-          "design": "Clinical trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "A subset model of 4 variables (kerosene uses, ventilation, workplace, and gender) based on significant AOR was adjudged acceptable for estimating the probability of TB incidences."
-        },
-        "plain": "Background: this 2020 study (Pathak) is about tuberculosis risk factors such as kerosene use, ventilation, workplace and gender, not this peptide; it reports no finding for this peptide."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=5, 2016: After 6 months of follow-up, the average 6-min walking distance was increased by 38.2 m (from 263 ± 42 m to 302 ± 34 m) in the control group and 75.7 m (from 264 ± 42 m to 340 ± 44 m) in the experimental group; the average difference of the 6-min walking distance was 37.5 m (95% confidence interval [CI], 28.7-56.3 m; P Discussion Our pilot study suggested that Tβ4-optimized EPC transplantation appeared to be feasible and safe, and might have beneficial effects on exercise capacity and left ventricular function in patients with STEMI.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-27288307"
-        ],
-        "source_excerpt": "After 6 months of follow-up, the average 6-min walking distance was increased by 38.2 m (from 263 ± 42 m to 302 ± 34 m) in the control group and 75.7 m (from 264 ± 42 m to 340 ± 44 m) in the experimental group; the average difference of the 6-min walking distance was 37.5 m (95% confidence interval [CI], 28.7-56.3 m; P Discussion Our pilot study suggested that Tβ4-optimized EPC transplantation appeared to be feasible and safe, and might have beneficial effects on exercise capacity and left ventricular function in patients with STEMI.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zhu 2016",
-          "year": "2016",
-          "design": "Randomized controlled trial",
-          "n": 5,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "6 months",
-          "outcome": "After 6 months of follow-up, the average 6-min walking distance was increased by 38.2 m (from 263 ± 42 m to 302 ± 34 m) in the control group and 75.7 m (from 264 ± 42 m to 340 ± 44 m) in the experimental group; the average difference of the 6-min walking distance was 37.5 m (95% confidence interval [CI], 28.7-56.3 m; P Discussion Our pilot study suggested that Tβ4-optimized EPC transplantation appeared to be feasible and safe, and might have beneficial effects on exercise capacity and left ventricular function in patients with STEMI."
-        },
-        "plain": "In a 2016 pilot trial (Zhu) of heart attack patients given their own stem cells pre-treated with thymosin β4, 6-minute walk distance rose 37.5 m more than in controls at 6 months. Small study."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2015: Statistically significant differences in both symptom and sign assessments, were seen at various time points throughout the study.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-25826322"
-        ],
-        "source_excerpt": "Statistically significant differences in both symptom and sign assessments, were seen at various time points throughout the study.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Sosne 2015",
-          "year": "2015",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "56 day; 28 day",
-          "outcome": "Statistically significant differences in both symptom and sign assessments, were seen at various time points throughout the study."
-        },
-        "plain": "In a small 2015 phase 2 randomized, placebo-controlled trial in severe dry eye (Sosne), thymosin β4 eye drops gave statistically significant differences in symptoms and signs at various time points."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2010: Pharmacokinetic profile for single dose showed a dose proportional response, and an increasing half-life with increasing dose.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-20536472"
-        ],
-        "source_excerpt": "Pharmacokinetic profile for single dose showed a dose proportional response, and an increasing half-life with increasing dose.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Ruff 2010",
-          "year": "2010",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "14 days",
-          "outcome": "Pharmacokinetic profile for single dose showed a dose proportional response, and an increasing half-life with increasing dose."
-        },
-        "plain": "In a 2010 placebo-controlled study in healthy volunteers (Ruff), blood levels of thymosin beta4 given into a vein rose in proportion to the dose, and half-life lengthened at higher doses."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=73, 2010: Thymosin beta 4 (Tbeta4), a synthetic copy of the naturally occurring 43 amino-acid peptide, has been found to have wound healing and anti-inflammatory properties, and is thought to exert its therapeutic effect through promotion of keratinocyte and endothelial cell migration, increased collagen deposition, and stimulation of angiogenesis.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-20536470"
-        ],
-        "source_excerpt": "Thymosin beta 4 (Tbeta4), a synthetic copy of the naturally occurring 43 amino-acid peptide, has been found to have wound healing and anti-inflammatory properties, and is thought to exert its therapeutic effect through promotion of keratinocyte and endothelial cell migration, increased collagen deposition, and stimulation of angiogenesis.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Guarnera 2010",
-          "year": "2010",
-          "design": "Randomized controlled trial",
-          "n": 73,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Thymosin beta 4 (Tbeta4), a synthetic copy of the naturally occurring 43 amino-acid peptide, has been found to have wound healing and anti-inflammatory properties, and is thought to exert its therapeutic effect through promotion of keratinocyte and endothelial cell migration, increased collagen deposition, and stimulation of angiogenesis."
-        },
-        "plain": "Background (Guarnera, 2010): thymosin beta 4, a copy of the natural 43 amino-acid peptide, is described as having wound-healing and anti-inflammatory properties; no trial result is stated here."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=72, 2007: The study is ongoing and a total of 21 patients have been enrolled so far in the first treatment group at the lower dose.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17495250"
-        ],
-        "source_excerpt": "The study is ongoing and a total of 21 patients have been enrolled so far in the first treatment group at the lower dose.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Guarnera 2007",
-          "year": "2007",
-          "design": "Randomized controlled trial",
-          "n": 72,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "topical",
-          "duration": "84 days; 14 days",
-          "outcome": "The study is ongoing and a total of 21 patients have been enrolled so far in the first treatment group at the lower dose."
-        },
-        "plain": "A 2007 report (Guarnera) on an ongoing venous ulcer trial of thymosin beta-4 stated that 21 patients had been enrolled in the lower-dose group so far; no results yet."
-      },
-      {
-        "value": "Human study, humans, 2026: In diabetic ischemic mice, TLR4 inhibition was associated with altered abundance of several circulating proteins, including reductions in selected amyloid-associated proteins.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-42440461"
-        ],
-        "source_excerpt": "In diabetic ischemic mice, TLR4 inhibition was associated with altered abundance of several circulating proteins, including reductions in selected amyloid-associated proteins.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Uyy 2026",
-          "year": "2026",
-          "design": "Human study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "In diabetic ischemic mice, TLR4 inhibition was associated with altered abundance of several circulating proteins, including reductions in selected amyloid-associated proteins."
-        },
-        "plain": "Background: a 2026 study of diabetic foot syndrome reported that, in diabetic mice, blocking TLR4 altered several blood proteins; it reports no finding for this peptide."
-      },
-      {
-        "value": "Human study, humans, 2026: Among the proteins secreted in significantly higher amounts by resistant cells (compared to the control group), which may be potential biomarkers or therapeutic targets in melanoma, plasminogen activator inhibitor 1, thymosin beta-4, clusterin, interleukin-6, superoxide dismutase, and selected matrix metalloproteinases can be distinguished.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-41742019"
-        ],
-        "source_excerpt": "Among the proteins secreted in significantly higher amounts by resistant cells (compared to the control group), which may be potential biomarkers or therapeutic targets in melanoma, plasminogen activator inhibitor 1, thymosin beta-4, clusterin, interleukin-6, superoxide dismutase, and selected matrix metalloproteinases can be distinguished.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Simiczyjew 2026",
-          "year": "2026",
-          "design": "Human study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Among the proteins secreted in significantly higher amounts by resistant cells (compared to the control group), which may be potential biomarkers or therapeutic targets in melanoma, plasminogen activator inhibitor 1, thymosin beta-4, clusterin, interleukin-6, superoxide dismutase, and selected matrix metalloproteinases can be distinguished."
-        },
-        "plain": "Background: in a 2026 lab study of melanoma cells, drug-resistant cells released more thymosin beta-4 and other proteins, proposed as possible cancer markers; this is not a peptide treatment result."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=96, 2025: In a randomized, placebo-controlled, double-blind trial involving 96 STEMI patients, the infarcted areas were significantly reduced in the rhTB4 group, which received the first dose of rhTB4 within 8 h after PCI (n = 43), as compared to the placebo group at the 90-day follow-up.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-41229390"
-        ],
-        "source_excerpt": "In a randomized, placebo-controlled, double-blind trial involving 96 STEMI patients, the infarcted areas were significantly reduced in the rhTB4 group, which received the first dose of rhTB4 within 8 h after PCI (n = 43), as compared to the placebo group at the 90-day follow-up.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zhang 2025",
-          "year": "2025",
-          "design": "Randomized controlled trial",
-          "n": 96,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "7 day; 28 days",
-          "outcome": "In a randomized, placebo-controlled, double-blind trial involving 96 STEMI patients, the infarcted areas were significantly reduced in the rhTB4 group, which received the first dose of rhTB4 within 8 h after PCI (n = 43), as compared to the placebo group at the 90-day follow-up."
-        },
-        "plain": "In a 2025 randomized, placebo-controlled trial of 96 heart attack patients, those given recombinant thymosin beta 4 within 8 h after stenting (43 people) had significantly smaller damaged heart areas at 90 days."
-      },
-      {
-        "value": "Human study, humans, 2025: The goal of this study was to analyze in depth the importance of the thymosin beta 4 X-linked gene (TMSB4X) in the disease process of gliomas for the prediction of patient prognosis.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-40502330"
-        ],
-        "source_excerpt": "The goal of this study was to analyze in depth the importance of the thymosin beta 4 X-linked gene (TMSB4X) in the disease process of gliomas for the prediction of patient prognosis.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Li 2025",
-          "year": "2025",
-          "design": "Human study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background: a 2025 study examined whether activity of TMSB4X, the body's thymosin beta 4 gene, predicts outcomes in glioma (brain tumor) patients; it is not a peptide treatment study."
-      },
-      {
-        "value": "In vitro study, human donor cells (adipose-derived stem cells), 2024: Tβ4 enhances adipose viability in AFG via facilitating ADSC proliferation and reducing apoptosis, and acts as a crucial positive regulator of ADSC-associated angiogenesis.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-38409346"
-        ],
-        "source_excerpt": "Tβ4 enhances adipose viability in AFG via facilitating ADSC proliferation and reducing apoptosis, and acts as a crucial positive regulator of ADSC-associated angiogenesis.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Li 2024",
-          "year": "2024",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Human donor cells, cultured",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Tβ4 enhances adipose viability in AFG via facilitating ADSC proliferation and reducing apoptosis, and acts as a crucial positive regulator of ADSC-associated angiogenesis."
-        },
-        "plain": "In human fat-derived stem cells grown in a lab (Li, 2024), thymosin beta 4 increased cell growth, reduced cell death and promoted blood vessel formation linked to these cells."
-      },
-      {
-        "value": "Observational study, humans, n=64, 2021: Lower Tβ4 stages were correlated with poor prognosis, including AKI(odds ratio [OR], 2.102 per stage lower; 95% confidence interval [CI], 1.448 to 3.050; P Conclusions Lower Tβ4 stages are associated with higher odds of poor prognosis in ICU patients with sepsis.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-34607232"
-        ],
-        "source_excerpt": "Lower Tβ4 stages were correlated with poor prognosis, including AKI(odds ratio [OR], 2.102 per stage lower; 95% confidence interval [CI], 1.448 to 3.050; P Conclusions Lower Tβ4 stages are associated with higher odds of poor prognosis in ICU patients with sepsis.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zhang 2021",
-          "year": "2021",
-          "design": "Observational study",
-          "n": 64,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "7 days; 28 days",
-          "outcome": "Lower Tβ4 stages were correlated with poor prognosis, including AKI(odds ratio [OR], 2.102 per stage lower; 95% confidence interval [CI], 1.448 to 3.050; P Conclusions Lower Tβ4 stages are associated with higher odds of poor prognosis in ICU patients with sepsis."
-        },
-        "plain": "In a 2021 observational study of ICU patients with sepsis (Zhang), lower natural thymosin beta-4 levels were linked to poorer outcomes, including kidney injury (odds ratio 2.102 per stage lower). Not a treatment study."
-      },
-      {
-        "value": "Human study, humans, n=219, 2017: Stratifying by sex, only women (1623 [1040-2625] ng/mL versus 942 [386-1891] ng/mL, P P =1.0), had significantly elevated TB4 in the setting of HFpEF.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-28611096"
-        ],
-        "source_excerpt": "Stratifying by sex, only women (1623 [1040-2625] ng/mL versus 942 [386-1891] ng/mL, P P =1.0), had significantly elevated TB4 in the setting of HFpEF.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Drum 2017",
-          "year": "2017",
-          "design": "Human study",
-          "n": 219,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Stratifying by sex, only women (1623 [1040-2625] ng/mL versus 942 [386-1891] ng/mL, P P =1.0), had significantly elevated TB4 in the setting of HFpEF."
-        },
-        "plain": "In a 2017 observational study (Drum), women with a type of heart failure had higher natural thymosin beta-4 blood levels (1623 versus 942 ng/mL); men did not. Not a treatment study."
-      },
       {
         "value": "Animal study, rats, 2026: Biomechanical testing revealed higher maximum load to failure values in the BPC-157 and TB-500 groups compared to controls, reaching statistical significance in the TB-500 group (p Conclusion In this exploratory rat model study, both BPC-157 and TB-500 were associated with improved histopathological parameters and extracellular matrix organization during early Achilles tendon repair, with TB-500 additionally demonstrating a significant biomechanical advantage at four weeks.",
         "evidence_label": "animal-preclinical",
@@ -527,263 +132,53 @@
           "duration": "not stated in abstract",
           "outcome": "Biomechanical testing revealed higher maximum load to failure values in the BPC-157 and TB-500 groups compared to controls, reaching statistical significance in the TB-500 group (p Conclusion In this exploratory rat model study, both BPC-157 and TB-500 were associated with improved histopathological parameters and extracellular matrix organization during early Achilles tendon repair, with TB-500 additionally demonstrating a significant biomechanical advantage at four weeks."
         },
-        "plain": "In rats after Achilles tendon repair (Biçer, 2026), TB-500 and BPC-157 were each linked to better tissue healing; only TB-500 gave a significant strength advantage at four weeks. The authors called it exploratory."
-      },
-      {
-        "value": "Animal study, mice, 2026: Conversely, oral administration of recombinant human Tβ4 (rhTβ4) significantly improved survival, alleviated body weight loss, reduced epithelial injury, and suppressed inflammatory cytokine production in both prophylactic and therapeutic colitis models.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42606759"
-        ],
-        "source_excerpt": "Conversely, oral administration of recombinant human Tβ4 (rhTβ4) significantly improved survival, alleviated body weight loss, reduced epithelial injury, and suppressed inflammatory cytokine production in both prophylactic and therapeutic colitis models.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zhao 2026",
-          "year": "2026",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "oral",
-          "duration": "not stated in abstract",
-          "outcome": "Conversely, oral administration of recombinant human Tβ4 (rhTβ4) significantly improved survival, alleviated body weight loss, reduced epithelial injury, and suppressed inflammatory cytokine production in both prophylactic and therapeutic colitis models."
-        },
-        "plain": "In mice with colitis (Zhao, 2026), recombinant human thymosin β4 by mouth significantly improved survival, reduced weight loss and gut lining injury, and lowered inflammatory signals, given before or after onset."
-      },
-      {
-        "value": "In vitro study, corneal cells, 2026: Although Tβ4 improved wound healing and barrier function, the disruptive effects of CPFX were not fully mitigated.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-42431294"
-        ],
-        "source_excerpt": "Although Tβ4 improved wound healing and barrier function, the disruptive effects of CPFX were not fully mitigated.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Banga 2026",
-          "year": "2026",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Cells",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Although Tβ4 improved wound healing and barrier function, the disruptive effects of CPFX were not fully mitigated."
-        },
-        "plain": "In corneal cells grown in a lab (Banga, 2026), not in animals, thymosin β4 improved wound healing and barrier function but did not fully offset damage from the antibiotic ciprofloxacin."
-      },
-      {
-        "value": "Animal study, mice, n=6, 2026: Adjunctive Tβ4 + ciprofloxacin treatment markedly improved visual acuity and contrast sensitivity and significantly enhanced corneal sensitivity and nerve regeneration compared with PBS, Tβ4, and ciprofloxacin monotherapies.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42283548"
-        ],
-        "source_excerpt": "Adjunctive Tβ4 + ciprofloxacin treatment markedly improved visual acuity and contrast sensitivity and significantly enhanced corneal sensitivity and nerve regeneration compared with PBS, Tβ4, and ciprofloxacin monotherapies.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Ebrahim 2026",
-          "year": "2026",
-          "design": "Animal study",
-          "n": 6,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Adjunctive Tβ4 + ciprofloxacin treatment markedly improved visual acuity and contrast sensitivity and significantly enhanced corneal sensitivity and nerve regeneration compared with PBS, Tβ4, and ciprofloxacin monotherapies."
-        },
-        "plain": "In mice with corneal infection (Ebrahim, 2026), thymosin β4 plus ciprofloxacin markedly improved vision, corneal sensation and nerve regrowth compared with either treatment alone or saline."
-      },
-      {
-        "value": "Animal study, mice, 2026: Intrauterine adhesions (IUA), a leading cause of female infertility, result from a pathological switch in the uterine injury response from regeneration to fibrotic scarring.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-41565687"
-        ],
-        "source_excerpt": "Intrauterine adhesions (IUA), a leading cause of female infertility, result from a pathological switch in the uterine injury response from regeneration to fibrotic scarring.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Liang 2026",
-          "year": "2026",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background (Liang, 2026): in this mouse study of a gel releasing thymosin β4, the excerpt only explains that uterine scarring after injury is a leading cause of female infertility."
-      },
-      {
-        "value": "Animal study, 2026: Consistent with these findings, we demonstrate that IPO9 modestly decreases the rate of actin filament assembly, a process that requires both actin faces, and that IPO9 exhibits minimal binding to actin filaments.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-41478570"
-        ],
-        "source_excerpt": "Consistent with these findings, we demonstrate that IPO9 modestly decreases the rate of actin filament assembly, a process that requires both actin faces, and that IPO9 exhibits minimal binding to actin filaments.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Keplinger 2026",
-          "year": "2026",
-          "design": "Animal study",
-          "n": null,
-          "species": "not indexed",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Consistent with these findings, we demonstrate that IPO9 modestly decreases the rate of actin filament assembly, a process that requires both actin faces, and that IPO9 exhibits minimal binding to actin filaments."
-        },
-        "plain": "Background: a 2025 lab protein study (no animals) found importin 9 modestly slows actin filament assembly and binds filaments weakly; it reports no effect of the peptide."
-      },
-      {
-        "value": "Animal study, mice, 2025: In vitro, tTB4 promoted increased hTCEpi viability and migration compared to TB4.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-41235866"
-        ],
-        "source_excerpt": "In vitro, tTB4 promoted increased hTCEpi viability and migration compared to TB4.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Nguyen 2025",
-          "year": "2025",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "In vitro, tTB4 promoted increased hTCEpi viability and migration compared to TB4."
-        },
-        "plain": "In human corneal cells grown in a lab, part of a 2025 mouse study (Nguyen), an engineered tandem thymosin peptide increased cell survival and movement compared with standard thymosin beta 4."
-      },
-      {
-        "value": "In vitro study, brain organoids, 2025: Interestingly, the expression level of the gene TMSB4X that encodes thymosin beta 4 (Tβ4) significantly decreased both in fAD organoids' neurons and AD patients' excitatory neurons.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-40816274"
-        ],
-        "source_excerpt": "Interestingly, the expression level of the gene TMSB4X that encodes thymosin beta 4 (Tβ4) significantly decreased both in fAD organoids' neurons and AD patients' excitatory neurons.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zeng 2025",
-          "year": "2025",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Organoids",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Interestingly, the expression level of the gene TMSB4X that encodes thymosin beta 4 (Tβ4) significantly decreased both in fAD organoids' neurons and AD patients' excitatory neurons."
-        },
-        "plain": "In lab-grown human brain organoids (Zeng, 2025), activity of the thymosin beta 4 gene was significantly lower in Alzheimer's-model neurons, matching neurons from Alzheimer's patients. Not a treatment result in animals or people."
-      },
-      {
-        "value": "Animal study, mice, 2025: Our results revealed a significant increase in miR139-5p expression and identified ROCK1 as a potential target protein aligned.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-40362372"
-        ],
-        "source_excerpt": "Our results revealed a significant increase in miR139-5p expression and identified ROCK1 as a potential target protein aligned.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Maar 2025",
-          "year": "2025",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Our results revealed a significant increase in miR139-5p expression and identified ROCK1 as a potential target protein aligned."
-        },
-        "plain": "In mice (Maar, 2025), a study of thymosin beta-4 and heart remodeling found a significant rise in miR139-5p and identified ROCK1 as a possible target protein."
-      },
-      {
-        "value": "Animal study, rats, mice, 2025: Furthermore, single-cell sequencing revealed a distinct subset of pro-inflammatory and pro-fibrotic corneal epithelial cells in the dry eye model, while glutamine treatment downregulated those subclusters, thereby reducing their inflammatory cytokine secretion.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-39837870"
-        ],
-        "source_excerpt": "Furthermore, single-cell sequencing revealed a distinct subset of pro-inflammatory and pro-fibrotic corneal epithelial cells in the dry eye model, while glutamine treatment downregulated those subclusters, thereby reducing their inflammatory cytokine secretion.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Chen 2025",
-          "year": "2025",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats, Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Furthermore, single-cell sequencing revealed a distinct subset of pro-inflammatory and pro-fibrotic corneal epithelial cells in the dry eye model, while glutamine treatment downregulated those subclusters, thereby reducing their inflammatory cytokine secretion."
-        },
-        "plain": "Background: in a 2025 rat and mouse dry eye study (Chen), glutamine treatment reduced inflammatory corneal cell groups; the excerpt reports no thymosin finding."
+        "plain": "Biçer and colleagues compared treatment groups after Achilles tendon repair in rats. The product was labeled TB-500. The publication did not report its sequence."
       }
     ],
     "mechanism": [
       {
-        "value": "Thymosin beta-4 is a 43-amino-acid protein present in almost every human cell, where it binds actin and regulates how cells build their skeleton and move. What is sold as TB-500 is usually a short synthetic fragment, seven amino acids from the protein's actin-binding region (positions 17 to 23), although some vendors sell the full protein under the same name. This page's ledger indexes both under the compound's aliases, and the distinction matters for every sentence about evidence.",
+        "value": "In a cell scratch test, wound closure improved with a shorter metabolite, Ac-LKKTE. The intact TB-500 fragment did not significantly improve closure at the tested concentration.",
+        "plain": "In a cell scratch test, wound closure improved with a shorter metabolite, Ac-LKKTE. The intact TB-500 fragment did not significantly improve closure at the tested concentration.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "The proposed healing mechanism follows from actin biology: by binding actin, thymosin beta-4 promotes the migration of cells into a wound, encourages new blood-vessel formation, reduces inflammation and scarring, and in heart-attack models in animals protects cardiac muscle. These effects are documented for the full protein in animals and cells; whether the seven-amino-acid fragment reproduces them when injected has been tested in very few studies.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "The human evidence belongs to the full protein, developed by RegeneRx under the names RGN-259 (eye drops), RGN-137 (topical gel) and RGN-352 (intravenous). Those trials span dry eye and neurotrophic keratopathy, chronic wounds and epidermolysis bullosa, and a phase 1 intravenous safety study in healthy volunteers. No trial has tested injected TB-500 fragment for any indication; the one indexed study of injected TB-500 for healing is the 2026 rat tendon study that also tested BPC-157.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "drafting": "editorial",
+        "source_ids": [
+          "pmid-38382158"
+        ]
       }
     ],
     "reported_use": [
       {
-        "value": "TB-500 circulates for injury recovery, tendon and ligament healing, hair and, more speculatively, heart health, injected subcutaneously or intramuscularly on a weekly schedule, and most often paired with BPC-157 as the Wolverine stack. Reported effects are faster recovery and reduced pain; reported side effects are injection-site reactions, transient fatigue, headache and light-headedness. None of this comes from a human study of the fragment. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.",
+        "value": "People search for TB-500 for tendon healing, hair growth and recovery. The FDA review found no published human outcome establishing these uses for the fragment.",
+        "plain": "People search for TB-500 for tendon healing, hair growth and recovery. The FDA review found no published human outcome establishing these uses for the fragment.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "drafting": "editorial",
+        "source_ids": [
+          "tb500-fda-briefing"
+        ]
       }
-    ]
+    ],
+    "protocol": []
   },
   "evidence_summary": {
-    "retrieved_at": "2026-09-14",
-    "source": "Europe PMC, ChEMBL",
+    "retrieved_at": "2026-12-02",
+    "source": "Europe PMC, title/abstract search for fragment aliases. Search hits require compound identity verification.",
     "publications": {
-      "total": 1257,
-      "randomized_controlled_trials": 7,
-      "clinical_trials": 6,
-      "reviews": 126,
-      "human_indexed": 6,
+      "total": 36,
+      "randomized_controlled_trials": 0,
+      "clinical_trials": 0,
+      "reviews": 10,
+      "human_indexed": 0,
       "animal_indexed": 0
     },
-    "candidate_papers_by_tier": {
-      "approved-label": 0,
-      "human-clinical-trial": 13,
-      "observational-human": 6,
-      "animal-preclinical": 24,
-      "mechanistic-in-vitro": 9,
-      "review": 0,
-      "unclassified": 2
-    },
+    "query": "(TITLE_ABS:\"TB-500\" OR TITLE_ABS:\"Ac-LKKTETQ\" OR TITLE_ABS:\"N-acetylated LKKTETQ\") NOT (TITLE_ABS:tuberculosis OR TITLE_ABS:tuberculous)",
     "chembl": null,
-    "drafting": {
-      "method": "extractive",
-      "script": "scripts/draft_claims.py",
-      "date": "2026-09-14",
-      "papers_analysed": 50,
-      "claims": 17,
-      "evidence_table_rows": 25
-    }
+    "clinical_programme": "Sponsor’s public registry example NCT07487363. No verified enrollment or results."
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports exclusion criteria for TB-500.",
-    "No study in this record's ledger reports adverse events or their frequency for TB-500.",
-    "No study in this record's ledger reports onset or duration of effects for TB-500.",
-    "No study in this record's ledger reports storage or stability for TB-500."
+    "Does confirmed Ac-LKKTETQ improve tendon function in humans?",
+    "What adverse effects occur, and how often, after verified human fragment exposure?",
+    "How long does the fragment remain in human blood after administration?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -792,67 +187,43 @@
   "faq": [
     {
       "question": "What is TB-500?",
-      "answer": "Usually a seven-amino-acid fragment of thymosin beta-4, a protein present in nearly every cell that regulates actin and cell movement. Some products sold as TB-500 are the full 43-amino-acid protein."
+      "answer": "In the FDA review it is N-acetylated LKKTETQ, the seven-amino-acid segment corresponding to residues 17–23 of thymosin beta-4. Check which sequence a paper or product actually identifies. {{cite:tb500-fda-briefing}} {{cite:pmid-22962027}}"
     },
     {
-      "question": "Is TB-500 the same as thymosin beta-4?",
-      "answer": "Not usually. TB-500 is typically the actin-binding fragment; thymosin beta-4 is the full protein, which is what the human trials tested."
+      "question": "Does TB-500 heal a tendon or help a torn ligament?",
+      "answer": "A rat experiment found a higher breaking load in repaired Achilles tendons after 30 days with material labeled TB-500. The researchers did not confirm its sequence. Human return-to-sport time, pain relief and ligament healing remain unverified. {{cite:pmid-42542926}} {{cite:tb500-fda-briefing}}"
     },
     {
-      "question": "Has TB-500 been tested in humans?",
-      "answer": "The fragment has not. The full protein has phase 1 to 3 trials as eye drops, topical gel and intravenous infusion."
+      "question": "What is the human TB-500 dosage or loading phase?",
+      "answer": "There is no FDA-approved dose. The sponsor’s public registry example supplies no verified human dose. The <a href=\"#dosage\">animal dosage chart</a> shows the source and route of the often-quoted rat amount. {{cite:tb500-fda-briefing}} {{cite:nct07487363}}"
     },
     {
-      "question": "What does TB-500 do?",
-      "answer": "In animals and cells the full protein promotes cell migration into wounds, new blood vessels, and reduced scarring, and protects heart muscle in injury models. The fragment's injected effects rest on one rat tendon study."
+      "question": "Can I use a reconstitution calculator for TB-500?",
+      "answer": "Use the <a href=\"#calculator\">calculator</a> to convert known amounts or try the <a href=\"#calculator-example\">fictional worked example</a>. It cannot identify a powder, supply a dose or determine whether a preparation is sterile. {{cite:tb500-fda-briefing}}"
     },
     {
-      "question": "Is there a TB-500 dose?",
-      "answer": "No human dose has been studied for the fragment. Trial doses of the full protein are listed above by route; figures that circulate for injection are untested and not reproduced here."
+      "question": "Does TB-500 help hair growth or heart recovery?",
+      "answer": "No completed human fragment study verified those outcomes. A 96-person heart attack trial studied recombinant thymosin beta-4 and found no significant overall difference in infarct size at 90 days. A registry example gives no human outcomes for the fragment. {{cite:pmid-41229390}} {{cite:nct07487363}}"
     },
     {
-      "question": "What are the side effects of TB-500?",
-      "answer": "The intravenous phase 1 study of the full protein found no dose-limiting toxicity over two weeks. Community reports of the fragment describe injection-site reactions, fatigue and headache. Long-term effects are unknown."
+      "question": "What side effects have been counted in humans?",
+      "answer": "No published adverse-event rate for the isolated fragment was identified in the FDA review. The sponsor’s registry example gives no adverse-event results. A pharmacy handout lists possible local reactions and hypersensitivity without giving an incidence. {{cite:tb500-fda-briefing}} {{cite:nct07487363}} {{cite:tb500-empower}}"
     },
     {
-      "question": "Is TB-500 FDA approved?",
-      "answer": "No, and neither is thymosin beta-4. TB-500 was considered by FDA's compounding advisory committee in July 2026; secondary reports say the committee recommended adding it to the compounding list. FDA's own record is not yet in this ledger, and a recommendation does not make it prescribable."
+      "question": "Is TB-500 banned for athletes?",
+      "answer": "Yes. WADA names it among thymosin-β4 derivatives in section S2.3 and prohibits it at all times. {{cite:tb500-wada}}"
     },
     {
-      "question": "Is TB-500 banned in sport?",
-      "answer": "Yes. Named on the WADA Prohibited List under S2, prohibited at all times."
+      "question": "Does TB-500 need refrigeration after mixing?",
+      "answer": "Empower specifies 2–8 °C for its acetate injection and the beyond-use date on the label. Cayman gives different limits for laboratory material. Use the <a href=\"#storage\">storage table</a> to match the product and its state. {{cite:tb500-empower}} {{cite:tb500-cayman}}"
     },
     {
-      "question": "Can BPC-157 and TB-500 be used together?",
-      "answer": "Communities do, as the Wolverine stack. One 2026 rat tendon study tested the pair; no human study has."
+      "question": "Can TB-500 be stacked with BPC-157?",
+      "answer": "No controlled human study here establishes safety or benefit for this exact combination. In the four-group rat study, adding BPC-157 did not improve the mechanical result beyond either individual treatment. {{cite:pmid-42542926}} {{cite:tb500-fda-briefing}}"
     },
     {
-      "question": "Does TB-500 help hair growth?",
-      "answer": "Thymosin beta-4 promotes hair follicle cell migration in mice. No human study of TB-500 or the protein for hair exists."
-    },
-    {
-      "question": "Is TB-500 good for the heart?",
-      "answer": "The full protein protects heart muscle in animal injury models and one small uncontrolled human study reported improved walking distance. No controlled human evidence."
-    },
-    {
-      "question": "What is TB-500's half-life?",
-      "answer": "The full protein is cleared from plasma within hours after infusion. The fragment's half-life in people has not been measured."
-    },
-    {
-      "question": "How should TB-500 be stored?",
-      "answer": "Powder refrigerated or frozen away from light; reconstituted solution refrigerated and used within about four weeks."
-    },
-    {
-      "question": "TB-500 vs BPC-157: which is better?",
-      "answer": "Neither has controlled human evidence for healing; they act by different proposed mechanisms; one rat study tested both without ranking them."
-    },
-    {
-      "question": "How many TB-500 studies exist?",
-      "answer": "1,257 indexed publications for thymosin beta-4 and its aliases, mostly basic cell biology; 25 primary studies are tabulated here, 14 of them in humans and all of those on the full protein."
-    },
-    {
-      "question": "Who developed thymosin beta-4 as a drug?",
-      "answer": "RegeneRx, as RGN-259 eye drops, RGN-137 gel and RGN-352 intravenous, through phase 2 and 3 trials without approval."
+      "question": "What does a before-and-after report on Reddit prove?",
+      "answer": "An individual can describe pain or function over time. Without a comparison group, a verified product or a record of surgery, rest and other treatment, the report cannot isolate the fragment’s effect. {{cite:pmid-42542926}}"
     }
   ],
   "sources": [
@@ -873,7 +244,7 @@
     {
       "id": "pmid-42542926",
       "title": "Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: A histopathological and biomechanical study.",
-      "url": "https://europepmc.org/article/MED/42542926",
+      "url": "https://jointdrs.org/full-text/1851",
       "published": "2026-07-23",
       "kind": "peer-reviewed"
     },
@@ -1109,24 +480,10 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-33318598",
-      "title": "Logistic regression analysis of environmental and other variables and incidences of tuberculosis in respiratory patients.",
-      "url": "https://europepmc.org/article/MED/33318598",
-      "published": "2020-12-14",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-29710844",
       "title": "Synthesis and Characterization of Injectable Hydrogels with Varying Collagen⁻Chitosan⁻Thymosin β4 Composition for Myocardial Infarction Therapy.",
       "url": "https://europepmc.org/article/MED/29710844",
       "published": "2018-04-30",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-29467032",
-      "title": "Pegylated and liposomal doxorubicin is associated with high mortality and causes limited cardiotoxicity in mice.",
-      "url": "https://europepmc.org/article/MED/29467032",
-      "published": "2018-02-21",
       "kind": "peer-reviewed"
     },
     {
@@ -1212,10 +569,116 @@
       "url": "https://europepmc.org/article/MED/10940259",
       "published": "2000-01-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "tb500-fda-briefing",
+      "title": "FDA review of TB-500 free base and acetate for compounding",
+      "url": "https://www.fda.gov/media/193349/download",
+      "kind": "regulatory",
+      "published": "2026-05-15"
+    },
+    {
+      "id": "tb500-hhs-appendix",
+      "title": "HHS interim policy Appendix B — TB-500 identity and permitted formulations",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-peptide-enforcement-discretion-appendix-b.pdf#page=2",
+      "kind": "regulatory",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "tb500-hhs-policy",
+      "title": "HHS interim 503A enforcement policy and requirements",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy-appendix-b.pdf",
+      "kind": "regulatory",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "tb500-wada",
+      "title": "WADA 2026 Prohibited List — S2.3 includes TB-500",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+      "kind": "regulatory",
+      "published": "2026-01-01"
+    },
+    {
+      "id": "nct07487363",
+      "title": "ClinicalTrials.gov NCT07487363 — sponsor’s public cardiovascular example, without verified enrollment or results",
+      "url": "https://clinicaltrials.gov/study/NCT07487363",
+      "kind": "clinical-registry",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "pmid-38382158",
+      "title": "Rahaman et al. — fragment and metabolite analysis, rat exposure and cell scratch assay",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38382158/",
+      "kind": "peer-reviewed",
+      "published": "2024-02-07"
+    },
+    {
+      "id": "pmid-22962027",
+      "title": "Esposito et al. — mass spectrometric identification of TB-500",
+      "url": "https://doi.org/10.1002/dta.1402",
+      "kind": "peer-reviewed",
+      "published": "2012-09-07"
+    },
+    {
+      "id": "pmid-23084823",
+      "title": "Ho et al. — analytical identification of the fragment and metabolites in horses",
+      "url": "https://doi.org/10.1016/j.chroma.2012.09.043",
+      "kind": "peer-reviewed",
+      "published": "2012-09-23"
+    },
+    {
+      "id": "tb500-empower",
+      "title": "Empower Pharmacy — product information and storage for compounded TB-500 acetate injection",
+      "url": "https://www.empowerpharmacy.com/compounding-pharmacy/tb-500-acetate-injection/",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "tb500-cayman",
+      "title": "Cayman Chemical — research-only TB-500 acetate item 45081 product information",
+      "url": "https://cdn.caymanchem.com/cdn/insert/45081.pdf",
+      "kind": "manufacturer",
+      "published": "2026-03-10"
+    },
+    {
+      "id": "pmid-34324435",
+      "title": "Lee and Padgett — clinical knee pain chart review with BPC-157 or BPC-157 plus thymosin beta-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34324435/",
+      "kind": "peer-reviewed",
+      "published": "2021-07-01"
+    },
+    {
+      "id": "pmid-26056426",
+      "title": "Thymosin beta 4 ophthalmic solution for dry eye — randomized phase 2 trial in 72 people",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26056426/",
+      "kind": "peer-reviewed",
+      "published": "2015-05-20"
+    },
+    {
+      "id": "nct07487363-original",
+      "title": "Original March 2026 ClinicalTrials.gov record, archived official API response",
+      "url": "https://web.archive.org/web/20260923094740id_/https://clinicaltrials.gov/api/v2/studies/NCT07487363",
+      "kind": "clinical-registry",
+      "published": "2026-03-23"
+    },
+    {
+      "id": "tb500-subq-atlantic",
+      "title": "u/Atlantic235 on Reddit · firsthand TB-500 report (subcutaneous injection with bpc-157)",
+      "kind": "community",
+      "published": "2024-05-09",
+      "url": "https://www.reddit.com/r/Peptides/comments/1cnx3vj/bpc_157_tb_500_tendinitis_experience/"
+    },
+    {
+      "id": "tb500-subq-introverted",
+      "title": "u/introverted-me on Reddit · firsthand TB-500 report (subcutaneous injection from separate vials)",
+      "kind": "community",
+      "published": "2026-01-12",
+      "url": "https://www.reddit.com/r/bpc_157/comments/1qb0qo5/my_final_take_on_bpc_157_tb_500_after_3_months/"
     }
   ],
   "related": [],
-  "uniqueness_pct": 84.0,
+  "uniqueness_pct": 97.7,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1295,45 +758,166 @@
     {
       "date": "2026-11-25",
       "change": "Marked rounded calculator readings, showed both volumes in capacity warnings, and added an example reset."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Identified the seven-residue fragment separately from full-length thymosin, checked the U.S. compounding conditions, and added the rat study chart, named-product storage and comparison table. This revision awaits editorial review."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Added two firsthand injection reports with separate amounts, concurrent BPC-157 and uncertainty about the identity of the material."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "TB-500 in two minutes",
-      "html": "<p><strong>What it is.</strong> Usually a seven-amino-acid fragment of thymosin beta-4, a protein in nearly every cell that regulates actin and cell movement.{{cite:pmid-16099219}} Some products sold as TB-500 are the full 43-amino-acid protein.</p><p><strong>What the research actually shows.</strong> 1,257 indexed publications because the protein is a basic cell-biology molecule. Human trials exist for the full protein: eye drops for dry eye and corneal disease, a topical gel for chronic wounds, and an intravenous safety study in 40 volunteers.{{cite:pmid-25826322}}{{cite:pmid-17495250}}{{cite:pmid-20536470}}{{cite:pmid-20536472}} For the injected fragment: one rat tendon study, shared with BPC-157.{{cite:pmid-42542926}} No human trial.</p><p><strong>Status.</strong> Not approved anywhere; WADA S2, prohibited at all times; under FDA compounding review in 2026.</p><p><strong>Where the evidence is thinnest.</strong> Whether injecting the fragment does anything the full protein does, and everything about it in people.</p>"
+      "heading": "TB-500 at a glance",
+      "lede": "TB-500 commonly refers to a seven-amino-acid fragment of thymosin beta-4. No published human outcome establishes that this fragment heals a tendon, regrows hair or improves heart health. The sponsor labels NCT07487363 a public example. It provides no verified enrollment or clinical outcomes. {{cite:tb500-fda-briefing}} {{cite:nct07487363}}",
+      "html": "<ul><li><strong>Tendon healing.</strong> A rat study found that repaired tendons withstood a higher load after treatment with material labeled TB-500. The authors identified the supplier but did not report verifying the peptide sequence. {{cite:pmid-42542926}}</li><li><strong>Human dosage.</strong> There is no FDA-approved dose or established loading schedule. The registered study does not disclose its dose levels. {{cite:tb500-fda-briefing}} {{cite:nct07487363}}</li><li><strong>Competitive sport.</strong> WADA explicitly lists TB-500 as prohibited at all times. {{cite:tb500-wada}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "TB-500 and thymosin beta-4 doses in studies",
-      "lede": "Almost every human figure is for the full protein by eye drop, gel or intravenous infusion. Injected fragment doses exist only in one rat study.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Dose and route</th><th scope=\"col\">Duration</th><th scope=\"col\">Finding</th></tr></thead><tbody><tr><td>Intravenous phase 1, full protein (Ruff 2010)</td><td>42 to 1,260 mg, single then daily</td><td>14 days</td><td>40 healthy volunteers; no dose-limiting toxicity{{cite:pmid-20536472}}</td></tr><tr><td>Intravenous pharmacokinetics, full protein (Wang 2021)</td><td>Escalating single doses</td><td>Single</td><td>Exposure rose with dose{{cite:pmid-34346165}}</td></tr><tr><td>Eye drops, RGN-259 (Sosne 2015 and later trials)</td><td>0.1% drops</td><td>Weeks</td><td>Symptom and sign improvement in dry eye and neurotrophic keratopathy{{cite:pmid-25826322}}</td></tr><tr><td>Topical gel, RGN-137 (Guarnera 2007, 2010)</td><td>Dose-ranging gel</td><td>Weeks</td><td>Pressure ulcers and epidermolysis bullosa wounds; dose-ranging{{cite:pmid-17495250}}{{cite:pmid-20536470}}</td></tr><tr><td>Small cardiac study (Zhu 2016)</td><td>Not stated in abstract</td><td>6 months follow-up</td><td>5 patients; walking distance increased; uncontrolled{{cite:pmid-27288307}}</td></tr><tr><td>Rat Achilles tendon (Biçer 2026)</td><td>60 µg/kg/day, injected</td><td>Weeks</td><td>Higher load to failure vs controls; also tested with BPC-157{{cite:pmid-42542926}}</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.</p>"
+      "id": "safety",
+      "heading": "TB-500 side effects, interactions and stacking",
+      "lede": "How often TB-500 causes a side effect in people remains unknown. No published fragment trial gives rates for mild reactions, organ injury or long-term harms. {{cite:tb500-fda-briefing}} {{cite:nct07487363}}",
+      "html": "<table><caption>What the safety sources actually describe</caption><thead><tr><th scope=\"col\">Concern</th><th scope=\"col\">What a reader can check</th></tr></thead><tbody><tr><th scope=\"row\">Allergy and injection-site reactions</th><td>Empower names flushing, hypersensitivity and local reactions as possible with its acetate injection. Its handout gives no rates. Report suspected reactions with the product and lot number. {{cite:tb500-empower}}</td></tr><tr><th scope=\"row\">Impurities and immune responses</th><td>FDA identified uncertainty about peptide impurities and aggregates. An immune response is a potential risk, with no measured human incidence for the fragment. {{cite:tb500-fda-briefing}}</td></tr><tr><th scope=\"row\">Hormones and steroids</th><td>TB-500 is a short peptide. It is chemically distinct from an anabolic steroid. Human evidence does not establish how repeated exposure affects hormones, liver or kidneys. {{cite:pmid-22962027}} {{cite:tb500-fda-briefing}}</td></tr></tbody></table><h3>Stacking TB-500 with BPC-157</h3><p>The combination failed to outperform either individual treatment in the rat Achilles model. The study measured repaired tendons at one time point and did not test drug interactions in people. Tell the dispensing pharmacist about other medicines and peptides if you have a prescription. {{cite:pmid-42542926}} {{cite:tb500-empower}}</p>",
+      "legacy_anchors": [
+        "reported-use",
+        "combination"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who TB-500 is discussed for, and the cautions that recur",
-      "html": "<p><strong>The interest.</strong> Tendon, ligament and muscle injuries, and recovery generally; the audience overlaps almost entirely with BPC-157's.</p><ul><li><strong>Cancer.</strong> Thymosin beta-4 promotes cell migration and blood-vessel growth and is elevated in several tumours;{{cite:pmid-36321670}}{{cite:pmid-34081824}} whether supplementing it matters in a person with a tumour is untested and is the caution every review lists first.</li><li><strong>Athletes.</strong> Named on the WADA list, prohibited at all times, detectable.</li><li><strong>Which molecule is in the vial.</strong> Fragment or full protein, at unknown purity; the two are not interchangeable and a certificate of analysis is the only check.</li><li><strong>Pregnancy, children.</strong> No data.</li></ul>"
+      "id": "approval",
+      "heading": "Is TB-500 legal? FDA status, WADA and batch testing",
+      "lede": "TB-500 has no FDA-approved human product. The October 2026 HHS policy sets conditions for compounding TB-500 acetate. Its scope depends on the salt, route, prescription and batch documentation. {{cite:tb500-fda-briefing}} {{cite:tb500-hhs-appendix}} {{cite:tb500-hhs-policy}}",
+      "html": "<table><caption>What changes with the product and setting</caption><thead><tr><th scope=\"col\">Setting</th><th scope=\"col\">What applies</th></tr></thead><tbody><tr><th scope=\"row\">Patient-specific U.S. compounding</th><td>HHS identifies the acetate salt for subcutaneous or intramuscular injection when the compounder meets the interim 503A conditions, including a qualifying certificate for the active ingredient. The policy covers single-active-ingredient preparations. {{cite:tb500-hhs-appendix}} {{cite:tb500-hhs-policy}}</td></tr><tr><th scope=\"row\">Free base, other routes and blends</th><td>The TB-500 entry does not include the free base, oral or topical formulations, or combinations such as BPC-157 with TB-500. A vendor’s “research grade” description gives no FDA approval. {{cite:tb500-hhs-appendix}} {{cite:tb500-hhs-policy}}</td></tr><tr><th scope=\"row\">Tested sport</th><td>The current WADA list names TB-500 under S2.3 with thymosin-β4 derivatives. The prohibition applies in and out of competition. {{cite:tb500-wada}}</td></tr></tbody></table><h3>What can a certificate of analysis prove?</h3><ul><li>Match the lot number and molecular identity on the certificate to the container. Look for the sequence and salt. An independent study confirmed the seven-residue fragment in one preparation by mass spectrometry. {{cite:pmid-22962027}} {{cite:tb500-hhs-appendix}}</li><li>Read the actual test names. A purity percentage describes a chemical measurement. Check separately for endotoxins, microbes and the finished injection’s sterility. A certificate for bulk powder cannot set the expiry for a compounded injection. {{cite:tb500-fda-briefing}} {{cite:tb500-hhs-policy}}</li></ul>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Does TB-500 work in humans?",
+      "lede": "No completed outcome study identified here shows a patient benefit from the isolated seven-residue fragment. Human trials of full-length thymosin beta-4 answer a different question. {{cite:tb500-fda-briefing}} {{cite:nct07487363}} {{cite:pmid-34346165}}",
+      "html": "<table><caption>Evidence by question, population and molecule</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">What was measured</th><th scope=\"col\">What it tells you</th></tr></thead><tbody><tr><th scope=\"row\">Tendon repair in people</th><td>After surgery in 32 male rats, median breaking load was 37.41 newtons with the TB-500-labeled material versus 26.91 with vehicle (adjusted p = 0.0406). Four tendons per group underwent strength testing. {{cite:pmid-42542926}}</td><td>One animal endpoint at day 30. The paper gives a catalog number but no sequence or batch assay, so the effect cannot be assigned specifically to Ac-LKKTETQ.</td></tr><tr><th scope=\"row\">Heart health in people</th><td>The original March sponsor record described NCT07487363 as a fictional example. Its November revision retains the words “public example.” No verified enrollment or clinical outcomes are available. {{cite:nct07487363-original}} {{cite:nct07487363}}</td><td>This entry cannot establish that the fragment was given to anyone or that it helps heart recovery.</td></tr><tr><th scope=\"row\">Eye symptoms and intravenous tolerability</th><td>Human studies assessed full-length thymosin beta-4 eye drops or an intravenous recombinant form. {{cite:pmid-25826322}} {{cite:pmid-34346165}}</td><td>Those formulations and molecules differ from the fragment in a TB-500 vial. Their outcomes cannot establish fragment efficacy or safety.</td></tr><tr><th scope=\"row\">Hair growth or wound closure</th><td>In a lab scratch test, the intact fragment did not significantly close the gap compared with vehicle. A shorter metabolite did. {{cite:pmid-38382158}}</td><td>This test measured cells in a dish. The study provides no human hair-growth or wound-healing outcome.</td></tr></tbody></table><h3>What remains unknown</h3><p>Time to return to sport, a human half-life, long-term safety, interactions and a reliable response rate all remain open questions for the isolated fragment. {{cite:tb500-fda-briefing}} {{cite:nct07487363}}</p>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "evidence",
+        "more-findings",
+        "evmix-note",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "TB-500 reconstitution calculator and worked example",
+      "lede": "The calculator converts known mass and volume. The <a href=\"#calculator-example\">fictional example</a> shows each input and its expected result. No established human TB-500 dose can be entered as a default. {{cite:tb500-fda-briefing}}",
+      "html": "<p>Keep the powder mass in mg separate from a finished liquid concentration in mg/mL. The 60 mcg/kg figure in the rat study is weight-based and belongs to that animal experiment. {{cite:pmid-42542926}}</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "TB-500 dosage chart and the 30-day rat study",
+      "lede": "There is no established human dose, loading phase or maintenance schedule for the fragment. The chart shows exactly what one rat study reported about its supplier-labeled material. Its methods specify 30 days and identify the supplier, without confirming the sequence. {{cite:tb500-fda-briefing}} {{cite:pmid-42542926}}",
+      "html": "<figure class=\"dose-chart-image\" id=\"dosage-chart-image\"><img src=\"/images/tb-500-rat-study.svg\" width=\"760\" height=\"348\" style=\"display:block;width:100%;height:auto\" loading=\"lazy\" alt=\"Rat Achilles study: surgery on day 0, daily fixed exposures on days 1 to 30, and strength or tissue testing on day 30.\"/><figcaption>Animal experiment. The 30-day methods and Figure 1 specify the schedule.  {{cite:pmid-42542926}} <a href=\"/images/tb-500-rat-study.svg\">Open the full-size study chart</a>.</figcaption></figure><table><caption>Daily exposure after surgery in the four rat groups</caption><thead><tr><th scope=\"col\">Group (8 rats each)</th><th scope=\"col\">Days 1–30 · intraperitoneal</th><th scope=\"col\">Day-30 tendon test</th></tr></thead><tbody><tr><th scope=\"row\">Vehicle control</th><td>Vehicle only</td><td>Median breaking load 26.91 N.</td></tr><tr><th scope=\"row\">TB-500-labeled material</th><td>60 mcg/kg/day</td><td>37.41 N. This was the only significant pairwise difference against control.</td></tr><tr><th scope=\"row\">BPC-157</th><td>10 mcg/kg/day</td><td>37.16 N. The comparison with vehicle did not reach significance.</td></tr><tr><th scope=\"row\">Combined group</th><td>TB-500 material 60 mcg/kg/day and BPC-157 10 mcg/kg/day</td><td>34.54 N. The study showed no additional benefit from combining the two.</td></tr></tbody></table><p>N means newtons, a unit of force. Four tendons per group underwent strength testing, and four underwent tissue assessment. There was no dose change. The investigators tested rat tissue after surgery. Their values cannot establish a human injection dose. {{cite:pmid-42542926}}</p><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p class=\"next-step\"><strong>Unverified personal accounts.</strong> Neither writer verified whether their vial contained the seven-amino-acid fragment or full-length thymosin beta-4. Both also used BPC-157. Their accounts cannot establish a human loading dose, maintenance dose or cycle for the fragment. {{cite:tb500-fda-briefing}}</p><table class=\"case-table\"><caption>Community-reported TB-500 doses</caption><thead><tr><th scope=\"col\">Firsthand account</th><th scope=\"col\">What the writer reported</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · Subcutaneous injection with BPC-157<br><a href=\"https://www.reddit.com/r/Peptides/comments/1cnx3vj/bpc_157_tb_500_tendinitis_experience/\" rel=\"nofollow noopener noreferrer\">u/Atlantic235, <time datetime=\"2024-05-09\">May 9, 2024</time></a></th><td>The author reported 100 mcg of each compound per injection, later 300 mcg of each, twice daily for about six weeks in total. The timing of the change was unspecified. They were also doing physical therapy exercises. Morning tendon pain eased and later returned after sprinting. {{cite:tb500-subq-atlantic}}</td></tr><tr><th scope=\"row\">Community self-report · Subcutaneous injection from separate vials<br><a href=\"https://www.reddit.com/r/bpc_157/comments/1qb0qo5/my_final_take_on_bpc_157_tb_500_after_3_months/\" rel=\"nofollow noopener noreferrer\">u/introverted-me, <time datetime=\"2026-01-12\">January 12, 2026</time></a></th><td>The author reported 500 mcg of the product labeled TB-500 twice weekly during the first 10–15 days. They gave no dose for the remainder of their three-month account. They described less soreness and some flushing while also taking BPC-157. The post offers no way to assign either observation to TB-500. {{cite:tb500-subq-introverted}}</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "doses",
+        "dosage-chart",
+        "escalation",
+        "weight"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "TB-500 product formats and reconstitution",
+      "lede": "Before opening a vial, check the exact product, pharmacy label and physical form. Some compounded products have dispensing instructions, while a lab reagent has specifications only for laboratory use. {{cite:tb500-empower}} {{cite:tb500-cayman}}",
+      "html": "<table><caption>Which directions apply to the product in hand?</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">Patient-specific acetate injection</th><td>Read the pharmacy name, concentration, route, storage range and assigned beyond-use date. If the label is incomplete, contact the dispensing pharmacy before using it. {{cite:tb500-empower}}</td></tr><tr><th scope=\"row\">Dry powder labeled “research only”</th><td>Check the molecular identity. A research supplier’s buffer or solubility value describes an analytical use and does not validate sterility, diluent choice or suitability for injection. {{cite:tb500-cayman}} {{cite:tb500-fda-briefing}}</td></tr><tr><th scope=\"row\">Oral, nasal or topical listing</th><td>Ask for formulation-specific human evidence and stability information. The HHS entry for TB-500 acetate identifies two injection routes. Full-length thymosin eye drops are another product. {{cite:tb500-hhs-appendix}} {{cite:pmid-25826322}}</td></tr></tbody></table><p>A syringe unit marks a liquid volume on a specified scale. The generic example below shows how to enter a known mass and volume and check the conversion. If the mass or final concentration on the actual label is missing, contact the dispensing pharmacy. {{cite:tb500-empower}}</p>",
+      "legacy_anchors": [
+        "method-recon",
+        "method-equipment",
+        "routes"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "TB-500 storage temperature and shelf life by format",
+      "lede": "The named Empower acetate injection is refrigerated at 2–8 °C until its assigned beyond-use date. A separate research powder carries a freezer specification. Match the storage instruction to the exact product. {{cite:tb500-empower}} {{cite:tb500-cayman}}",
+      "html": "<table><caption>Which temperature and discard date apply?</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature or handling</th><th scope=\"col\">Shelf life or discard date</th></tr></thead><tbody><tr><th scope=\"row\">Empower TB-500 acetate injection</th><td>2–8 °C (36–46 °F).</td><td>Use the beyond-use date on the dispensing label. Its public instructions give no fixed number of days. {{cite:tb500-empower}}</td></tr><tr><th scope=\"row\">Cayman item 45081 · solid research-only acetate</th><td>−20 °C.</td><td>At least 4 years for the solid under the specified conditions. {{cite:tb500-cayman}}</td></tr><tr><th scope=\"row\">Cayman item 45081 · prepared aqueous lab solution</th><td>No solution temperature is specified in the insert.</td><td>The supplier advises no more than one day in solution. This applies only to its laboratory preparation. {{cite:tb500-cayman}}</td></tr><tr><th scope=\"row\">Other online vials, oral products, nasal sprays or creams</th><td>No exact finished-product temperature verified in the cited sources.</td><td>No verified unopened or after-opening limit for these products. Confirm the product, state and assigned date with the dispenser. {{cite:tb500-fda-briefing}} {{cite:tb500-hhs-appendix}}</td></tr></tbody></table><p>If a dispensed injection arrived warm, retain its label and note how long it was outside refrigeration. Ask the dispensing pharmacist whether the product remains usable. A different company’s solid-powder expiry cannot settle that question. {{cite:tb500-empower}} {{cite:tb500-cayman}}</p>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied, and who needs particular caution?",
+      "lede": "The tendon experiment involved healthy young male rats. The registry example mentions stable artery disease, without verifying that any participant received the fragment. Human eligibility and clinical benefit remain unknown. {{cite:pmid-42542926}} {{cite:nct07487363}}",
+      "html": "<ul><li><strong>Pregnancy or breastfeeding.</strong> Empower advises against use of its acetate injection during pregnancy and breastfeeding and cites the lack of adequate human studies. {{cite:tb500-empower}}</li><li><strong>Active malignancy.</strong> Empower advises avoiding its preparation in patients with active malignancy. The actual human risk for the fragment is unknown. {{cite:tb500-empower}} {{cite:tb500-fda-briefing}}</li><li><strong>Competitive athletes.</strong> WADA explicitly prohibits TB-500 out of competition as well as during an event. {{cite:tb500-wada}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "How the TB-500 fragment differs from thymosin beta-4",
+      "lede": "Researchers identified acetylated LKKTETQ, a seven-residue segment within the 43-amino-acid thymosin beta-4 protein, in a product labeled TB-500. A shared piece of a protein does not guarantee the same actions throughout the body. {{cite:pmid-22962027}} {{cite:tb500-fda-briefing}}",
+      "html": "<h3>What the wound experiment actually tested</h3><p>In a cell scratch assay, researchers tested whether cells moved across a gap. At 50 mcg/mL the intact fragment produced no statistically significant improvement over vehicle. A shorter molecule formed when TB-500 breaks down, Ac-LKKTE, did improve closure under those conditions. {{cite:pmid-38382158}}</p><h3>Terms used in the studies</h3><ul><li><strong>Actin</strong> supports cell shape and movement. Full-length thymosin beta-4 binds actin.</li><li><strong>Metabolite</strong> means a substance formed during breakdown. A result for one metabolite belongs to that molecule.</li><li><strong>Intraperitoneal</strong> means into the abdominal cavity, the route used in the rat tendon study. {{cite:tb500-fda-briefing}} {{cite:pmid-38382158}} {{cite:pmid-42542926}}</li></ul><h3>Terms used in TB-500 studies</h3><dl><dt>Fragment</dt><dd>A short segment of a larger protein. TB-500 is a seven-residue segment of thymosin beta-4.</dd><dt>Metabolite</dt><dd>A substance formed when the body or a laboratory sample breaks down the original molecule. A result for a metabolite may differ from the result for intact TB-500. {{cite:pmid-38382158}}</dd></dl>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>The full protein is cleared from plasma within hours after infusion.{{cite:pmid-20536472}} Eye and wound trials measured change over weeks.{{cite:pmid-25826322}}{{cite:pmid-17495250}} Nothing has been measured after injecting the fragment in a person; the recovery timelines that circulate are self-report over periods in which injuries heal anyway.</p>"
+      "heading": "TB-500 half-life and healing timeline",
+      "lede": "No published study located here measures the circulating half-life of administered Ac-LKKTETQ in humans. A result from serum in a container or an animal sample cannot tell a patient when a dose wears off. {{cite:tb500-fda-briefing}} {{cite:pmid-38382158}}",
+      "html": "<table><caption>What time point belongs to which result?</caption><thead><tr><th scope=\"col\">Time point</th><th scope=\"col\">What happened</th></tr></thead><tbody><tr><th scope=\"row\">After exposure in the lab</th><td>Researchers examined breakdown products in human serum outside the body and in rats. This helps explain metabolism, while human absorption and clearance remain unmeasured. {{cite:pmid-38382158}}</td></tr><tr><th scope=\"row\">Day 30 after rat tendon surgery</th><td>The researchers assessed tendon strength and tissue structure once. There were no weekly strength tests to show when improvement began or how long it lasted. {{cite:pmid-42542926}}</td></tr><tr><th scope=\"row\">Human follow-up</th><td>The sponsor labels NCT07487363 a public example. It provides no verified enrollment or clinical outcomes. No human recovery or treatment timeline can be inferred. {{cite:nct07487363}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "durations",
+        "biomarkers"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>Powder refrigerated or frozen away from light; reconstituted solution refrigerated and used within about four weeks. Discard cloudy or discoloured solution. The full protein and the fragment have different molecular weights, so the same labelled mass is a different number of molecules.</p>"
+      "id": "troubleshooting",
+      "heading": "How to check conflicting TB-500 claims",
+      "lede": "Start with the exact molecule, the study participants and the measured outcome. A photo or a research label rarely provides all three.",
+      "html": "<table><caption>Questions to ask when a claim is unclear</caption><thead><tr><th scope=\"col\">What you see</th><th scope=\"col\">How to check it</th></tr></thead><tbody><tr><th scope=\"row\">“Clinically tested thymosin”</th><td>Look up which molecule was administered. Full-length recombinant thymosin beta-4 and the acetylated 17–23 fragment need separate evidence. {{cite:tb500-fda-briefing}} {{cite:pmid-34346165}}</td></tr><tr><th scope=\"row\">An injury before-and-after photo</th><td>Check for an injury diagnosis, a comparison group, rehabilitation or surgery, and an objective endpoint. The rat paper measured load at day 30. A single recovery photo cannot establish what caused healing. {{cite:pmid-42542926}}</td></tr><tr><th scope=\"row\">“99% pure” or an unlabeled vial</th><td>Ask for the batch, identity test, sterility and endotoxin documentation. A missing concentration, torn label or unknown storage excursion needs a product-specific response from the pharmacy. {{cite:tb500-hhs-policy}} {{cite:tb500-empower}}</td></tr><tr><th scope=\"row\">A suspected side effect</th><td>Give the prescriber or pharmacy the product name, lot, date and other medicines. A suspected problem can also be reported to FDA MedWatch. {{cite:tb500-empower}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how TB-500 is discussed",
-      "html": "<ul><li><strong>Quoting thymosin beta-4 trials as TB-500 evidence.</strong> Eye drops and wound gels of the full protein say nothing about an injected fragment.</li><li><strong>Counting 1,257 publications as support.</strong> Most are cell biology of a ubiquitous protein.</li><li><strong>Reading the 2010 phase 1 study as safety data for what is sold.</strong> It was the full protein, intravenous, in healthy people, for two weeks.{{cite:pmid-20536472}}</li><li><strong>Assuming the <a href=\"/stacks/bpc-157-tb-500\">Wolverine stack</a> was studied in people.</strong> One rat study.{{cite:pmid-42542926}}</li></ul>"
+      "id": "comparisons",
+      "heading": "TB-500 vs thymosin beta-4, BPC-157 and other peptides",
+      "lede": "Compare the molecular identity and route before comparing outcomes. “Thymosin” on its own is too broad to identify the intervention. {{cite:tb500-fda-briefing}} {{cite:pmid-22962027}}",
+      "html": "<table><caption>What can genuinely be compared?</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Best-supported distinction</th><th scope=\"col\">Where to read more</th></tr></thead><tbody><tr><th scope=\"row\">TB-500 fragment vs full-length thymosin beta-4</th><td>Ac-LKKTETQ has seven residues. The parent is 43 residues. For example, a randomized dry-eye study in 72 people tested thymosin beta-4 drops over 28 days and missed both primary endpoints. {{cite:pmid-26056426}} {{cite:pmid-22962027}}</td><td>The drop results do not establish effectiveness of the fragment for injuries.</td></tr><tr><th scope=\"row\">BPC-157 vs TB-500 or the combination</th><td>The rat material comparison did not show an extra mechanical benefit for the combination. A small human knee series used BPC-157 alone or with a product called thymosin beta-4, without confirming the seven-residue fragment. {{cite:pmid-42542926}} {{cite:pmid-34324435}}</td><td><a href=\"/compare/bpc-157-vs-tb-500\">Full BPC-157 vs TB-500 comparison</a> · <a href=\"/compounds/bpc-157\">BPC-157 guide</a></td></tr><tr><th scope=\"row\">GHK-Cu or KPV vs TB-500</th><td>GHK-Cu has product-specific topical studies. KPV has animal and lab research for different uses. No direct clinical comparison establishes which, if any, improves a human tendon injury.</td><td><a href=\"/compounds/ghk-cu\">GHK-Cu guide</a> · <a href=\"/compounds/kpv\">KPV guide</a></td></tr></tbody></table><p>For the published combination designs and what each can establish, see the <a href=\"/stacks/bpc-157-tb-500\">BPC-157 and TB-500 stack evidence</a>.</p>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "TB-500 vs BPC-157, GHK-Cu and KPV",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Mechanism (proposed)</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td>TB-500 / thymosin β4</td><td>Actin binding; cell migration; angiogenesis</td><td>Trials of the full protein in eyes and wounds; none of the fragment</td><td>Not approved; WADA S2</td></tr><tr><td>BPC-157</td><td>Gastric-protein fragment; nitric oxide, growth factors</td><td>3 uncontrolled pilots</td><td>Not approved; FDA Category 2; WADA S0</td></tr><tr><td>GHK-Cu</td><td>Copper tripeptide; collagen, gene expression</td><td>Topical trials</td><td>Cosmetic ingredient</td></tr><tr><td>KPV</td><td>α-MSH fragment; anti-inflammatory</td><td>None</td><td>Not approved</td></tr></tbody></table></div></div><p>Pages: <a href=\"/compare/bpc-157-vs-tb-500\">BPC-157 vs TB-500</a>, the <a href=\"/stacks/bpc-157-tb-500\">Wolverine stack</a>, and the records for <a href=\"/compounds/bpc-157\">BPC-157</a>, <a href=\"/compounds/ghk-cu\">GHK-Cu</a> and <a href=\"/compounds/kpv\">KPV</a>.</p>"
+      "id": "faq",
+      "heading": "TB-500 frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "The linked FDA and HHS documents identify the exact fragment and U.S. policy. The source list also retains studies of full-length thymosin beta-4 for the comparisons above.",
+      "html": "",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-04.1"
 }

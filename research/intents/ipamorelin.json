@@ -26,9 +26,8 @@
       "source": "competitor-h2+paa",
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "study_doses",
-      "heading": "What doses did studies use?",
-      "boundary": "These are the doses studies administered, in the species and populations they studied, not a therapeutic range. No human trial has established an ipamorelin dose for the uses it is marketed for.",
+      "section": "dosage",
+      "heading": "Ipamorelin dosage chart and hospital study schedule",
       "measured_as": "ipamorelin dosage",
       "note": "Writer note (former boundary): State in the lede that these are pharmacokinetic and animal doses, not a therapeutic range, and that no human trial established a dose for the uses the compound is marketed for."
     },
@@ -36,8 +35,8 @@
       "query": "ipamorelin peptide",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What it is and how it acts",
+      "section": "quick-answer",
+      "heading": "Ipamorelin at a glance",
       "note": "Same destination as 'what is ipamorelin'; both are identity queries answered by the summary.",
       "volume": {
         "clickstream": 2238,
@@ -59,9 +58,9 @@
       "source": "competitor-h2+paa",
       "intent": "informational",
       "policy": "redirect",
-      "section": "combination",
+      "section": "safety",
       "target": "/stacks/cjc-1295-ipamorelin",
-      "heading": "Studied in combination",
+      "heading": "Ipamorelin side effects and interactions",
       "note": "3 indexed studies mention both; no study tested the pair for the marketed outcome.",
       "measured_as": "ipamorelin cjc 1295"
     },
@@ -76,18 +75,19 @@
       "source": "competitor-faq",
       "intent": "informational",
       "policy": "redirect",
-      "section": "compare",
+      "section": "comparisons",
       "target": "/compounds/sermorelin",
       "note": "Different class (GHRH analog vs ghrelin mimetic), so not a registry peer and not in the comparison plan. Answer in the comparison lede by naming the class difference and linking; do not invent a head-to-head that no study ran.",
-      "measured_as": "ipamorelin vs sermorelin"
+      "measured_as": "ipamorelin vs sermorelin",
+      "heading": "Ipamorelin vs CJC-1295, GHRP-6, sermorelin and tesamorelin"
     },
     {
       "query": "cjc 1295 ipamorelin dosage",
       "intent": "informational",
       "policy": "redirect",
-      "section": "combination",
+      "section": "safety",
       "target": "/stacks/cjc-1295-ipamorelin",
-      "heading": "Studied in combination",
+      "heading": "Ipamorelin side effects and interactions",
       "note": "Highest-demand query in the set and it lands on the stack page, not this one. The stack record needs the boundary sentence and the evidence-with-boundary treatment more than the compound page does. stack_boundary is rendered on the stack page, not here.",
       "volume": {
         "clickstream": 1068,
@@ -103,9 +103,8 @@
       "query": "ipamorelin benefits",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Reported outcomes, not benefits. Two human trials exist, and neither measured the body-composition, sleep or recovery outcomes ipamorelin is marketed for.",
+      "section": "clinical-evidence",
+      "heading": "What human studies found about ipamorelin",
       "note": "'Benefits' is a claim of efficacy. The honest answer is the outcome column plus the measured absence. Writer note (former boundary): Reported outcomes, not benefits: the lede names the two human trials and states that neither measured the outcomes the compound is marketed for.",
       "volume": {
         "clickstream": 814,
@@ -127,8 +126,8 @@
       "source": "competitor-h2+paa",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects did studies report?",
+      "section": "safety",
+      "heading": "Ipamorelin side effects and interactions",
       "note": "Record holds one adverse-event claim. The lede must name the single trial that reported safety rather than implying a body of safety evidence.",
       "measured_as": "ipamorelin side effects"
     },
@@ -136,8 +135,8 @@
       "query": "what is ipamorelin",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What it is and how it acts",
+      "section": "quick-answer",
+      "heading": "Ipamorelin at a glance",
       "volume": {
         "clickstream": 559,
         "google_ads": 0,
@@ -158,8 +157,8 @@
       "source": "paa",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What the evidence shows",
+      "section": "clinical-evidence",
+      "heading": "What human studies found about ipamorelin",
       "note": "The reported-outcome column is the answer. Beck 2014 found no significant difference from placebo; that belongs above the table, not buried in it.",
       "measured_as": "ipamorelin results"
     },
@@ -174,8 +173,8 @@
       "source": "competitor-faq+paa",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Is ipamorelin an approved medicine?",
+      "section": "approval",
+      "heading": "FDA status, compounding and competitive sport",
       "gap": "Record holds only the ChEMBL phase. Add the FDA bulk-substances categorisation and the WADA Prohibited List S2 entry to the source ledger first; both are citable primary documents.",
       "measured_as": "is ipamorelin fda approved"
     },
@@ -190,8 +189,8 @@
       "source": "paa+competitor-faq",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "How long is ipamorelin's half-life?",
+      "section": "timeline",
+      "heading": "Ipamorelin half-life and time to results",
       "measured_as": "ipamorelin half life",
       "answer_from": "reported_timelines",
       "note": "Answered from the first reported_timelines claim (Gobburu 1999, terminal half-life 2 hours) once the single-compound drafting rule has re-run."
@@ -207,9 +206,9 @@
       "source": "registry+competitor-h2",
       "intent": "informational",
       "policy": "redirect",
-      "section": "compare",
+      "section": "comparisons",
       "target": "/compare/ipamorelin-vs-ghrp-6",
-      "heading": "Other compounds in its class",
+      "heading": "Ipamorelin vs CJC-1295, GHRP-6, sermorelin and tesamorelin",
       "measured_as": "ipamorelin vs ghrp-6"
     },
     {
@@ -224,9 +223,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How ipamorelin works",
-      "measured_as": "how does ipamorelin work",
-      "answer": null
+      "heading": "How ipamorelin affects growth hormone and cortisol",
+      "measured_as": "how does ipamorelin work"
     },
     {
       "query": "does ipamorelin raise cortisol",
@@ -239,8 +237,8 @@
       "source": "paa+competitor-faq",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "biomarkers_monitored",
-      "heading": "What did studies measure: growth hormone, cortisol, ACTH",
+      "section": "mechanism",
+      "heading": "How ipamorelin affects growth hormone and cortisol",
       "note": "Selectivity is the central claim made for ipamorelin and this is the evidence for it. Six biomarker claims exist. High-value section: competitors assert selectivity, we can quote the measurements.",
       "measured_as": "ipamorelin cortisol"
     },
@@ -255,9 +253,8 @@
       "source": "paa",
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "study_durations",
-      "heading": "How long did studies run?",
-      "boundary": "A study's duration is how long the trial ran. It is not a recommended cycle, and no trial has tested one.",
+      "section": "dosage",
+      "heading": "Ipamorelin dosage chart and hospital study schedule",
       "measured_as": "ipamorelin cycle length",
       "note": "Writer note (former boundary): Study duration is not a recommended cycle. Say so in the lede."
     }
@@ -293,43 +290,23 @@
     }
   ],
   "serp_format_rewarded": "Long-form explainer that resolves the status question early: what it is, whether human evidence exists, what was actually measured.",
-  "information_gain": "This is the only page on the SERP that shows the ipamorelin literature as data rather than describing it: 22 primary studies in one table with design, sample size, species, dose, route, duration and reported outcome, each row linked to its source, and both human randomized trials quoted verbatim from their abstracts. From that table it states a fact no competitor states as a measurement: 2 of 63 indexed publications are human trials, one tested pharmacokinetics in volunteers and one tested a surgical indication that failed, and none tests the growth-hormone, body-composition, sleep or recovery outcomes the compound is marketed for. On selectivity, the claim every competitor asserts in prose, it quotes the biomarker measurements from the studies that made it. It answers the stacking question with counts from its own records rather than protocols.",
+  "information_gain": "The hospital exposure chart distinguishes postoperative day 1 through day 7 or early discharge from the acute growth hormone pulse, with absolute meal times, serious-event rates, and a named storage source per format.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "timelines",
-    "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
+    "dosage",
     "reconstitution",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "storage",
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
   "open_actions": [
     "Add FDA bulk-substances and WADA S2 documents to the ipamorelin source ledger, then re-draft regulatory_status.",
@@ -344,8 +321,31 @@
     "Side effects (661/mo) outranks half-life (101), results (203) and legality (203); dosage (3,408) outranks all of them. The evidence-with-boundary sections carry the most demand on the page.",
     "Keyword difficulty is 0-24 for every measured term. This SERP is winnable on evidence, not authority."
   ],
-  "h1": "Ipamorelin: dosing in studies, side effects, half-life and how it works",
-  "suppress": [
-    "storage"
-  ]
+  "h1": "Ipamorelin Dosage, Side Effects, Half-Life and Human Trials",
+  "suppress": [],
+  "sources_checked_on": "2026-12-02",
+  "community_dosage_check": {
+    "checked_on": "2026-12-04",
+    "finding": "Checked the FDA review and the IV postoperative studies. Searched original accounts of home injections, especially CJC-1295 with ipamorelin. Kept per-compound amounts separate from total blend amounts. An intramuscular trial injection mentioned in one post lacks a route-specific amount.",
+    "official_source_ids": [
+      "ipa-fda",
+      "pmid-25331030",
+      "ipa-nct"
+    ],
+    "reports": [
+      {
+        "source_id": "ipa-subq-fearless",
+        "permalink": "https://www.reddit.com/r/BodyHackGuide/comments/1rjjec1/cjc1295ipamorelin_experience/",
+        "published": "2026-03-03",
+        "route": "Subcutaneous injection with CJC-1295"
+      },
+      {
+        "source_id": "ipa-subq-bassfeeling",
+        "permalink": "https://www.reddit.com/r/PeptideForum/comments/1qh9j2c/cjc1295ipa_side_effect_q/",
+        "published": "2026-01-19",
+        "route": "Subcutaneous blend"
+      }
+    ],
+    "section": "community-reported-dosage"
+  }
 }

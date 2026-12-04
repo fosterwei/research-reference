@@ -8,10 +8,10 @@
   "slug": "kpv",
   "status": "draft",
   "evidence_tier": "animal-preclinical",
-  "summary": "KPV is a peptide in the repair & anti inflammatory class (alpha-MSH C-terminal tripeptide; anti-inflammatory, receptor unclear). Europe PMC indexes 138 publications naming it or a listed alias in a title or abstract, including 0 randomized controlled trials and 0 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is animal studies only, with no indexed human study. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "KPV is a short peptide studied for gut and skin inflammation. Mice given KPV in drinking water had less colon inflammation. FDA found no KPV administration study in people. This guide compares oral and topical products, safety evidence, storage and the mouse study schedule.",
   "seo": {
-    "title": "KPV Peptide: What the Animal Studies Show, Uses, Status",
-    "description": "KPV peptide explained: the α-MSH fragment, what mouse and cell studies show for gut and skin inflammation, why no human dose exists, side effects, and status."
+    "title": "KPV Peptide for Gut and Skin: Benefits, Dosage and Safety",
+    "description": "See what KPV studies found for gut and skin inflammation, which oral and topical products the U.S. compounding policy covers, and how to check storage."
   },
   "attributes": {
     "routes_studied": [
@@ -66,41 +66,39 @@
         "plain": "In rabbits, a 2006 study (Bonfiglio) tested KPV applied directly to the eye surface on healing of scratched corneas and the role of nitric oxide."
       }
     ],
-    "study_doses": [],
+    "study_doses": [
+      {
+        "value": "In a mouse colitis experiment, researchers used a fixed KPV concentration of 100 µmol/L in drinking water over eight days. Five mice per group were studied. Individual intake and a human dose cannot be calculated from that concentration.",
+        "plain": "In a mouse colitis experiment, researchers used a fixed KPV concentration of 100 µmol/L in drinking water over eight days. Five mice per group were studied. Individual intake and a human dose cannot be calculated from that concentration.",
+        "evidence_label": "animal-preclinical",
+        "source_ids": [
+          "pmid-18061177"
+        ],
+        "drafting": "editorial"
+      }
+    ],
     "escalation_schedules": [],
     "interactions": [
       {
-        "value": "Animal study, rats, 2022: KPV (Lys-Pro-Val) as a model drug was easily captured by PMSP through electrostatic interactions, thus retaining its bioactivity for a longer time under high temperature conditions.",
-        "evidence_label": "animal-preclinical",
+        "value": "Human KPV interaction risks remain unmeasured. Laboratory carrier chemistry cannot establish compatibility between injected peptides.",
+        "plain": "Human KPV interaction risks remain unmeasured. Laboratory carrier chemistry cannot establish compatibility between injected peptides.",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-35245681"
+          "kpv-fda-2026"
         ],
-        "source_excerpt": "KPV (Lys-Pro-Val) as a model drug was easily captured by PMSP through electrostatic interactions, thus retaining its bioactivity for a longer time under high temperature conditions.",
-        "drafting": "extractive",
-        "plain": "In a 2022 rat colitis study (Zhao), a hydrogel held KPV through electrical charge attraction, which kept KPV active longer at high temperature in lab tests."
-      },
-      {
-        "value": "In vitro study, humans, 2017: The diagnostic fluorescent probe bestows a specific receptor-targeted interaction with PepT1 through the KPV moiety, possessing several beneficial characteristics, such as efficient long emission, low photobleaching, negligible cytotoxicity, and high cytocompatibility in living cells.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-28349696"
-        ],
-        "source_excerpt": "The diagnostic fluorescent probe bestows a specific receptor-targeted interaction with PepT1 through the KPV moiety, possessing several beneficial characteristics, such as efficient long emission, low photobleaching, negligible cytotoxicity, and high cytocompatibility in living cells.",
-        "drafting": "extractive",
-        "plain": "In lab work with living cells (Zeng, 2017), a fluorescent probe carrying KPV bound the gut transporter PepT1 and showed bright, stable signal with negligible harm to cells."
+        "drafting": "editorial"
       }
     ],
     "exclusion_criteria": [],
     "adverse_events": [
       {
-        "value": "Animal study, mice, 2008: Furthermore, oral administration of KPV reduces the incidence of DSS- and TNBS-induced colitis indicated by a decrease in pro-inflammatory cytokine expression.",
-        "evidence_label": "animal-preclinical",
+        "value": "FDA identified no human KPV safety studies, so adverse-event frequencies by dose or route are unestablished.",
+        "plain": "FDA identified no human KPV safety studies, so adverse-event frequencies by dose or route are unestablished.",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-18061177"
+          "kpv-fda-2026"
         ],
-        "source_excerpt": "Furthermore, oral administration of KPV reduces the incidence of DSS- and TNBS-induced colitis indicated by a decrease in pro-inflammatory cytokine expression.",
-        "drafting": "extractive",
-        "plain": "In mice (Dalmasso, 2008), KPV given by mouth reduced chemically induced colitis, with lower inflammatory signals; the excerpt reports no side effects."
+        "drafting": "editorial"
       }
     ],
     "biomarkers_monitored": [
@@ -113,16 +111,6 @@
         "source_excerpt": "Specifically, treatment with 100 μg/mL KPV reduced Oil Red O staining intensity by approximately 55% and intracellular triglyceride content by approximately 38% compared with the MDI-treated group.",
         "drafting": "extractive",
         "plain": "In fat-forming cells grown in a lab (An, 2026; mouse study), KPV at 100 μg/mL reduced fat staining by about 55% and fat (triglyceride) content inside cells by about 38% against untreated controls."
-      },
-      {
-        "value": "Animal study, mice, 2023: Finally, luciferase-expressing KPV +/+ , KPV -/- , or KPV Y117L cells were implanted into the flanks of athymic mice to track cancer metastasis to the lung.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-37161053"
-        ],
-        "source_excerpt": "Finally, luciferase-expressing KPV +/+ , KPV -/- , or KPV Y117L cells were implanted into the flanks of athymic mice to track cancer metastasis to the lung.",
-        "drafting": "extractive",
-        "plain": "Background: in this 2023 mouse lung cancer study, KPV is the name of a modified vimentin protein in tumor cells, not the KPV peptide; the excerpt does not concern the peptide."
       },
       {
         "value": "Animal study, rats, 2021: Treatment with KPV@PPP_2%E hydrogel greatly improved the food intake and body weight recovery of rats with chemotherapy-induced oral mucositis.",
@@ -179,44 +167,22 @@
     ],
     "storage": [
       {
-        "value": "Animal study, mice, 2026: Using three anti-inflammatory peptides (KPV, Ac-QAW, and IRW), we demonstrated that the engineered conjugates exhibit remarkable GI stability, efficient mucus penetration, and ROS-responsive release at inflamed sites.",
-        "evidence_label": "animal-preclinical",
+        "value": "Rugiet lists tightly closed, protected storage at 20–25 °C for its compounded oral capsules unless the pharmacy label differs. Use the dispensed beyond-use date.",
+        "plain": "Rugiet lists tightly closed, protected storage at 20–25 °C for its compounded oral capsules unless the pharmacy label differs. Use the dispensed beyond-use date.",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-41533788"
+          "rugiet-kpv"
         ],
-        "source_excerpt": "Using three anti-inflammatory peptides (KPV, Ac-QAW, and IRW), we demonstrated that the engineered conjugates exhibit remarkable GI stability, efficient mucus penetration, and ROS-responsive release at inflamed sites.",
-        "drafting": "extractive",
-        "plain": "In a 2026 mouse study (Cheng), modified versions of three peptides including KPV were reported stable in the gut, crossed mucus well and released the peptide at inflamed sites."
+        "drafting": "editorial"
       },
       {
-        "value": "Animal study, mice, 2024: Herein, an anti-inflammatory peptide (lysine-proline-valine peptides, KPV) and the autophagy activator rapamycin (RAPA) are self-assembled to form new carrier-free spherical nanoparticles (NPs), which shows good stability and biosafety.",
-        "evidence_label": "animal-preclinical",
+        "value": "Precision Pharmacy instructs users of its KPV cream to follow the pharmacy label for storage. Its public handout gives no numerical temperature or shelf life.",
+        "plain": "Precision Pharmacy instructs users of its KPV cream to follow the pharmacy label for storage. Its public handout gives no numerical temperature or shelf life.",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-39252648"
+          "precision-kpv"
         ],
-        "source_excerpt": "Herein, an anti-inflammatory peptide (lysine-proline-valine peptides, KPV) and the autophagy activator rapamycin (RAPA) are self-assembled to form new carrier-free spherical nanoparticles (NPs), which shows good stability and biosafety.",
-        "drafting": "extractive",
-        "plain": "In a 2024 mouse study (Zhang), KPV and rapamycin assembled into carrier-free nanoparticles that the authors reported as stable and biologically safe."
-      },
-      {
-        "value": "Animal study, rats, 2022: KPV as a model drug was easily captured by PMSP, which provided better stability to KPV when exposed to high temperature of 50 °C.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-35245681"
-        ],
-        "source_excerpt": "KPV as a model drug was easily captured by PMSP, which provided better stability to KPV when exposed to high temperature of 50 °C.",
-        "drafting": "extractive",
-        "plain": "In lab tests from a 2022 rat colitis study (Zhao), a hydrogel captured KPV and made it more stable when exposed to 50 °C."
-      },
-      {
-        "value": "Animal study, rats, 2021: The KPV/SH-PGA hydrogel presented higher elastic modulus ( G ') than the corresponding viscous modulus ( G ″) at 0.01-10 Hz, exhibiting good mechanical stability.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-34547895"
-        ],
-        "source_excerpt": "The KPV/SH-PGA hydrogel presented higher elastic modulus ( G ') than the corresponding viscous modulus ( G ″) at 0.01-10 Hz, exhibiting good mechanical stability.",
-        "drafting": "extractive",
-        "plain": "In lab tests from a 2021 rat colitis study (Sun), the KPV hydrogel was mechanically stable across 0.01-10 Hz."
+        "drafting": "editorial"
       }
     ],
     "study_durations": [
@@ -234,11 +200,15 @@
     "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere, for any route. Sold as a research chemical and, topically, in some cosmetic products. It is not named on the WADA Prohibited List. Its status on FDA's compounding nomination lists should be checked against the live list.",
+        "value": "HHS’s October 2026 interim policy covers eligible oral and topical KPV acetate compounding under its stated conditions. KPV has no FDA-approved use.",
+        "plain": "HHS’s October 2026 interim policy covers eligible oral and topical KPV acetate compounding under its stated conditions. KPV has no FDA-approved use.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "kpv-hhs-2026",
+          "hhs-503a-2026",
+          "kpv-fda-2026"
+        ],
+        "drafting": "editorial"
       }
     ],
     "evidence_table": [
@@ -346,27 +316,6 @@
           "outcome": "Furthermore, treating by NPs revealed a notable reduction of the expressions of CD68 and CD3, restoring the expression levels of tight junction proteins (Claudin-5, Occludin-1, and ZO-1) were significantly restored, surpassing those observed in the KPV and FK506 groups. which indicated that NPs can reduce inflammation and enhance epithelial barrier integrity by decreasing the infiltration of macrophages and T-lymphocytes."
         },
         "plain": "In mice with colitis (Zhang, 2024), nanoparticles combining KPV with the drug FK506 reduced immune-cell markers and restored gut-barrier proteins more than KPV or FK506 alone."
-      },
-      {
-        "value": "Animal study, mice, 2023: KPV -/- cells have reduced glutathione peroxidase 4 (GPX4) levels, resulting in the accumulation of toxic lipid peroxides and increased ferroptosis.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-37161053"
-        ],
-        "source_excerpt": "KPV -/- cells have reduced glutathione peroxidase 4 (GPX4) levels, resulting in the accumulation of toxic lipid peroxides and increased ferroptosis.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Berr 2023",
-          "year": "2023",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "KPV -/- cells have reduced glutathione peroxidase 4 (GPX4) levels, resulting in the accumulation of toxic lipid peroxides and increased ferroptosis."
-        },
-        "plain": "Background: in this 2023 mouse lung cancer study (Berr), KPV names a modified vimentin protein in tumor cells, not the KPV peptide; those cells had lower GPX4 and more ferroptosis (a form of cell death)."
       },
       {
         "value": "Animal study, rats, 2022: Moreover, the alleviating effect of KPV on rats with TNBS-induced colitis was significantly improved by PMSP after intracolonic administration.",
@@ -537,27 +486,6 @@
         "plain": "In rabbits with scratched corneas (Bonfiglio, 2006), animals given KPV or SP eye drops had significantly smaller remaining wounds at each time point than controls."
       },
       {
-        "value": "Animal study, 1981: As the increasing shortage of monkeys is a reality, the application of an alternative cell substrate for large-scale production of Killed Poliomyelitis Vaccine (KPV) was studied.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-6785126"
-        ],
-        "source_excerpt": "As the increasing shortage of monkeys is a reality, the application of an alternative cell substrate for large-scale production of Killed Poliomyelitis Vaccine (KPV) was studied.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Montagnon 1981",
-          "year": "1981",
-          "design": "Animal study",
-          "n": null,
-          "species": "not indexed",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "As the increasing shortage of monkeys is a reality, the application of an alternative cell substrate for large-scale production of Killed Poliomyelitis Vaccine (KPV) was studied."
-        },
-        "plain": "Background: in this 1981 vaccine paper, KPV means killed poliomyelitis vaccine, not the KPV peptide; it studied cells as an alternative to monkeys for vaccine production."
-      },
-      {
         "value": "In vitro study, humans, 2025: We demonstrate the system's efficacy by preserving the anti-inflammatory activities of 5-aminosalicylic acid (5-ASA) and Lys-Pro-Val (KPV) under stomach conditions and maintaining their therapeutic effects on colonic epithelial cell migration and proliferation.",
         "evidence_label": "mechanistic-in-vitro",
         "source_ids": [
@@ -598,78 +526,32 @@
           "outcome": "In a model system, the ε-amine of Ts-Lys-OMe was reductively alkylated with a glucose derivative to afford a dihydroxylated piperidine in place of the amine."
         },
         "plain": "Background: in 2018 lab chemistry (Songok), researchers tested a way to chemically modify KPV's lysine on a model compound; the excerpt reports no biological result."
-      },
-      {
-        "value": "In vitro study, humans, 2017: As a good receptor, the oligopeptide transporter (PepT1) is overexpressed in the colonic epithelial cells of chronic ulcerative colitis, which can deliver tripeptide KPV (Lys-Pro-Val, the C-terminal sequence of α-MSH) into cytosol in the intestine.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-28349696"
-        ],
-        "source_excerpt": "As a good receptor, the oligopeptide transporter (PepT1) is overexpressed in the colonic epithelial cells of chronic ulcerative colitis, which can deliver tripeptide KPV (Lys-Pro-Val, the C-terminal sequence of α-MSH) into cytosol in the intestine.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zeng 2017",
-          "year": "2017",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background: lab work (Zeng, 2017) notes that the PepT1 transporter is overproduced in colon-lining cells in chronic ulcerative colitis and can carry KPV into cells."
-      },
-      {
-        "value": "In vitro study, 2012: On a micro-fluidic chip coupled with laser induced fluorescence (LIF) detector, the injection mode was applied to separate seven oligopeptides, namely GG, GL, RPP, KPV, VKK, WYD and YWS.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-23141346"
-        ],
-        "source_excerpt": "On a micro-fluidic chip coupled with laser induced fluorescence (LIF) detector, the injection mode was applied to separate seven oligopeptides, namely GG, GL, RPP, KPV, VKK, WYD and YWS.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Wang 2012",
-          "year": "2012",
-          "design": "In vitro study",
-          "n": null,
-          "species": "not indexed",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background: a 2012 lab method (Wang) separated seven short peptides, including KPV, on a microfluidic chip; it reports no biological effect."
       }
     ],
     "mechanism": [
       {
-        "value": "KPV is the tripeptide lysine-proline-valine, the last three amino acids of alpha-melanocyte-stimulating hormone (α-MSH 11-13). The parent hormone is best known for skin pigmentation; the fragment keeps the hormone's anti-inflammatory activity without its pigmenting or appetite effects, and it is small enough to be taken up by the intestinal peptide transporter PepT1, which is how the 2008 mouse colitis study explained an effect after oral dosing.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "In cells and animals it reduces inflammatory signalling, damping NF-κB activation and lowering interleukin-6, interleukin-1β and TNF in gut, skin and eye models. Which receptor, if any, it acts through is unsettled: it does not bind melanocortin receptors the way α-MSH does, and direct entry into cells is the leading explanation. The 2026 mouse work in this record extends the story to fat tissue in a diet-induced obesity model.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "There is no human study of KPV of any kind. The two human rows in the evidence table are experiments on human cells. Every statement about KPV's effects in people, including the gut-health claims that dominate its marketing, is an extrapolation from mice and cell cultures.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "KPV is the lysine-proline-valine ending of alpha-MSH. Laboratory and mouse studies associate its uptake with the intestinal peptide transporter PepT1. Human clinical effects remain unmeasured.",
+        "plain": "KPV is the lysine-proline-valine ending of alpha-MSH. Laboratory and mouse studies associate its uptake with the intestinal peptide transporter PepT1. Human clinical effects remain unmeasured.",
+        "evidence_label": "animal-preclinical",
+        "source_ids": [
+          "pmid-18061177"
+        ],
         "drafting": "editorial"
       }
     ],
     "reported_use": [
       {
-        "value": "KPV circulates for gut inflammation, skin conditions and general anti-inflammatory use, by mouth, by injection, as a nasal spray and as a cream. Reported effects are reduced gut symptoms and calmer skin; reported side effects are few and mostly at injection sites. None of this comes from a human study, because none exists. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.",
+        "value": "HHS documents compounded use and specifies oral and topical KPV acetate under an interim policy. Reports of use do not measure human benefits or risks.",
+        "plain": "HHS documents compounded use and specifies oral and topical KPV acetate under an interim policy. Reports of use do not measure human benefits or risks.",
         "evidence_label": "editorial",
-        "source_ids": [],
+        "source_ids": [
+          "kpv-hhs-2026",
+          "kpv-fda-2026"
+        ],
         "drafting": "editorial"
       }
-    ]
+    ],
+    "protocol": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-14",
@@ -703,12 +585,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports doses used for KPV.",
-    "No study in this record's ledger reports weight-normalized doses for KPV.",
-    "No study in this record's ledger reports dose-escalation schedules for KPV.",
-    "No study in this record's ledger reports exclusion criteria for KPV.",
-    "No randomized controlled trial of KPV is indexed in Europe PMC.",
-    "Whether any finding about KPV holds in humans is untested."
+    "Does KPV relieve symptoms or induce remission in people with inflammatory bowel disease?",
+    "What concentration of KPV reaches its target after oral dosing or skin application in people?",
+    "What adverse events and drug interactions occur with a specific route, preparation and exposure?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -716,71 +595,96 @@
   },
   "faq": [
     {
-      "question": "What is KPV peptide?",
-      "answer": "The last three amino acids of the hormone α-MSH, lysine-proline-valine. It keeps the hormone's anti-inflammatory activity and is studied in mice and cells for gut, skin and eye inflammation."
-    },
-    {
-      "question": "What does KPV do?",
-      "answer": "In mice and cell cultures it lowers inflammatory signalling and reduces chemically induced colitis. No human study has measured any effect."
-    },
-    {
-      "question": "Has KPV been tested in humans?",
-      "answer": "No. The human entries in the evidence table are cell experiments. There is no human trial, pilot or case series."
-    },
-    {
-      "question": "Is there a KPV dose?",
-      "answer": "No human dose has been studied. Figures circulate online; none has been tested, and this page does not reproduce them."
-    },
-    {
-      "question": "Can KPV be taken orally?",
-      "answer": "In mice, yes: a 2008 study found oral KPV reduced colitis, taken up by the intestinal transporter PepT1. Whether oral KPV does anything in people is unknown."
-    },
-    {
       "question": "What are the side effects of KPV?",
-      "answer": "Unknown. No human study exists. Community reports describe few effects beyond injection-site reactions."
+      "answer": "Reliable human rates of side effects have not been established. FDA found no KPV administration studies in people that could quantify the risk of a particular dose or route."
     },
     {
-      "question": "Is KPV FDA approved?",
-      "answer": "No, not for any route. It is a research chemical and, topically, a cosmetic ingredient in some products."
+      "question": "Does KPV work for gut inflammation?",
+      "answer": "It reduced measures of inflammation in mouse colitis experiments. No KPV trial identified here shows that it relieves symptoms or induces remission in people with IBD."
     },
     {
-      "question": "Does KPV affect skin colour like α-MSH?",
-      "answer": "Animal work says no: the fragment does not bind the melanocortin receptors that drive pigmentation. That has not been confirmed in people."
+      "question": "Can KPV be taken by mouth?",
+      "answer": "The interim U.S. policy includes certain compounded oral KPV acetate products. For an oral prescription, the compounder is expected to have documentation of adequate human absorption for that exact formulation. Ask the pharmacy about those data. Published KPV trials have not established a standard human dose."
     },
     {
-      "question": "Is KPV good for gut health?",
-      "answer": "In mouse colitis models it reduces inflammation. In people, untested."
+      "question": "Is there a recommended KPV injection dose?",
+      "answer": "No human injection dose was established in FDA’s review. Its KPV entry in the HHS interim policy covers only qualifying oral and topical acetate products."
     },
     {
-      "question": "KPV vs BPC-157: what is the difference?",
-      "answer": "Different origins and mechanisms: KPV is a hormone fragment acting on inflammatory signalling; BPC-157 is a gastric-protein fragment acting on nitric oxide and growth factors. BPC-157 has three uncontrolled human pilots; KPV has none."
+      "question": "What does a KPV calculator calculate?",
+      "answer": "It converts a known amount and volume into a concentration or volume. The fictional example demonstrates the units. It cannot select a human dose or verify a vial."
     },
     {
-      "question": "Is KPV banned in sport?",
-      "answer": "It is not named on the WADA Prohibited List."
+      "question": "Does KPV need to be refrigerated?",
+      "answer": "Rugiet lists 20–25 °C for its compounded capsules unless the pharmacy label differs. Precision Pharmacy says to store its cream as labeled. Check the beyond-use date on the specific prescription."
     },
     {
-      "question": "How should KPV be stored?",
-      "answer": "Powder refrigerated or frozen; solution refrigerated and used within about four weeks; capsules as labelled."
+      "question": "How long is the human KPV half-life?",
+      "answer": "A human half-life has not been measured in the clinical evidence reviewed by FDA. Mouse study endpoints cannot determine a washout period or missed-dose window in people."
     },
     {
-      "question": "What receptor does KPV act on?",
-      "answer": "Unsettled. It does not bind melanocortin receptors; direct uptake into cells via PepT1 is the leading explanation."
+      "question": "Can I combine KPV and BPC-157?",
+      "answer": "The cited studies do not establish benefit, compatibility or safety for this combination. If a prescriber proposes it, ask for evidence on the exact products, route and goal."
     },
     {
-      "question": "Is KPV in the healing stack with BPC-157, TB-500 and GHK-Cu?",
-      "answer": "Communities combine them. No study has tested any of those combinations."
-    },
-    {
-      "question": "How many KPV studies exist?",
-      "answer": "138 indexed publications, all animal and cell work; 17 primary studies are tabulated on this page."
-    },
-    {
-      "question": "Why is KPV called a gut peptide?",
-      "answer": "Because the best-known study reduced colitis in mice after oral dosing. That is one mouse study."
+      "question": "Is KPV a steroid?",
+      "answer": "KPV is a tripeptide containing lysine, proline and valine. Its parent hormone is alpha-MSH. Human KPV studies have yet to characterize changes in hormone levels or pigmentation."
     }
   ],
   "sources": [
+    {
+      "id": "kpv-fda-2026",
+      "title": "FDA · 2026 KPV free base and KPV acetate compounding review, clinical evidence and bulk stability",
+      "url": "https://www.fda.gov/media/193346/download#page=25",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "kpv-hhs-2026",
+      "title": "HHS · KPV acetate identity and eligible oral and topical routes, Appendix B",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-peptide-enforcement-discretion-appendix-b.pdf#page=5",
+      "kind": "regulatory",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "hhs-503a-2026",
+      "title": "HHS · enforcement discretion conditions for section 503A compounding using certain peptide bulk drug substances",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy-appendix-b.pdf",
+      "kind": "regulatory",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "kpv-skin-2017",
+      "title": "Human skin diffusion experiment (2017) · passive and assisted delivery of KPV in excised tissue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28343991/",
+      "kind": "peer-reviewed",
+      "published": "2017-03-24"
+    },
+    {
+      "id": "kdpt-uc",
+      "title": "Kucharzik and colleagues (2017) · ulcerative colitis trial of K(D)PT, a distinct tripeptide",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28092306/",
+      "kind": "peer-reviewed",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "rugiet-kpv",
+      "title": "Rugiet · compounded KPV capsule storage and patient information",
+      "url": "https://www.rugiet.com/important-safety/kpv",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "precision-kpv",
+      "title": "Precision Pharmacy · KPV cream pump, strength and storage instructions",
+      "url": "https://precisionmeds.com/kpv-cream/",
+      "kind": "manufacturer",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
     {
       "id": "pmid-42585803",
       "title": "KPV attenuates adipogenesis and lipid metabolism through modulation of ROS-mediated AKT/mTORC1/PPARγ signaling.",
@@ -838,13 +742,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-37161053",
-      "title": "Vimentin is required for tumor progression and metastasis in a mouse model of non-small cell lung cancer.",
-      "url": "https://europepmc.org/article/MED/37161053",
-      "published": "2023-05-09",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-35245681",
       "title": "A KPV-binding double-network hydrogel restores gut mucosal barrier in an inflamed colon.",
       "url": "https://europepmc.org/article/MED/35245681",
@@ -873,13 +770,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-28349696",
-      "title": "Peptide Receptor-Targeted Fluorescent Probe: Visualization and Discrimination between Chronic and Acute Ulcerative Colitis.",
-      "url": "https://europepmc.org/article/MED/28349696",
-      "published": "2017-04-07",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-28143741",
       "title": "Orally Targeted Delivery of Tripeptide KPV via Hyaluronic Acid-Functionalized Nanoparticles Efficiently Alleviates Ulcerative Colitis.",
       "url": "https://europepmc.org/article/MED/28143741",
@@ -891,13 +781,6 @@
       "title": "Critical role of PepT1 in promoting colitis-associated cancer and therapeutic benefits of the anti-inflammatory PepT1-mediated tripeptide KPV in a murine model.",
       "url": "https://europepmc.org/article/MED/27458604",
       "published": "2016-05-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-23141346",
-      "title": "Simultaneous analysis of seven oligopeptides in microbial fuel cell by micro-fluidic chip with reflux injection mode.",
-      "url": "https://europepmc.org/article/MED/23141346",
-      "published": "2012-08-18",
       "kind": "peer-reviewed"
     },
     {
@@ -931,7 +814,7 @@
     {
       "id": "pmid-18061177",
       "title": "PepT1-mediated tripeptide KPV uptake reduces intestinal inflammation.",
-      "url": "https://europepmc.org/article/MED/18061177",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2431115/",
       "published": "2007-10-17",
       "kind": "peer-reviewed"
     },
@@ -957,15 +840,58 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-6785126",
-      "title": "The large-scale cultivation of VERO cells in micro-carrier culture for virus vaccine production. Preliminary results for killed poliovirus vaccine.",
-      "url": "https://europepmc.org/article/MED/6785126",
-      "published": "1981-01-01",
+      "id": "pmid-28349696",
+      "title": "Peptide Receptor-Targeted Fluorescent Probe: Visualization and Discrimination between Chronic and Acute Ulcerative Colitis.",
+      "url": "https://europepmc.org/article/MED/28349696",
+      "published": "2017-04-07",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-23141346",
+      "title": "Simultaneous analysis of seven oligopeptides in microbial fuel cell by micro-fluidic chip with reflux injection mode.",
+      "url": "https://europepmc.org/article/MED/23141346",
+      "published": "2012-08-18",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "kpv-fda-bulk",
+      "title": "FDA · KPV acetate bulk ingredient certificate and reported sealed storage conditions",
+      "url": "https://www.fda.gov/media/193346/download#page=15",
+      "kind": "regulatory",
+      "published": "2026-12-02",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "kpv-community-capsules-2025",
+      "title": "u/Roroforeveer in r/Longcovidgutdysbiosis. Firsthand account of capsule strength and months of oral KPV use",
+      "url": "https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mj4e978/",
+      "published": "2025-03-22",
+      "kind": "community"
+    },
+    {
+      "id": "kpv-community-subcutaneous-2025",
+      "title": "Firsthand r/Longcovidgutdysbiosis comment on subcutaneous KPV for gut symptoms",
+      "url": "https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mb7tpjq/",
+      "published": "2025-02-06",
+      "kind": "community"
+    },
+    {
+      "id": "kpv-community-cream-2025",
+      "title": "u/Longjumping-Box-3714 in r/Biohackers. Firsthand use of a cream containing KPV, GHK-Cu and niacinamide",
+      "url": "https://www.reddit.com/r/Biohackers/comments/1oztmcx/comment/nwbto6c/",
+      "published": "2025-12-28",
+      "kind": "community"
+    },
+    {
+      "id": "kpv-community-combination-followup",
+      "title": "Follow-up from the same r/Longcovidgutdysbiosis commenter identifying concurrent BPC, TB-500 and GHK-Cu",
+      "url": "https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/nhwlpyi/",
+      "published": "2025-10-05",
+      "kind": "community"
     }
   ],
   "related": [],
-  "uniqueness_pct": 78.7,
+  "uniqueness_pct": 97.1,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1021,45 +947,179 @@
     {
       "date": "2026-11-12",
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Rebuilt the gut and skin guide with the FDA clinical review, October HHS KPV acetate policy, formulation-specific pharmacy storage and the eight-day mouse experiment. Distinguished the human K(D)PT trial from KPV and linked an accessible animal study chart. Current revision awaits editorial review."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Added source-linked reports on oral capsules, subcutaneous use and a multi-ingredient cream. The skin report gives application frequency but leaves the amount of KPV per use unknown."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "KPV in two minutes",
-      "html": "<p><strong>What it is.</strong> The three-amino-acid tail of the pigmentation hormone α-MSH, which carries the hormone's anti-inflammatory activity without its other effects.{{cite:pmid-17934097}}</p><p><strong>What the research actually shows.</strong> 138 indexed publications, all animal and cell work: colitis models in mice, skin and eye inflammation, and recently fat tissue. No human study exists. The gut-health reputation rests on a 2008 mouse study in which oral KPV reduced chemically induced colitis.{{cite:pmid-18061177}}</p><p><strong>Status.</strong> Not approved anywhere; not named on the WADA list.</p><p><strong>Where the evidence is thinnest.</strong> Everything in people: absorption, dose, effect and safety.</p>"
+      "heading": "Does KPV help gut or skin inflammation?",
+      "lede": "KPV reduced inflammation in mouse studies. FDA’s 2026 review found no published study in which people received KPV. Human benefits, side-effect rates and a treatment dose remain unknown.",
+      "html": "<ul><li><b>Gut health.</b> A mouse colitis experiment tested KPV in drinking water. Symptoms and healing in people with ulcerative colitis have yet to be established. {{cite:pmid-18061177}} {{cite:kpv-fda-2026}}</li><li><b>Skin.</b> In excised human skin, passive passage of KPV fell below the assay’s detection limit. No patient outcome was measured. {{cite:kpv-skin-2017}}</li><li><b>Access and storage.</b> A U.S. interim policy includes certain oral and topical KPV acetate products. Check the pharmacy’s label for the exact form, storage and beyond-use date. {{cite:kpv-hhs-2026}} {{cite:rugiet-kpv}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "what",
+        "assessment",
+        "card",
+        "reference-card",
+        "assessment-title"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "KPV doses in studies",
-      "lede": "Every figure here was given to mice or cells. No human dose exists.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Model</th><th scope=\"col\">Route</th><th scope=\"col\">Duration</th><th scope=\"col\">Finding</th></tr></thead><tbody><tr><td>Mouse colitis (2008)</td><td>Oral, in drinking water or gavage</td><td>Days</td><td>Reduced colitis severity; uptake via PepT1{{cite:pmid-18061177}}</td></tr><tr><td>Mouse colitis, conjugates and nanoparticles (2024 to 2026)</td><td>Oral formulations designed to reach the colon</td><td>Days</td><td>Greater colonic accumulation than free KPV; reduced inflammation{{cite:pmid-41533788}}{{cite:pmid-39211778}}</td></tr><tr><td>Mouse diet-induced obesity (2026)</td><td>Oral</td><td>Weeks</td><td>Reduced adipogenic markers{{cite:pmid-42585803}}</td></tr><tr><td>Human cell cultures</td><td>Micromolar concentrations</td><td>Hours</td><td>Reduced inflammatory signalling{{cite:pmid-22837805}}</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.</p>"
+      "id": "safety",
+      "heading": "Side effects, hormone questions and interactions",
+      "lede": "There is no reliable human side-effect rate for KPV by mouth, on skin or by injection. FDA found no human study from which to estimate common reactions or long-term risks.",
+      "html": "<table><caption>What can the evidence tell you?</caption><thead><tr><th scope=\"col\">Reader question</th><th scope=\"col\">What is known</th><th scope=\"col\">What to do with that information</th></tr></thead><tbody><tr><th scope=\"row\">Could it affect hormones or pigment?</th><td>KPV is a three-amino-acid fragment of alpha-MSH, a hormone involved in pigmentation. The two molecules differ.</td><td>Human KPV studies have yet to measure changes in skin color or hormone levels. {{cite:kpv-fda-2026}}</td></tr><tr><th scope=\"row\">Which side effects should I expect?</th><td>The FDA review found no published human KPV safety or pharmacokinetic study.</td><td>If symptoms began after using a dispensed product, keep its label and contact the prescriber or pharmacist with the product name, timing and symptoms. {{cite:kpv-fda-2026}} {{cite:rugiet-kpv}}</td></tr><tr><th scope=\"row\">Can I stack KPV with BPC-157, TB-500 or GHK-Cu?</th><td>The cited KPV research did not test this four-peptide blend or its interactions with medication.</td><td>List all ingredients for your pharmacist. The interim U.S. policy applies to qualifying single-active products. {{cite:hhs-503a-2026}} {{cite:kpv-hhs-2026}}</td></tr></tbody></table><h3>Interactions and stacking</h3><p>A transport protein carried KPV into intestinal cells in laboratory studies. That finding cannot predict whether KPV changes the effect of an IBD medicine. Evidence from an individual ingredient also cannot establish the safety of the <a href=\"/stacks/ghk-cu-kpv-bpc-157-tb-500\">KLOW combination</a>. {{cite:pmid-18061177}} {{cite:kpv-fda-2026}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions",
+        "combination",
+        "monitoring"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who KPV is discussed for, and the cautions that recur",
-      "html": "<p><strong>The interest.</strong> Inflammatory bowel conditions, eczema and psoriasis, and diffuse inflammation, because those are the mouse models with results and because oral dosing is possible.</p><ul><li><strong>Inflammatory bowel disease under treatment.</strong> Swapping or adding an untested peptide to a managed condition is the specific risk communities discuss least.</li><li><strong>Melanocortin biology.</strong> The parent hormone affects pigmentation, appetite and sexual function; KPV is reported not to, but that reassurance comes from animal work.</li><li><strong>Pregnancy, children, immune suppression.</strong> No data of any kind.</li><li><strong>Product identity.</strong> An unregulated tripeptide sold by mass; a certificate of analysis is the only check.</li></ul>"
+      "id": "approval",
+      "heading": "FDA status, KPV acetate and product purity",
+      "lede": "KPV has no FDA-approved use. The October 2026 HHS policy allows conditional enforcement discretion for certain oral and topical compounded KPV acetate products in the U.S.",
+      "html": "<table><caption>Which products fall within the interim policy?</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">U.S. regulatory position</th></tr></thead><tbody><tr><th scope=\"row\">Prescribed oral or topical KPV acetate</th><td>Eligible compounders must satisfy the policy’s conditions, including a patient-specific prescription, qualifying API certificate of analysis and a single active ingredient. For oral products, condition 8 expects documentation that the exact formulation achieves adequate absorption in people. Ask the pharmacy what human data support your capsule. {{cite:hhs-503a-2026}} {{cite:kpv-hhs-2026}}</td></tr><tr><th scope=\"row\">Injectable or nasal KPV, free base or four-peptide blend</th><td>These forms fall outside the KPV entry. The interim policy is specific to KPV acetate by mouth or on skin. {{cite:kpv-hhs-2026}}</td></tr><tr><th scope=\"row\">KPV supplement or “research grade” listing</th><td>These words do not document the product’s identity, authorized use or finished-product quality. {{cite:kpv-fda-2026}} {{cite:hhs-503a-2026}}</td></tr></tbody></table><h3>How to read a certificate of analysis (COA)</h3><p>Match the lot number and the substance name to the label. Check the tests and their limits. An identity or purity result for bulk KPV acetate does not verify the finished product’s dose, sterility or expiry. The policy specifies lot-level tests and documentation for eligible compounding. {{cite:kpv-hhs-2026}} {{cite:hhs-503a-2026}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Human evidence for gut health, skin and weight",
+      "lede": "No KPV administration trial in people was identified in FDA’s review. Human cells, excised human skin and a trial of a different tripeptide answer different questions.",
+      "html": "<table><caption>What was actually tested?</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">Model or participants</th><th scope=\"col\">What the result means</th></tr></thead><tbody><tr><th scope=\"row\">Can KPV treat colitis?</th><td>Mice with chemically induced colitis. One experiment used five mice per group.</td><td>Mice receiving KPV lost less weight on day eight. The rise in a colon inflammation marker was about 50% smaller than with the chemical alone. {{cite:pmid-18061177}}</td></tr><tr><th scope=\"row\">Does a cream cross the skin?</th><td>Excised human skin in a laboratory diffusion experiment.</td><td>With passive application, the concentration in the receiving fluid fell below the 0.01 µg/mL assay limit. This does not tell us whether a cream relieves symptoms. {{cite:kpv-skin-2017}}</td></tr><tr><th scope=\"row\">Was a related peptide tested in ulcerative colitis?</th><td>A phase 2a study gave people K(D)PT, or Lys–D-Pro–Thr.</td><td>KPV ends in valine. K(D)PT ends in threonine and has a different middle residue configuration. Its trial cannot establish a dose or outcome for KPV. {{cite:kdpt-uc}} {{cite:kpv-fda-2026}}</td></tr><tr><th scope=\"row\">Does KPV help people lose weight?</th><td>A 2026 study used fat cells and mice fed a high-fat diet.</td><td>The mice gained less weight with KPV. The study gives no estimate of weight change, duration or tolerability in people. {{cite:pmid-42585803}}</td></tr></tbody></table><h3>What do we still need to know?</h3><p>Human studies would need to measure absorption, compare symptoms with a control group and report adverse events by route. A change in a mouse colon marker cannot establish remission, relief of IBS symptoms or an effect on a person’s weight. {{cite:kpv-fda-2026}} {{cite:pmid-18061177}}</p>",
+      "legacy_anchors": [
+        "human-trials",
+        "evidence",
+        "evidence-table",
+        "trials",
+        "registrations",
+        "reported-use",
+        "open",
+        "more-findings",
+        "evmix-note"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution calculator and unit example",
+      "lede": "This tool converts known amounts and volumes. No tested human KPV starting dose or validated home injection preparation was identified. Oral capsule or cream strengths do not provide a syringe target.",
+      "html": "<p>The <a href=\"#calculator-example\">worked example</a> uses fictional inputs. A correct conversion establishes the arithmetic only. For a dispensed product, ask the pharmacy to resolve missing route or concentration information. {{cite:kpv-fda-2026}} {{cite:kpv-hhs-2026}}</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "KPV dosage chart and study schedule",
+      "lede": "No human KPV dose, escalation schedule or cycle has been established for gut or skin symptoms. The chart shows what a mouse experiment measured at one fixed concentration.",
+      "html": "<h3>As studied in mice</h3><table><caption>Drinking-water experiment in a mouse model of colitis</caption><thead><tr><th scope=\"col\">When</th><th scope=\"col\">Study exposure</th><th scope=\"col\">What researchers checked</th></tr></thead><tbody><tr><th scope=\"row\">Throughout the eight-day experiment</th><td>A fixed concentration of 100 µmol/L KPV in drinking water in the relevant groups. The design included water alone, KPV alone, colitis-inducing DSS alone, and DSS plus KPV.</td><td>Researchers tracked body weight. The concentration describes the water. It does not specify how much an individual mouse consumed. {{cite:pmid-18061177}}</td></tr><tr><th scope=\"row\">Day 8</th><td>The KPV concentration remained the same.</td><td>The DSS plus KPV group lost less weight than the DSS-only group. Colonic myeloperoxidase, an inflammation marker, showed about half the DSS-induced rise. {{cite:pmid-18061177}}</td></tr></tbody></table><figure id=\"dosage-chart-image\"><img src=\"/images/kpv-mouse-study.svg\" alt=\"Animal study only. Mice had water containing a fixed 100 micromoles of KPV per liter over eight days. The day-eight assessment included body weight and a colon inflammation marker.\" width=\"640\" height=\"286\" style=\"width:100%;max-width:640px;height:auto\"><figcaption>Exposure and assessment in the DSS mouse study. The source reports no human dose or escalation.  {{cite:pmid-18061177}} <a href=\"/images/kpv-mouse-study.svg\">Open full-size dosage chart</a>.</figcaption></figure><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p class=\"next-step\"><strong>Unverified personal accounts.</strong> These accounts cannot establish a safe or effective dose for gut or skin symptoms. Two writers also used other active ingredients, making it impossible to isolate KPV’s effects.</p><table class=\"case-table\"><caption>Community-reported KPV use by route and formulation</caption><thead><tr><th scope=\"col\">Firsthand account</th><th scope=\"col\">Amount reported and context</th></tr></thead><tbody><tr><th scope=\"row\"><strong>Community self-report · oral capsule</strong></th><td>The commenter reported starting with <strong>one 150 mcg capsule</strong>, later taking three capsules per day and using KPV for several months. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mj4e978/\">Original comment by u/Roroforeveer</a>, <time datetime=\"2025-03-22\">March 22, 2025</time>. {{cite:kpv-community-capsules-2025}}<p>The writer felt better within days. The post gives no dates for the dose changes, identifies no KPV salt and reports no measured clinical outcome.</p></td></tr><tr><th scope=\"row\"><strong>Community self-report · subcutaneous injection</strong></th><td>A different commenter reported using <strong>400 mcg daily</strong> and feeling that it helped their gut. They gave no duration or measured change in symptoms. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/Longcovidgutdysbiosis/comments/1iikbxd/comment/mb7tpjq/\">Original r/Longcovidgutdysbiosis comment</a>, <time datetime=\"2025-02-06\">February 6, 2025</time>. {{cite:kpv-community-subcutaneous-2025}}<p>In a later reply the same writer disclosed using BPC, TB-500 and GHK-Cu as well. {{cite:kpv-community-combination-followup}}</p></td></tr><tr><th scope=\"row\"><strong>Community self-report · topical combination cream</strong></th><td>The commenter reported applying the cream <strong>once daily for two weeks</strong>. They gave no KPV concentration or amount per application. <a target=\"_blank\" rel=\"nofollow noopener noreferrer\" href=\"https://www.reddit.com/r/Biohackers/comments/1oztmcx/comment/nwbto6c/\">Original comment by u/Longjumping-Box-3714</a>, <time datetime=\"2025-12-28\">December 28, 2025</time>. {{cite:kpv-community-cream-2025}}<p>The cream also contained GHK-Cu and niacinamide. The author had previously used tacrolimus and reported less redness. This does not establish an amount or benefit for KPV alone.</p></td></tr></tbody></table><p><strong>How much KPV was in the cream?</strong> No traceable personal report reviewed here gave the quantity applied from a single-ingredient KPV cream. Precision Pharmacy lists the concentration of its own product and directs patients to their dispensing label. {{cite:precision-kpv}}</p></aside>",
+      "legacy_anchors": [
+        "dosage-chart",
+        "duration",
+        "escalation",
+        "doses",
+        "dose-figure"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Oral capsules, topical cream and reconstitution",
+      "lede": "Identify the finished product before looking up instructions. A capsule, a pump cream and a laboratory powder have different routes, concentrations and handling needs.",
+      "html": "<table><caption>Which product do you have?</caption><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">What the label tells you</th><th scope=\"col\">Practical next step</th></tr></thead><tbody><tr><th scope=\"row\">Compounded oral capsule</th><td>A capsule is already prepared for oral use. The strength and beyond-use date belong to that prescription.</td><td>Check the pharmacy name, strength, directions and discard date on the container. Ask the dispensing pharmacy if they disagree with its information sheet. {{cite:rugiet-kpv}}</td></tr><tr><th scope=\"row\">Compounded topical pump</th><td>Precision Pharmacy describes a 15 mg/mL KPV cream in a pump. That is a concentration, not the measured amount per pump.</td><td>Use the dispensed directions for the site and quantity. A pump volume or dose cannot be read from mg/mL alone. {{cite:precision-kpv}}</td></tr><tr><th scope=\"row\">Powder or injectable vial</th><td>The FDA evidence review did not establish a home injection product, compatible diluent, sterile handling period or personal dose.</td><td>A generic calculator cannot verify the vial or establish a preparation method. Ask a pharmacist to identify any product represented as a prescription. {{cite:kpv-fda-2026}} {{cite:kpv-hhs-2026}}</td></tr><tr><th scope=\"row\">Nasal spray</th><td>The HHS entry specifies oral and topical acetate. Human nasal dose and delivery performance remain unverified.</td><td>Do not apply a capsule or cream label to a nasal spray. {{cite:kpv-hhs-2026}} {{cite:kpv-fda-2026}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "recon",
+        "method-recon",
+        "method-equipment",
+        "routes"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage and shelf life by KPV product",
+      "lede": "Rugiet lists room-temperature storage for its compounded oral capsules. Precision Pharmacy directs users to their dispensed cream label. Neither sheet gives a universal number of days to keep KPV.",
+      "html": "<table><caption>Where to find the temperature and discard date</caption><thead><tr><th scope=\"col\">Product or state</th><th scope=\"col\">Verified storage</th><th scope=\"col\">Shelf life or after opening</th></tr></thead><tbody><tr><th scope=\"row\">Rugiet compounded KPV capsules</th><td>20–25 °C (68–77 °F), tightly closed and protected from moisture, heat and light unless the dispensing label differs.</td><td>Use the pharmacy’s dated label. The public information sheet gives no numerical beyond-use period. {{cite:rugiet-kpv}}</td></tr><tr><th scope=\"row\">Precision Pharmacy compounded KPV cream, 15 mg/mL pump</th><td>The pharmacy specifies storage as labeled. Its public handout gives no numerical temperature.</td><td>Check the dispensed label for the beyond-use date. The handout does not establish a fixed period after the first pump. {{cite:precision-kpv}}</td></tr><tr><th scope=\"row\">Raw KPV acetate, sealed lot in FDA review</th><td>A submitted certificate specified 2–8 °C for that raw material. This is a lot-specific bulk ingredient condition.</td><td>It does not set an expiry date or a refrigeration rule for a finished capsule, cream or vial. {{cite:kpv-fda-bulk}}</td></tr><tr><th scope=\"row\">Nasal, injectable or reconstituted retail vial</th><td>No authoritative finished-product instructions were identified for these formats. The HHS entry covers specific oral and topical acetate products.</td><td>A powder’s refrigerator temperature cannot supply the sterility or discard date of a mixed liquid. {{cite:kpv-fda-2026}} {{cite:kpv-hhs-2026}}</td></tr></tbody></table><p>If the package arrived hot, lost its label or has a different expiry on the outer box, keep the lot number and contact the dispensing pharmacy before using it. {{cite:rugiet-kpv}} {{cite:precision-kpv}}</p>",
+      "legacy_anchors": [
+        "storage-guide",
+        "handling"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who needs individual advice",
+      "lede": "The main gut experiments involved mice. Skin diffusion experiments used excised tissue. Neither study selected patients for treatment or established eligibility for KPV.",
+      "html": "<ul><li><b>People with ulcerative colitis or Crohn’s disease.</b> The human K(D)PT study tested a different peptide. Discuss persistent symptoms and existing treatment with your IBD team. {{cite:kdpt-uc}} {{cite:kpv-fda-2026}}</li><li><b>People using a compounded product.</b> Tell the prescriber about medicines, allergies and other products. Ask which symptom the prescription is intended to treat and when to reassess. {{cite:rugiet-kpv}}</li><li><b>Pregnancy, breastfeeding or children.</b> Human KPV safety and an age-specific dose remain unestablished in the FDA review. Bring the product label to the responsible clinician. {{cite:kpv-fda-2026}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusions",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "How KPV affected gut inflammation in experiments",
+      "lede": "KPV stands for lysine, proline and valine, the last three amino acids in alpha-MSH. Researchers studied whether a small-peptide transporter could bring KPV into inflamed intestinal cells.",
+      "html": "<p>Dalmasso and colleagues observed uptake through PepT1 in laboratory cells and changes in inflammatory signals. In mouse colitis, KPV in drinking water reduced some markers of tissue inflammation. Absorption, effective exposure and symptom relief in people remain unmeasured. {{cite:pmid-18061177}} {{cite:kpv-fda-2026}}</p><h3>What do the technical terms mean?</h3><dl><dt>PepT1</dt><dd>A transport protein that carries some short peptides into cells. {{cite:pmid-18061177}}</dd><dt>Myeloperoxidase (MPO)</dt><dd>An enzyme researchers measured as a marker of inflammatory cell activity in colon tissue. {{cite:pmid-18061177}}</dd><dt>Beyond-use date</dt><dd>The date the dispensing pharmacy gives for discarding a specific compounded preparation. {{cite:rugiet-kpv}}</dd></dl>",
+      "legacy_anchors": []
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>In mice, colitis scores change over days of dosing.{{cite:pmid-18061177}} Nothing has been measured in people over any period, and the reports of gut symptom change over weeks that circulate are uncontrolled self-report for conditions that fluctuate on their own.</p>"
+      "heading": "Onset, study duration and half-life",
+      "lede": "We do not know how soon someone would feel an effect from KPV or how long it stays in the human body. Animal assessments on particular days cannot supply either estimate.",
+      "html": "<table><caption>Which time points have been measured?</caption><thead><tr><th scope=\"col\">Study or question</th><th scope=\"col\">Actual observation</th><th scope=\"col\">What remains unknown</th></tr></thead><tbody><tr><th scope=\"row\">DSS mouse colitis experiment</th><td>Researchers assessed body weight over eight days and colon inflammation at the day-eight endpoint.</td><td>This was the length of the experiment. It does not establish a course for people. {{cite:pmid-18061177}}</td></tr><tr><th scope=\"row\">A separate TNBS mouse colitis experiment</th><td>KPV-treated mice lost less weight on days 1 and 2 than mice receiving TNBS alone.</td><td>This shorter experiment used a different model. Those two days cannot be combined with the eight-day experiment to create a schedule. {{cite:pmid-18061177}}</td></tr><tr><th scope=\"row\">Human half-life or time to relief</th><td>FDA reported no clinical KPV pharmacokinetic data.</td><td>No numerical human half-life, onset, washout or missed-dose interval can be inferred. {{cite:kpv-fda-2026}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "timelines",
+        "biomarkers",
+        "durations"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>Powder refrigerated or frozen away from light; reconstituted solution refrigerated and used within about four weeks; capsules as labelled. Discard cloudy or discoloured solution.</p>"
+      "id": "troubleshooting",
+      "heading": "Missed doses, irritation and unclear labels",
+      "lede": "Your pharmacy can look up the product lot, labeled directions and beyond-use date. Have the container, route and strength ready when you contact it.",
+      "html": "<ol><li><b>Missed a prescribed dose?</b> Rugiet tells patients who miss a dose of its compounded KPV capsules to contact their pharmacist and to avoid doubling the dose. Check the instructions for your own dispensed product.  {{cite:rugiet-kpv}}  {{cite:kpv-fda-2026}}</li><li><b>A cream caused a reaction?</b> Contact the prescriber or pharmacist with the site, timing, product name and other skin products used. The public compounding sheet cannot predict an individual reaction.  {{cite:precision-kpv}}  {{cite:kpv-fda-2026}}</li><li><b>A vial lists only a mass or purity percentage?</b> Those values do not identify a human dose, diluent or safe shelf life. Check the exact identity, route and label with a pharmacist.  {{cite:kpv-hhs-2026}}  {{cite:kpv-fda-2026}}</li></ol>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how KPV is discussed",
-      "html": "<ul><li><strong>Reading the 2008 mouse study as a human gut trial.</strong> It is the origin of the oral-dosing idea and it was in mice.{{cite:pmid-18061177}}</li><li><strong>Calling it a melanocortin agonist.</strong> It does not bind those receptors; that is the point of the fragment.</li><li><strong>Treating \"anti-inflammatory\" as a clinical outcome.</strong> Lower cytokines in a dish or a mouse is a mechanism, not a result in a person.</li><li><strong>Assuming the <a href=\"/stacks/ghk-cu-kpv-bpc-157-tb-500\">four-peptide healing stack</a> was studied.</strong> None of its combinations has been.</li></ul>"
+      "id": "comparisons",
+      "heading": "KPV vs K(D)PT, BPC-157 and peptide blends",
+      "lede": "Start with the molecule and route. K(D)PT has human ulcerative colitis trial data. KPV has human cell and excised-skin findings and animal treatment studies. Those records answer different questions.",
+      "html": "<table><caption>Which evidence applies to which product?</caption><thead><tr><th scope=\"col\">Comparison</th><th scope=\"col\">What was tested</th><th scope=\"col\">How to read the result</th></tr></thead><tbody><tr><th scope=\"row\">KPV vs K(D)PT</th><td>KPV is Lys–Pro–Val. The human UC trial used Lys–D-Pro–Thr.</td><td>The clinical results and doses in that trial belong to K(D)PT. {{cite:kdpt-uc}} {{cite:kpv-fda-2026}}</td></tr><tr><th scope=\"row\">Oral KPV vs topical KPV</th><td>An oral mouse study measured colon inflammation. A human skin-tissue experiment measured passive transfer.</td><td>These data cannot rank benefits for living patients or establish equivalent oral and topical doses. {{cite:pmid-18061177}} {{cite:kpv-skin-2017}}</td></tr><tr><th scope=\"row\">KPV vs <a href=\"/compounds/bpc-157\">BPC-157</a>, <a href=\"/compounds/tb-500\">TB-500</a> or <a href=\"/compounds/ghk-cu\">GHK-Cu</a></th><td>The cited KPV studies did not compare these agents head-to-head or test a combined treatment.</td><td>For evidence on the marketed four-ingredient blend, see the <a href=\"/stacks/ghk-cu-kpv-bpc-157-tb-500\">KLOW comparison</a>. A shared marketed goal does not establish compatibility. {{cite:pmid-18061177}} {{cite:kpv-fda-2026}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "KPV vs BPC-157, TB-500 and GHK-Cu",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Mechanism (proposed)</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td>KPV</td><td>α-MSH fragment; anti-inflammatory, receptor unclear</td><td>None</td><td>Not approved</td></tr><tr><td>BPC-157</td><td>Gastric-protein fragment; nitric oxide, growth factors</td><td>3 uncontrolled pilots</td><td>Not approved; FDA compounding Category 2; WADA S0</td></tr><tr><td>TB-500</td><td>Thymosin β4 fragment; actin binding</td><td>Trials of the parent protein</td><td>Not approved; WADA S2</td></tr><tr><td>GHK-Cu</td><td>Copper tripeptide; collagen, gene expression</td><td>Topical trials</td><td>Cosmetic ingredient; not a drug</td></tr></tbody></table></div></div><p>Class records: <a href=\"/compounds/bpc-157\">BPC-157</a>, <a href=\"/compounds/tb-500\">TB-500</a>, <a href=\"/compounds/ghk-cu\">GHK-Cu</a>; the <a href=\"/compounds#repair-and-anti-inflammatory\">repair and anti-inflammatory class page</a> lists them together.</p>"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-04.1"
 }

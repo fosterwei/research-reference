@@ -11,7 +11,7 @@
   "scope": "Informational intent only.",
   "thin_serp": false,
   "note": "Head demand 57,086 + 39,227 clickstream/month across the two spellings at KD 19. 'wolverine stack' (7,428 clickstream, 27,100 Ads) is the largest non-head query and belongs to the stack page. Google Ads returns 0 for almost every term, as with ipamorelin; clickstream is the instrument. Stage 1 cost: $0.03.",
-  "h1": "BPC-157: dosing in studies, side effects, the Wolverine stack and what the research shows",
+  "h1": "BPC-157 for Injury Recovery, Dosage and Side Effects",
   "queries": [
     {
       "query": "bpc 157",
@@ -23,8 +23,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What BPC-157 is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does BPC-157 help injuries heal?",
+      "boundary": "BPC-157 is an experimental 15-amino-acid peptide. In one knee-pain study, 11 of 12 people who received BPC-157 alone reported improvement. The study had no control group and did not measure tendon repair. {{cite:pmid-34324435}}"
     },
     {
       "query": "bpc-157",
@@ -36,8 +37,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What BPC-157 is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does BPC-157 help injuries heal?",
+      "boundary": "BPC-157 is an experimental 15-amino-acid peptide. In one knee-pain study, 11 of 12 people who received BPC-157 alone reported improvement. The study had no control group and did not measure tendon repair. {{cite:pmid-34324435}}"
     },
     {
       "query": "wolverine stack",
@@ -49,8 +51,8 @@
       },
       "intent": "informational",
       "policy": "redirect",
-      "section": "combination",
-      "heading": "The Wolverine stack: BPC-157 with TB-500",
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking",
       "target": "/stacks/bpc-157-tb-500",
       "note": "Highest non-head demand in the set (7,428 clickstream, 27,100 Ads). Lands on the stack page, whose title now names it."
     },
@@ -64,8 +66,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What BPC-157 is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does BPC-157 help injuries heal?",
+      "boundary": "BPC-157 is an experimental 15-amino-acid peptide. In one knee-pain study, 11 of 12 people who received BPC-157 alone reported improvement. The study had no control group and did not measure tendon repair. {{cite:pmid-34324435}}"
     },
     {
       "query": "bpc-157 dosage",
@@ -77,9 +80,9 @@
       },
       "intent": "informational",
       "policy": "answer",
-      "section": "protocol",
-      "heading": "BPC-157 dosing: what the human studies gave",
-      "boundary": "These are doses studies administered, almost all in rats, plus a two-person intravenous safety pilot. No trial has established a BPC-157 dose for any use in people; the 200 to 500 microgram figures that circulate come from communities and clinics."
+      "section": "dosage",
+      "heading": "BPC-157 dosage chart and study schedule",
+      "boundary": "There is no FDA-approved starting dose, titration or weekly cycle. This chart follows the same two adults in an IV safety pilot. It cannot establish a dose for an injury, an oral capsule or a subcutaneous injection. {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 side effects",
@@ -91,8 +94,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects have been reported?"
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking"
     },
     {
       "query": "bpc-157 tb-500",
@@ -104,8 +107,8 @@
       },
       "intent": "informational",
       "policy": "redirect",
-      "section": "combination",
-      "heading": "The Wolverine stack: BPC-157 with TB-500",
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking",
       "target": "/stacks/bpc-157-tb-500"
     },
     {
@@ -118,8 +121,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "boundary": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}",
+      "anchor": "community-reported-dosage"
     },
     {
       "query": "bpc-157 vs tb-500",
@@ -131,9 +136,10 @@
       },
       "intent": "informational",
       "policy": "redirect",
-      "section": "compare",
-      "heading": "Other compounds in its class",
-      "target": "/compare/bpc-157-vs-tb-500"
+      "section": "comparisons",
+      "heading": "BPC-157 compared with TB-500 and other forms",
+      "target": "/compare/bpc-157-vs-tb-500",
+      "boundary": "No head-to-head human study in these sources establishes that BPC-157 or TB-500 speeds recovery from a tendon injury. Compare the exact substance, route and outcome researchers measured. {{cite:pmid-34324435}} {{cite:pmid-42542926}} {{cite:hhs-503a-peptides-2026}}"
     },
     {
       "query": "what is bpc-157",
@@ -145,8 +151,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What BPC-157 is and how it acts"
+      "section": "quick-answer",
+      "heading": "Does BPC-157 help injuries heal?",
+      "boundary": "BPC-157 is an experimental 15-amino-acid peptide. In one knee-pain study, 11 of 12 people who received BPC-157 alone reported improvement. The study had no control group and did not measure tendon repair. {{cite:pmid-34324435}}"
     },
     {
       "query": "bpc-157 benefits",
@@ -158,9 +165,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Reported outcomes, not benefits. Of 228 indexed publications, none is a randomized trial; the three human studies are small, uncontrolled pilots from one clinic. What follows is what was measured, mostly in rats."
+      "section": "clinical-evidence",
+      "heading": "Human research on injuries and gut health",
+      "boundary": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 before and after",
@@ -172,8 +179,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the literature"
+      "section": "clinical-evidence",
+      "heading": "Human research on injuries and gut health",
+      "boundary": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 oral",
@@ -185,8 +193,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "routes_studied",
-      "heading": "Oral or injected: what routes studies used"
+      "section": "reconstitution",
+      "heading": "Product formats and reconstitution",
+      "boundary": "Check the exact product and route before using preparation information. The published IV and knee procedures cannot establish a home dilution or syringe setting for a vial bought online. {{cite:pmid-34324435}} {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 oral vs injection",
@@ -198,8 +207,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "routes_studied",
-      "heading": "Oral or injected: what routes studies used"
+      "section": "reconstitution",
+      "heading": "Product formats and reconstitution",
+      "boundary": "Check the exact product and route before using preparation information. The published IV and knee procedures cannot establish a home dilution or syringe setting for a vial bought online. {{cite:pmid-34324435}} {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 cancer",
@@ -211,8 +221,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "who",
-      "heading": "Who BPC-157 is discussed for, and the cautions that recur"
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking"
     },
     {
       "query": "bpc-157 half life",
@@ -225,8 +235,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "How long is BPC-157's half-life?",
-      "answer": "No indexed study reports a half-life for BPC-157 in people. The 2025 intravenous pilot reported plasma levels returning to baseline within 24 hours after infusion in two adults, which bounds it but does not measure it. Community claims of a four-hour half-life have no published source."
+      "heading": "What is the human half-life of BPC-157?",
+      "answer": "The IV safety pilot did not establish a reliable human half-life for injected or oral BPC-157. The registered oral trial has no posted results to answer the question. {{cite:pmid-40131143}} {{cite:nct02637284}}"
     },
     {
       "query": "bpc-157 fda ban",
@@ -238,8 +248,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Is BPC-157 approved, banned or restricted?"
+      "section": "approval",
+      "heading": "FDA status, WADA and product purity",
+      "boundary": "No BPC-157 product has FDA approval. On October 30, 2026, HHS announced an interim policy for certain patient-specific compounded products. Athletes remain subject to WADA’s separate prohibition. {{cite:fr-503a-2026}} {{cite:hhs-503a-peptides-2026}} {{cite:wada-2026-s0}}"
     },
     {
       "query": "bpc-157 mechanism of action",
@@ -252,7 +263,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How BPC-157 is thought to work"
+      "heading": "How could BPC-157 affect tissue repair?"
     },
     {
       "query": "bpc-157 and tb-500 dosage",
@@ -264,8 +275,8 @@
       },
       "intent": "informational",
       "policy": "redirect",
-      "section": "combination",
-      "heading": "The Wolverine stack: BPC-157 with TB-500",
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking",
       "target": "/stacks/bpc-157-tb-500"
     },
     {
@@ -278,8 +289,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "human-trials",
-      "heading": "What the human studies actually are"
+      "section": "clinical-evidence",
+      "heading": "Human research on injuries and gut health",
+      "boundary": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 results",
@@ -291,8 +303,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the studies find?"
+      "section": "clinical-evidence",
+      "heading": "Human research on injuries and gut health",
+      "boundary": "The knee study asked whether pain improved. It did not show that tissue healed faster. Human results for bladder pain, gut symptoms and injury recovery need to be read separately. {{cite:pmid-34324435}} {{cite:pmid-39325560}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 safety",
@@ -304,8 +317,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "who",
-      "heading": "Who BPC-157 is discussed for, and the cautions that recur"
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking"
     },
     {
       "query": "is bpc-157 fda approved",
@@ -317,8 +330,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Is BPC-157 approved, banned or restricted?"
+      "section": "approval",
+      "heading": "FDA status, WADA and product purity",
+      "boundary": "No BPC-157 product has FDA approval. On October 30, 2026, HHS announced an interim policy for certain patient-specific compounded products. Athletes remain subject to WADA’s separate prohibition. {{cite:fr-503a-2026}} {{cite:hhs-503a-peptides-2026}} {{cite:wada-2026-s0}}"
     },
     {
       "query": "how does bpc-157 work",
@@ -331,7 +345,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How BPC-157 is thought to work"
+      "heading": "How could BPC-157 affect tissue repair?"
     },
     {
       "query": "bpc-157 cycle length",
@@ -343,9 +357,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "study_durations",
-      "heading": "How long did studies run?",
-      "boundary": "A study's duration is how long the experiment ran, in rats for the most part. It is not a course length for people, and none has been tested."
+      "section": "dosage",
+      "heading": "BPC-157 dosage chart and study schedule",
+      "boundary": "There is no FDA-approved starting dose, titration or weekly cycle. This chart follows the same two adults in an IV safety pilot. It cannot establish a dose for an injury, an oral capsule or a subcutaneous injection. {{cite:pmid-40131143}} {{cite:fda-bpc-assessment}}"
     },
     {
       "query": "bpc-157 how long to work",
@@ -358,7 +372,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What happens after a dose, and what people report over weeks"
+      "heading": "Recovery timeline and monitoring",
+      "boundary": "The IV pilot ended on day 3. The knee series collected later pain reports without a comparison group. Neither supplies a week when an injured tendon should heal or an athlete should return to sport. {{cite:pmid-40131143}} {{cite:pmid-34324435}}"
     },
     {
       "query": "bpc-157 blood pressure",
@@ -370,8 +385,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "biomarkers_monitored",
-      "heading": "What studies measured: blood pressure, nitric oxide, healing markers"
+      "section": "safety",
+      "heading": "Side effects, interactions and stacking"
     }
   ],
   "competitors": [
@@ -405,51 +420,66 @@
     }
   ],
   "serp_format_rewarded": "Long-form explainer resolving safety and status early; authority pages (USADA, OPSS) rank alongside vendors and clinics, which means an evidence-first page fits the SERP.",
-  "information_gain": "The only page on this SERP that shows the 228-publication literature as data: 25 primary studies tabulated with design, species, dose, route and outcome, each linked to its source, and the count that no competitor states as a measurement: zero randomized trials, three uncontrolled human pilots from one clinic totalling about 26 people, and an evidence base that is otherwise rats. It separates study doses from the 200 to 500 microgram figures that circulate, quotes USADA verbatim on the S0 prohibition, and answers the Wolverine-stack question with the one animal study that actually tested the pair.",
+  "information_gain": "Separates reported knee-pain relief from actual tissue-healing evidence, plots days in the two-person IV study, distinguishes thymosin beta-4 from TB-500, and explains the October 2026 HHS policy, WADA rules and product-specific storage.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
-    "timeline",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
+    "dosage",
     "reconstitution",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "storage",
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
+  "suppress": [],
+  "open_actions": [],
+  "updated": "2026-12-02",
+  "sources_checked": [
+    "pmid-34324435",
+    "pmid-39325560",
+    "nct07437547",
+    "nct02637284",
+    "fda-bpc-assessment",
+    "hhs-503a-peptides-2026",
+    "fr-503a-2026",
+    "wada-2026-s0",
+    "fda-bpc-safety",
+    "pmid-40131143",
+    "pmid-42542926"
   ],
-  "open_actions": [
-    "Add the 2024 interstitial-cystitis pilot (Lee, Walker, Ayadi; 12 women) and the 2021 knee case series (Lee, Padgett) to the ledger if Europe PMC indexes them; the 2021 paper is in Alternative Therapies in Health and Medicine and may not be MEDLINE-indexed.",
-    "Add the FDA 503A Category 2 listing (September 2023) as a source with a verbatim excerpt when fetchable.",
-    "OPSS article was unreachable on 2026-09-24; it duplicates the USADA statements and can be added as a second regulatory source."
-  ]
+  "community_dose_review": {
+    "checked": "2026-12-04",
+    "routes": [
+      {
+        "route": "Oral tablet in the registry and oral products used for injuries",
+        "official_sources": [
+          "nct02637284",
+          "fda-bpc-assessment"
+        ],
+        "community_sources": [
+          "bpc-community-oral-experience-2025"
+        ],
+        "finding": "The oral registry specifies tablets in planned cohorts but has no posted clinical results. The commercial product account gives an oral amount and duration, changes products and reports other treatment. The finished oral form and actual content were not independently established."
+      },
+      {
+        "route": "Subcutaneous hamstring trial and unsupervised subcutaneous use",
+        "official_sources": [
+          "nct07437547",
+          "pmid-40131143",
+          "hhs-503a-peptides-2026"
+        ],
+        "community_sources": [
+          "bpc-community-injection-log-2024"
+        ],
+        "finding": "The registry gives daily injections for 14 days by study staff without an amount or results. The two-person IV pilot is a different route. The first-person log documents individual, variable exposures and subjective symptoms, not a therapeutic schedule."
+      }
+    ]
+  }
 }

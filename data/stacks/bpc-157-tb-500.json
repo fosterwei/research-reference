@@ -3,7 +3,7 @@
   "title": "BPC-157 + TB-500, the Wolverine stack",
   "slug": "bpc-157-tb-500",
   "status": "draft",
-  "summary": "The Wolverine stack is the community name for BPC-157 combined with TB-500, two peptides discussed for soft-tissue healing. BPC-157's evidence is animal work plus three uncontrolled human pilots; TB-500 is a fragment of thymosin beta-4, whose parent molecule has been in human trials. A stack cannot carry a stronger evidence tier than its weakest component, which here is observational human. Three indexed publications mention both compounds, and one of them, a 2026 rat study of Achilles tendon healing, actually tested the pair; that is the entire combination evidence. The doses that circulate, 250 to 500 micrograms of BPC-157 once or twice daily with 2 to 2.5 milligrams of TB-500 twice weekly, have not been tested for any outcome and are reported here so a reader knows their origin.",
+  "summary": "The Wolverine stack pairs BPC-157 with TB-500 for injury recovery. A rat study tested supplier-labeled TB-500 and BPC-157 after tendon repair. The supplier material’s sequence was unverified. A small human knee series used a product called thymosin beta-4. Neither source establishes human benefit or dosing for the seven-residue fragment in this combination.",
   "seo": {
     "title": "Wolverine Stack (BPC-157 + TB-500): Evidence & Study Doses",
     "description": "The Wolverine stack, BPC-157 with TB-500: each component's evidence, the one animal study that tested the pair, the doses that circulate, and what is unshown."
@@ -18,7 +18,7 @@
         ],
         "source_excerpt": "This study aims to evaluate the effects of BPC-157, synthetic thymosin beta-4 (TB-500), and their combination on Achilles tendon healing using biomechanical, histopathological, histochemical, and immunohistochemical analyses in a rat model.",
         "drafting": "extractive",
-        "plain": "A 2026 study in rats set out to compare BPC-157, TB-500 (synthetic thymosin beta-4) and the two combined on Achilles tendon healing, using strength testing and tissue analysis; this sentence states the aim, not results."
+        "plain": "A rat Achilles study evaluated BPC-157 and supplier-labeled TB-500, alone or together. The published Methods do not identify the TB-500 sequence."
       },
       {
         "value": "Animal study, rats, 2026: To summarize existing peer-reviewed data on 6 emerging peptides (BPC-157, thymosin beta-4 or TB-500, CJC-1295, MK-677, ipamorelin, and GHK-Cu [copper peptide]) for musculoskeletal recovery and enhancement in animal and human models.",
@@ -46,7 +46,7 @@
     {
       "id": "pmid-42542926",
       "title": "Effects of BPC-157 and TB-500 on Achilles tendon healing in rats: A histopathological and biomechanical study.",
-      "url": "https://europepmc.org/article/MED/42542926",
+      "url": "https://jointdrs.org/full-text/1851",
       "published": "2026-07-23",
       "kind": "peer-reviewed"
     },
@@ -63,6 +63,34 @@
       "url": "https://europepmc.org/article/MED/34324435",
       "published": "2021-07-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "nct07487363",
+      "title": "ClinicalTrials.gov NCT07487363 — sponsor’s public cardiovascular example, without verified enrollment or results",
+      "url": "https://clinicaltrials.gov/study/NCT07487363",
+      "kind": "clinical-registry",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "tb500-hhs-appendix",
+      "title": "HHS interim policy Appendix B — TB-500 identity and permitted formulations",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-peptide-enforcement-discretion-appendix-b.pdf#page=2",
+      "kind": "regulatory",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "tb500-fda-briefing",
+      "title": "FDA review of TB-500 free base and acetate for compounding",
+      "url": "https://www.fda.gov/media/193349/download",
+      "kind": "regulatory",
+      "published": "2026-05-15"
+    },
+    {
+      "id": "tb500-wada",
+      "title": "WADA 2026 Prohibited List — S2.3 includes TB-500",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+      "kind": "regulatory",
+      "published": "2026-01-01"
     }
   ],
   "related": [
@@ -76,7 +104,7 @@
     },
     {
       "question": "Has the BPC-157 and TB-500 combination been studied?",
-      "answer": "Once, in rats: a 2026 study of Achilles tendon healing tested each compound and the pair. No human study has tested the combination."
+      "answer": "In a 2026 rat Achilles study, median breaking load was 37.41 N with the material labeled TB-500, 26.91 N with vehicle and 34.54 N with both compounds. Four tendons per group underwent strength testing. The authors did not report the sequence of their supplier’s material. No published human study shows that BPC-157 with the verified seven-amino-acid TB-500 fragment improves healing. A knee clinic described four patients who received BPC-157 with a product called thymosin beta-4, without identifying its sequence."
     },
     {
       "question": "What Wolverine stack doses circulate?",
@@ -84,7 +112,7 @@
     },
     {
       "question": "Is the Wolverine stack legal or allowed in sport?",
-      "answer": "BPC-157 is prohibited under WADA category S0 and TB-500 under S2, both at all times. Neither is an approved medicine."
+      "answer": "HHS describes conditional enforcement discretion for certain individual compounded products, subject to the policy and the exact ingredient, route and prescription. The policy does not cover this blend. WADA prohibits BPC-157 and TB-500 at all times."
     },
     {
       "question": "Why combine a gastric peptide fragment with a thymosin fragment?",
@@ -92,8 +120,8 @@
     }
   ],
   "open_questions": [
-    "Whether the combination outperforms either compound alone, in any species, has not been tested.",
-    "No human study of the combination exists, and none is registered.",
+    "Would combining BPC-157 with the sequence-confirmed fragment improve human tendon healing over either compound alone?",
+    "What are the side effects of the exact combination in humans?",
     "Whether injected TB-500 fragments behave like the thymosin β4 used in human eye and wound trials is unknown."
   ],
   "review": {
@@ -140,6 +168,10 @@
     {
       "date": "2026-11-08",
       "change": "Added 5 numbered citation marks to the written sections, each linking a stated finding to the paper it comes from. Sentences that are the page's own reasoning, general background or regulatory status remain unmarked."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Distinguished the seven-residue TB-500 fragment from full-length thymosin and clarified which supplier material was used in the rat tendon study. This correction awaits editorial review."
     }
   ],
   "components": [
@@ -150,13 +182,15 @@
     {
       "id": "quick-answer",
       "heading": "The Wolverine stack in two minutes",
-      "html": "<p><strong>What it is.</strong> BPC-157, a fragment of a gastric-juice protein, combined with TB-500, a fragment of thymosin beta-4. Named in fitness communities after the comic-book character who heals instantly. It is a community construct; no clinic, trial or regulator defined it.</p><p><strong>What has been tested.</strong> One study, in rats, in 2026: BPC-157 and TB-500 alone and together on Achilles tendon healing, with higher load-to-failure in treated groups than controls.{{cite:pmid-42542926}} In people there is one retrospective chart review with no control group: 17 patients at a single clinic given knee injections of BPC-157, alone or with thymosin beta-4.{{cite:pmid-34324435}} That is the whole of the combination evidence.</p><p><strong>What circulates.</strong> 250 to 500 micrograms of BPC-157 once or twice daily near the injury, plus 2 to 2.5 milligrams of TB-500 twice weekly, for four to six weeks. These figures come from forums and clinic pages, not studies.</p><p><strong>Status.</strong> Neither compound is approved anywhere. BPC-157 is prohibited in sport under WADA S0 and TB-500 under S2, both at all times.</p>"
+      "html": "<p><strong>What is the Wolverine stack?</strong> A community name for BPC-157 combined with TB-500 for injury recovery.</p><p><strong>What happened in the tendon experiment?</strong> In a 2026 rat Achilles study, median breaking load was 37.41 N with the material labeled TB-500, 26.91 N with vehicle and 34.54 N with both compounds. Four tendons per group underwent strength testing. The authors did not report the sequence of their supplier’s material.{{cite:pmid-42542926}}</p><p><strong>What was studied in people?</strong> No published human study shows that BPC-157 with the verified seven-amino-acid TB-500 fragment improves healing. A knee clinic described four patients who received BPC-157 with a product called thymosin beta-4, without identifying its sequence.{{cite:pmid-34324435}}</p><p><strong>U.S. and sports status.</strong> HHS describes conditional enforcement discretion for certain individual compounded products, subject to the policy and the exact ingredient, route and prescription. The policy does not cover this blend.{{cite:tb500-hhs-appendix}} WADA prohibits BPC-157 under S0 and TB-500 under S2.{{cite:tb500-wada}}</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "dosage-chart",
       "heading": "Wolverine stack dosage: what circulates versus what any study used",
       "lede": "Kept in separate rows so a reader can see that the community figures and the study figures never meet.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Figure</th><th scope=\"col\">Dose</th><th scope=\"col\">Schedule</th><th scope=\"col\">Basis</th></tr></thead><tbody><tr><td>BPC-157, commonly reported</td><td>250 to 500 µg subcutaneous, near the injury</td><td>Once or twice daily, 4 to 6 weeks</td><td>Untested for these uses</td></tr><tr><td>TB-500, commonly reported</td><td>2 to 2.5 mg subcutaneous</td><td>Twice weekly for 4 to 6 weeks, then weekly</td><td>Untested for these uses</td></tr><tr><td>The pair, in the one study</td><td>Rat Achilles tendon model; doses per kilogram of rat</td><td>Post-injury course</td><td>Higher load to failure than controls; not a human dose{{cite:pmid-42542926}}</td></tr><tr><td>BPC-157, human data</td><td>10 and 20 mg intravenous, single infusion</td><td>Once, 24 h observation</td><td>Two healthy adults; safety only</td></tr><tr><td>Thymosin β4, human data</td><td>Eye drops and topical gels in trials of the parent molecule</td><td>Weeks</td><td>Different formulation and route from injected TB-500</td></tr></tbody></table></div></div><p>The community schedule pairs a daily compound with a twice-weekly one on the reasoning that BPC-157 acts locally and briefly while TB-500 acts systemically and longer. That reasoning is plausible and has never been measured in a person.</p>"
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><thead><tr><th scope=\"col\">Figure</th><th scope=\"col\">Dose</th><th scope=\"col\">Schedule</th><th scope=\"col\">Basis</th></tr></thead><tbody><tr><td>BPC-157, commonly reported</td><td>250 to 500 µg subcutaneous, near the injury</td><td>Once or twice daily, 4 to 6 weeks</td><td>Untested for these uses</td></tr><tr><td>TB-500, commonly reported</td><td>2 to 2.5 mg subcutaneous</td><td>Twice weekly for 4 to 6 weeks, then weekly</td><td>Untested for these uses</td></tr><tr><td>BPC-157 with supplier-labeled TB-500 in rats</td><td>Rat Achilles tendon model; doses per kilogram of rat</td><td>30 days after tendon repair</td><td>No demonstrated mechanical advantage from adding BPC-157. The label did not confirm the peptide sequence.{{cite:pmid-42542926}}</td></tr><tr><td>BPC-157, human data</td><td>10 mg on day one and 20 mg on day two</td><td>Two infusions, laboratory checks on day three</td><td>Two healthy adults; safety only</td></tr><tr><td>Thymosin β4, human data</td><td>Eye drops and topical gels in trials of the parent molecule</td><td>Weeks</td><td>Different formulation and route from injected TB-500</td></tr></tbody></table></div></div><p>The community schedule pairs a daily compound with a twice-weekly one on the reasoning that BPC-157 acts locally and briefly while TB-500 acts systemically and longer. That reasoning is plausible and has never been measured in a person.</p>",
+      "added_after_review": "2026-12-02"
     },
     {
       "id": "rationale",
