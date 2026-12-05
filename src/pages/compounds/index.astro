@@ -1,5 +1,5 @@
 ---
-import { reviewMonth } from '../../lib/editorialReview';
+import { listedReviewDate } from '../../lib/editorialReview';
 import { records } from '../../lib/collections';
 import { isIndexable } from '../../lib/site';
 import Base from '../../layouts/Base.astro';
@@ -22,12 +22,15 @@ const published = entries.filter((e) => isIndexable(e)).length;
       <h2 id={cls}>{className(cls)}</h2>
       {classes[cls] && <p class="prose">{classes[cls]}</p>}
       <ul class="cards">
-        {list.map((e) => (
-          <li>
-            <a href={`/compounds/${e.data.slug}`}>{e.data.preferred_name}</a>
-            <div class="sub"><EvidenceLabel tier={e.data.evidence_tier} /> · {e.data.review?.reviewer ? `reviewed ${reviewMonth(e.data.review)?.label ?? e.data.review.reviewed_at}` : 'not yet reviewed'}</div>
-          </li>
-        ))}
+        {list.map((e) => {
+          const reviewed = listedReviewDate(e);
+          return (
+            <li>
+              <a href={`/compounds/${e.data.slug}`}>{e.data.preferred_name}</a>
+              <div class="sub"><EvidenceLabel tier={e.data.evidence_tier} /> · {reviewed ? `reviewed ${reviewed}` : 'not yet reviewed'}</div>
+            </li>
+          );
+        })}
       </ul>
     </section>
   ))}

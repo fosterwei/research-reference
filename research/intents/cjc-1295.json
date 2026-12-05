@@ -41,8 +41,8 @@
     "note": "Two medically-reviewed explainers hold the top; the incumbent dosing guide is absent from the top 10. The AI Overview cites PubMed and clinic pages."
   },
   "demand_findings": "The head carries 10,531 clickstream (hyphenated) plus 8,496 (spaced); 'cjc-1295 ipamorelin' (4,629) is the second query, so the pairing is the second question after the definition. The DAC cluster (dac 814, with dac 508, no dac 407, mod grf 203, without dac 0/720 Ads) outweighs dosage (814 + 101 + 50). Three comparison queries carry demand (sermorelin 305, ipamorelin 254, tesamorelin 203). Side effects is 152 clickstream but 3,600 Ads. Half-life queries show zero clickstream but KD 20 to 22, the only difficult terms in the set.",
-  "h1": "CJC-1295 peptide: what the human trials measured, DAC vs Mod GRF 1-29, and what was never tested",
-  "dek": "A long-acting GHRH analogue with real 2006 trials in healthy adults and a halted phase 2. This page lists the trial doses by body weight and what they measured, separates the DAC form that was tested from the 'no DAC' form that was not, and sets out the safety record and status.",
+  "h1": "CJC-1295 Dosage, Safety and DAC vs. No DAC",
+  "dek": "CJC-1295 is an investigational growth hormone–releasing hormone analogue. The long-acting DAC form raised GH and IGF-1 in healthy adults. The studies do not establish a benefit for fat loss, muscle gain or recovery.",
   "queries": [
     {
       "query": "cjc-1295",
@@ -54,8 +54,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What CJC-1295 is and how it acts"
+      "section": "quick-answer",
+      "format": "Short definition, human result and links",
+      "heading": "Quick Answer"
     },
     {
       "query": "cjc 1295",
@@ -67,8 +68,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What CJC-1295 is and how it acts"
+      "section": "quick-answer",
+      "format": "Short definition, human result and links",
+      "heading": "Quick Answer"
     },
     {
       "query": "cjc-1295 ipamorelin",
@@ -79,10 +81,12 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "combination",
-      "heading": "CJC-1295 with ipamorelin: what has been tested",
-      "boundary": "One mouse study tested CJC-1295 with ipamorelin. No human study has. The stack page holds the detail; this section says only what the combination evidence is."
+      "policy": "evidence-only",
+      "section": "safety",
+      "target": "/stacks/cjc-1295-ipamorelin",
+      "format": "Clinical scope, case finding and dedicated stack link",
+      "anchor": "interactions-stacking",
+      "heading": "Interactions & Stacking"
     },
     {
       "query": "cjc 1295 dac",
@@ -94,8 +98,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "dac",
-      "heading": "CJC-1295 with DAC vs without DAC (Mod GRF 1-29)"
+      "section": "mechanism",
+      "format": "Plain-language formulation comparison",
+      "anchor": "dac",
+      "heading": "What is the difference between DAC and no DAC?"
     },
     {
       "query": "cjc 1295 dosage",
@@ -106,10 +112,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "CJC-1295 dosing: what the human studies gave",
-      "boundary": "Every figure here is one a trial or study administered, by body weight. The figures that circulate on vendor pages were not taken from these trials and are not reproduced."
+      "policy": "evidence-only",
+      "section": "dosage",
+      "format": "Single-dose group bars and fixed-dose study-day tables",
+      "heading": "Dosage Chart & Schedule"
     },
     {
       "query": "cjc 1295 peptide",
@@ -121,8 +127,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What CJC-1295 is and how it acts"
+      "section": "quick-answer",
+      "format": "Short definition, human result and links",
+      "heading": "Quick Answer"
     },
     {
       "query": "cjc 1295 reddit",
@@ -133,10 +140,11 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. One indexed study analysed them and is quoted here; the doses people describe are not reproduced."
+      "policy": "evidence-only",
+      "section": "dosage",
+      "format": "Route-specific, attributed original community accounts after the human trial tables",
+      "anchor": "reported-use",
+      "heading": "Community-reported doses"
     },
     {
       "query": "cjc 1295 with dac",
@@ -148,8 +156,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "dac",
-      "heading": "CJC-1295 with DAC vs without DAC (Mod GRF 1-29)"
+      "section": "mechanism",
+      "format": "Plain-language formulation comparison",
+      "anchor": "dac",
+      "heading": "What is the difference between DAC and no DAC?"
     },
     {
       "query": "cjc 1295 before and after",
@@ -160,10 +170,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. One indexed study analysed them and is quoted here; the doses people describe are not reproduced."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "format": "Matched DAC versus placebo table and evidence gaps",
+      "heading": "Clinical Evidence & Research Gaps"
     },
     {
       "query": "cjc 1295 no dac",
@@ -175,8 +185,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "dac",
-      "heading": "CJC-1295 with DAC vs without DAC (Mod GRF 1-29)"
+      "section": "mechanism",
+      "format": "Plain-language formulation comparison",
+      "anchor": "dac",
+      "heading": "What is the difference between DAC and no DAC?"
     },
     {
       "query": "cjc 1295 vs sermorelin",
@@ -188,8 +200,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "CJC-1295 vs sermorelin, tesamorelin and ipamorelin"
+      "section": "comparisons",
+      "format": "One row per named product with product-specific evidence and citations",
+      "heading": "Comparisons & Related Reading"
     },
     {
       "query": "cjc 1295 vs ipamorelin",
@@ -201,8 +214,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "CJC-1295 vs sermorelin, tesamorelin and ipamorelin"
+      "section": "comparisons",
+      "format": "One row per named product with product-specific evidence and citations",
+      "heading": "Comparisons & Related Reading"
     },
     {
       "query": "cjc 1295 benefits",
@@ -213,10 +227,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "evidence_table",
-      "heading": "What did the trials find?",
-      "boundary": "Hormone changes in healthy adults over days to weeks. No trial measured muscle, fat, sleep, skin or recovery, which is what the compound circulates for."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "format": "Matched DAC versus placebo table and evidence gaps",
+      "heading": "Clinical Evidence & Research Gaps"
     },
     {
       "query": "cjc 1295 vs tesamorelin",
@@ -228,8 +242,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "CJC-1295 vs sermorelin, tesamorelin and ipamorelin"
+      "section": "comparisons",
+      "format": "One row per named product with product-specific evidence and citations",
+      "heading": "Comparisons & Related Reading"
     },
     {
       "query": "mod grf 1-29",
@@ -241,8 +256,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "dac",
-      "heading": "CJC-1295 with DAC vs without DAC (Mod GRF 1-29)"
+      "section": "mechanism",
+      "format": "Plain-language formulation comparison",
+      "anchor": "dac",
+      "heading": "What is the difference between DAC and no DAC?"
     },
     {
       "query": "what is cjc 1295",
@@ -255,8 +272,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What is CJC-1295?",
-      "answer": "CJC-1295 is a synthetic analogue of the first 29 amino acids of growth-hormone-releasing hormone, altered at four positions to resist breakdown and fitted with a linker (the Drug Affinity Complex, DAC) that binds it to albumin in the blood after injection. That binding stretches its half-life from minutes to about a week. It was developed by ConjuChem and tested in healthy adults in 2006; development stopped the same year."
+      "format": "Direct answer with supporting source",
+      "heading": "What is CJC-1295 used for?"
     },
     {
       "query": "cjc 1295 side effects",
@@ -267,10 +284,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what the trials recorded, and what happened in phase 2",
-      "boundary": "The 2006 trials in healthy adults reported no serious adverse reactions over 28 to 49 days. A death in the halted 2006 phase 2 trial and the concerns FDA cited in 2023 are set out below, with their limits."
+      "policy": "evidence-only",
+      "section": "safety",
+      "format": "Event rates side by side, serious exposure actions and the combination case",
+      "heading": "Side Effects & Safety"
     },
     {
       "query": "cjc 1295 dac dosage",
@@ -281,10 +298,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "CJC-1295 dosing: what the human studies gave",
-      "boundary": "Every figure here is one a trial or study administered, by body weight. The figures that circulate on vendor pages were not taken from these trials and are not reproduced."
+      "policy": "evidence-only",
+      "section": "dosage",
+      "format": "Single-dose group bars and fixed-dose study-day tables",
+      "heading": "Dosage Chart & Schedule"
     },
     {
       "query": "cjc 1295 dosage chart",
@@ -295,10 +312,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "CJC-1295 dosing: what the human studies gave",
-      "boundary": "Every figure here is one a trial or study administered, by body weight. The figures that circulate on vendor pages were not taken from these trials and are not reproduced."
+      "policy": "evidence-only",
+      "section": "dosage",
+      "format": "Single-dose group bars and fixed-dose study-day tables",
+      "heading": "Dosage Chart & Schedule"
     },
     {
       "query": "cjc 1295 reconstitution",
@@ -309,10 +326,11 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-only",
+      "section": "reconstitution",
+      "target": "#calculator",
+      "format": "Format lookup and linked fictional calculator example",
+      "heading": "Reconstitution & Product Formats"
     },
     {
       "query": "cjc 1295 weight loss",
@@ -325,9 +343,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does CJC-1295 help with weight loss?",
-      "answer": "No human trial measured fat mass or weight. The 2006 trials measured growth hormone and IGF-1 only. In mice lacking GHRH, daily CJC-1295 kept body composition normal, which is a growth result in a deficient animal, not a fat-loss result. Weight loss is the commonest reason women on forums gave for using it, according to the 2016 netnography, and it has not been tested.",
-      "source": "people-also-ask"
+      "source": "people-also-ask",
+      "format": "Direct answer with supporting source",
+      "heading": "Does CJC-1295 help with weight loss or muscle gain?"
     },
     {
       "query": "cjc 1295 banned",
@@ -340,8 +358,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Is CJC-1295 banned in sport?",
-      "answer": "Yes. The WADA Prohibited List names CJC-1295 as an example under S2, growth hormone releasing hormone and its analogues, prohibited at all times in and out of competition. Detection methods in urine and blood make up a large share of its indexed literature."
+      "format": "Direct answer with supporting source",
+      "heading": "Is CJC-1295 banned in competitive sport?"
     },
     {
       "query": "cjc 1295 cancer",
@@ -354,8 +372,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does CJC-1295 cause cancer?",
-      "answer": "No study has tested it. The concern is indirect: CJC-1295 raises IGF-1 for days to weeks, and sustained IGF-1 elevation is a theoretical risk for cell proliferation. The healthy-adult trials lasted at most 49 days and measured hormones, not tumours, so the question is open rather than answered either way."
+      "format": "Direct answer with supporting source",
+      "heading": "Does CJC-1295 cause cancer?"
     },
     {
       "query": "cjc 1295 dac half life",
@@ -368,8 +386,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What is the half-life of CJC-1295?",
-      "answer": "An estimated 5.8 to 8.1 days in healthy adults after a single subcutaneous injection, from the 2006 pharmacokinetic study; a second trial that year used a figure of 8 days. That is the DAC form, the only one measured in people. The short half-life quoted for CJC-1295 without DAC is borrowed from GRF(1-29) and sermorelin, not measured for that compound."
+      "format": "Direct answer with supporting source",
+      "heading": "How long does CJC-1295 stay in the body?"
     },
     {
       "query": "cjc 1295 fda",
@@ -381,9 +399,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Is CJC-1295 FDA approved?",
-      "answer": "No. It never completed development. In September 2023 FDA placed it in category 2 of the interim 503A bulk-substances list, citing safety concerns, and in September 2024 removed it from that list after the nominators withdrew it, which leaves it on no category and not eligible for compounding. Check the live list; the position has moved twice in two years."
+      "section": "approval",
+      "format": "Dated regulator and compounding records",
+      "heading": "Approval & Product Quality"
     },
     {
       "query": "cjc 1295 half life",
@@ -396,7 +414,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What is the half-life of CJC-1295?"
+      "format": "Direct answer with supporting source",
+      "heading": "How long does CJC-1295 stay in the body?"
     },
     {
       "query": "cjc 1295 results",
@@ -407,10 +426,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. One indexed study analysed them and is quoted here; the doses people describe are not reproduced."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "format": "Matched DAC versus placebo table and evidence gaps",
+      "heading": "Clinical Evidence & Research Gaps"
     },
     {
       "query": "cjc 1295 without dac",
@@ -422,8 +441,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "dac",
-      "heading": "CJC-1295 with DAC vs without DAC (Mod GRF 1-29)"
+      "section": "mechanism",
+      "format": "Plain-language formulation comparison",
+      "anchor": "dac",
+      "heading": "What is the difference between DAC and no DAC?"
     },
     {
       "query": "how long does cjc 1295 take to work",
@@ -436,7 +457,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not"
+      "format": "Measurement times with baseline or comparator",
+      "heading": "Timeline & Monitoring"
     },
     {
       "query": "does cjc-1295 increase testosterone",
@@ -449,9 +471,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does CJC-1295 increase testosterone?",
-      "answer": "No trial measured it, and there is no mechanism for it to. CJC-1295 acts on the GHRH receptor of the pituitary cells that make growth hormone; testosterone is driven by a different pituitary axis. Claims that it raises testosterone come from stacking discussions, not from any study.",
-      "source": "people-also-ask"
+      "source": "people-also-ask",
+      "format": "Direct answer with supporting source",
+      "heading": "Does CJC-1295 raise testosterone or increase height?"
     },
     {
       "query": "does cjc increase height",
@@ -464,9 +486,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does CJC-1295 increase height?",
-      "answer": "Not in adults, whose growth plates are closed. The growth result comes from one-week-old mice lacking GHRH, in which daily CJC-1295 normalised length and weight. No child has been given it in a published study, and no human growth data exist.",
-      "source": "people-also-ask"
+      "source": "people-also-ask",
+      "format": "Direct answer with supporting source",
+      "heading": "Does CJC-1295 raise testosterone or increase height?"
     },
     {
       "query": "what are the downsides of cjc-1295",
@@ -478,10 +500,125 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What are the downsides of CJC-1295?",
-      "answer": "Sustained IGF-1 elevation of unknown long-term effect; a phase 2 programme halted after a death, judged unrelated by the attending physician but never followed by another trial; FDA's 2023 citation of increased heart rate and systemic vasodilatory reactions; prohibition in sport; and the fact that nothing it circulates for has been measured in a human study.",
-      "source": "people-also-ask"
+      "section": "safety",
+      "source": "people-also-ask",
+      "format": "Event rates side by side, serious exposure actions and the combination case",
+      "heading": "Side Effects & Safety"
+    },
+    {
+      "query": "cjc 1295 reconstitution calculator",
+      "section": "calculator",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "Blank general conversion linked to a fictional example",
+      "heading": "Reconstitution Calculator"
+    },
+    {
+      "query": "cjc 1295 storage after mixing",
+      "section": "storage",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "Cited product, state, temperature and time table",
+      "heading": "Storage & Handling"
+    },
+    {
+      "query": "cjc 1295 peptide arrived warm",
+      "section": "troubleshooting",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "Problem, action and information to have ready",
+      "heading": "Troubleshooting"
+    },
+    {
+      "query": "cjc 1295 ipamorelin nasal spray dose",
+      "section": "dosage",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "Route-specific, attributed original community accounts after the human trial tables",
+      "anchor": "reported-use",
+      "heading": "Community-reported doses"
+    },
+    {
+      "query": "cjc 1295 oral troche dose",
+      "section": "dosage",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "Route-specific, attributed original community accounts after the human trial tables",
+      "anchor": "reported-use",
+      "heading": "Community-reported doses"
+    },
+    {
+      "query": "cjc 1295 purity certificate",
+      "section": "approval",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "Batch-specific test and interpretation table",
+      "anchor": "purity-coa",
+      "heading": "Purity, Gray-Market Products & COAs"
+    },
+    {
+      "query": "cjc 1295 cost per month",
+      "section": "comparisons",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "One row per named product with product-specific evidence and citations",
+      "heading": "Comparisons & Related Reading"
+    },
+    {
+      "query": "cjc 1295 who should avoid it",
+      "section": "eligibility",
+      "policy": "evidence-only",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No measured volume in this refresh."
+      },
+      "format": "Studied populations and trial exclusions",
+      "heading": "Indications & Who Should Avoid It"
     }
   ],
   "competitors": [
@@ -547,53 +684,150 @@
       "source": "fetched 2026-09-24, metrics measured; scored D4 F3 S9 U4"
     }
   ],
-  "information_gain": "The only page that says plainly that every human study of CJC-1295 used the DAC form, so 'CJC-1295 no DAC' (Mod GRF 1-29) has no human trial of its own and its quoted half-life is borrowed from sermorelin; that lists the trial doses per kilogram beside what they measured (growth hormone and IGF-1 only, never body composition, sleep or recovery); that reports the phase 2 death with its size and the FDA's 2023 to 2024 compounding history in one place; and that quotes the 2016 netnography as the only indexed study of what users report.",
-  "serp_format_rewarded": "Medically reviewed explainer with FAQ. The two pages above the fold both open with a definition and a DAC vs no-DAC section, so the DAC section sits early in the outline.",
+  "information_gain": "The same healthy-adult trial supplies the separate single-dose groups, placebo side-effect rates and biomarker comparison. The body distinguishes the two deaths by source, product, setting and limits of attribution. Laboratory storage values are tied to two actual catalog items. The no-DAC injection, nasal spray and oral troche accounts have separate route-specific entries.",
+  "serp_format_rewarded": "The historical September SERP favored definitions and with/without-DAC explainers. The refresh preserves those answers and places safety and human efficacy before dose lookups. Historical volume figures are retained with their original dates.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "dac",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add the aidsmap report (July 2006) or the ConjuChem notice on the halted phase 2 trial to the ledger; the page cites the death from secondary reports and marks it so.",
-    "Add FDA's September 2023 category 2 notice and September 2024 removal notice for CJC-1295 to the ledger once reachable; pending_source.",
-    "The drafter's dose regex did not parse 'microg/kg' or '60 or 90 microg/kg'; study_doses were written by hand from the abstracts and the regex is the open accept-script item.",
-    "Two misdrafted interactions claims (a review's search terms; a cannabinoid assay) removed at triage; same regex item."
-  ]
+    "No published clinical outcome or participant-level data found for the terminated HIV study. Verify any future results against the trial registration.",
+    "A human editor must confirm the exact revision, review date, name, credential and LinkedIn URL before it receives a new public byline."
+  ],
+  "refreshed_at": "2026-12-04",
+  "research_2026_12_04": {
+    "checked_at": "2026-12-04",
+    "main_entity_intent": "Identify CJC-1295 with DAC, distinguish the no-DAC material sold under the same name, and decide which human results, safety findings and product instructions apply.",
+    "page_and_benchmarks": [
+      {
+        "url": "https://www.dashnaiv.com/compounds/cjc-1295",
+        "scope": "Existing page and base-commit Astro copy. Previous 31 H2s, old reviewer credit, broad storage statement and abstract-only doses. Replace with 15 task-focused H2s."
+      },
+      {
+        "url": "https://www.peptidedosingprotocols.com/protocol/cagrilintide",
+        "scope": "Quick jumps to calculator, dosage, preparation and storage. Move safety, approval and efficacy first. Start general calculator empty."
+      },
+      {
+        "url": "https://www.peptidedosingprotocols.com/protocol/cjc-1295-dac",
+        "scope": "Search questions about retail vials, weekly use, mixing and half-life. Resolve these with fixed study cohorts, placebo event rates and product-specific handling."
+      }
+    ],
+    "discovery": "Historical DataForSEO US English volume estimates retain their dates. Qualitative route and storage questions have unknown volume. No new keyword volume measurement.",
+    "dose_review": {
+      "source": "https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=2",
+      "location": "Study design p. 800, Table 1 and withdrawals p. 801, safety pp. 803–804. Study 1 involved single assigned DAC doses of 30, 60, 125 or 250 µg/kg. Study 2 involved fixed amounts on days 0 and 14 or days 0, 7 and 14. Withdrawal distinguishes assignment from receipt.",
+      "figure": "Separate comparable single-dose groups as bars, then HTML table. No within-group increase, step timeline or chart image. NCT00267527 reports planned times and no dose amounts or results. FDA discussed a proposed regimen based on secondary accounts.",
+      "additional": "Ionescu and Frohman analyzed four healthy men given 60 µg/kg and eight given 90 µg/kg, once. Each participant was compared with himself at baseline and one week, without a placebo group. A later protein analysis used samples from 11 men in that cohort (Sackmann-Sala, section 2.1, https://pmc.ncbi.nlm.nih.gov/articles/PMC2787983/). These were overlapping participants."
+    },
+    "approval_check": {
+      "market": "United States",
+      "drugs_at_fda": "On 2026-12-04 the openFDA Drugs@FDA endpoint /drug/drugsfda.json returned no matches (404) for CJC-1295, CJC 1295, CJC1295 and MODIFIED GRF in both the quoted phrase search products.active_ingredients.name and the whole-field products.active_ingredients.name.exact search. With the same searches, the positive control SOMATROPIN returned 12 applications for the phrase and 10 for the exact ingredient.",
+      "source_ids": [
+        "drugs-fda-cjc",
+        "fda-cjc-review",
+        "cfr-216-23",
+        "pcac-cjc-votes",
+        "hhs-peptides-503a",
+        "fda-bulk-503a",
+        "fda-cjc-safety"
+      ],
+      "conclusion": "No CJC-1295 forms listed for inclusion or final exclusion in 21 CFR 216.23. Separate the advisory committee votes, withdrawn nominations and limited October 2026 HHS policy."
+    },
+    "safety_and_results": {
+      "source": "https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=5",
+      "scope": "Study 1 showed 33/35 vs 2/7 with any adverse event, headache 63% vs 14%, diarrhea 43% vs 0%. Fig 3B compares GH exposure days 0–7 with placebo. Fold changes in GH and IGF-1 refer to baseline. Fig 5 day 28 is counted from the first injection.",
+      "study_death": "NCT00267527 has no posted results. FDA describes cardiac death from secondary sources and suspected underlying disease. Registry gives 120 without planned/actual flag. Avoid conflicting secondary count.",
+      "blend_death": "Victoria COR 2025 001710, amended Nov 9 2026, paras 48–49. Fatal anaphylaxis attributed to combined exposure, no single-agent attribution or rate."
+    },
+    "storage_by_format": [
+      {
+        "format": "Cayman 32704 no-DAC acetate",
+        "states": "Supplied crystalline solid at −20 °C, stability ≥4 years. Origin of four-year clock, after-mixing interval and shipping excursion unavailable. Product sheet copyright 2026-07-31.",
+        "sources": [
+          "cayman-32704"
+        ]
+      },
+      {
+        "format": "Cayman 31497 DAC trifluoroacetate",
+        "states": "Solid −20 °C, stable ≥4 years with unspecified clock origin. Lab aqueous solution at most 1 day from preparation with unspecified storage temperature. Product sheet copyright 2026-09-12.",
+        "sources": [
+          "cayman-31497"
+        ]
+      },
+      {
+        "format": "Trial injection, retail powder or mixed/punctured vial or blend, shipping excursion",
+        "states": "Checked trial Methods and registry, FDA section II.A and laboratory inserts. No verified finished-vial shelf life, puncture/discard clock or time outside refrigeration for arbitrary retail lots. Bulk API data do not determine sterility.",
+        "sources": [
+          "pmid-16352683",
+          "nct00267527",
+          "fda-cjc-review",
+          "cayman-32704",
+          "cayman-31497"
+        ]
+      },
+      {
+        "format": "Nasal device and oral tablet/troche",
+        "states": "Drugs@FDA, FDA briefing II.B and published trials provide no matched device or oral finished-product stability report or safe interval after first use, after opening or after a warm shipment.",
+        "sources": [
+          "drugs-fda-cjc",
+          "fda-cjc-review",
+          "pmid-16352683",
+          "reddit-nasal-sept-2023",
+          "tnation-troche-apr-2023"
+        ]
+      }
+    ],
+    "community_search": {
+      "queries": [
+        "CJC 1295 without DAC Mod GRF ipamorelin injection experience dose",
+        "CJC-1295 ipamorelin nasal spray sprays per nostril forum Reddit",
+        "CJC-1295 oral troche lozenge amount experience forum"
+      ],
+      "clinical_sources": [
+        "pmid-16352683",
+        "fda-cjc-review",
+        "drugs-fda-cjc",
+        "nct00267527"
+      ],
+      "originals": [
+        {
+          "route": "Subcutaneous",
+          "url": "https://www.reddit.com/r/Peptides/comments/13ykdnc/severe_allegic_reaction_from_either_hcg_or_mod/",
+          "date": "2023-06-02",
+          "evidence": "The writer (u/arealbigballer) reported injecting 100 µg each of Mod GRF 1-29 and ipamorelin with hCG during one exposure, followed by hives, lip swelling and emergency care. The report separately listed GH, testosterone and other drug use and described a usual frequency of “3x per day, E/O.” Days of use and actual formulation are unknown. The firsthand text was also posted on the MESO forum.",
+          "parallel_post": "https://thinksteroids.com/community/threads/severe-allergic-reaction-from-hcg-and-or-mod-grf-1-29-ipamorelin.134416976/"
+        },
+        {
+          "route": "Nasal",
+          "url": "https://www.reddit.com/r/PeptideForum/comments/167sfpr/comment/jzph0e8/",
+          "date": "2023-09-08",
+          "evidence": "lokinori reported a spray count and frequency, then fewer sprays after nasal symptoms. Form, DAC status and delivered mass not established. No conversion."
+        },
+        {
+          "route": "Oral troche",
+          "url": "https://t-nation.com/t/too-much-weight-loss-on-cjc-1295-ipamorelin/282098",
+          "date": "2023-04-14",
+          "evidence": "vbear reported a troche containing 600 µg of each component five nights weekly, seven weeks into the course. Also reported testosterone replacement and prior ibutamoren. Unknown DAC status."
+        }
+      ],
+      "screening": "No regimen for those routes or forms in primary clinical material. Three firsthand accounts belong after clinical tables and outside figures, calculator, FAQ and JSON-LD. Commercial dose lists and questions quoting package totals provide no ascertainable exposure."
+    },
+    "comparison": "Separate each product and its own evidence. No direct efficacy ranking. Geref discontinuation and Egrifta WR indications checked against regulatory documents.",
+    "calculator": "Use the blank general calculator and fictional worked example. No absolute mass applicable to syringe conversion from weight-based clinical groups.",
+    "editorial_review": "Historical human review from September 25, 2026 remains in the record. New revision awaits human handoff."
+  }
 }
