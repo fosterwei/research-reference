@@ -1,0 +1,44 @@
+---
+import { getEntry } from 'astro:content';
+import CompoundGuide from '../../layouts/CompoundGuide.astro';
+import type { PClaim } from '../../lib/protocol';
+
+const entry = await getEntry('compounds', 'cjc-1295');
+if (!entry) throw new Error('Missing CJC-1295 compound record');
+
+type StoredClaim = (typeof entry.data.attributes.protocol)[number] & PClaim;
+const protocol = entry.data.attributes.protocol as StoredClaim[];
+const singleDoseArms = protocol.filter(arm =>
+  arm.fields?.phase === 'single' && arm.source_ids?.includes('pmid-16352683'));
+const firstArm = singleDoseArms[0];
+if (!firstArm) throw new Error('Missing single-dose arms for Teichman study 1');
+
+const tableRows = singleDoseArms.map(({ fields }) => {
+  const { dose, arm_n: count } = fields ?? {};
+  if (!/^\d+ µg\/kg$/.test(dose ?? '') || !/^\d+$/.test(count ?? '')) {
+    throw new Error('A Teichman study 1 arm needs an exact dose and participant count');
+  }
+  return `<tr><th scope="row">${dose} CJC-1295 DAC</th><td>${count}</td></tr>`;
+}).join('');
+
+// The shared bar figure accepts a list of comparable doses in one display row.
+const figureRow = {
+  ...firstArm,
+  fields: { ...firstArm.fields, dose: singleDoseArms.map(arm => arm.fields!.dose).join(', ') },
+};
+type GuideSection = { id: string; html: string };
+const guide = (entry.data.guide as GuideSection[]).map(section => section.id === 'dosage'
+  ? { ...section, html: section.html.replace('{{teichman-single-dose-rows}}', tableRows) }
+  : section);
+const page = {
+  ...entry,
+  data: { ...entry.data, guide, attributes: { ...entry.data.attributes, protocol: [figureRow] } },
+};
+---
+<CompoundGuide entry={page} />
+
+<style is:global>
+  .compound-guide #dosage:has(#teichman-single-dose-groups) table tbody th[scope="row"] {
+    text-transform: none;
+  }
+</style>
