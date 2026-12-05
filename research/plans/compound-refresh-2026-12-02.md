@@ -55,3 +55,10 @@ Within each group, reuse the measured order. Reclassify any product with a new a
 | Current reference | Cagrilintide, editorial review confirmed December 2 |
 
 Check the exact name and use in Drugs@FDA. Advisory proceedings, nominations for compounding and cosmetic marketing have different meanings from drug approval. [Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/) · [FDA compounding safety information](https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks) · [FDA pharmacy compounding advisory meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026)
+
+## Daily editorial handoffs
+
+| Run | Compound | Editorial handoff | Release |
+| --- | --- | --- | --- |
+| December 3, revised December 4 | Pinealon | [Audited draft and human review queue, PR 144](https://github.com/fosterwei/research-reference/pull/144) | Human confirmation pending |
+| December 4, handoff completed December 5 | CJC-1295 | [Audit and checked preview](../audits/cjc-1295-2026-12-04.md) | Human confirmation pending |
