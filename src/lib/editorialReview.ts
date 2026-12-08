@@ -1,4 +1,6 @@
+import type { CollectionEntry } from 'astro:content';
 import { fmtDate } from './format';
+import { lastmod } from './site';
 
 interface ReviewRecord {
   review_date_precision?: 'day' | 'month';
@@ -12,9 +14,17 @@ interface ReviewRecord {
 
 const monthYear = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 
-export function reviewMonth(review: ReviewRecord) {
+function reviewMonth(review: ReviewRecord) {
   if (review.review_date_precision !== 'month' || !review.reviewed_at) return;
   return { iso: review.reviewed_at.slice(0, 7), label: monthYear.format(new Date(review.reviewed_at)) };
+}
+
+// A link to a refreshed guide must describe the revision the reader will open.
+export function listedReviewDate(entry: CollectionEntry<'compounds'>) {
+  const { review, guide_revision } = entry.data;
+  if (!guide_revision) return review.reviewer ? review.reviewed_at : undefined;
+  const credit = confirmedEditorialReview(review, guide_revision, lastmod(entry));
+  return credit?.monthOnly ? credit.dateLabel : credit?.date;
 }
 
 export function confirmedEditorialReview(review: ReviewRecord, revision: unknown, modified?: string) {
