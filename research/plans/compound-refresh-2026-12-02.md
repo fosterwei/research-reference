@@ -55,3 +55,12 @@ Within each group, reuse the measured order. Reclassify any product with a new a
 | Current reference | Cagrilintide, editorial review confirmed December 2 |
 
 Check the exact name and use in Drugs@FDA. Advisory proceedings, nominations for compounding and cosmetic marketing have different meanings from drug approval. [Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/) · [FDA compounding safety information](https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks) · [FDA pharmacy compounding advisory meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026)
+
+## Daily editorial handoffs
+
+| Run | Compound | Editorial handoff | Release |
+| --- | --- | --- | --- |
+| December 3, revised December 4 | Pinealon | [Audited draft, PR 144](https://github.com/fosterwei/research-reference/pull/144) | Human confirmation pending |
+| December 4, completed December 5 | CJC-1295 | [Audited draft, PR 152](https://github.com/fosterwei/research-reference/pull/152) | Human confirmation pending |
+| December 6–7 | IGF-1 LR3 | [Audited draft, PR 153](https://github.com/fosterwei/research-reference/pull/153) | Human confirmation pending |
+| December 8 | DSIP | [Audited revision 2026-12-08.3](../audits/dsip-2026-12-08.md) · [Content commit](https://github.com/fosterwei/research-reference/commit/c32447a74803f5b2f2250c5952607280656a4e7a) | Human confirmation pending |
