@@ -32,8 +32,8 @@
     "note": "Two PubMed abstracts rank in the top 10, which no other queue compound has shown; the SERP rewards evidence. The incumbent dosing guide is absent."
   },
   "demand_findings": "'dsip' 6,970 and 'dsip peptide' 4,935 (KD 15, the highest of the unapproved queue heads so far); the long name has 356 clickstream but 18,100 Ads, a searcher Google Ads sees and clickstream does not. Dosage 1,627 across two phrasings is the largest modifier; reddit 610; nasal spray 254 is the only route query in the queue so far with demand. Benefits and side effects 101 each.",
-  "h1": "DSIP peptide: what the 1980s sleep trials found, why no gene for it exists, and what the products people buy rest on",
-  "dek": "Delta sleep-inducing peptide was infused into small groups of volunteers and insomniacs forty years ago with mixed results, then largely abandoned. This page lines up every human study with its dose and outcome, explains why its existence as a hormone is disputed, and says what the nasal sprays and subcutaneous vials have behind them: nothing tested.",
+  "h1": "DSIP Peptide for Sleep: Dosage, Nasal Drops and Side Effects",
+  "dek": "Delta sleep-inducing peptide (DSIP, or emideltide) has limited evidence for insomnia. In a 16-person IV trial, patients did not rate their sleep better than with placebo. Ukraine and Russia register distinct nasal products. FDA has approved neither form of emideltide.",
   "queries": [
     {
       "query": "dsip",
@@ -45,8 +45,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What DSIP is, and why its existence is disputed"
+      "section": "quick-answer",
+      "heading": "Does DSIP help you sleep?",
+      "boundary": "Identify the molecule and answer whether people noticed better sleep."
     },
     {
       "query": "dsip peptide",
@@ -58,8 +59,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What DSIP is, and why its existence is disputed"
+      "section": "quick-answer",
+      "heading": "Does DSIP help you sleep?",
+      "boundary": "Identify the molecule and answer whether people noticed better sleep."
     },
     {
       "query": "dsip peptide dosage",
@@ -71,9 +73,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every DSIP dose in the literature, in one table",
-      "boundary": "Every figure here is a dose a study gave: intravenous by body weight, or an intranasal Russian preparation. The subcutaneous figures on vendor pages were not derived from any of them and are not reproduced."
+      "section": "dosage",
+      "heading": "DSIP dosage chart and study schedules",
+      "boundary": "Give the named product label or actual research dose and keep retail route self-reports separate."
     },
     {
       "query": "dsip dosage",
@@ -85,9 +87,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every DSIP dose in the literature, in one table",
-      "boundary": "Every figure here is a dose a study gave: intravenous by body weight, or an intranasal Russian preparation. The subcutaneous figures on vendor pages were not derived from any of them and are not reproduced."
+      "section": "dosage",
+      "heading": "DSIP dosage chart and study schedules",
+      "boundary": "Give the named product label or actual research dose and keep retail route self-reports separate."
     },
     {
       "query": "dsip reddit",
@@ -99,9 +101,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. The products people describe, subcutaneous or nasal, have never been tested in a controlled study."
+      "section": "dosage",
+      "heading": "DSIP dosage chart and study schedules",
+      "boundary": "Give the named product label or actual research dose and keep retail route self-reports separate."
     },
     {
       "query": "delta sleep inducing peptide",
@@ -113,8 +115,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What DSIP is, and why its existence is disputed"
+      "section": "quick-answer",
+      "heading": "Does DSIP help you sleep?",
+      "boundary": "Identify the molecule and answer whether people noticed better sleep."
     },
     {
       "query": "dsip nasal spray",
@@ -126,9 +129,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: what the studies used, and what people buy",
-      "boundary": "Intravenous infusion in every controlled human trial; intranasal in one Russian study of a DSIP preparation. No study has injected it subcutaneously."
+      "section": "reconstitution",
+      "heading": "Reconstitution and product formats",
+      "boundary": "Differentiate two registered nasal drop products from retail pumps and injectable powder."
     },
     {
       "query": "dsip benefits",
@@ -140,9 +143,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what DSIP did to sleep, and what it did not",
-      "boundary": "Results from small intravenous trials of the 1980s and 1990s, most with six to sixteen participants, several without a placebo difference. No trial has tested the subcutaneous or nasal products people buy."
+      "section": "clinical-evidence",
+      "heading": "DSIP sleep trials and what remains unknown",
+      "boundary": "Show population, route, design and outcome together."
     },
     {
       "query": "dsip side effects",
@@ -154,9 +157,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what the trials recorded",
-      "boundary": "The trials called tolerability good and insisted on slow injection. Frequencies were not reported in the abstracts; one anaesthesia study found a paradoxical effect."
+      "section": "safety",
+      "heading": "DSIP side effects and interactions",
+      "boundary": "Separate trial observations, label warnings and unresolved risks."
     },
     {
       "query": "dsip for sleep",
@@ -168,9 +171,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what DSIP did to sleep, and what it did not",
-      "boundary": "Results from small intravenous trials of the 1980s and 1990s, most with six to sixteen participants, several without a placebo difference. No trial has tested the subcutaneous or nasal products people buy."
+      "section": "clinical-evidence",
+      "heading": "DSIP sleep trials and what remains unknown",
+      "boundary": "Show population, route, design and outcome together."
     },
     {
       "query": "dsip reconstitution",
@@ -181,10 +184,11 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "calculator",
+      "target": "#calculator",
+      "heading": "Reconstitution calculator",
+      "boundary": "Use the blank arithmetic calculator and fictional example."
     },
     {
       "query": "what is dsip",
@@ -197,8 +201,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What is DSIP?",
-      "answer": "Delta sleep-inducing peptide is a nine-amino-acid peptide isolated in 1977 from the blood of rabbits in induced sleep by Schoenenberger and Monnier in Basel. It was infused intravenously into small groups of volunteers and insomniacs in the 1980s and 1990s with mixed results, and it has never been approved anywhere. No gene encoding it has been found in any genome, so whether it is a natural hormone at all is unresolved."
+      "heading": "Frequently asked questions",
+      "boundary": "Answer the exact route or form and link back to the main supporting section."
     },
     {
       "query": "dsip half life",
@@ -210,9 +214,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is the half-life of DSIP?",
-      "answer": "Minutes. A 1987 study in rat and dog plasma found injected DSIP disappeared rapidly through enzymatic degradation, and the human trials describe a sleep-promoting latency of about an hour with effects lasting hours to a day, which the investigators attributed to downstream changes rather than the peptide persisting. No human pharmacokinetic figure is stated in any abstract in the ledger."
+      "section": "timeline",
+      "heading": "How quickly does DSIP work, and how long does it last?",
+      "boundary": "Separate measured time, plasma half-life and perceived sleep benefit."
     },
     {
       "query": "dsip vs melatonin",
@@ -224,8 +228,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "DSIP vs melatonin, Epitalon, Pinealon and the Russian nootropic peptides"
+      "section": "comparisons",
+      "heading": "DSIP vs melatonin and CBT-I for sleep",
+      "boundary": "Contrast evidence for chronic insomnia and distinguish circadian timing from reducing sleep latency."
     },
     {
       "query": "dsip before and after",
@@ -237,9 +242,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. The products people describe, subcutaneous or nasal, have never been tested in a controlled study."
+      "section": "clinical-evidence",
+      "heading": "DSIP sleep trials and what remains unknown",
+      "boundary": "Show population, route, design and outcome together."
     },
     {
       "query": "dsip results",
@@ -251,9 +256,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what DSIP did to sleep, and what it did not",
-      "boundary": "Results from small intravenous trials of the 1980s and 1990s, most with six to sixteen participants, several without a placebo difference. No trial has tested the subcutaneous or nasal products people buy."
+      "section": "clinical-evidence",
+      "heading": "DSIP sleep trials and what remains unknown",
+      "boundary": "Show population, route, design and outcome together."
     },
     {
       "query": "what are the benefits of dsip peptide",
@@ -265,9 +270,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what DSIP did to sleep, and what it did not",
-      "boundary": "Results from small intravenous trials of the 1980s and 1990s, most with six to sixteen participants, several without a placebo difference. No trial has tested the subcutaneous or nasal products people buy.",
+      "section": "clinical-evidence",
+      "heading": "DSIP sleep trials and what remains unknown",
+      "boundary": "Show population, route, design and outcome together.",
       "source": "people-also-ask"
     },
     {
@@ -281,8 +286,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "source": "people-also-ask"
+      "heading": "How quickly does DSIP work, and how long does it last?",
+      "source": "people-also-ask",
+      "boundary": "Separate measured time, plasma half-life and perceived sleep benefit."
     },
     {
       "query": "how often do you inject dsip peptides",
@@ -295,9 +301,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "How often was DSIP given in the studies?",
-      "answer": "Once a day by slow intravenous infusion, for one to seven consecutive nights in the insomnia trials, and as a single infusion in the hormone studies. The intranasal Russian preparation was given daily. No study has used repeated subcutaneous injection, which is how the product circulates, so there is no studied frequency for it.",
-      "source": "people-also-ask"
+      "heading": "Frequently asked questions",
+      "source": "people-also-ask",
+      "boundary": "Answer the exact route or form and link back to the main supporting section."
     },
     {
       "query": "dsip fda",
@@ -309,8 +315,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: not approved, and named in FDA's 2023 compounding action"
+      "section": "approval",
+      "heading": "DSIP approval, compounding and vial quality",
+      "boundary": "Use U.S. and foreign regulator records for the exact product and jurisdiction."
     },
     {
       "query": "deltaran",
@@ -322,9 +329,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Deltaran?",
-      "answer": "A Russian preparation containing DSIP, given intranasally, that appears in Russian-language studies of alcohol withdrawal, stress, ageing markers and children recovering from chemotherapy. Its regulatory standing in Russia is not documented in the ledger; it has no approval outside Russia."
+      "section": "approval",
+      "heading": "DSIP approval, compounding and vial quality",
+      "boundary": "Use U.S. and foreign regulator records for the exact product and jurisdiction."
     }
   ],
   "competitors": [
@@ -384,53 +391,91 @@
       "source": "SERP result; abstract in the ledger"
     }
   ],
-  "information_gain": "The only page that tabulates all sixteen human studies of DSIP with dose, route, duration and outcome, showing that every controlled trial used slow intravenous infusion at 25 nmol per kilogram in six to sixteen people, that two of the four polysomnography trials found no difference from placebo, and that the largest study (67 patients in withdrawal) had no control group; that states the fact no ranking page mentions, that no gene encoding DSIP has been identified in any genome, so it may not be an endogenous peptide at all; and that says plainly that the subcutaneous and nasal products people buy have never been tested in a controlled human study.",
-  "serp_format_rewarded": "Evidence explainer. Two PubMed abstracts and a ScienceDirect topic page rank, alongside a reviewed explainer; a trial-by-trial table with the discovery history fits what the SERP already rewards.",
+  "information_gain": "Two registered nasal drops containing the same amount per ampoule have different preparation instructions, storage limits, indications and access rules. Show both alongside a fixed-dose IV insomnia trial and keep community accounts of online injectables and sprays separately attributable.",
+  "serp_format_rewarded": "Retain the September SERP snapshot and U.S. volume history. Answer dosage, reconstitution, deep sleep and nasal spray with short product-specific tables, an illustrated fixed-dose sleep-lab schedule and a standalone comparison.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add FDA's September 2023 503A category 2 notice naming DSIP (as Emideltide) to the ledger; cited editorially with pending_source.",
-    "Add the 1977 Schoenenberger and Monnier isolation paper and a review stating that no DSIP gene has been identified; the existence dispute is editorial until then.",
-    "Deltaran's Russian regulatory standing is undocumented in the ledger.",
-    "The drafter read '25-39 years' (participant ages) as a 39-year study duration in study_durations; corrected by hand, regex item open."
-  ]
+    "Independent rendered review, followed by named human editorial confirmation for guide_revision 2026-12-08.3."
+  ],
+  "sources_checked_on": "2026-12-08",
+  "format_checks": [
+    {
+      "format": "Deltalicin nasal ampoule, Ukraine",
+      "urls": [
+        "https://drlz.moz.gov.ua/register/product/23384",
+        "https://drlz.moz.gov.ua/media/medicinal_product_attached_files/11-04-2025/%D0%94%D0%95%D0%9B%D0%AC%D0%A2%D0%90%D0%9B%D0%86%D0%A6%D0%98%D0%9D_2970.doc"
+      ]
+    },
+    {
+      "format": "Deltaran nasal ampoule, Russia",
+      "urls": [
+        "https://grls.rosminzdrav.ru/Grls_View_v2.aspx?routingGuid=69c7a36f-4fc5-4295-b5c9-9ca97407c373",
+        "https://grls.minzdrav.gov.ru/InstrImg/2026/09/22/1534646/bf07c36f-9299-4041-be13-5ea16640cee6.pdf"
+      ]
+    },
+    {
+      "format": "U.S. compounded or research injection",
+      "urls": [
+        "https://www.fda.gov/media/193344/download",
+        "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-216/subpart-B/section-216.23"
+      ]
+    },
+    {
+      "format": "Retail nasal spray, oral or topical products",
+      "urls": [
+        "https://www.fda.gov/media/193344/download",
+        "https://drlz.moz.gov.ua/register/product/23384",
+        "https://grls.rosminzdrav.ru/Grls_View_v2.aspx?routingGuid=69c7a36f-4fc5-4295-b5c9-9ca97407c373"
+      ]
+    }
+  ],
+  "community_dosage_check": {
+    "checked_at": "2026-12-08",
+    "route_reports": [
+      {
+        "route": "Subcutaneous",
+        "outcome": "First-person amount and timing, plus follow-up on response and co-use.",
+        "posts": [
+          "https://www.reddit.com/r/Biohacking/comments/1wh0qli/comment/p9ynfvg/",
+          "https://www.reddit.com/r/Biohacking/comments/1wh0qli/comment/pcsiykv/"
+        ]
+      },
+      {
+        "route": "Metered retail spray",
+        "outcome": "First-person estimated dose per actuation, number of actuations and follow-up on duration. Dose per actuation unverified.",
+        "posts": [
+          "https://www.reddit.com/r/BodyHackGuide/comments/1oda51x/comment/nksgv24/",
+          "https://www.reddit.com/r/BodyHackGuide/comments/1oda51x/comment/nksh0cp/"
+        ]
+      }
+    ],
+    "boundary": "Display only in the distinct community dosage block. Do not use these anecdotes for charting, calculator presets, study schedules or structured claims."
+  },
+  "benchmark_2026_12_08": {
+    "url": "https://www.peptidedosingprotocols.com/protocol/dsip",
+    "formats": [
+      "Quick start",
+      "Dose and schedule lookup",
+      "Calculator example",
+      "Storage lookup"
+    ],
+    "distinction": "Pin each amount and temperature to its actual product. Show day-by-day trial timing only for a study that reports it."
+  }
 }
