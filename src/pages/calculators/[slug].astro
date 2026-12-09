@@ -40,6 +40,7 @@ const storage = claimRows(entry, 'storage');
 const durations = claimRows(entry, 'study_durations');
 const routes = claimRows(entry, 'routes_studied');
 const sources = new Map<string, any>((d.sources ?? []).map((s: any) => [s.id, s]));
+const hasManufacturerDoseReport = rows.some((row) => sources.get(row.sourceIds[0])?.kind === 'manufacturer');
 
 const doses = chartDoses(entry);
 // Migrated guides retain the source's route when no injectable mass is attributed.
@@ -231,15 +232,19 @@ const description = neutralExample
     )}
 
     <h2 id="studied">Doses in published studies of {name}</h2>
+    {hasManufacturerDoseReport ? (
+      <p class="prose">Each row identifies what researchers administered. The source column includes original study papers and manufacturer reports.</p>
+    ) : (
     <p class="prose">
       Each row is taken from a paper in this compound's source ledger and carries the kind of evidence
       it came from. {human.length === 0
         ? `None is a human dose: no study here administered ${name} to people at a stated dose.`
         : `${human.length} of ${rows.length} come from human studies; the rest are animal or laboratory work.`}
     </p>
+    )}
     <div class="card clip"><div class="tblwrap"><table class="tbl">
       <caption>What studies of {name} administered, as published. A record of what happened, not a menu.</caption>
-      <thead><tr><th scope="col">Evidence</th><th scope="col">Dose as the paper states it</th><th scope="col">Source</th></tr></thead>
+      <thead><tr><th scope="col">Evidence</th><th scope="col">{hasManufacturerDoseReport ? 'Dose reported in the source' : 'Dose as the paper states it'}</th><th scope="col">Source</th></tr></thead>
       <tbody>{rows.map((r) => (
         <tr><td><Tier tier={r.tier} /></td><td>{r.display ?? r.value}</td><td><SourceIds ids={r.sourceIds} sources={sources} /></td></tr>
       ))}</tbody>
