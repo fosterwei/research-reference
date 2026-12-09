@@ -9,12 +9,12 @@
     "tetrasubstituted GRF(1-29)"
   ],
   "slug": "cjc-1295",
-  "status": "draft",
+  "status": "published",
   "evidence_tier": "human-clinical-trial",
-  "summary": "CJC-1295 is a peptide in the ghrh analogs class (GHRH receptor agonist, modified GRF(1-29), with or without DAC). Europe PMC indexes 37 publications naming it or a listed alias in a title or abstract, including 1 randomized controlled trials and 1 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "CJC-1295 is an investigational growth hormone–releasing hormone analogue. The long-acting DAC form raised GH and IGF-1 in healthy adults. The studies do not establish a benefit for fat loss, muscle gain or recovery.",
   "seo": {
-    "title": "CJC-1295: Trials, Doses, DAC vs No DAC, Side Effects",
-    "description": "CJC-1295 from its trials: doses per kilogram, 5.8 to 8.1 day half-life, DAC vs Mod GRF 1-29, the halted phase 2, side effects, FDA and WADA status."
+    "title": "CJC-1295 Dosage, Safety and DAC vs. No DAC",
+    "description": "Compare CJC-1295 trial doses, side effects versus placebo and the half-life with DAC. Check evidence for fat loss, ipamorelin blends and vial storage."
   },
   "attributes": {
     "routes_studied": [
@@ -30,22 +30,21 @@
     ],
     "study_doses": [
       {
-        "value": "Healthy adults received CJC-1295 or placebo subcutaneously as one of four ascending single doses in the first trial, and as two or three weekly or biweekly doses in the second.",
+        "value": "Teichman study 1 used one subcutaneous injection of CJC-1295 DAC at 30, 60, 125 or 250 micrograms per kilogram. Study 2 used fixed doses on two or three injection days.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
-        ],
-        "source_excerpt": "CJC-1295 or placebo was administered sc in one of four ascending single doses in the first study and in two or three weekly or biweekly doses in the second study.",
-        "drafting": "extractive"
+        ]
       },
       {
-        "value": "The trial authors singled out 30 and 60 micrograms per kilogram as the doses at which the compound was best tolerated.",
+        "value": "In these short trials in healthy adults, the authors described 30 and 60 µg/kg as particularly well tolerated. The studies did not establish a safe treatment dose.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
         "source_excerpt": "Subcutaneous administration of CJC-1295 resulted in sustained, dose-dependent increases in GH and IGF-I levels in healthy adults and was safe and relatively well tolerated, particularly at doses of 30 or 60 microg/kg.",
-        "drafting": "extractive"
+        "drafting": "extractive",
+        "plain": "In these short trials in healthy adults, the authors described 30 and 60 µg/kg as particularly well tolerated. The studies did not establish a safe treatment dose."
       },
       {
         "value": "Healthy men aged 20 to 40 received a single injection of 60 or 90 micrograms per kilogram, with overnight sampling one week later.",
@@ -68,77 +67,173 @@
     ],
     "protocol": [
       {
-        "value": "Two ascending-dose trials in healthy adults, 2006, first trial: CJC-1295 or placebo was administered sc in one of four ascending single doses.",
+        "value": "Teichman study 1 gave a single subcutaneous CJC-1295 DAC injection of 30 µg/kg to 5 healthy adults. Seven people received placebo across the study cohorts. The last study visit was day 28.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "CJC-1295 or placebo was administered sc in one of four ascending single doses in the first study and in two or three weekly or biweekly doses in the second study.",
         "fields": {
           "phase": "single",
-          "dose": "four ascending single doses; amounts not stated in this sentence",
-          "frequency": "single dose",
-          "route": "subcutaneous",
-          "duration": "not stated in abstract",
-          "population": "Healthy adults"
+          "dose": "30 µg/kg",
+          "frequency": "once on day 0",
+          "route": "subcutaneous injection",
+          "duration": "followed through day 28",
+          "population": "Healthy adults in Teichman study 1, CJC-1295 DAC",
+          "arm_n": "5"
         }
       },
       {
-        "value": "Two ascending-dose trials in healthy adults, 2006, second trial: CJC-1295 or placebo was administered sc in two or three weekly or biweekly doses.",
+        "value": "Teichman study 1 gave a single subcutaneous CJC-1295 DAC injection of 60 µg/kg to 5 healthy adults. Seven people received placebo across the study cohorts. The last study visit was day 28.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "CJC-1295 or placebo was administered sc in one of four ascending single doses in the first study and in two or three weekly or biweekly doses in the second study.",
+        "fields": {
+          "phase": "single",
+          "dose": "60 µg/kg",
+          "frequency": "once on day 0",
+          "route": "subcutaneous injection",
+          "duration": "followed through day 28",
+          "population": "Healthy adults in Teichman study 1, CJC-1295 DAC",
+          "arm_n": "5"
+        }
+      },
+      {
+        "value": "Teichman study 1 gave a single subcutaneous CJC-1295 DAC injection of 125 µg/kg to 20 healthy adults. Seven people received placebo across the study cohorts. The last study visit was day 28.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16352683"
+        ],
+        "fields": {
+          "phase": "single",
+          "dose": "125 µg/kg",
+          "frequency": "once on day 0",
+          "route": "subcutaneous injection",
+          "duration": "followed through day 28",
+          "population": "Healthy adults in Teichman study 1, CJC-1295 DAC",
+          "arm_n": "20"
+        }
+      },
+      {
+        "value": "Teichman study 1 gave a single subcutaneous CJC-1295 DAC injection of 250 µg/kg to 5 healthy adults. Seven people received placebo across the study cohorts. The last study visit was day 28.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16352683"
+        ],
+        "fields": {
+          "phase": "single",
+          "dose": "250 µg/kg",
+          "frequency": "once on day 0",
+          "route": "subcutaneous injection",
+          "duration": "followed through day 28",
+          "population": "Healthy adults in Teichman study 1, CJC-1295 DAC",
+          "arm_n": "5"
+        }
+      },
+      {
+        "value": "Teichman study 2 assigned one CJC-1295 DAC group to 30 µg/kg on days 0 and 14. Each cohort included five active and one placebo participant.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16352683"
+        ],
         "fields": {
           "phase": "maintenance",
-          "dose": "two or three doses; amount per dose not stated in this sentence",
-          "frequency": "weekly or biweekly",
-          "route": "subcutaneous",
-          "duration": "not stated in abstract",
-          "population": "Healthy adults"
+          "dose": "30 µg/kg",
+          "frequency": "days 0 and 14",
+          "route": "subcutaneous injection",
+          "duration": "last planned injection on day 14, follow-up on day 49",
+          "population": "Healthy adults in Teichman study 2, cohort 1"
         }
       },
       {
-        "value": "Two ascending-dose trials in healthy adults, 2006: CJC-1295 was relatively well tolerated, particularly at doses of 30 or 60 microg/kg.",
+        "value": "Teichman study 2 assigned one CJC-1295 DAC group to 60 µg/kg on days 0 and 14. Each cohort included five active and one placebo participant.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "Subcutaneous administration of CJC-1295 resulted in sustained, dose-dependent increases in GH and IGF-I levels in healthy adults and was safe and relatively well tolerated, particularly at doses of 30 or 60 microg/kg.",
         "fields": {
-          "phase": "single",
-          "dose": "30 or 60 microg/kg",
-          "frequency": "not stated in abstract for these doses",
-          "route": "subcutaneous",
-          "duration": "not stated in abstract",
-          "population": "Healthy adults"
+          "phase": "maintenance",
+          "dose": "60 µg/kg",
+          "frequency": "days 0 and 14",
+          "route": "subcutaneous injection",
+          "duration": "last planned injection on day 14, follow-up on day 49",
+          "population": "Healthy adults in Teichman study 2, cohort 2"
         }
       },
       {
-        "value": "GH pulsatility study, 2006: a single injection of either 60 or 90 microg/kg CJC-1295, with overnight sampling before and 1 week after.",
+        "value": "Teichman study 2 assigned one CJC-1295 DAC group to 30 µg/kg on days 0, 7 and 14. Each cohort included five active and one placebo participant.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16352683"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "30 µg/kg",
+          "frequency": "days 0, 7 and 14",
+          "route": "subcutaneous injection",
+          "duration": "last planned injection on day 14, follow-up on day 49",
+          "population": "Healthy adults in Teichman study 2, cohort 3"
+        }
+      },
+      {
+        "value": "Teichman study 2 assigned one CJC-1295 DAC group to 20 µg/kg on days 0, 7 and 14. Each cohort included five active and one placebo participant.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16352683"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "20 µg/kg",
+          "frequency": "days 0, 7 and 14",
+          "route": "subcutaneous injection",
+          "duration": "last planned injection on day 14, follow-up on day 49",
+          "population": "Healthy adults in Teichman study 2, cohort 4"
+        }
+      },
+      {
+        "value": "Ionescu and Frohman gave one subcutaneous CJC-1295 DAC injection of 60 µg/kg to 4 healthy men. They compared overnight hormone samples from before dosing with samples taken one week later.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-17018654"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "GH pulsatility was assessed by 20-min blood sampling during an overnight 12-h period in healthy 20- to 40-yr-old men before and 1 wk after injection of either 60 or 90 microg/kg CJC-1295.",
         "fields": {
           "phase": "single",
-          "dose": "60 or 90 microg/kg",
-          "frequency": "single injection",
-          "route": "injection; route not stated in this sentence",
-          "duration": "single dose, sampled 1 week later",
-          "population": "Healthy men aged 20 to 40"
+          "dose": "60 µg/kg",
+          "frequency": "once",
+          "route": "subcutaneous injection",
+          "duration": "overnight measurements one week later",
+          "population": "Healthy men in the Ionescu and Frohman study",
+          "arm_n": "4"
+        }
+      },
+      {
+        "value": "Ionescu and Frohman gave one subcutaneous CJC-1295 DAC injection of 90 µg/kg to 8 healthy men. They compared overnight hormone samples from before dosing with samples taken one week later.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-17018654"
+        ],
+        "fields": {
+          "phase": "single",
+          "dose": "90 µg/kg",
+          "frequency": "once",
+          "route": "subcutaneous injection",
+          "duration": "overnight measurements one week later",
+          "population": "Healthy men in the Ionescu and Frohman study",
+          "arm_n": "8"
         }
       }
     ],
     "escalation_schedules": [],
     "interactions": [],
-    "exclusion_criteria": [],
+    "exclusion_criteria": [
+      {
+        "value": "NCT00267527 excluded diabetes and use of growth hormone, other GH secretagogues, systemic glucocorticoids and several other medicines. These were eligibility criteria for an HIV-associated visceral obesity trial.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "nct00267527"
+        ]
+      }
+    ],
     "adverse_events": [
       {
         "value": "No serious adverse reactions were reported in the two randomized trials in healthy adults.",
@@ -150,33 +245,28 @@
         "drafting": "extractive"
       },
       {
-        "value": "The trial authors described the compound as safe and relatively well tolerated, particularly at 30 or 60 micrograms per kilogram, which implies tolerability fell at the higher doses.",
+        "value": "In these short trials in healthy adults, the authors described 30 and 60 µg/kg as particularly well tolerated. The studies did not establish a safe treatment dose.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
         "source_excerpt": "Subcutaneous administration of CJC-1295 resulted in sustained, dose-dependent increases in GH and IGF-I levels in healthy adults and was safe and relatively well tolerated, particularly at doses of 30 or 60 microg/kg.",
-        "drafting": "extractive"
+        "drafting": "extractive",
+        "plain": "In these short trials in healthy adults, the authors described 30 and 60 µg/kg as particularly well tolerated. The studies did not establish a safe treatment dose."
       },
       {
-        "value": "In July 2006 ConjuChem halted its phase 2 trial of CJC-1295 for HIV-associated visceral fat accumulation after a participant died of a heart attack about two hours after an eleventh weekly injection, at a site in Argentina. Secondary reports put the trial at 192 participants; the attending physician attributed the death to undiagnosed coronary disease and judged it unrelated to the drug, and the company ended the programme as a precaution. No later trial was run, so that judgment was never tested. These facts come from contemporary news reports, not from a paper in the ledger.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "value": "In Teichman study 1, 33 of 35 active recipients and 2 of 7 placebo recipients reported an adverse event.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16352683"
+        ]
       },
       {
-        "value": "When FDA placed CJC-1295 in category 2 of its interim 503A bulk-substances list in September 2023, the concerns it cited were immunogenicity for some routes and serious adverse events including increased heart rate and a systemic vasodilatory reaction, with limited clinical data. FDA's notice is not in the ledger.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
-      },
-      {
-        "value": "The longest human exposure in the literature is 49 days in healthy adults. Nothing is known about years of use, about people with existing illness, or about the effect of raising IGF-1 for months, which is the exposure that circulates.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "value": "The amended finding in COR 2025 001710 attributed a fatal anaphylactic reaction to injection of a CJC-1295/ipamorelin combination. It does not assign the reaction to either component alone.",
+        "evidence_label": "observational-human",
+        "source_ids": [
+          "vic-cor-2025-001710"
+        ]
       }
     ],
     "biomarkers_monitored": [
@@ -237,22 +327,24 @@
     ],
     "reported_timelines": [
       {
-        "value": "A single injection raised mean growth hormone 2- to 10-fold for six days or more and IGF-1 1.5- to 3-fold for 9 to 11 days; the estimated half-life was 5.8 to 8.1 days.",
+        "value": "After one DAC injection in healthy adults, mean GH rose to 2–10 times baseline through day 6. The abstract reports mean IGF-1 at 1.5–3 times baseline for 9–11 days. The full results report IGF-1 elevation for at least two weeks at 125 and 250 µg/kg. The estimated single-dose half-life was 5.8–8.1 days.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
         "source_excerpt": "After a single injection of CJC-1295, there were dose-dependent increases in mean plasma GH concentrations by 2- to 10-fold for 6 d or more and in mean plasma IGF-I concentrations by 1.5- to 3-fold for 9-11 d. The estimated half-life of CJC-1295 was 5.8-8.1 d.",
-        "drafting": "extractive"
+        "drafting": "extractive",
+        "plain": "After one DAC injection in healthy adults, mean GH rose to 2–10 times baseline through day 6. The abstract reports mean IGF-1 at 1.5–3 times baseline for 9–11 days. The full results report IGF-1 elevation for at least two weeks at 125 and 250 µg/kg. The estimated single-dose half-life was 5.8–8.1 days."
       },
       {
-        "value": "After repeated doses, IGF-1 stayed above baseline for up to 28 days, with evidence of accumulation.",
+        "value": "Mean IGF-1 remained above baseline 28 days after the first of two or three assigned DAC injections. The last assigned injection was on day 14.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
         "source_excerpt": "After multiple CJC-1295 doses, mean IGF-I levels remained above baseline for up to 28 d.",
-        "drafting": "extractive"
+        "drafting": "extractive",
+        "plain": "Mean IGF-1 remained above baseline 28 days after the first of two or three assigned DAC injections. The last assigned injection was on day 14."
       },
       {
         "value": "The pulsatility study worked from a half-life of eight days.",
@@ -275,13 +367,12 @@
     ],
     "storage": [
       {
-        "value": "In vitro study, humans, 2016: A temporal analysis illustrates the stability of the most popular products as well as the emergence of new products such as peptides (e.g. CJC-1295).",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "The manufacturer specifies −20 °C and stability of at least four years for each of these two laboratory solids as supplied. Only the DAC insert provides a limit, one day, for its laboratory aqueous solution.",
+        "evidence_label": "editorial",
         "source_ids": [
-          "pmid-27710891"
-        ],
-        "source_excerpt": "A temporal analysis illustrates the stability of the most popular products as well as the emergence of new products such as peptides (e.g. CJC-1295).",
-        "drafting": "extractive"
+          "cayman-32704",
+          "cayman-31497"
+        ]
       }
     ],
     "study_durations": [
@@ -324,13 +415,14 @@
     ],
     "weight_normalized_doses": [
       {
-        "value": "30 or 60 micrograms per kilogram were the best-tolerated doses in the ascending-dose trials.",
+        "value": "In these short trials in healthy adults, the authors described 30 and 60 µg/kg as particularly well tolerated. The studies did not establish a safe treatment dose.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
         "source_excerpt": "particularly at doses of 30 or 60 microg/kg",
-        "drafting": "extractive"
+        "drafting": "extractive",
+        "plain": "In these short trials in healthy adults, the authors described 30 and 60 µg/kg as particularly well tolerated. The studies did not establish a safe treatment dose."
       },
       {
         "value": "60 or 90 micrograms per kilogram, single dose, in the GH pulsatility study.",
@@ -344,72 +436,92 @@
     ],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere. ConjuChem took it to phase 2 for HIV-associated visceral fat and halted the programme in 2006; no company has developed it since. In the United States it is sold as a research chemical. FDA placed it in category 2 of the interim 503A bulk-substances list in September 2023, citing safety concerns, and removed it in September 2024 after the nominators withdrew it, so it sits on no category and cannot be compounded under 503A; the position has moved twice and the live list should be checked. WADA names CJC-1295 as an example under S2 (growth hormone releasing hormone and its analogues), prohibited at all times, and detection methods for it in urine, plasma and horse plasma make up a third of its indexed literature.",
+        "value": "The U.S. approved-drug database has no matching CJC-1295 product. FDA reviewed five substances, and CJC-1295 is outside the October 2026 HHS interim policy. WADA lists CJC-1295 as prohibited at all times in 2026.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "drugs-fda-cjc",
+          "fda-cjc-review",
+          "hhs-peptides-503a",
+          "wada-2026",
+          "cfr-216-23"
+        ]
       }
     ],
     "evidence_table": [
       {
-        "value": "Clinical trial, humans, 2006: GH secretion was increased after CJC-1295 administration with preserved pulsatility.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17018654"
-        ],
-        "source_excerpt": "GH secretion was increased after CJC-1295 administration with preserved pulsatility.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Ionescu 2006",
-          "year": "2006",
-          "design": "Clinical trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "GH secretion was increased after CJC-1295 administration with preserved pulsatility."
-        }
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2006: After a single injection of CJC-1295, there were dose-dependent increases in mean plasma GH concentrations by 2- to 10-fold for 6 d or more and in mean plasma IGF-I concentrations by 1.5- to 3-fold for 9-11 d.",
+        "value": "After one DAC injection, mean GH rose to 2–10 times baseline through day 6. The abstract reports mean IGF-1 at 1.5–3 times baseline for 9–11 days. The full results report at least two weeks of elevated IGF-1 at the two highest doses. Mean hormone levels in the placebo group stayed relatively steady.",
+        "plain": "After one DAC injection, mean GH rose to 2–10 times baseline through day 6. The abstract reports mean IGF-1 at 1.5–3 times baseline for 9–11 days. The full results report at least two weeks of elevated IGF-1 at the two highest doses. Mean hormone levels in the placebo group stayed relatively steady.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-16352683"
         ],
-        "source_excerpt": "After a single injection of CJC-1295, there were dose-dependent increases in mean plasma GH concentrations by 2- to 10-fold for 6 d or more and in mean plasma IGF-I concentrations by 1.5- to 3-fold for 9-11 d.",
-        "drafting": "extractive",
         "fields": {
-          "study": "Teichman 2006",
+          "study": "Teichman 2006, study 1",
           "year": "2006",
-          "design": "Randomized controlled trial",
-          "n": null,
+          "design": "Randomized, double-blind, placebo-controlled trial in healthy adults",
+          "n": 42,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "subcutaneous",
-          "duration": "not stated in abstract",
-          "outcome": "After a single injection of CJC-1295, there were dose-dependent increases in mean plasma GH concentrations by 2- to 10-fold for 6 d or more and in mean plasma IGF-I concentrations by 1.5- to 3-fold for 9-11 d."
+          "dose": "One fixed dose of CJC-1295 DAC (30, 60, 125 or 250 µg/kg) or placebo",
+          "route": "Subcutaneous injection",
+          "duration": "One injection on day 0, follow-up through day 28",
+          "outcome": "After one DAC injection, mean GH rose to 2–10 times baseline through day 6. The abstract reports mean IGF-1 at 1.5–3 times baseline for 9–11 days. The full results report at least two weeks of elevated IGF-1 at the two highest doses. Mean hormone levels in the placebo group stayed relatively steady."
         }
       },
       {
-        "value": "Human study, humans, 2009: Serum proteins displaying significant changes before and after treatment were subsequently identified using mass spectrometry.",
+        "value": "In the repeat-dose study, mean IGF-1 was still above baseline on day 28 after the first injection.",
+        "plain": "In the repeat-dose study, mean IGF-1 was still above baseline on day 28 after the first injection.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16352683"
+        ],
+        "fields": {
+          "study": "Teichman 2006, study 2",
+          "year": "2006",
+          "design": "Randomized, double-blind, placebo-controlled trial in healthy adults",
+          "n": 24,
+          "species": "Humans",
+          "dose": "Separate cohorts assigned fixed DAC doses of 30 or 60 µg/kg twice, or 30 or 20 µg/kg three times. One person in each cohort received placebo.",
+          "route": "Subcutaneous injection",
+          "duration": "Assigned doses on days 0 and 14 or days 0, 7 and 14. Last follow-up day 49.",
+          "outcome": "In the repeat-dose study, mean IGF-1 was still above baseline on day 28 after the first injection."
+        }
+      },
+      {
+        "value": "The men continued to release GH in pulses. The low GH levels between pulses rose after the injection.",
+        "plain": "The men continued to release GH in pulses. The low GH levels between pulses rose after the injection.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-17018654"
+        ],
+        "fields": {
+          "study": "Ionescu and Frohman 2006",
+          "year": "2006",
+          "design": "Within-person comparison in healthy men, without placebo",
+          "n": 12,
+          "species": "Humans",
+          "dose": "Four men received 60 µg/kg and eight received 90 µg/kg of CJC-1295 DAC",
+          "route": "Subcutaneous injection",
+          "duration": "One injection, with 12-hour overnight blood sampling before dosing and one week after dosing",
+          "outcome": "The men continued to release GH in pulses. The low GH levels between pulses rose after the injection."
+        }
+      },
+      {
+        "value": "In paired samples from 11 men, five serum protein spots changed in intensity. The analysis explored biomarkers of hormone activity.",
+        "plain": "In paired samples from 11 men, five serum protein spots changed in intensity. The analysis explored biomarkers of hormone activity.",
         "evidence_label": "observational-human",
         "source_ids": [
           "pmid-19386527"
         ],
-        "source_excerpt": "Serum proteins displaying significant changes before and after treatment were subsequently identified using mass spectrometry.",
-        "drafting": "extractive",
         "fields": {
           "study": "Sackmann-Sala 2009",
           "year": "2009",
-          "design": "Human study",
-          "n": null,
+          "design": "Secondary analysis of stored samples from the Ionescu and Frohman cohort",
+          "n": 11,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Serum proteins displaying significant changes before and after treatment were subsequently identified using mass spectrometry."
+          "dose": "The original study gave one injection of 60 or 90 µg/kg. The subset paper describes the range without counts at each dose.",
+          "route": "Subcutaneous injection",
+          "duration": "Serum obtained before dosing and one week after the injection",
+          "outcome": "In paired samples from 11 men, five serum protein spots changed in intensity. The analysis explored biomarkers of hormone activity."
         }
       },
       {
@@ -682,12 +794,6 @@
         ],
         "source_excerpt": "Choice to use CJC-1295 centered on weight loss, muscle enhancement, youthful skin, improved sleep, and injury healing. Concerns were described relating to female consequences of use given gender variations in growth hormone pulses affecting estimation of dosage, cycling, and long-term consequences.",
         "drafting": "extractive"
-      },
-      {
-        "value": "Outside that study, CJC-1295 circulates mostly paired with ipamorelin, injected subcutaneously, with the DAC form dosed weekly and the 'no DAC' form dosed daily before bed. Reported effects are better sleep, water retention, hunger and, over months, changes in body composition; reported complaints are injection-site reactions, flushing, headache and tingling. None of it comes from a study. The figures people quote were not taken from the trials, which dosed by body weight for at most 49 days, and are not reproduced here.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
       }
     ]
   },
@@ -723,9 +829,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "The halted 2006 phase 2 trial (HIV-associated visceral fat, 192 participants by secondary reports) was never published; its adverse-event data are the only long-exposure safety data that exist and are not available.",
-    "No study in this record's ledger reports dose-escalation schedules for CJC-1295.",
-    "No study in this record's ledger reports exclusion criteria for CJC-1295."
+    "No posted efficacy results for the terminated study in adults with HIV-associated visceral obesity.",
+    "No controlled human safety or efficacy evidence for the no-DAC form or the CJC-1295/ipamorelin blend was identified in the sources reviewed.",
+    "A retail vial needs its own product-specific identity, stability and sterility data."
   ],
   "media": {
     "walkthrough_video": "",
@@ -733,55 +839,187 @@
   },
   "faq": [
     {
-      "question": "Has CJC-1295 been tested in humans?",
-      "answer": "Yes, more than most unapproved peptides. Two randomized, placebo-controlled trials in healthy adults aged 21 to 61 ran for 28 and 49 days in 2006, a pulsatility study gave healthy men one injection, and a proteomics study followed 11 men for a week. A 192-participant phase 2 trial in HIV-associated visceral fat was halted in 2006 and never published in full."
+      "question": "What is CJC-1295 used for?",
+      "answer": "CJC-1295 was studied for its effects on GH and IGF-1 in healthy adults and, separately, for HIV-associated visceral obesity. It has no FDA-approved use, and the obesity study posted no results.{{cite:pmid-16352683}}{{cite:drugs-fda-cjc}}{{cite:nct00267527}}"
     },
     {
-      "question": "What did the trials actually show?",
-      "answer": "That one subcutaneous dose raises growth hormone 2- to 10-fold for six days or more and IGF-1 1.5- to 3-fold for 9 to 11 days, that repeated doses keep IGF-1 up for 28 days, and that growth-hormone pulses keep their rhythm while the troughs between them rise. They showed nothing about body composition, sleep or recovery, because those were not measured."
+      "question": "Does CJC-1295 help with weight loss or muscle gain?",
+      "answer": "Human benefit remains unproven for either goal. The published DAC trials in healthy adults demonstrated hormone changes. The terminated HIV study provides no posted results for abdominal fat. <a href=\"#clinical-evidence\">See the human evidence</a>.{{cite:pmid-16352683}}{{cite:nct00267527}}"
     },
     {
-      "question": "What is the difference between CJC-1295 with DAC and without DAC?",
-      "answer": "The DAC is the albumin-binding group that gives the compound its week-long half-life. 'Without DAC' is Mod GRF 1-29, the same stabilised GRF(1-29) without that group. Every human study used the DAC form; Mod GRF 1-29 has none, and its short half-life and daily dosing are inferred from sermorelin."
+      "question": "How long does CJC-1295 stay in the body?",
+      "answer": "The estimated half-life after one subcutaneous injection of the DAC form was 5.8–8.1 days in healthy adults. Half-life describes how fast a drug concentration falls. It does not give a treatment interval or establish a half-life for no-DAC material.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}"
     },
     {
-      "question": "Is there a CJC-1295 dose?",
-      "answer": "The trials dosed by body weight: four ascending single doses with 30 and 60 micrograms per kilogram named as best tolerated, 60 or 90 micrograms per kilogram in the pulsatility study, and weekly or biweekly repeats for up to 49 days. No dose was established for any use, and the milligram figures that circulate did not come from these trials."
+      "question": "What is the starting dose for CJC-1295 without DAC?",
+      "answer": "There is no FDA-approved starting dose or verified human regimen for a no-DAC vial or nasal spray in the sources checked. <a href=\"#dosage\">See the DAC trial groups and the separate accounts for other products</a>.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}"
     },
     {
-      "question": "What are the side effects of CJC-1295?",
-      "answer": "The healthy-adult trials reported no serious adverse reactions and called the lower doses best tolerated. Beyond that, the record is one death in the halted phase 2 trial, judged unrelated by the attending physician, and FDA's 2023 citation of increased heart rate and systemic vasodilatory reactions. Common complaints on forums are flushing, headache, water retention and injection-site reactions."
+      "question": "Can a calculator tell me how much water to add?",
+      "answer": "No. The <a href=\"#calculator\">general reconstitution calculator</a> converts quantities already known. The <a href=\"#calculator-example\">fictional worked example</a> shows the arithmetic. Neither supplies a diluent, amount of water or dose for CJC-1295.{{cite:drugs-fda-cjc}}{{cite:pmid-16352683}}"
     },
     {
-      "question": "Why did development of CJC-1295 stop?",
-      "answer": "ConjuChem halted its phase 2 trial in July 2006 after a participant died of a heart attack two hours after an eleventh weekly injection. The physician attributed it to undiagnosed coronary disease, but the company ended the programme as a precaution and no one has picked the compound up since."
+      "question": "Can I use a mixed vial after a month in the fridge?",
+      "answer": "We found no verified one-month refrigerated use period for a retail CJC-1295 vial. Check the exact product, concentration, container and date mixed with the dispensing pharmacist or study team. <a href=\"#storage\">See the storage table by product and state</a>.{{cite:fda-cjc-review}}{{cite:cayman-31497}}{{cite:cayman-32704}}"
     },
     {
-      "question": "Does CJC-1295 need to be taken with ipamorelin?",
-      "answer": "No study says so. The pairing rests on pharmacology: CJC-1295 acts on the GHRH receptor and ipamorelin on the ghrelin receptor, and the two pathways are additive in acute growth-hormone tests of other agents. The only study of the pair is in mice with steroid-induced muscle loss. The stack page holds the detail."
+      "question": "Does CJC-1295 raise testosterone or increase height?",
+      "answer": "The healthy-adult DAC studies do not establish either effect. The growth study often cited used young mice lacking GHRH. It tested CJC-1295 alone and cannot predict growth in a child or adult.{{cite:pmid-16352683}}{{cite:pmid-16822960}}"
     },
     {
-      "question": "Is CJC-1295 an approved medicine?",
-      "answer": "No, anywhere. It reached phase 2 and stopped. In the United States it is sold as a research chemical, was on FDA's 503A category 2 list from September 2023 to September 2024, and is now on no category, so it cannot lawfully be compounded."
+      "question": "Does CJC-1295 cause cancer?",
+      "answer": "Its cancer risk in people remains unknown. The healthy-adult trials tracked hormone levels for up to 49 days and did not study cancer incidence.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}"
     },
     {
-      "question": "How is CJC-1295 detected in doping control?",
-      "answer": "By liquid chromatography and mass spectrometry in urine and plasma, with immunoaffinity or ultrafiltration clean-up. Detection papers, including one in horse plasma, make up about a third of the compound's indexed literature, which tells you where the research money has gone since 2006."
-    },
-    {
-      "question": "Which species has CJC-1295 been studied in?",
-      "answer": "Humans, in the 2006 trials; rats, in the 2005 development paper; mice lacking GHRH, in the 2006 growth study; and horses and pigs, in doping-detection work. The stack with ipamorelin was tested in mice."
-    },
-    {
-      "question": "What is Mod GRF 1-29?",
-      "answer": "Modified GRF(1-29): GRF(1-29) with D-alanine, glutamine, alanine and leucine substituted at positions 2, 8, 15 and 27 so that DPP-IV cannot degrade it. It is the intermediate from which CJC-1295 was built and is sold as 'CJC-1295 no DAC'. It has no human study of its own."
-    },
-    {
-      "question": "What did the mouse growth study show?",
-      "answer": "One-week-old mice lacking GHRH given 2 micrograms of CJC-1295 daily for five weeks grew to normal weight and length with normal body composition; every 48 or 72 hours worked less well. Their pituitaries made more growth-hormone mRNA. It is a replacement result in a deficient juvenile animal, not a result about adults."
+      "question": "Is CJC-1295 banned in competitive sport?",
+      "answer": "Yes. WADA names CJC-1295 in section S2.2.4 of its 2026 list. It is prohibited both in competition and out of competition.{{cite:wada-2026}}"
     }
   ],
   "sources": [
+    {
+      "id": "pmid-16352683",
+      "title": "Teichman et al., two placebo-controlled CJC-1295 DAC trials in healthy adults (study design, Table 1, Figures 2–5 and Safety)",
+      "url": "https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=2",
+      "published": "2005-12-13",
+      "kind": "peer-reviewed",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "fda-cjc-review",
+      "title": "FDA evaluation of five CJC-1295 substances for compounding (sections II.A, II.C and III)",
+      "url": "https://www.fda.gov/media/183819/download#page=7",
+      "published": "2024-11-15",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "vic-cor-2025-001710",
+      "title": "Coroners Court of Victoria, COR 2025 001710, amended finding (paragraphs 48–49)",
+      "url": "https://www.coronerscourt.vic.gov.au/sites/default/files/AMENDED%20-%20COR%202025%20001710%20Form%2038%20-%20Finding%20into%20Death%20without%20Inquest_Signed.pdf#page=10",
+      "published": "2026-11-09",
+      "kind": "other",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "nct00267527",
+      "title": "ConjuChem phase 2 trial in adults with HIV-associated visceral obesity, NCT00267527",
+      "url": "https://clinicaltrials.gov/study/NCT00267527",
+      "published": "2006-10-16",
+      "kind": "clinical-registry",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "fda-cjc-safety",
+      "title": "FDA safety concerns for bulk substances, including CJC-1295 under withdrawn nominations (date accessed)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "published": "2026-12-04",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "drugs-fda-cjc",
+      "title": "Drugs@FDA, approved products database (date accessed)",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "published": "2026-12-04",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "fda-bulk-503a",
+      "title": "FDA, bulk drug substances used in compounding under section 503A (date accessed)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act",
+      "published": "2026-12-04",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "pcac-cjc-votes",
+      "title": "FDA Pharmacy Compounding Advisory Committee, December 2024 meeting, votes on the five CJC-1295 substances",
+      "url": "https://www.fda.gov/media/185642/download#page=7",
+      "published": "2025-02-21",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "hhs-peptides-503a",
+      "title": "HHS enforcement discretion for certain peptide bulk substances, Appendix A",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy.pdf#page=4",
+      "published": "2026-10-28",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "wada-2026",
+      "title": "World Anti-Doping Agency, 2026 Prohibited List, section S2.2.4",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=8",
+      "published": "2026-01-01",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "cayman-32704",
+      "title": "Cayman Chemical laboratory insert, CJC-1295 acetate without DAC, item 32704",
+      "url": "https://cdn.caymanchem.com/cdn/insert/32704.pdf",
+      "published": "2026-07-31",
+      "kind": "manufacturer",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "cayman-31497",
+      "title": "Cayman Chemical laboratory insert, CJC-1295-DAC trifluoroacetate, item 31497",
+      "url": "https://cdn.caymanchem.com/cdn/insert/31497.pdf",
+      "published": "2026-09-12",
+      "kind": "manufacturer",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "poison-help",
+      "title": "U.S. Poison Control, immediate assistance and emergency symptoms (date accessed)",
+      "url": "https://www.poison.org/need-immediate-assistance",
+      "published": "2026-12-04",
+      "kind": "other",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "fda-q6a",
+      "title": "FDA guidance Q6A, identity, assay, impurities and injectable-product tests, sections 3.2 and 3.3.2",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q6a-specifications-test-procedures-and-acceptance-criteria-new-drug-substances-and-new-drug-products",
+      "published": "2000-12-29",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "egrifta-wr",
+      "title": "EGRIFTA WR (tesamorelin) U.S. prescribing information, section 1 (date accessed)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "published": "2026-12-04",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "fda-geref",
+      "title": "FDA determination for the discontinued Geref (sermorelin acetate) products",
+      "url": "https://public-inspection.federalregister.gov/2013-04827.pdf#page=3",
+      "published": "2013-03-04",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "fda-ipamorelin-review",
+      "title": "FDA review of ipamorelin in compounding, clinical studies and safety",
+      "url": "https://www.fda.gov/media/182088/download#page=37",
+      "published": "2024-10-29",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "pmid-17018654",
+      "title": "Pulsatile secretion of growth hormone (GH) persists during continuous stimulation by CJC-1295, a long-acting GH-releasing hormone analog.",
+      "url": "https://europepmc.org/article/MED/17018654",
+      "published": "2006-10-03",
+      "kind": "peer-reviewed",
+      "verified_at": "2026-12-04"
+    },
     {
       "id": "pmid-42578445",
       "title": "Peptide Supplements and Their Therapeutic Applications in Sports Medicine.",
@@ -911,7 +1149,7 @@
     {
       "id": "pmid-19386527",
       "title": "Activation of the GH/IGF-1 axis by CJC-1295, a long-acting GHRH analog, results in serum protein profile changes in normal adult subjects.",
-      "url": "https://europepmc.org/article/MED/19386527",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2787983/",
       "published": "2009-04-21",
       "kind": "peer-reviewed"
     },
@@ -923,24 +1161,10 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-17018654",
-      "title": "Pulsatile secretion of growth hormone (GH) persists during continuous stimulation by CJC-1295, a long-acting GH-releasing hormone analog.",
-      "url": "https://europepmc.org/article/MED/17018654",
-      "published": "2006-10-03",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-16822960",
       "title": "Once-daily administration of CJC-1295, a long-acting growth hormone-releasing hormone (GHRH) analog, normalizes growth in the GHRH knockout mouse.",
       "url": "https://europepmc.org/article/MED/16822960",
       "published": "2006-07-05",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-16352683",
-      "title": "Prolonged stimulation of growth hormone (GH) and insulin-like growth factor I secretion by CJC-1295, a long-acting analog of GH-releasing hormone, in healthy adults.",
-      "url": "https://europepmc.org/article/MED/16352683",
-      "published": "2005-12-13",
       "kind": "peer-reviewed"
     },
     {
@@ -949,16 +1173,51 @@
       "url": "https://europepmc.org/article/MED/15817669",
       "published": "2005-04-07",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "reddit-mod-grf-june-2023",
+      "title": "Firsthand account of subcutaneous Mod GRF 1-29, ipamorelin and hCG exposure by arealbigballer",
+      "url": "https://www.reddit.com/r/Peptides/comments/13ykdnc/severe_allegic_reaction_from_either_hcg_or_mod/",
+      "published": "2023-06-02",
+      "kind": "community",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "reddit-nasal-sept-2023",
+      "title": "Community self-report of CJC-1295/ipamorelin nasal spray use (lokinori, original comment)",
+      "url": "https://www.reddit.com/r/PeptideForum/comments/167sfpr/comment/jzph0e8/",
+      "published": "2023-09-08",
+      "kind": "community",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "tnation-troche-apr-2023",
+      "title": "Community self-report of CJC-1295/ipamorelin troche use (vbear, original post and follow-up)",
+      "url": "https://t-nation.com/t/too-much-weight-loss-on-cjc-1295-ipamorelin/282098",
+      "published": "2023-04-14",
+      "kind": "community",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "id": "cfr-216-23",
+      "title": "21 CFR 216.23, section 503A bulk substances list (date accessed)",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-216/subpart-B/section-216.23",
+      "published": "2026-12-04",
+      "kind": "regulatory",
+      "verified_at": "2026-12-04"
     }
   ],
   "related": [],
-  "uniqueness_pct": 87.1,
+  "uniqueness_pct": 100.0,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
-    "reviewed_at": "2026-09-25",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
+    "reviewed_at": "2026-12-09",
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
+    "editorial_review_confirmed_at": "2026-12-09",
+    "review_date_precision": "month",
+    "editorial_review_revision": "2026-12-04.5"
   },
   "changelog": [
     {
@@ -1020,51 +1279,183 @@
     {
       "date": "2026-12-02",
       "change": "Added a dosage chart comparing separate dose groups in a human clinical trial."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Rebuilt the compound guide using the full DAC trials, U.S. and WADA records, the amended Victorian coronial finding and laboratory product inserts. Separated study arms from dose changes, and distinguished the DAC trial, no-DAC forms and community-reported blends. Editorial review of revision 2026-12-04.1 is pending. The prior human review is retained in the September history."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Revision 2026-12-04.2 distinguishes the four repeat-dose cohorts in the structured claims so the figure selects all four intended single-dose groups from study 1. Editorial review remains pending."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Revision 2026-12-04.3 defines DAC and salt terms, highlights the quantities that distinguish study arms, and improves links to the sources and the relevant answers."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Revision 2026-12-04.4 records one dose per study arm, identifies the healthy men who received each single dose in the pulsatility study, and links the later protein analysis to its original cohort."
+    },
+    {
+      "date": "2026-12-04",
+      "change": "Revision 2026-12-04.5 preserves lowercase µg/kg units in study-dose table headers on desktop and mobile."
+    },
+    {
+      "date": "2026-12-09",
+      "change": "The owner confirmed that Adam Mirando, PharmD, reviewed revision 2026-12-04.5 by December 9. The public review date is December 2026. The previous revision credited Adam on 2026-09-25."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "CJC-1295 in two minutes",
-      "html": "<p><strong>What it is.</strong> Growth-hormone-releasing hormone's active fragment, stabilised at four positions and hooked to albumin after injection, so that one dose raises growth hormone for about a week. Developed by ConjuChem; tested in healthy adults in 2006; abandoned the same year.</p><p><strong>What the research actually shows.</strong> 37 indexed publications, of which one randomized trial paper, one pulsatility study and one proteomics study in people. A single injection raised growth hormone 2- to 10-fold for six days and IGF-1 1.5- to 3-fold for 9 to 11 days, with a half-life of 5.8 to 8.1 days. Nothing else was measured in people: not fat, muscle, sleep, skin or recovery.</p><p><strong>DAC and no DAC.</strong> Every human study used the DAC form. 'CJC-1295 without DAC' is Mod GRF 1-29, the same peptide without the albumin hook, and it has never been given to a person in a published study.</p><p><strong>Safety record.</strong> No serious adverse reactions in 28 to 49 days of healthy-adult trials. One death in the 192-participant phase 2 trial, judged unrelated, after which development stopped. FDA cited heart-rate and vasodilatory reactions in 2023.</p><p><strong>Status.</strong> Not approved; named on the WADA list under S2; not compoundable under 503A. Paired with <a href=\"/compounds/ipamorelin\">ipamorelin</a> in most use, a combination tested only in mice.</p>"
+      "heading": "Quick Answer",
+      "lede": "CJC-1295 is an experimental peptide often discussed for fat loss or muscle gain. In healthy adults, the long-acting form with DAC raised <b>growth hormone (GH) and insulin-like growth factor 1 (IGF-1)</b>. The trials did not show whether people lost fat or gained muscle. There is no FDA-approved CJC-1295 product.{{cite:pmid-16352683}}{{cite:drugs-fda-cjc}}",
+      "html": "<ul><li><strong>What did one injection change?</strong> Mean GH rose to 2–10 times baseline through day 6. Mean GH in the placebo group stayed steady.{{cite:pmid-16352683}}</li><li><strong>Which product was studied?</strong> The trial injection contained DAC, the part that binds to albumin in the blood. Its measured half-life was 5.8–8.1 days. FDA found human safety data only for a DAC form.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}</li><li><strong>How common were side effects?</strong> After one DAC injection, 33 of 35 adults reported an adverse event, compared with 2 of 7 given placebo.{{cite:pmid-16352683}}</li><li><strong>Already have a vial?</strong> Check the formulation and lot. Leave research powder unmixed. A vial marked “no DAC” or “ipamorelin blend” differs from the trial product.{{cite:fda-cjc-review}}{{cite:cayman-32704}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dac",
-      "heading": "CJC-1295 with DAC vs without DAC (Mod GRF 1-29)",
-      "lede": "The two products sold under one name are different compounds with different evidence. Only one of them has been in a human study.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>The two compounds sold as CJC-1295.</caption><thead><tr><th scope=\"col\"></th><th scope=\"col\">CJC-1295 (with DAC)</th><th scope=\"col\">Mod GRF 1-29 ('CJC-1295 no DAC')</th></tr></thead><tbody><tr><td><strong>Structure</strong></td><td>GRF(1-29) with four substitutions plus an albumin-binding lysine derivative at the C-terminus</td><td>GRF(1-29) with the same four substitutions, no albumin-binding group</td></tr><tr><td><strong>Human studies</strong></td><td>Two 2006 trials in healthy adults; one pulsatility study; one proteomics study; a halted 192-participant phase 2</td><td>None under either name</td></tr><tr><td><strong>Half-life in people</strong></td><td>5.8 to 8.1 days, measured</td><td>Not measured; the minutes-long figure quoted is borrowed from GRF(1-29) and sermorelin</td></tr><tr><td><strong>What a dose does</strong></td><td>Raises trough growth hormone for days; pulses unchanged</td><td>Presumed to produce a single pulse, as native GHRH does; not shown</td></tr><tr><td><strong>Doses in studies</strong></td><td>30 to 250 micrograms per kilogram, single; weekly or biweekly repeats</td><td>None</td></tr><tr><td><strong>Why people choose it</strong></td><td>Fewer injections</td><td>Belief that a pulse is more physiological than a plateau; that belief has not been tested against the DAC form</td></tr></tbody></table></div></div><p>The 'no DAC' name is a vendor coinage: ConjuChem's development papers call the unhooked peptide a GRF(1-29) analogue and used it as the starting material. When a page gives a Mod GRF 1-29 half-life, dose or safety profile, it is describing sermorelin's and assuming the four substitutions change nothing but enzyme resistance.</p>"
+      "id": "safety",
+      "heading": "Side Effects & Safety",
+      "lede": "Headache, diarrhea and flushing were common after one injection of CJC-1295 DAC. The seven-person placebo group makes the comparison imprecise. FDA also identified reports of rapid heart rate and reactions involving blood-vessel dilation.{{cite:pmid-16352683}}{{cite:fda-cjc-safety}}",
+      "html": "<h3>How often did people report side effects?</h3><div class=\"table-wrap\"><table class=\"numeric-table\"><caption>Teichman study 1. Healthy adults given one subcutaneous injection and followed through day 28. All four DAC dose groups are pooled. <a href=\"https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=5\" target=\"_blank\" rel=\"nofollow noopener\">Safety results</a>{{cite:pmid-16352683}}</caption><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">CJC-1295 DAC (35 adults)</th><th scope=\"col\">Placebo (7 adults)</th></tr></thead><tbody><tr><th scope=\"row\">Any adverse event</th><td>33/35 (94%)</td><td>2/7 (29%)</td></tr><tr><th scope=\"row\">Headache</th><td>63%</td><td>14%</td></tr><tr><th scope=\"row\">Diarrhea</th><td>43%</td><td>0%</td></tr><tr><th scope=\"row\">Flushing, warmth or temporary low blood pressure</th><td>30%</td><td>0%</td></tr><tr><th scope=\"row\">Injection-site irritation, redness, firmness, pain or itching</th><td>About 70%</td><td>Described as rare. No count given.</td></tr></tbody></table></div><p>The team classified the single-dose events as mild or moderate. <b>Two adults in the 125 µg/kg cohort</b> withdrew because of injection-site reactions. One participant in the repeat-dose trial withdrew after several mild symptoms following the first injection. Neither trial reported a serious adverse reaction.{{cite:pmid-16352683}}</p><p>A participant in a later study of HIV-associated visceral obesity died after a heart attack. FDA reports that the attending physician suspected previously unrecognized coronary artery disease. The study ended without publishing its results. The available account cannot establish whether CJC-1295 contributed. <a href=\"https://www.fda.gov/media/183819/download#page=40\" target=\"_blank\" rel=\"nofollow noopener\">FDA case summary</a>{{cite:fda-cjc-review}}{{cite:nct00267527}}</p><h3>When does an exposure need urgent help?</h3><ul><li><strong>Trouble breathing, collapse, seizure or inability to wake.</strong> Call 911 in the U.S. or your local emergency number immediately.{{cite:poison-help}}</li><li><strong>Possible wrong amount or an unknown injection.</strong> Call U.S. Poison Control at 1-800-222-1222 now, even if there are no symptoms. Keep the package, lot, time and any other products used available.{{cite:poison-help}}</li></ul><h3 id=\"interactions-stacking\">Interactions & Stacking</h3><p>In an amended 2026 finding, the Coroners Court of Victoria concluded that injecting a CJC-1295/ipamorelin combination caused <b>anaphylaxis</b>, followed by cardiac arrest and death. This case cannot identify which ingredient triggered the reaction or estimate how often it happens.{{cite:vic-cor-2025-001710}}</p><p>No controlled human study identified here tested benefits or interactions of the pair. The HIV trial excluded people using GH, other drugs that stimulate GH release and systemic glucocorticoids. It provides no interaction estimates for those combinations. If a reaction occurs, tell the clinician every ingredient and medication involved. <a href=\"/stacks/cjc-1295-ipamorelin\">Read the evidence on the CJC-1295 and ipamorelin combination</a>.{{cite:nct00267527}}{{cite:fda-cjc-review}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "combination"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Every CJC-1295 dose in the literature, in one table",
-      "lede": "Every figure here was given in a study, by body weight. The trials measured hormones; none measured the outcomes the compound circulates for.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Every CJC-1295 administration in the ledger, plus the halted phase 2 from secondary reports.</caption><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Who</th><th scope=\"col\">Route and dose</th><th scope=\"col\">Duration</th><th scope=\"col\">What was measured</th></tr></thead><tbody><tr><td>Teichman 2006, trial 1</td><td>Healthy adults 21 to 61</td><td>Subcutaneous, one of four ascending single doses; 30 and 60 mcg/kg named as best tolerated</td><td>28 days</td><td>Growth hormone and IGF-1 peaks and area under the curve; pharmacokinetics; adverse events</td></tr><tr><td>Teichman 2006, trial 2</td><td>Healthy adults 21 to 61</td><td>Subcutaneous, two or three weekly or biweekly doses</td><td>49 days</td><td>IGF-1 above baseline up to 28 days; cumulative effect</td></tr><tr><td>Ionescu 2006</td><td>Healthy men 20 to 40</td><td>Subcutaneous, 60 or 90 mcg/kg, single</td><td>One week</td><td>Overnight growth-hormone pulsatility; IGF-1</td></tr><tr><td>Sackmann-Sala 2009</td><td>11 healthy young men</td><td>Single injection; dose not stated in the abstract</td><td>One week</td><td>Serum protein changes</td></tr><tr><td>ConjuChem phase 2 (secondary reports; not in ledger)</td><td>192 adults with HIV-associated visceral fat</td><td>Weekly subcutaneous, ascending; figure reported second-hand, not reproduced</td><td>Halted after the 11th weekly dose in one participant</td><td>Visceral fat; ended after a death</td></tr><tr><td>Alba 2006</td><td>One-week-old mice lacking GHRH</td><td>2 micrograms every 24, 48 or 72 hours</td><td>Five weeks</td><td>Length, weight, bone length, body composition, pituitary GH mRNA</td></tr><tr><td>Jetté 2005</td><td>Rats</td><td>Subcutaneous; dose not stated in the abstract</td><td>Single dose; plasma to 72 hours</td><td>Growth-hormone area under the curve; albumin binding</td></tr></tbody></table></div></div><p>Figures for CJC-1295 that circulate on forums and vendor pages were not taken from these trials, which dosed by body weight for at most 49 days. They are not reproduced here; the table holds every dose a study actually administered.</p>"
+      "id": "approval",
+      "heading": "Approval & Product Quality",
+      "lede": "There is no FDA-approved CJC-1295 product or U.S. prescribing label. FDA evaluated five related bulk substances for possible use in pharmacy compounding. The names cover two different active molecules.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}",
+      "html": "<h3>Can a pharmacy compound CJC-1295?</h3><p>As checked December 4, 2026, CJC-1295 does not appear on the U.S. 503A bulks list. FDA records the withdrawn nominations and its advisory committee recommended against including the five forms in 2024. The October 2026 HHS interim policy names six other peptides. It does not cover CJC-1295 or a CJC-1295/ipamorelin blend. Ask a dispensing pharmacist to identify the exact substance and legal basis for any offered preparation.{{cite:cfr-216-23}}{{cite:fda-bulk-503a}}{{cite:fda-cjc-safety}}{{cite:pcac-cjc-votes}}{{cite:hhs-peptides-503a}}</p><h3 id=\"purity-coa\">Purity, Gray-Market Products & COAs</h3><div class=\"table-wrap\"><table class=\"numeric-table\"><caption>How to read a certificate of analysis (<abbr title=\"Certificate of analysis\">COA</abbr>) for a CJC-1295 vial. <a href=\"https://www.fda.gov/media/183819/download#page=13\" target=\"_blank\" rel=\"nofollow noopener\">FDA review of characterization and testing</a>{{cite:fda-q6a}}{{cite:fda-cjc-review}}</caption><thead><tr><th scope=\"col\">Check</th><th scope=\"col\">What the report can establish</th></tr></thead><tbody><tr><th scope=\"row\">Vial lot and tested sample</th><td>Match the lot, material name, DAC status and laboratory report. A generic certificate does not identify the contents of this vial.</td></tr><tr><th scope=\"row\">Identity, amount and purity</th><td>An identity test asks which molecule was found. An assay measures how much. A purity result describes impurities detected by the method. A single purity percentage does not answer all three questions.</td></tr><tr><th scope=\"row\">Sterility and bacterial endotoxins</th><td>Look for separate test results on the relevant finished batch. A chemical purity test cannot establish sterility or measure bacterial endotoxins.</td></tr></tbody></table></div><h3>Is it permitted in tested sport?</h3><p>The 2026 World Anti-Doping Agency list names CJC-1295 in section S2.2.4. It is prohibited in and out of competition. Ipamorelin, sermorelin and tesamorelin are also named there.{{cite:wada-2026}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who CJC-1295 is discussed for, and the cautions that recur",
-      "html": "<p><strong>Studied:</strong> healthy adults aged 20 to 61, and adults with HIV-associated visceral fat in the halted phase 2. <strong>Never studied:</strong> children, older adults, people with growth-hormone deficiency, athletes, or anyone taking it for months. <strong>Community:</strong> people seeking fat loss, muscle, sleep or recovery, usually with ipamorelin.</p><p>No trial published exclusion criteria in its abstract, so these cautions come from the compound's pharmacology and its record, not from a contraindication list:</p><ul class=\"list\"><li><strong>Cardiovascular disease.</strong> The one death in the programme was a heart attack in a participant with undiagnosed coronary disease; FDA later cited increased heart rate and vasodilatory reactions. Whether the drug contributed is unknown, which is not the same as known not to.</li><li><strong>Active or recent cancer.</strong> IGF-1 stays raised for weeks per dose; no study has looked at what that does to a tumour, in either direction.</li><li><strong>Diabetes and insulin resistance.</strong> Growth hormone raises blood glucose; the healthy-adult trials did not report glucose in their abstracts, and the 2026 sports-medicine review lists insulin resistance among documented risks of this peptide class.</li><li><strong>Anyone whose pituitary cannot make growth hormone.</strong> A GHRH analogue has nothing to act on; the mouse growth result was in animals lacking GHRH, not growth hormone.</li><li><strong>Women.</strong> The 2016 forum study found women themselves worried that doses and cycles circulating were worked out for men; no trial has reported results by sex.</li><li><strong>Tested athletes.</strong> Named on the WADA list; detectable in urine and blood by published methods.</li></ul>"
+      "id": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "lede": "In a blinded trial of <b>42 healthy adults</b>, CJC-1295 DAC raised GH and IGF-1 after one injection. The placebo group’s mean hormone levels stayed relatively steady. These blood tests cannot tell us how much weight, muscle or strength a person would gain or lose.{{cite:pmid-16352683}}",
+      "html": "<div class=\"table-wrap\"><table class=\"numeric-table\"><caption>Teichman study 1. Healthy adults received one subcutaneous dose of CJC-1295 DAC or placebo. <a href=\"https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=4\" target=\"_blank\" rel=\"nofollow noopener\">Figures 3 and 4</a>{{cite:pmid-16352683}}</caption><thead><tr><th scope=\"col\">Measure and time</th><th scope=\"col\">CJC-1295 DAC (35 adults)</th><th scope=\"col\">Placebo (7 adults)</th></tr></thead><tbody><tr><th scope=\"row\">Mean GH through day 6</th><td>2–10 times the groups’ own baseline</td><td>Mean stayed steady</td></tr><tr><th scope=\"row\">GH exposure over the first 7 days</th><td>Significantly above placebo at 60, 125 and 250 µg/kg. The difference at 30 µg/kg was not significant.</td><td>Pooled reference group in Figure 3B</td></tr><tr><th scope=\"row\">Mean IGF-1 after a single injection</th><td>The abstract reports mean levels 1.5–3 times baseline for 9–11 days</td><td>Mean stayed relatively steady</td></tr></tbody></table></div><p>A separate study compared overnight GH patterns in 12 healthy men before and one week after a DAC injection. GH still came in pulses and its low points between pulses rose. Each person served as his own comparison. There was no placebo group.{{cite:pmid-17018654}} A later paper analyzed stored blood from 11 men in that cohort to look for protein markers of hormone activity.{{cite:pmid-19386527}}</p><h3 id=\"research-gaps\">What we don’t know yet</h3><ul><li><strong>Fat loss and muscle gain.</strong> The healthy-adult trials measured hormones. The terminated study in adults with HIV-associated visceral obesity posted no outcome results.{{cite:pmid-16352683}}{{cite:nct00267527}}</li><li><strong>Sleep, recovery and testosterone.</strong> These trials do not establish improvements in sleep, injury recovery or testosterone levels.{{cite:pmid-16352683}}{{cite:pmid-17018654}}</li><li><strong>No-DAC products, blends and long-term risks.</strong> FDA found human safety data for a DAC form, with its salt unspecified. The short studies do not settle long-term heart or cancer risk or effectiveness for other formulations.{{cite:fda-cjc-review}}{{cite:pmid-16352683}}</li></ul>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "evmix-note",
+        "human-trials",
+        "evidence",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution Calculator",
+      "lede": "Use this calculator for unit conversion when vial mass, liquid volume and mass per draw are already known. The fields start blank. CJC-1295 has no FDA-approved vial preparation or target dose to supply those inputs.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}",
+      "html": "<p>For a <a href=\"/tools/unit-converter\">milligram-to-microgram conversion</a>, only the mass is needed. For a vial with an uncertain strength or an unknown amount of liquid, see <a href=\"#reconstitution\">how to identify the product and handle an unknown concentration</a>.</p>"
+    },
+    {
+      "id": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "lede": "There is no FDA-approved CJC-1295 starting dose or cycle. In Teichman study 1 each participant received <b>one assigned DAC dose or placebo</b>. The bars show four separate groups. In study 2 each group kept its assigned amount across injection days.{{cite:drugs-fda-cjc}}{{cite:pmid-16352683}}",
+      "html": "<h3 id=\"teichman-single-dose-groups\">Which doses were studied in humans?</h3><div class=\"table-wrap\"><table class=\"numeric-table\"><caption>Teichman study 1. Single subcutaneous injections on day 0 in healthy adults, with observations through day 28. <a href=\"https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=3\" target=\"_blank\" rel=\"nofollow noopener\">Table 1 and withdrawals</a>{{cite:pmid-16352683}}</caption><thead><tr><th scope=\"col\">Assigned group</th><th scope=\"col\">Number receiving the single injection</th></tr></thead><tbody>{{teichman-single-dose-rows}}<tr><th scope=\"row\">Placebo</th><td>7 across cohorts</td></tr></tbody></table></div><div class=\"table-wrap\"><table class=\"numeric-table\"><caption>Teichman study 2. Each cohort of six healthy adults included five assigned to subcutaneous CJC-1295 DAC and one to placebo. Final follow-up was day 49. <a href=\"https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=2\" target=\"_blank\" rel=\"nofollow noopener\">Study design</a>{{cite:pmid-16352683}}</caption><thead><tr><th scope=\"col\">Fixed amount per active injection</th><th scope=\"col\">Assigned injection days</th></tr></thead><tbody><tr><th scope=\"row\">30 µg/kg</th><td>0 and 14</td></tr><tr><th scope=\"row\">60 µg/kg</th><td>0 and 14</td></tr><tr><th scope=\"row\">30 µg/kg</th><td>0, 7 and 14</td></tr><tr><th scope=\"row\">20 µg/kg</th><td>0, 7 and 14</td></tr></tbody></table></div><p>These are assigned schedules. One repeat-dose participant withdrew after the first injection. In a separate hormone-sampling study, four healthy men received one subcutaneous DAC injection of 60 µg/kg. Eight others received one injection of 90 µg/kg. Neither study establishes a dose for Mod GRF 1-29 (“no DAC”) or for a blend.{{cite:pmid-16352683}}{{cite:pmid-17018654}}{{cite:fda-cjc-review}}</p><h3 id=\"reported-use\">Community-reported doses</h3><p>We found no human treatment regimen for no-DAC injections, nasal sprays or oral troches in the clinical sources checked. The accounts below are unverified and cannot establish a safe or effective dose for any route.{{cite:fda-cjc-review}}{{cite:pmid-16352683}}</p><div class=\"table-wrap\"><table class=\"numeric-table\"><caption>Original firsthand reports of CJC-1295-related products. Each amount or spray count is the author’s account.</caption><thead><tr><th scope=\"col\">Report type and route</th><th scope=\"col\">Amount and timing reported</th><th scope=\"col\">Context and original source</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · subcutaneous</th><td>One person reported injecting 100 µg each of Mod GRF 1-29 and ipamorelin with hCG during the same exposure. Separately, the poster described usual use as <q cite=\"https://www.reddit.com/r/Peptides/comments/13ykdnc/severe_allegic_reaction_from_either_hcg_or_mod/\">3x per day, E/O</q>. The days of use are unclear.</td><td>The poster reported hives, lip swelling and emergency care. They separately listed growth hormone, testosterone and other medicines. Product identity and the cause are uncertain. <a href=\"https://www.reddit.com/r/Peptides/comments/13ykdnc/severe_allegic_reaction_from_either_hcg_or_mod/\" target=\"_blank\" rel=\"nofollow noopener\">June 2, 2023 firsthand account</a>{{cite:reddit-mod-grf-june-2023}}</td></tr><tr><th scope=\"row\">Community self-report · nasal spray</th><td>A user reported one spray per nostril nightly on five days, followed by two days off. After nasal symptoms the user reported reducing this to one spray in one nostril.</td><td>The thread identifies a CJC-1295/ipamorelin blend. The user did not establish the CJC form or mass per spray and described about three weeks of experience. <a href=\"https://www.reddit.com/r/PeptideForum/comments/167sfpr/comment/jzph0e8/\" target=\"_blank\" rel=\"nofollow noopener\">September 8, 2023 comment</a>{{cite:reddit-nasal-sept-2023}}</td></tr><tr><th scope=\"row\">Community self-report · oral troche</th><td>One user described a troche containing 600 µg each of CJC-1295 and ipamorelin, taken five nights per week. The post was seven weeks into the reported course.</td><td>The author also reported testosterone replacement and prior ibutamoren use. DAC status and absorption were unknown. Weight changes cannot be attributed to either peptide. <a href=\"https://t-nation.com/t/too-much-weight-loss-on-cjc-1295-ipamorelin/282098\" target=\"_blank\" rel=\"nofollow noopener\">April 14, 2023 post and follow-up</a>{{cite:tnation-troche-apr-2023}}</td></tr></tbody></table></div>",
+      "legacy_anchors": [
+        "doses",
+        "dosage-chart",
+        "protocol",
+        "weight",
+        "escalation"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "lede": "No U.S. prescribing label specifies a diluent, amount of water or final concentration for CJC-1295. Bacteriostatic water cannot establish what is in a vial or whether it is fit for injection.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}{{cite:fda-q6a}}",
+      "html": "<h3>Which product do I have?</h3><div class=\"table-wrap\"><table class=\"numeric-table\"><caption>What to do with CJC-1295 in different formats.</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">What to do now</th></tr></thead><tbody><tr><th scope=\"row\">Trial-supplied material</th><td>Use the study pharmacy’s instructions for that exact product. The published hormone trials used subcutaneous DAC injections.{{cite:pmid-16352683}}</td></tr><tr><th scope=\"row\">Unopened vial marked “research use only”</th><td>Leave it unmixed. Record the exact name, DAC status, salt and lot. Laboratory inserts cover experiments.{{cite:cayman-31497}}{{cite:cayman-32704}}</td></tr><tr><th scope=\"row\">Already mixed vial or a blend</th><td>If the concentration or instructions are unknown, set it aside. For a dispensed product, check the label with the dispensing pharmacist. If already injected, use the <a href=\"#safety\">exposure advice</a>.{{cite:fda-cjc-review}}{{cite:poison-help}}</td></tr></tbody></table></div><h3>How much bacteriostatic water should I add?</h3><p>We found no verified human-use mixing volume for retail CJC-1295 powder. The DAC trials report the amount administered per kilogram. That cannot determine the amount of water, preservative or usable time for a different vial. <a href=\"#storage\">Check storage for the exact material</a>.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}</p><h3>What about nasal sprays or oral troches?</h3><p>There is no verified CJC-1295 device label for priming, sprays per dose or cleaning, and no approved oral instructions on food or timing. A troche is a lozenge that dissolves in the mouth. A measured injection dose cannot predict how much reaches the blood by either route. Ask for the dispensing label and directions specific to the spray or troche.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}</p>",
+      "legacy_anchors": [
+        "method",
+        "method-recon",
+        "method-equipment",
+        "routes"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage & Handling",
+      "lede": "Match the exact item and its state before using a storage number. Two CJC-1295 laboratory products have documented freezer conditions for the supplied solid. Neither insert establishes a discard date for a vial used for human injection.{{cite:cayman-32704}}{{cite:cayman-31497}}",
+      "html": "<div class=\"table-wrap\"><table class=\"numeric-table\"><caption>CJC-1295 storage by formulation and handling state. Manufacturer timings below concern research materials.</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and usable time</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><th scope=\"row\">Cayman 32704 · no-DAC acetate, crystalline solid as supplied</th><td>−20 °C. The manufacturer specifies stability of at least 4 years for the supplied solid.</td><td>Check the lot’s expiry and certificate. The insert does not say when the four-year clock starts.{{cite:cayman-32704}}</td></tr><tr><th scope=\"row\">Cayman 32704 · dissolved no-DAC acetate</th><td>The insert gives no after-mixing temperature or use-by interval.</td><td>For a laboratory experiment, request stability data for the exact solvent and container.{{cite:cayman-32704}}</td></tr><tr><th scope=\"row\">Cayman 31497 · DAC trifluoroacetate, solid as supplied</th><td>−20 °C. The manufacturer specifies stability of at least 4 years for the supplied solid.</td><td>Check the lot’s expiry and certificate. The insert does not specify the start of the four years.{{cite:cayman-31497}}</td></tr><tr><th scope=\"row\">Cayman 31497 · laboratory aqueous solution</th><td>The manufacturer advises at most 1 day after preparing the aqueous solution. It gives no solution-storage temperature.</td><td>Apply this only to the named laboratory material and solution.{{cite:cayman-31497}}</td></tr><tr><th scope=\"row\">Trial injection or pharmacy-dispensed vial, before or after first puncture</th><td>The published DAC trial does not give a public shelf life, puncture limit or storage temperature for a finished vial.</td><td>Ask the study team or dispensing pharmacist for written instructions matching the exact vial, concentration and lot.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}</td></tr><tr><th scope=\"row\">Retail vial or blend, mixed or delivered warm</th><td>No verified excursion window, return-to-fridge rule or after-mixing discard period for an unidentified finished vial.</td><td>Set it aside. Keep the label, lot and time or temperature history. A dated stability study would have to match that formulation and package.{{cite:fda-cjc-review}}{{cite:cayman-32704}}{{cite:cayman-31497}}</td></tr><tr><th scope=\"row\">Nasal blend, unopened or after first spray</th><td>No verified storage temperature, excursion limit or after-first-use clock for the named spray was found.</td><td>Keep the device and lot together and request its written storage and in-use limits.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}{{cite:reddit-nasal-sept-2023}}</td></tr><tr><th scope=\"row\">Oral tablet or troche, sealed or opened</th><td>No public room-temperature limit, moisture restriction or opened-package lifetime was verified for a finished product.</td><td>Check the exact dispensing label and ask the pharmacist to confirm packaging and expiry.{{cite:fda-cjc-review}}{{cite:drugs-fda-cjc}}</td></tr></tbody></table></div>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Indications & Who Should Avoid It",
+      "lede": "CJC-1295 has no FDA-approved indication or contraindication list. The strongest human evidence comes from healthy adults. People with growth hormone deficiency or other conditions can respond differently.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}",
+      "html": "<div class=\"table-wrap\"><table class=\"numeric-table\"><caption>Who the human studies enrolled and what this means for individual patients.</caption><thead><tr><th scope=\"col\">Study or population</th><th scope=\"col\">What the evidence covers</th></tr></thead><tbody><tr><th scope=\"row\">Teichman healthy-adult trials</th><td>Adults aged 21–61 across the two studies, with BMI at or below 30 kg/m² and age- and sex-appropriate IGF-1 at entry.{{cite:pmid-16352683}}</td></tr><tr><th scope=\"row\">HIV-associated visceral obesity trial</th><td>Adults aged 18–65 on stable antiviral treatment. Trial exclusions included diabetes, GH or other GH secretagogues, systemic glucocorticoids and several weight-changing medicines. The study ended without posted results.{{cite:nct00267527}}</td></tr><tr><th scope=\"row\">Children, pregnancy and people seeking treatment for GH deficiency</th><td>The healthy-adult trials establish neither safety nor a treatment dose for these groups. Discuss the underlying concern with a clinician.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}</td></tr></tbody></table></div><p>The exclusions above describe enrollment in one trial. There is no CJC-1295 label from which to derive a patient-specific list of contraindications.{{cite:nct00267527}}{{cite:drugs-fda-cjc}}</p>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What It Is & How It Works",
+      "lede": "CJC-1295 mimics growth hormone–releasing hormone (GHRH), a signal telling the pituitary gland to release GH. The DAC version binds to albumin, a protein in blood. That helps explain why its effects were measurable days after one injection.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}",
+      "html": "<h3 id=\"dac\">What is the difference between DAC and no DAC?</h3><dl><dt><abbr title=\"Drug affinity complex\">DAC</abbr></dt><dd>The drug affinity complex allows the peptide to bind albumin in the blood.{{cite:fda-cjc-review}}</dd><dt>Mod GRF 1-29 or “no DAC”</dt><dd>This related peptide lacks the albumin-binding group.{{cite:fda-cjc-review}}{{cite:cayman-32704}}</dd><dt>Acetate, trifluoroacetate or free base</dt><dd>These terms identify the chemical form. FDA reviewed no-DAC free base and acetate, plus DAC free base, acetate and trifluoroacetate. <b>Both molecules can be labeled acetate.</b> <a href=\"https://www.fda.gov/media/183819/download#page=8\" target=\"_blank\" rel=\"nofollow noopener\">See FDA’s five chemical structures</a>.{{cite:fda-cjc-review}}</dd></dl><p>The measured <b>5.8–8.1-day half-life</b> belongs to the DAC study injection. We found no measured human half-life for a confirmed no-DAC product in the sources reviewed. The <a href=\"/glossary\">research glossary</a> defines half-life, GHRH analogues and IGF-1.{{cite:pmid-16352683}}{{cite:fda-cjc-review}}</p>",
+      "legacy_anchors": [
+        "what"
+      ]
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>The hormone timeline is unusually well described for an unapproved peptide. After one injection, <strong>growth hormone</strong> rose within the first day and stayed 2- to 10-fold above baseline for six days or more; <strong>IGF-1</strong> rose more slowly and stayed 1.5- to 3-fold above baseline for 9 to 11 days; with repeated doses it remained raised for up to 28 days and accumulated. In rats the peptide was on albumin within 15 minutes.</p><p>What was not measured is everything a person would notice. No trial recorded sleep, body composition, strength, skin or recovery at any time point, and nothing was measured after the 49-day trial ended. 'How long does it take to work' therefore has a hormonal answer, days, and no clinical answer at all.</p>"
+      "heading": "Timeline & Monitoring",
+      "lede": "In the healthy-adult studies, GH rose within hours of a DAC injection. IGF-1 rose more slowly and stayed above baseline for days. No published result provides a timeline for visible changes in body composition, sleep or recovery.{{cite:pmid-16352683}}{{cite:nct00267527}}",
+      "html": "<div class=\"table-wrap\"><table class=\"numeric-table\"><caption>When researchers measured CJC-1295 DAC effects in healthy adults. <a href=\"https://academic.oup.com/jcem/article-pdf/91/3/799/10779632/jcem0799.pdf#page=4\" target=\"_blank\" rel=\"nofollow noopener\">Hormone time courses, Figures 3–5</a>{{cite:pmid-16352683}}</caption><thead><tr><th scope=\"col\">Study time point</th><th scope=\"col\">What was measured</th><th scope=\"col\">What it showed</th></tr></thead><tbody><tr><th scope=\"row\">First day after one injection</th><td>GH concentrations</td><td>The median peak came within 1 hour at the three lower doses and at 4 hours in the highest-dose group.</td></tr><tr><th scope=\"row\">Days 2–14 after one injection</th><td>IGF-1</td><td>Mean levels peaked at 2–3 days in the three lower-dose groups and at 4 days in the highest. The abstract reports 9–11 days above baseline. In the 125 and 250 µg/kg groups, IGF-1 stayed elevated for at least two weeks.</td></tr><tr><th scope=\"row\">Day 28 of the repeat-dose study</th><td>IGF-1 after two or three assigned injections</td><td>Mean IGF-1 was still above baseline 28 days after the first injection. The final assigned injection was on day 14.</td></tr><tr><th scope=\"row\">Day 49 of the repeat-dose study</th><td>Last blood sample and safety assessment</td><td>Day 49 marked follow-up. Dosing did not continue for seven weeks.</td></tr></tbody></table></div><h3>What did researchers monitor?</h3><p>They checked GH, IGF-1, drug concentrations, vital signs, blood counts, serum chemistry and urine. These were study procedures. There is no FDA-approved testing schedule for someone using a retail vial. The registry for the terminated HIV study describes <b>12 planned treatment weeks</b> and 6 further weeks of follow-up. It provides no clinical outcome to justify a “cycle.” <a href=\"/cycles\">Compare trial durations and follow-up across compounds</a>.{{cite:pmid-16352683}}{{cite:drugs-fda-cjc}}{{cite:nct00267527}}</p>",
+      "legacy_anchors": [
+        "biomarkers",
+        "timelines",
+        "durations",
+        "monitoring"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>No storage or stability study of CJC-1295 is indexed. Vendor sheets follow general practice for lyophilised peptides, refrigerated as powder and colder once in solution. The compound's albumin-reactive group is designed to react with thiols, which is a reason the manufacturer's handling instructions, if a vial has them, matter more than for an ordinary peptide; nothing about that has been published.</p>"
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "lede": "If a CJC-1295 dose, product identity or storage history is uncertain, set the product aside while the study team or dispensing pharmacist checks it. If an unknown amount was already injected, contact Poison Control now.{{cite:drugs-fda-cjc}}{{cite:poison-help}}",
+      "html": "<div class=\"table-wrap\"><table class=\"numeric-table\"><caption>Next steps for an uncertain dose, a damaged product or possible exposure.</caption><thead><tr><th scope=\"col\">What happened</th><th scope=\"col\">Next action</th><th scope=\"col\">Have ready</th></tr></thead><tbody><tr><th scope=\"row\">Missed a study visit or scheduled dose</th><td>Contact the study team before any further dose. A research schedule does not provide an at-home catch-up rule.{{cite:pmid-16352683}}{{cite:nct00267527}}</td><td>Study ID, last administration and scheduled date</td></tr><tr><th scope=\"row\">Vial arrived warm or the liquid changed appearance</th><td>Set it aside and request a decision for that exact lot and temperature history. <a href=\"#storage\">Check the storage entries</a>.{{cite:fda-cjc-review}}{{cite:cayman-31497}}{{cite:cayman-32704}}</td><td>Vial label, photos, lot and time out of storage</td></tr><tr><th scope=\"row\">Injected the wrong or unknown amount</th><td>In the U.S., call Poison Control at 1-800-222-1222 now. For trouble breathing or collapse, call 911. Outside the U.S., use local services.{{cite:poison-help}}</td><td>Product, time, amount if known, symptoms and co-use</td></tr></tbody></table></div>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how CJC-1295 is discussed",
-      "html": "<ol class=\"list\"><li><strong>Giving Mod GRF 1-29 a half-life and a dose.</strong> The 'no DAC' compound has no human data. Its figures are sermorelin's, relabelled.</li><li><strong>Turning hormone results into body results.</strong> The trials showed growth hormone and IGF-1 rising. Fat loss, muscle, sleep and healing were never measured in any human study of this compound.</li><li><strong>Quoting milligram doses as if they were trial doses.</strong> The trials dosed by body weight for at most 49 days. The weekly and daily figures that circulate come from forums.</li><li><strong>Treating the phase 2 death as settled either way.</strong> One physician judged it unrelated; no further trial tested that. It is an open item, and the only long-exposure safety datum that exists.</li><li><strong>Calling it 'FDA category 2'.</strong> It was, from September 2023 to September 2024, then removed because the nominators withdrew it. It now sits on no category, which is worse for compounding, not better.</li><li><strong>Reading the stack as tested.</strong> CJC-1295 with ipamorelin has one mouse study of muscle under steroid-induced wasting. The pairing rationale is pharmacological, not clinical.</li></ol>"
+      "id": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "lede": "For excess abdominal fat in adults with HIV-associated lipodystrophy, tesamorelin has a U.S. labeled indication. The CJC-1295 trial in that population ended without posting results. Neither finding supports routine weight-loss use.{{cite:egrifta-wr}}{{cite:nct00267527}}",
+      "html": "<h3>CJC-1295 vs. Mod GRF 1-29, sermorelin, tesamorelin and ipamorelin</h3><div class=\"table-wrap\"><table class=\"numeric-table\"><caption>How these GH-releasing products differ. Each row describes its own product and human evidence.</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">How it acts</th><th scope=\"col\">Evidence or U.S. indication</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"#clinical-evidence\">CJC-1295 with DAC</a></th><td>GHRH analogue that binds albumin</td><td>In healthy adults, one subcutaneous injection raised GH and IGF-1 for days. No FDA-approved indication.{{cite:pmid-16352683}}{{cite:drugs-fda-cjc}}</td></tr><tr><th scope=\"row\"><a href=\"#dac\">Mod GRF 1-29 (“no DAC”)</a></th><td>GHRH analogue without the albumin-binding group</td><td>FDA’s review did not identify human safety data for the no-DAC forms.{{cite:fda-cjc-review}}{{cite:cayman-32704}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/sermorelin\">Sermorelin</a></th><td>Short GHRH analogue</td><td>Former U.S. Geref products had separate indications for pediatric GH deficiency and diagnostic testing. Both were discontinued.{{cite:fda-geref}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/tesamorelin\">Tesamorelin (Egrifta WR)</a></th><td>GHRH analogue</td><td>U.S. indication for reduction of excess abdominal fat in adults with HIV and lipodystrophy. Its label excludes weight-loss management.{{cite:egrifta-wr}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/ipamorelin\">Ipamorelin</a></th><td>Stimulates GH release through the ghrelin receptor</td><td>A human trial studied intravenous ipamorelin after bowel surgery. It does not establish an effect for the CJC-1295 blend.{{cite:fda-ipamorelin-review}}{{cite:vic-cor-2025-001710}}</td></tr></tbody></table></div><p>None of these sources directly compares fat loss across these products. For differences between the GHRH and ghrelin pathways, see <a href=\"/compare/ipamorelin-vs-sermorelin\">ipamorelin compared with sermorelin</a>. For the related clinical indications, see <a href=\"/compare/sermorelin-vs-tesamorelin\">sermorelin compared with tesamorelin</a>. For both peptides in the same vial, see <a href=\"#interactions-stacking\">the combination’s safety record</a>.</p><p>There is no standard U.S. price for an FDA-approved CJC-1295 course because there is no such product. A price for a blend or vial cannot establish an equivalent dose or clinical benefit.{{cite:drugs-fda-cjc}}{{cite:fda-cjc-review}}</p>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "CJC-1295 vs sermorelin, tesamorelin and ipamorelin",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>CJC-1295 beside the compounds it is most often compared with, from their own records.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Half-life in people</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>CJC-1295</strong></td><td>GRF(1-29) analogue, albumin-bound (DAC)</td><td>Two 2006 trials in healthy adults; halted phase 2</td><td>5.8 to 8.1 days</td><td>Not approved; WADA S2</td></tr><tr><td><a href=\"/compounds/sermorelin\">Sermorelin</a></td><td>GRF(1-29) acetate, unmodified; 579 indexed publications</td><td>39 randomized trials; 21 human studies in its ledger</td><td>Minutes</td><td>Approved 1990 for paediatric GH deficiency; later withdrawn from the US market; WADA S2</td></tr><tr><td><a href=\"/compounds/tesamorelin\">Tesamorelin</a></td><td>GRF(1-44) with a stabilising group; 115 indexed publications</td><td>22 randomized trials; 20 human studies in its ledger</td><td>Under an hour</td><td>Approved 2010 for HIV-associated abdominal fat; WADA S2</td></tr><tr><td><a href=\"/compounds/ipamorelin\">Ipamorelin</a></td><td>Ghrelin-receptor agonist, a different receptor; 63 indexed publications</td><td>2 randomized trials; 6 human studies in its ledger</td><td>About two hours</td><td>Not approved; WADA S2</td></tr></tbody></table></div></div><p>Tesamorelin is the closest comparator: a stabilised GHRH analogue that completed development for the indication ConjuChem was chasing. The direct comparisons this site holds are <a href=\"/compare/ipamorelin-vs-sermorelin\">ipamorelin vs sermorelin</a> and <a href=\"/compare/sermorelin-vs-tesamorelin\">sermorelin vs tesamorelin</a>; the pairing with ipamorelin has its own <a href=\"/stacks/cjc-1295-ipamorelin\">stack page</a>.</p>"
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "lede": "",
+      "html": ""
+    },
+    {
+      "id": "sources",
+      "heading": "Sources & Updates",
+      "lede": "Clinical, regulatory, product-handling and community sources were checked on December 4, 2026. In the dosage section, each community account is identified at its point of use. The numbered sources include the original documents.",
+      "html": ""
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-04.5"
 }
