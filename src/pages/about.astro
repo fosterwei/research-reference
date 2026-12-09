@@ -3,10 +3,11 @@
 // records at build time so the page cannot drift from the site it describes.
 import Base from '../layouts/Base.astro';
 import { records } from '../lib/collections';
+import { listedReviewDate } from '../lib/editorialReview';
 import { compounds as regCompounds, stacks as regStacks, comparisons as regComparisons, tools as regTools } from '../lib/registry';
 import { TIER_LABEL } from '../lib/site';
 const all = await records('compounds');
-const reviewed = all.filter((e) => e.data.review?.reviewer_credential).length;
+const reviewed = all.filter((entry) => listedReviewDate(entry)).length;
 const sources = all.reduce((n, e) => n + e.data.sources.length, 0);
 const claims = all.reduce((n, e) => n + Object.entries(e.data.attributes).filter(([k]) => k !== 'evidence_table').reduce((m, [, v]) => m + (v as unknown[]).length, 0), 0);
 const tierOrder = ['approved-label', 'human-clinical-trial', 'observational-human', 'animal-preclinical', 'mechanistic-in-vitro', 'community-reported', 'editorial'];
@@ -24,7 +25,7 @@ const tierMeans: Record<string, string> = {
   <article class="prose">
     <p class="eyebrow">About</p>
     <h1>How these pages are made</h1>
-    <p class="lede">Every page on this site is built from a record: a list of studies retrieved from public indexes, restated in plain English statement by statement, each cited to its paper, labelled by the kind of evidence each is, and checked by a named person before it is published. This page describes that process and its limits.</p>
+    <p class="lede">Compound guides identify who or what researchers studied and link each finding to its source. The review date under a guide’s title tells you when an editor checked that revision.</p>
 
     <h2 id="method">The method, in order</h2>
     <ol>
@@ -44,7 +45,7 @@ const tierMeans: Record<string, string> = {
 
     <h2 id="review">Publication and review</h2>
     <p>This site is in its pilot. It holds <strong>{regCompounds.length}</strong> compound records, <strong>{regStacks.length}</strong> stack records, <strong>{regComparisons.length}</strong> comparison records and <strong>{regTools.length}</strong> tools, built on <strong>{sources.toLocaleString('en-US')}</strong> sources and <strong>{claims.toLocaleString('en-US')}</strong> cited claims.</p>
-    <p>Pages are published as they are compiled and improved in place. <strong>{reviewed}</strong> of {all.length} compound records carry a named reviewer's sign-off, shown at the top of those pages.</p>
+    <p>Pages are published as they are compiled and improved in place. <strong>{reviewed}</strong> of {all.length} compound records show a review date for their current version in the compound directory.</p>
 
     <h2 id="not">What this site does not do</h2>
     <ul>

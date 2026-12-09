@@ -1,5 +1,5 @@
 ---
-import { reviewMonth } from '../../lib/editorialReview';
+import { listedReviewDate } from '../../lib/editorialReview';
 // Section 9.2: captioned, scoped comparison table. Computed from each record; nothing inferred across rows.
 import Tier from './Tier.astro';
 import { formatCount } from '../../lib/site';
@@ -20,7 +20,7 @@ const rows = [self, ...peers];
             <td data-label="Tier"><Tier tier={e.data.evidence_tier} /></td>
             <td class="num" data-label="Publications">{formatCount(p.total)}</td>
             <td class="num" data-label="RCTs">{formatCount(p.randomized_controlled_trials)}</td>
-            <td data-label="Reviewed">{e.data.review?.reviewer ? reviewMonth(e.data.review)?.label ?? e.data.review.reviewed_at : <span class="muted">not yet</span>}</td>
+            <td data-label="Reviewed">{listedReviewDate(e) ?? <span class="muted">not yet</span>}</td>
           </tr>
         ); })}
       </tbody>

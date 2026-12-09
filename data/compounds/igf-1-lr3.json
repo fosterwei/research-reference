@@ -8,12 +8,12 @@
     "Long R3 IGF-1"
   ],
   "slug": "igf-1-lr3",
-  "status": "draft",
+  "status": "published",
   "evidence_tier": "animal-preclinical",
-  "summary": "IGF-1 LR3 is a peptide in the growth factors & reproductive class (IGF-1 receptor agonist, extended analog with reduced IGFBP binding). Europe PMC indexes 27 publications naming it or a listed alias in a title or abstract, including 0 randomized controlled trials and 0 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is animal studies only, with no indexed human study. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "IGF-1 LR3 is a modified growth factor used in cell culture. Animal studies measured growth and insulin responses. No human administration trial was identified to establish a dose for muscle gain, fat loss or recovery.",
   "seo": {
-    "title": "IGF-1 LR3: What the Animal Studies Show, Dose, Status",
-    "description": "IGF-1 LR3 explained: a cell-culture reagent with no human study, what the fetal-sheep and mouse work shows, why no dose exists, side effects, and status."
+    "title": "IGF-1 LR3 Dosage, Side Effects and Half-Life",
+    "description": "Is there a human dose for IGF-1 LR3? Check the FDA record, see what animal studies measured and how the research vial differs from prescription IGF-1."
   },
   "attributes": {
     "routes_studied": [
@@ -26,6 +26,14 @@
         "source_excerpt": "Catheterized fetuses from late gestation pregnant sheep received an intravenous infusion of LR3 IGF-1 (LR3 IGF-1; n = 8) or saline (SAL; n = 8) for 1 wk.",
         "drafting": "extractive",
         "plain": "In fetal sheep late in pregnancy, IGF-1 LR3 was infused into a vein for 1 week (8 fetuses), compared with saline (8 fetuses)."
+      },
+      {
+        "value": "Subcutaneous delivery was compared by continuous infusion and intermittent injection for seven days in rats.",
+        "evidence_label": "animal-preclinical",
+        "source_ids": [
+          "pmid-8708565"
+        ],
+        "drafting": "editorial"
       }
     ],
     "study_doses": [
@@ -60,14 +68,12 @@
         "plain": "In sheep stomach (rumen) tissue studied in a lab, LR3-IGF-1 at 20 to 100 μg per liter increased sodium transport across the tissue within 30 minutes."
       },
       {
-        "value": "Male mice with Alzheimer's-type pathology received intranasal IGF-1 LR3 for seven months; the abstract states no dose.",
+        "value": "In the full mouse methods, the researchers administered 50 mcg intranasally per treatment four times per week, from age 3 through 10 months.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
           "pmid-39610283"
         ],
-        "source_excerpt": "Wildtype and 5XFAD male mice were treated for 7 months (3-10 months of age), with IN LR3-IGF-1 or IN Vehicle (Veh) (n = 19-27 mice/group).",
-        "drafting": "extractive",
-        "plain": "In male mice bred to develop Alzheimer's-like plaques, IGF-1 LR3 was given in the nose for 7 months, from 3 to 10 months of age; the excerpt gives no dose."
+        "drafting": "editorial"
       }
     ],
     "escalation_schedules": [],
@@ -105,11 +111,13 @@
         "plain": "In growth-restricted fetal sheep, blood amino acid levels fell during IGF-1 LR3 treatment but not with the dummy solution."
       },
       {
-        "value": "The approved native IGF-1, mecasermin (Increlex), is the nearest human reference. Its label's principal warning is hypoglycaemia, with the instruction that a meal or snack be taken within 20 minutes of every injection; it also warns of intracranial hypertension, enlargement of tonsils and other lymphoid tissue, and, in later revisions, cases of malignancy reported in treated children. IGF-1 LR3 is built to act more freely than mecasermin, so these are the risks to reason from, not a measured profile of the analogue. The label is not in the ledger.",
+        "value": "FDA reports severe low blood sugar with mecasermin. Rates of hypoglycemia in humans given IGF-1 LR3 have not been established.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "lr3-increlex",
+          "lr3-registry"
+        ],
+        "drafting": "editorial"
       }
     ],
     "biomarkers_monitored": [
@@ -186,7 +194,24 @@
         "plain": "In sheep rumen tissue studied in a lab, LR3-IGF-1 at 20 to 100 μg per liter increased sodium transport within 30 minutes."
       }
     ],
-    "storage": [],
+    "storage": [
+      {
+        "value": "Repligen reports 5 years at 2–8 °C for its original powder and unopened liquid. Reconstituted low-binding-tube aliquots have a separate 12-month limit at 2–8 °C. Its FAQ gives no in-use duration for an opened original vial.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "lr3-repligen"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "Cayman specifies −20 °C for IGF-1 LR3 item 45532 supplied as a solid and stability of at least 4 years. Its aqueous solution has a limit of one day. The insert gives no storage temperature for that solution.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "lr3-cayman"
+        ],
+        "drafting": "editorial"
+      }
+    ],
     "study_durations": [
       {
         "value": "Animal study, sheep, n=7, 2025: durations stated: 1 wk. In this study, FGR fetal sheep received either IGF-1 LR3 treatment at 1.17 ± 0.12 μg·kg -1 ·h -1 (LR3; n = 7) or vehicle (VEH; n = 7) for 1 wk.",
@@ -243,11 +268,15 @@
     ],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere for any human use; sold as a cell-culture reagent and, by other vendors, as a research chemical. The approved IGF-1 medicine is mecasermin (Increlex), native recombinant IGF-1 approved in the United States in 2005 for severe primary IGF-1 deficiency in children; IGF-1 LR3 is a different molecule and has no approval pathway. The WADA Prohibited List bans insulin-like growth factor-1 and its analogues under S2 at all times. Its position on FDA's 503A compounding lists should be checked against the live lists.",
+        "value": "A December 7, 2026 US FDA search identified no approved LR3 drug. INCRELEX is mecasermin. The 2020 FDA letter identifies the cited compounder's LR3 product among those that failed to qualify for section 503A exemptions. WADA's 2026 list prohibits IGF-1 and its analogues at all times.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "lr3-fda-search",
+          "lr3-increlex",
+          "lr3-fda-503a",
+          "lr3-wada"
+        ],
+        "drafting": "editorial"
       }
     ],
     "evidence_table": [
@@ -266,32 +295,32 @@
           "n": 14,
           "species": "Sheep",
           "dose": "1.17 μg/kg/h IV, 1 wk (FGR fetuses)",
-          "route": "not stated in abstract",
+          "route": "intravenous fetal infusion",
           "duration": "1 wk",
           "outcome": "In summary, a 1-wk IGF-1 LR3 treatment did not improve growth in FGR fetuses."
         },
         "plain": "In growth-restricted fetal sheep (White, 2025), a 1-week IGF-1 LR3 infusion did not improve growth."
       },
       {
-        "value": "Animal study, mice, n=19, 2025: In male 5XFAD mice, IN LR3-IGF-1 treatment improved body composition, but did not significantly alter cognitive symptoms, as assessed by multiple assays.",
+        "value": "Male 5XFAD mice, Engel et al., 2025: However, 5X-LR3 treated mice tended to have a reduction in percent body fat as compared to 5X-Veh mice (Fig. 1F; p=0.0523).",
         "evidence_label": "animal-preclinical",
         "source_ids": [
           "pmid-39610283"
         ],
-        "source_excerpt": "In male 5XFAD mice, IN LR3-IGF-1 treatment improved body composition, but did not significantly alter cognitive symptoms, as assessed by multiple assays.",
+        "source_excerpt": "However, 5X-LR3 treated mice tended to have a reduction in percent body fat as compared to 5X-Veh mice (Fig. 1F; p=0.0523).",
         "drafting": "extractive",
         "fields": {
           "study": "Engel 2025",
           "year": "2025",
           "design": "Animal study",
-          "n": 19,
+          "n": "19–27 per group in the longitudinal weight analysis",
           "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "7 months; 10 months",
-          "outcome": "In male 5XFAD mice, IN LR3-IGF-1 treatment improved body composition, but did not significantly alter cognitive symptoms, as assessed by multiple assays."
+          "dose": "50 mcg per treatment, four times weekly",
+          "route": "intranasal in mice",
+          "duration": "7 months",
+          "outcome": "At age 8 months, the difference in percent body fat between LR3 and vehicle in 5XFAD mice was statistically inconclusive (P = 0.0523)."
         },
-        "plain": "In male mice bred to develop Alzheimer's-like plaques (Engel, 2025), IGF-1 LR3 given in the nose improved body composition but did not significantly change memory or thinking on multiple tests."
+        "plain": "At 8 months of age, male mice with Alzheimer’s-like changes had a lower average percentage of body fat after nasal LR3 than after control treatment. The difference fell short of statistical significance (P = 0.0523)."
       },
       {
         "value": "Animal study, sheep, n=10, 2023: Fetal plasma insulin concentrations decreased with IGF-1 LR3 infusion ( P P in vitro retains the ability to recover GSIS.",
@@ -569,32 +598,36 @@
     ],
     "mechanism": [
       {
-        "value": "IGF-1 LR3 is human IGF-1 with two changes: a 13-amino-acid extension on the N-terminus (the 'Long') and arginine in place of glutamate at position 3 (the 'R3'). Native IGF-1 spends almost all its time in blood bound to six binding proteins, mostly IGFBP-3, which stop it reaching its receptor and give it a half-life of hours. The two changes wreck that binding, so IGF-1 LR3 is nearly all free and acts about three times as potently on the IGF-1 receptor in culture. It was designed at GroPep and the University of Adelaide, described by Francis and colleagues in 1992, and is still sold by Repligen as LONG R3 IGF-I, a supplement that replaces insulin in the media used to grow antibody-producing cells.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "The extended analogue binds IGF-binding proteins weakly. Its relative activity in Francis et al. varied across cell lines.",
+        "evidence_label": "mechanistic-in-vitro",
+        "source_ids": [
+          "pmid-1378742"
+        ],
         "drafting": "editorial"
       },
       {
-        "value": "What free IGF-1 signalling does is well understood from the native hormone: it drives cell proliferation and survival through the PI3K-Akt and MAPK pathways, promotes glucose uptake, and suppresses insulin secretion by feedback. The fetal-sheep infusions show exactly that pattern: heart, spleen and adrenal growth, myoblast proliferation, lower insulin and glucose, and reduced amino-acid uptake. Muscle mass and protein synthesis rate did not rise in the sheep.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "What is not known is anything pharmacokinetic. No study in the ledger measured how fast IGF-1 LR3 leaves the blood of any species. Because it does not bind the carrier proteins that protect native IGF-1 from clearance, the expectation from its design is a shorter, not longer, time in circulation; 'long-acting' is a misreading of the name. Nor has any study given it subcutaneously to any animal, the only route it circulates by.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "In nonpregnant female rats, labelled LR3 cleared from plasma faster than native IGF-I. Human LR3 elimination half-life remains unestablished.",
+        "evidence_label": "animal-preclinical",
+        "source_ids": [
+          "pmid-7693845",
+          "lr3-registry"
+        ],
         "drafting": "editorial"
       }
     ],
     "reported_use": [
       {
-        "value": "IGF-1 LR3 circulates in bodybuilding for muscle growth and fat loss, injected subcutaneously or into muscle after training, in cycles of a few weeks, often stacked with growth hormone or growth-hormone secretagogues. Reported effects are fullness and pumps, hunger, and hypoglycaemic episodes; the 2016 forum literature on peptides and the 2026 clinical review both describe users managing blood sugar around injections. None of this comes from a study. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "A firsthand account describes intramuscular use, a subcutaneous post suggests an amount, and a nasal mixture account does not measure the amount delivered. The dosage guide reports the provenance of each.",
+        "evidence_label": "community-reported",
+        "source_ids": [
+          "lr3-community-im",
+          "lr3-community-sc",
+          "lr3-community-nasal"
+        ],
         "drafting": "editorial"
       }
-    ]
+    ],
+    "protocol": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-14",
@@ -628,12 +661,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in the ledger measured IGF-1 LR3 pharmacokinetics in any species, and none used the subcutaneous route.",
-    "No study in this record's ledger reports dose-escalation schedules for IGF-1 LR3.",
-    "No study in this record's ledger reports exclusion criteria for IGF-1 LR3.",
-    "No study in this record's ledger reports storage or stability for IGF-1 LR3.",
-    "No randomized controlled trial of IGF-1 LR3 is indexed in Europe PMC.",
-    "Whether any finding about IGF-1 LR3 holds in humans is untested."
+    "The human pharmacokinetics of IGF-1 LR3, including elimination half-life by route, are unestablished.",
+    "No checked label or human administration study established a starting dose or schedule for bodybuilding, fat loss or recovery.",
+    "There is no verified storage or expiry standard for unidentified retail products or finished LR3 oral, nasal and topical human products."
   ],
   "media": {
     "walkthrough_video": "",
@@ -641,48 +671,44 @@
   },
   "faq": [
     {
-      "question": "Has IGF-1 LR3 been tested in humans?",
-      "answer": "No. Not one of the 27 indexed publications is a human study, and none has ever been registered. The human evidence people cite is either for native IGF-1 (mecasermin) or for growth hormone, which are different molecules."
+      "question": "What is IGF-1 LR3?",
+      "answer": "IGF-1 LR3 is a modified form of insulin-like growth factor 1 that binds weakly to some of the proteins that carry IGF-1. Researchers use it to study growth signalling. Repligen makes it as a cell-culture supplement. {{cite:pmid-1378742}} {{cite:lr3-repligen}}"
     },
     {
-      "question": "Is there an IGF-1 LR3 dose?",
-      "answer": "Not for people. The only doses in the literature are intravenous infusions into fetal sheep at 6.6 or 1.17 micrograms per kilogram per hour for a week, intranasal drops in mice at an unstated dose, and 20 to 100 micrograms per litre in tissue baths. The microgram figures that circulate were not derived from any of these."
+      "question": "What is the half-life of IGF-1 LR3?",
+      "answer": "A human half-life has not been established. An intravenous study in nonpregnant female rats found faster clearance of LR3 than native IGF-I. The word “Long” describes the molecule’s structure. {{cite:pmid-7693845}} {{cite:pmid-1378742}}"
     },
     {
-      "question": "What did the fetal-sheep studies show?",
-      "answer": "A week of infusion made hearts, spleens and adrenals heavier and multiplied muscle precursor cells, but did not increase muscle mass or protein synthesis, and it lowered insulin and glucose in every experiment, with the insulin defect persisting in islets removed from the fetuses. In growth-restricted fetuses it did not restore growth."
+      "question": "Does IGF-1 LR3 cause cancer?",
+      "answer": "The risk in people is unknown. LR3 can stimulate cell growth in laboratory experiments. The malignancy warning in the INCRELEX label concerns mecasermin and does not provide an LR3 cancer rate. {{cite:pmid-1378742}} {{cite:lr3-increlex}} {{cite:lr3-registry}}"
     },
     {
-      "question": "Why is it called Long R3?",
-      "answer": "'Long' is a 13-amino-acid extension added to the front of the IGF-1 sequence; 'R3' is an arginine replacing glutamate at position 3. Together they stop the molecule binding the IGF-binding proteins, which is why it is more potent in culture. Neither has anything to do with how long it lasts in the body."
+      "question": "Is IGF-1 LR3 safe for bodybuilding?",
+      "answer": "No human LR3 trial identified in the search established safety for bodybuilding. Animal studies found changes in insulin, and analysis of a seized vial found a different growth factor than the label claimed. WADA prohibits IGF-1 analogues at all times. {{cite:lr3-registry}} {{cite:pmid-37114757}} {{cite:lr3-forensics}} {{cite:lr3-wada}}"
     },
     {
-      "question": "What are the side effects of IGF-1 LR3?",
-      "answer": "Unmeasured in people. The animal work points to low blood sugar and suppressed insulin. The approved native IGF-1 warns of hypoglycaemia, intracranial hypertension, lymphoid-tissue enlargement and reported malignancy. A 2026 clinical review of people self-administering IGF-1 analogues lists dysglycaemia, fluid retention, muscle and joint pain and injection-site reactions."
+      "question": "Does IGF-1 LR3 build muscle?",
+      "answer": "In one fetal-sheep study, muscle precursor cells divided more after one week of LR3 than with saline. This experiment did not test adult muscle gain or strength. Human training results remain unverified. {{cite:pmid-33427051}} {{cite:lr3-registry}}"
     },
     {
-      "question": "Is IGF-1 LR3 FDA approved?",
-      "answer": "No. It has no approval anywhere and no development programme. The approved IGF-1 is mecasermin (Increlex), for children with severe primary IGF-1 deficiency, and it is a different molecule."
+      "question": "Does IGF-1 LR3 burn fat?",
+      "answer": "No human study identified in our search showed fat loss with LR3. In male mice with Alzheimer’s-like changes, the difference in body fat between the nasal LR3 and control groups fell short of statistical significance. {{cite:pmid-39610283}} {{cite:lr3-registry}}"
     },
     {
-      "question": "Is IGF-1 LR3 banned in sport?",
-      "answer": "Yes. WADA prohibits insulin-like growth factor-1 and its analogues under S2 at all times, in and out of competition."
+      "question": "Is IGF-1 LR3 better than HGH?",
+      "answer": "No head-to-head human trial was identified that could answer this for bodybuilding. Somatropin is prescription growth hormone and some of its effects occur through IGF-1. LR3 is a modified form of IGF-1 itself. {{cite:lr3-registry}} {{cite:lr3-somatropin}} {{cite:pmid-1378742}}"
     },
     {
-      "question": "Can IGF-1 LR3 be taken intranasally or orally?",
-      "answer": "Intranasal delivery was used in one seven-month mouse study, which measured brain pathology and body composition. No oral study exists, and a 83-amino-acid protein would be expected to be digested. No human study of any route exists."
+      "question": "What is IGF-1 LR3 used for?",
+      "answer": "It is used in cell-culture media and in animal research into growth, metabolism and brain changes. Those uses have not established a human treatment indication. {{cite:lr3-repligen}} {{cite:pmid-39679943}} {{cite:pmid-39610283}} {{cite:lr3-fda-search}}"
     },
     {
-      "question": "Which species has IGF-1 LR3 been studied in?",
-      "answer": "Fetal sheep, mice, and cells and tissues from sheep, cattle, pigs and chickens. Its widest use is in Chinese hamster ovary cells, where it is a media supplement for manufacturing biologic drugs."
+      "question": "Does IGF-1 LR3 increase testosterone?",
+      "answer": "The checked human evidence offers no testosterone result. LR3 acts through growth-factor signalling. A response in muscle cells or a change in insulin in sheep cannot tell us whether testosterone rises in people. {{cite:pmid-1378742}} {{cite:pmid-37114757}} {{cite:lr3-registry}}"
     },
     {
-      "question": "Does IGF-1 LR3 help Alzheimer's disease?",
-      "answer": "In male mice with Alzheimer's-type pathology, seven months of intranasal IGF-1 LR3 changed the form of amyloid plaques and improved body composition but did not preserve memory or behaviour. The authors concluded it does not support use on its own."
-    },
-    {
-      "question": "Who makes IGF-1 LR3?",
-      "answer": "It was developed at GroPep and the University of Adelaide and is manufactured by Repligen as LONG R3 IGF-I for cell culture. Vials sold as research chemicals for injection come from other suppliers, whose content and purity are not verified by any regulator."
+      "question": "Can a reconstitution calculator tell me my LR3 dose?",
+      "answer": "The <a href=\"#calculator\">reconstitution calculator</a> converts a known mass and liquid volume to concentration and syringe markings. It cannot choose a personal dose or confirm what a vial contains. Use the <a href=\"#calculator-example\">fictional worked example</a> to check the calculation."
     }
   ],
   "sources": [
@@ -696,14 +722,14 @@
     {
       "id": "pmid-39679943",
       "title": "IGF-1 LR3 does not promote growth in late-gestation growth-restricted fetal sheep.",
-      "url": "https://europepmc.org/article/MED/39679943",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901354/",
       "published": "2024-12-16",
       "kind": "peer-reviewed"
     },
     {
       "id": "pmid-39610283",
       "title": "Intranasal long R3 insulin-like growth factor-1 treatment promotes amyloid plaque remodeling in cerebral cortex but fails to preserve cognitive function in male 5XFAD mice.",
-      "url": "https://europepmc.org/article/MED/39610283",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12617435/",
       "published": "2024-11-29",
       "kind": "peer-reviewed"
     },
@@ -797,16 +823,156 @@
       "url": "https://europepmc.org/article/MED/9867252",
       "published": "1998-10-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-7693845",
+      "title": "Bastian et al. · Plasma clearance of IGF-I and LR3 in pregnant and nonpregnant rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7693845/",
+      "kind": "peer-reviewed",
+      "published": "1993-08-01"
+    },
+    {
+      "id": "pmid-1378742",
+      "title": "Francis et al. · Binding proteins and biological activity of long IGF-I analogues in cell cultures",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1378742/",
+      "kind": "peer-reviewed",
+      "published": "1992-06-01"
+    },
+    {
+      "id": "pmid-8708565",
+      "title": "Tomas et al. · Growth effects of IGF-I and LR3 by subcutaneous injection or infusion in rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8708565/",
+      "kind": "peer-reviewed",
+      "published": "1996-07-01"
+    },
+    {
+      "id": "pmid-28668757",
+      "title": "Thomas et al. · IGF-I analogue detection in human plasma samples and administration to rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28668757/",
+      "kind": "peer-reviewed",
+      "published": "2017-06-27"
+    },
+    {
+      "id": "pmid-33587816",
+      "title": "Mongongu et al. · Analogue detection in spiked human serum, incubated blood and injected rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33587816/",
+      "kind": "peer-reviewed",
+      "published": "2021-02-22"
+    },
+    {
+      "id": "lr3-registry",
+      "title": "ClinicalTrials.gov · IGF-1 LR3 intervention search (accessed December 7, 2026)",
+      "url": "https://clinicaltrials.gov/search?intr=IGF-1%20LR3",
+      "kind": "clinical-registry",
+      "published": "2026-12-07",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "lr3-fda-search",
+      "title": "FDA · Drugs@FDA, US-approved drug and active ingredient search (accessed December 7, 2026)",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "kind": "regulatory",
+      "published": "2026-12-07",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "lr3-fda-503a",
+      "title": "FDA · Tailor Made Compounding warning letter, section B",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tailor-made-compounding-llc-594743-04012020",
+      "kind": "regulatory",
+      "published": "2020-04-01"
+    },
+    {
+      "id": "lr3-increlex",
+      "title": "FDA · INCRELEX (mecasermin), prescribing information, sections 1, 4, 5 and 11",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021839s033lbl.pdf",
+      "kind": "regulatory",
+      "published": "2025-07-11"
+    },
+    {
+      "id": "lr3-wada",
+      "title": "WADA · 2026 Prohibited List, effective January 1, 2026, category S2.3, page 8",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=8",
+      "kind": "regulatory",
+      "published": "2025-09-24"
+    },
+    {
+      "id": "lr3-repligen",
+      "title": "Repligen · LONG R3 IGF-I cell culture supplement FAQ, product specifications and storage, pages 1–2",
+      "url": "https://www.repligen.com/Products/cell-culture-supplements/resources/0496_FAQs_CellCultureSupplement_060524.pdf#page=2",
+      "kind": "manufacturer",
+      "published": "2024-06-06"
+    },
+    {
+      "id": "lr3-forensics",
+      "title": "Vanhee et al. · Identification of epidermal growth factor in a vial labelled IGF-1 long R3, discussion on page 6",
+      "url": "https://www.sciensano.be/sites/default/files/vanhee_et_al-2016-drug_testing_and_analysis.pdf#page=6",
+      "kind": "peer-reviewed",
+      "published": "2016-07-08"
+    },
+    {
+      "id": "lr3-poison",
+      "title": "America’s Poison Centers / National Capital Poison Center · When to call Poison Control and when to call 911 (accessed December 7, 2026)",
+      "url": "https://www.poison.org/help-and-faq",
+      "kind": "other",
+      "published": "2026-12-07",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "lr3-somatropin",
+      "title": "FDA · Norditropin (somatropin) prescribing information, section 12.1",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021148s062lbl.pdf#page=11",
+      "kind": "regulatory",
+      "published": "2025-07-11"
+    },
+    {
+      "id": "lr3-community-im",
+      "title": "u/swoops36 · Firsthand report of intramuscular use in IGF1-LR3 feedback",
+      "url": "https://www.reddit.com/r/BodyHackGuide/comments/1qw4et6/comment/o3mn3yd/",
+      "kind": "community",
+      "published": "2026-02-05"
+    },
+    {
+      "id": "lr3-community-sc",
+      "title": "Juced · Subcutaneous suggestion in IGF-1 LR3 dosing protocol??, MESO-Rx post 7",
+      "url": "https://thinksteroids.com/community/threads/igf-1-lr3-dosing-protocol.134376202/#post-1610604",
+      "kind": "community",
+      "published": "2016-05-25"
+    },
+    {
+      "id": "lr3-community-nasal",
+      "title": "Believer · Firsthand mixed nasal spray account, original LongeCity post",
+      "url": "https://www.longecity.org/forum/topic/107361-tb500-bpc-157-igf-1-lr3-intranasal-for-brain-healing/",
+      "kind": "community",
+      "published": "2019-11-27"
+    },
+    {
+      "id": "lr3-cayman",
+      "title": "Cayman Chemical · IGF-1 LR3, item 45532, product specifications and laboratory procedures",
+      "url": "https://cdn.caymanchem.com/cdn/insert/45532.pdf",
+      "kind": "manufacturer",
+      "published": "2026-10-29"
+    },
+    {
+      "id": "lr3-purple-book",
+      "title": "FDA Purple Book · INCRELEX, active ingredient mecasermin, BLA 021839 (accessed December 7, 2026)",
+      "url": "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=021839&event=productdetails",
+      "kind": "regulatory",
+      "published": "2026-12-07",
+      "date_basis": "accessed"
     }
   ],
   "related": [],
-  "uniqueness_pct": 83.6,
+  "uniqueness_pct": 100.0,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
-    "reviewed_at": "2026-09-25",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
+    "reviewed_at": "2026-12-09",
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
+    "editorial_review_confirmed_at": "2026-12-09",
+    "review_date_precision": "month",
+    "editorial_review_revision": "2026-12-07.3"
   },
   "changelog": [
     {
@@ -864,45 +1030,184 @@
     {
       "date": "2026-11-12",
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
+    },
+    {
+      "date": "2026-12-07",
+      "change": "Rebuilt the IGF-1 LR3 guide with product-specific storage, separately sourced community reports, direct animal clearance and subcutaneous data, a blank calculator and comparative trial context. Current editorial review pending."
+    },
+    {
+      "date": "2026-12-07",
+      "change": "Corrected the mouse body-fat finding against Figure 1F and distinguished source publication dates, label posting dates and database access dates."
+    },
+    {
+      "date": "2026-12-07",
+      "change": "Added the treatment allocation for fetal losses in the sheep study from its published methods."
+    },
+    {
+      "date": "2026-12-09",
+      "change": "The owner confirmed that Adam Mirando, PharmD, reviewed revision 2026-12-07.3 by December 9. The public review date is December 2026. The previous revision credited Adam on 2026-09-25."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "IGF-1 LR3 in two minutes",
-      "html": "<p><strong>What it is.</strong> Human IGF-1 with a 13-amino-acid extension and one substitution, designed in Adelaide in 1992 so that it ignores the binding proteins that normally hold IGF-1 in check. Its real job is replacing insulin in the culture media used to manufacture antibody drugs; it is still sold for that under the name LONG R3 IGF-I.</p><p><strong>What the research actually shows.</strong> 27 indexed publications and no human study of any kind. The substantive work is a fetal-sheep infusion programme in Colorado: a week of intravenous IGF-1 LR3 grew hearts, spleens and adrenals and multiplied muscle precursor cells, but did not add muscle mass, and it consistently lowered insulin and glucose.{{cite:pmid-33427051}}{{cite:pmid-33938236}} In growth-restricted fetuses it did not restore growth.{{cite:pmid-39679943}} In mice, seven months of intranasal treatment remodelled amyloid plaques without helping memory.{{cite:pmid-39610283}}</p><p><strong>The name.</strong> 'Long' is the extension, not the duration. No study has measured its half-life in any species, and losing binding-protein affinity should make it clear faster than native IGF-1.</p><p><strong>Status.</strong> Not approved anywhere; prohibited in sport at all times as an IGF-1 analogue. The approved IGF-1, mecasermin, carries a hypoglycaemia warning and a malignancy warning.</p><p><strong>Where the evidence is thinnest.</strong> Everything in people, and, unusually, everything about subcutaneous injection, which no animal study has used either.</p>"
+      "heading": "IGF-1 LR3 at a glance",
+      "html": "<ul><li><p><b>Muscle growth.</b> Some fetal sheep grew more muscle precursor cells after a week of LR3. That finding cannot predict a change in an adult’s strength or muscle size. {{cite:pmid-33427051}}</p></li><li><p><b>Blood sugar.</b> LR3 changed insulin release in fetal sheep. The severe low-blood-sugar warning people often cite belongs to a different medicine, mecasermin. {{cite:pmid-37114757}} {{cite:lr3-increlex}}</p></li><li><p><b>Half-life.</b> “Long” describes extra amino acids. Researchers measured faster clearance of LR3 than native IGF-I in rats. A duration in people remains unknown. {{cite:pmid-1378742}} {{cite:pmid-7693845}}</p></li></ul>",
+      "lede": "IGF-1 LR3 is a lab-made version of insulin-like growth factor 1. It helps certain cells grow in culture. For someone considering it for muscle gain, the human dose, expected benefit and side-effect rates are unknown. A December 2026 search found no US-approved LR3 drug or registered human administration trial. {{cite:lr3-repligen}} {{cite:lr3-fda-search}} {{cite:lr3-registry}}",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Every IGF-1 LR3 dose in the literature, in one table",
-      "lede": "Every figure here was infused into a fetal sheep, given to a mouse, or added to a culture. No human dose exists.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Every IGF-1 LR3 administration in the ledger.</caption><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Model</th><th scope=\"col\">Route and dose</th><th scope=\"col\">Duration</th><th scope=\"col\">What was found</th></tr></thead><tbody><tr><td>White 2021; Stremming 2021</td><td>Normal late-gestation fetal sheep</td><td>Intravenous infusion, 6.6 mcg/kg/h</td><td>One week</td><td>Body weight up; heart, adrenal and spleen heavier; insulin and glucose down; amino-acid uptake down{{cite:pmid-33427051}}{{cite:pmid-33938236}}</td></tr><tr><td>White 2025</td><td>Growth-restricted fetal sheep</td><td>Intravenous infusion, 1.17 mcg/kg/h</td><td>One week</td><td>No growth improvement; amino acids fell; insulin not further suppressed{{cite:pmid-39679943}}</td></tr><tr><td>White 2023</td><td>Fetal sheep</td><td>Intravenous infusion; dose not stated in the abstract</td><td>90 minutes</td><td>Insulin during a glucose challenge 66% lower; islets recovered once isolated{{cite:pmid-37114757}}</td></tr><tr><td>Jonker 2020</td><td>Near-term fetal sheep</td><td>Dose not stated in the abstract</td><td>Seven days</td><td>Heart growth with matching coronary vascular growth{{cite:pmid-32573852}}</td></tr><tr><td>Engel 2025</td><td>Male mice with Alzheimer's-type pathology</td><td>Intranasal; dose not stated in the abstract</td><td>Seven months</td><td>Body composition improved; plaques remodelled; no cognitive benefit{{cite:pmid-39610283}}</td></tr><tr><td>von der Thüsen 2011</td><td>Mice lacking apolipoprotein E</td><td>Dose not stated in the abstract</td><td>Not stated</td><td>Smaller, more stable atherosclerotic plaques; fewer intraplaque haemorrhages{{cite:pmid-21281823}}</td></tr><tr><td>Shen 2012</td><td>Sheep rumen tissue and cells</td><td>20 to 100 mcg per litre in the bath</td><td>30 minutes</td><td>Sodium transport up 60%{{cite:pmid-22227200}}</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered. Note the route: every living-animal study infused the compound intravenously or gave it intranasally. No study, in any species, has injected it under the skin.</p>"
+      "id": "safety",
+      "heading": "Side effects, blood sugar and stacking",
+      "html": "<div class=\"table-wrap\"><table><caption>Blood sugar and growth signals by source</caption><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">What was observed</th></tr></thead><tbody><tr><th scope=\"row\">IGF-1 LR3 · fetal sheep</th><td>During a high-glucose test in a 90-minute infusion experiment, blood insulin was 66% lower with LR3 than with the control liquid. This is an insulin measurement in sheep, not a human side-effect rate. {{cite:pmid-37114757}}</td></tr><tr><th scope=\"row\">INCRELEX · prescription mecasermin</th><td>The US label warns about severe low blood sugar, including seizures, and reports of malignant growths in treated children. It describes patients receiving mecasermin. {{cite:lr3-increlex}}</td></tr></tbody></table></div><h3 id=\"interactions-stacking\">Interactions and stacking</h3><p>Can you combine LR3 with insulin, growth hormone or a peptide that raises growth hormone, such as <a href=\"/compounds/ipamorelin\">ipamorelin</a>? The human evidence search found no tested combination that sets a safe dose or timing. If you also use a <a href=\"/blog/hypoglycemic-drugs\">glucose-lowering medicine</a>, identify it by name. If you have already combined products, tell the clinician which ones, when and how much you believe you took. {{cite:lr3-registry}} {{cite:pmid-37114757}} {{cite:lr3-increlex}} For background, see <a href=\"/stacks/cjc-1295-ipamorelin\">how CJC-1295 and ipamorelin affect growth hormone</a>.</p><h3>What to do after a possible exposure</h3><p>In the US, call Poison Control at 1-800-222-1222 for immediate advice and have the container handy. Call 911 if the person collapses, has a seizure, cannot be awakened or has trouble breathing. Elsewhere, use your local poison service or emergency number. {{cite:lr3-poison}}</p>",
+      "lede": "Researchers have not established how often IGF-1 LR3 causes low blood sugar or other side effects in people. Two sources commonly quoted online answer different questions. {{cite:pmid-37114757}} {{cite:lr3-increlex}} {{cite:lr3-registry}}",
+      "legacy_anchors": [
+        "adverse",
+        "adverse_events",
+        "interactions",
+        "combination"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who IGF-1 LR3 is discussed for, and the cautions that recur",
-      "html": "<p><strong>Studied:</strong> fetal sheep, as a model of growth restriction in pregnancy, and mice, as models of Alzheimer's disease and atherosclerosis. <strong>Never studied:</strong> any human, any adult animal given it for muscle. <strong>Community:</strong> bodybuilders seeking muscle growth and fat loss, usually alongside growth hormone or its secretagogues.</p><p>No exclusion criteria exist because no human study exists. These cautions come from the compound's design, the animal data and the label of the approved native IGF-1:</p><ul class=\"list\"><li><strong>Blood sugar.</strong> Every sheep infusion lowered insulin and glucose.{{cite:pmid-33938236}}{{cite:pmid-37114757}} Mecasermin's label makes hypoglycaemia its first warning and requires food within 20 minutes of each dose. Anyone on insulin or a sulfonylurea has a compounding risk.</li><li><strong>Cancer, present or past.</strong> IGF-1 receptor signalling drives proliferation; the native hormone's label reports malignancy in treated children; IGF-1 LR3 is designed to act more freely. Nothing has been measured, in either direction.</li><li><strong>Growth of the wrong tissues.</strong> The sheep grew hearts, spleens and adrenals rather than muscle{{cite:pmid-33427051}}; mecasermin's label warns of lymphoid-tissue enlargement and intracranial hypertension.</li><li><strong>Diabetic retinopathy and other proliferative conditions.</strong> A theoretical caution that follows from the mechanism; no data.</li><li><strong>Pregnancy.</strong> The only data are in fetuses, where the compound changed insulin secretion in a way that persisted in isolated islets.{{cite:pmid-33938236}}</li><li><strong>Tested athletes.</strong> Prohibited at all times under WADA S2 as an IGF-1 analogue.</li></ul>"
+      "id": "approval",
+      "heading": "FDA approval, sports rules and vial quality",
+      "html": "<h3>Can a pharmacy compound IGF-1 LR3?</h3><p>FDA named IGF1-LR3 in its April 2020 letter to Tailor Made Compounding. FDA found that the firm’s products made with that ingredient did not qualify for the federal exemptions under section 503A at that time. A pharmacy name alone does not verify a vial’s approval or contents. {{cite:lr3-fda-503a}}</p><h3 id=\"purity-coa\">How to read a certificate of analysis</h3><p>Match the lot number on the certificate of analysis (<abbr title=\"certificate of analysis\">COA</abbr>) to the vial. Check which tests the lab actually ran. The following entries answer different questions.</p><dl><dt><b>Identity and amount</b></dt><dd>Which substance did the lab find, and how much did it measure?</dd><dt><b>Purity</b></dt><dd>Which other substances did its method detect?</dd><dt><b>Sterility and endotoxins</b></dt><dd>Did the lab separately test for living microbes and for bacterial toxins? A purity percentage answers neither question.</dd></dl><p>Compare the findings for each test on the matching lot. {{cite:lr3-repligen}} {{cite:lr3-forensics}}</p><p>The distinction matters. A Belgian laboratory found epidermal growth factor in one seized sample labelled IGF-1 Long R3. That finding identifies a particular sample. It does not estimate how often substitution happens. {{cite:lr3-forensics}}</p><h3>Is IGF-1 LR3 banned in tested sport?</h3><p>Yes. Section S2.3 of WADA’s 2026 Prohibited List covers IGF-1 and its analogues in and out of competition. {{cite:lr3-wada}}</p>",
+      "lede": "No FDA-approved drug listing for IGF-1 LR3 appeared in the US records checked December 7, 2026. INCRELEX is a prescription product containing mecasermin. Check the active ingredient on the label before applying any instructions. {{cite:lr3-fda-search}} {{cite:lr3-purple-book}} {{cite:lr3-increlex}}",
+      "legacy_anchors": [
+        "regulatory",
+        "regulatory_status"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Human evidence and results in animals",
+      "html": "<div class=\"table-wrap\"><table><caption>IGF-1 LR3 outcomes measured against a control</caption><thead><tr><th scope=\"col\">Population and duration</th><th scope=\"col\">What changed with LR3</th></tr></thead><tbody><tr><th scope=\"row\">Late-gestation fetal sheep · 1 week · 8 per group</th><td>Compared with saline, LR3 increased division of muscle precursor cells and the weights of the heart, adrenal glands and spleen. Whole-body weight did not differ significantly. {{cite:pmid-33427051}}</td></tr><tr><th scope=\"row\">Growth-restricted fetal sheep · 1 week · 7 per group</th><td>The fetuses given LR3 and those given control liquid had similar body weights, blood glucose and insulin at the end of treatment. {{cite:pmid-39679943}}</td></tr><tr><th scope=\"row\">Male mice with Alzheimer’s-like changes · 7 months</th><td>Nasal LR3 altered the types of plaques in the brain. At 8 months of age, treated mice had a lower average percentage of body fat than controls, but the difference fell short of statistical significance (P = 0.0523). Memory and behavior tests showed no benefit. {{cite:pmid-39610283}}</td></tr></tbody></table></div><p>In the growth-restriction study, fetal deaths occurred in 6 of 13 twin pregnancies after treatment began. Four ewes lost one twin each. In all four, the twin that died had received LR3. The other two ewes lost both twins. Investigators kept the lowest infusion rate after an initial attempt to increase it coincided with a fetal death. These losses limit the conclusions from the surviving pairs. The study could not establish the cause of death. {{cite:pmid-39679943}}</p><h3 id=\"research-gaps\">What we don’t know yet</h3><ul><li>How much LR3 reaches the bloodstream after a person uses a particular formulation, or how long it stays there.</li><li>Whether LR3 changes strength, body fat or recovery in people, and at what risk over time. The animal studies used different species, routes and outcomes. {{cite:pmid-7693845}} {{cite:pmid-39610283}} {{cite:lr3-registry}}</li></ul>",
+      "lede": "Two anti-doping teams studied whether laboratories could detect LR3. They tested human samples outside the body and administered LR3 to rats. Neither study gave LR3 to human participants. The trial registry search found no human LR3 administration trial. {{cite:pmid-28668757}} {{cite:pmid-33587816}} {{cite:lr3-registry}}",
+      "legacy_anchors": [
+        "human-trials",
+        "assessment",
+        "evidence",
+        "evidence_table",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution calculator",
+      "html": "<p>A syringe’s unit markings measure volume on a specific scale. To convert only milligrams and micrograms, use the <a href=\"/tools/unit-converter\">mass unit converter</a>. Enter the scale printed on the syringe. To check the arithmetic without choosing any LR3 values, use the <a href=\"#calculator-example\">fictional vial worked example</a>.</p>",
+      "lede": "Use this tool for a concentration or unit conversion when the vial mass, liquid volume and mass to measure are already known. It starts blank. No approved human LR3 label or dosing trial supplies those values for an LR3 injection. {{cite:lr3-fda-search}} {{cite:lr3-registry}}"
+    },
+    {
+      "id": "dosage",
+      "heading": "IGF-1 LR3 dosage chart and study schedules",
+      "html": "<div class=\"table-wrap\"><table><caption>As studied in animals · IGF-1 LR3 exposure by route</caption><thead><tr><th scope=\"col\">Species and route</th><th scope=\"col\">Exposure reported</th><th scope=\"col\">What the experiment tested</th></tr></thead><tbody><tr><th scope=\"row\">Fetal sheep · into a vein</th><td>1.17 ± 0.12 mcg/kg per hour, infused continuously for 1 week</td><td>Seven growth-restricted twin pairs remained in the final analysis. Final body weight was similar with LR3 and control liquid. {{cite:pmid-39679943}}</td></tr><tr><th scope=\"row\">Male mice · into the nose</th><td>50 mcg per treatment, 4 times a week, from 3 to 10 months of age</td><td>In the mice with Alzheimer’s-like changes, memory and behavior did not improve versus control. The experiment had no dose escalation. {{cite:pmid-39610283}}</td></tr><tr><th scope=\"row\">Rats · under the skin</th><td>320 mcg/day in growing rats and 400 mcg/day in rats treated with dexamethasone, for 7 days by infusion or once- or twice-daily injection</td><td>Researchers compared delivery methods across groups of growing and dexamethasone-treated rats. These were separate groups, not steps in a cycle. {{cite:pmid-8708565}}</td></tr></tbody></table></div><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses and suggestions</h3><p class=\"next-step\"><strong>Unverified accounts.</strong> The writers supplied no independent product testing. These posts cannot establish a safe or effective dose.</p><div class=\"table-wrap\"><table><caption>Original IGF-1 LR3 posts · firsthand use and a proposed amount</caption><thead><tr><th scope=\"col\">Type and route</th><th scope=\"col\">What the author reported</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · intramuscular<br><a href=\"https://www.reddit.com/r/BodyHackGuide/comments/1qw4et6/comment/o3mn3yd/\" target=\"_blank\" rel=\"noopener nofollow noreferrer\">u/swoops36 · February 5, 2026</a></th><td>The writer reported using 100 mcg daily in the muscle they trained and described no change they could attribute to it. They did not give a duration or say what else they took. {{cite:lr3-community-im}}</td></tr><tr><th scope=\"row\">Community suggestion · subcutaneous<br><a href=\"https://thinksteroids.com/community/threads/igf-1-lr3-dosing-protocol.134376202/#post-1610604\" target=\"_blank\" rel=\"noopener nofollow noreferrer\">Juced · May 25, 2016</a></th><td>The writer said they used the under-the-skin route and suggested 30–80 mcg daily or less often. They did not identify the amount they personally took, their course length or other products used. {{cite:lr3-community-sc}}</td></tr><tr><th scope=\"row\">Community self-report · nasal mixture<br><a href=\"https://www.longecity.org/forum/topic/107361-tb500-bpc-157-igf-1-lr3-intranasal-for-brain-healing/\" target=\"_blank\" rel=\"noopener nofollow noreferrer\">Believer · November 27, 2019</a></th><td>The author described using a spray that also contained <a href=\"/compounds/tb-500\">TB-500</a> and <a href=\"/compounds/bpc-157\">BPC-157</a>. They stated that the whole bottle contained 1 mg of LR3. The amount delivered by each spray was unknown, so the post supplies no per-use dose. {{cite:lr3-community-nasal}}</td></tr></tbody></table></div></aside><p>For nasal use, the documented schedule is from mice. No qualifying human account with an oral or topical dose was identified. {{cite:pmid-39610283}} {{cite:lr3-registry}}</p>",
+      "lede": "No human starting dose, injection frequency or cycle length was established in the FDA or trial records checked. The amounts below describe separate animal experiments. None tested what a person should take. {{cite:lr3-fda-search}} {{cite:lr3-registry}}",
+      "legacy_anchors": [
+        "dosage-chart",
+        "doses",
+        "study_doses",
+        "escalation",
+        "escalation_schedules",
+        "durations",
+        "study_durations",
+        "weight",
+        "weight_normalized_doses",
+        "reported-use",
+        "reported_use"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution and product formats",
+      "html": "<div class=\"table-wrap\"><table><caption>IGF-1 LR3 products · what to check before mixing</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><th scope=\"row\">Repligen LONG R3 IGF-I freeze-dried powder</th><td>For the 5 mg or 50 mg cell-culture vial, Repligen specifies 100 mM acetic acid and a 1 mg/mL preparation. The sheet warns that water or phosphate-buffered saline may cause the protein to precipitate. {{cite:lr3-repligen}}</td></tr><tr><th scope=\"row\">Repligen LONG R3 IGF-I liquid</th><td>The manufacturer supplies a 1 mg/mL solution ready for dilution into cell-culture media. It does not need reconstitution. {{cite:lr3-repligen}}</td></tr><tr><th scope=\"row\">Retail vial marked “research use”</th><td>Leave an unidentified vial unopened. If it has already been mixed, keep its packaging and lot number. Ask a pharmacist to identify the product before considering use. {{cite:lr3-fda-503a}} {{cite:lr3-forensics}}</td></tr><tr><th scope=\"row\">Nasal spray, oral drops or topical preparation</th><td>The nasal animal study tested a laboratory solution in mice. The checked human records provide no LR3 spray-priming, oral-use or topical-application directions. {{cite:pmid-39610283}} {{cite:lr3-registry}} {{cite:lr3-fda-search}}</td></tr></tbody></table></div><p>For an identified reagent, match its physical state to the <a href=\"#storage\">storage table</a>. For unit conversion alone, try this fictional example.</p>",
+      "lede": "There is no FDA-labelled amount of bacteriostatic water to add to an IGF-1 LR3 vial for injection. Identify the product before mixing anything. A manufacturer’s cell-culture instructions apply to its own lab reagent. {{cite:lr3-repligen}} {{cite:lr3-fda-search}}",
+      "legacy_anchors": [
+        "method",
+        "routes",
+        "routes_studied"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage temperature and shelf life by format",
+      "html": "<div class=\"table-wrap\"><table><caption>IGF-1 LR3 storage · exact product and state</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and shelf life</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">Repligen · original freeze-dried powder</th><td>2–8 °C. Stability stated as 5 years.</td><td>Use the lot expiry to identify the end date. The limit applies to properly stored powder. {{cite:lr3-repligen}}</td></tr><tr><th scope=\"row\">Repligen · unopened original liquid vial</th><td>2–8 °C. Stability stated as 5 years.</td><td>Applies to the manufacturer’s original 1 mg/mL liquid, while unopened. Check the lot expiry. {{cite:lr3-repligen}}</td></tr><tr><th scope=\"row\">Repligen · original vial after opening liquid or reconstituting powder</th><td>2–8 °C in the recapped original vial. The FAQ gives no in-use duration for this container.</td><td>Record when you opened or mixed it. For a discard date, ask Repligen about that lot and handling history. {{cite:lr3-repligen}}</td></tr><tr><th scope=\"row\">Repligen · reconstituted stock divided into LoBind tubes</th><td>2–8 °C for 12 months under these conditions after reconstitution and division into aliquots.</td><td>The specified low-binding tube limits protein loss to its walls. An opened retail vial is a different container. {{cite:lr3-repligen}}</td></tr><tr><th scope=\"row\">Nasal, oral or topical LR3</th><td>No verified shelf life or storage temperature for a finished human product in the sources checked.</td><td>A mouse nasal experiment supplies no expiry for a retail spray. Exact formulation, packaging and stability testing are needed for each format. {{cite:pmid-39610283}} {{cite:lr3-fda-search}} {{cite:lr3-registry}}</td></tr></tbody></table></div><div class=\"table-wrap\"><table><caption>Cayman Chemical IGF-1 LR3 · research reagent item 45532</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and shelf life</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">Cayman 45532 · solid as supplied</th><td>−20 °C. Stability at least 4 years.</td><td>Use the lot’s expiry or retest information. The insert covers the original solid. {{cite:lr3-cayman}}</td></tr><tr><th scope=\"row\">Cayman 45532 · aqueous solution</th><td>Up to 1 day after preparation. The insert does not give a storage temperature for this solution.</td><td>Do not apply the frozen-solid limit or another brand’s aliquot data. {{cite:lr3-cayman}}</td></tr></tbody></table></div><p>If a Repligen lab vial warmed up, note the temperature and time outside refrigeration and ask the manufacturer about that lot. The FAQ provides no general allowance for a temperature excursion. {{cite:lr3-repligen}}</p>",
+      "lede": "Repligen specifies refrigeration for its powder. Cayman specifies a freezer for its own solid IGF-1 LR3. Match the name and item number before using either temperature. {{cite:lr3-cayman}} The container and whether it has been opened determine which limit applies. Refrigeration cannot establish the identity or sterility of a retail vial. {{cite:lr3-repligen}} {{cite:lr3-forensics}}",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who has an approved indication?",
+      "html": "<ul><li><p><b>Bodybuilding and fitness.</b> No controlled human LR3 result was found for strength, muscle gain or recovery. Before-and-after photos do not control for training, diet or other drugs. {{cite:lr3-registry}}</p></li><li><p><b>Children with growth failure.</b> INCRELEX is indicated from age 2 for severe primary IGF-1 deficiency or a specific growth hormone gene deletion with neutralizing antibodies. A pediatric endocrinologist can identify the cause of poor growth and discuss the appropriate medicine. {{cite:lr3-increlex}}</p></li></ul>",
+      "lede": "The animal experiments enrolled no patients. They cannot identify who might benefit, which conditions make LR3 unsafe, or how it affects a pregnancy in humans. {{cite:pmid-39679943}} {{cite:pmid-39610283}} {{cite:lr3-registry}}",
+      "legacy_anchors": [
+        "who",
+        "exclusion",
+        "exclusion_criteria"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What “Long R3” means",
+      "html": "<p>In blood, carrier proteins bind much of the body’s own IGF-1. LR3 binds these proteins more weakly. In early experiments LR3 stimulated growth more strongly than native IGF-1 in some cells, but less strongly in cells that produced no detectable binding proteins. Whether carrier proteins are present changes the result. {{cite:pmid-1378742}}</p><p>Is it an anabolic steroid? IGF-1 LR3 is made of amino acids and acts through growth-factor receptors. It is pharmacologically distinct from anabolic-androgenic steroids. {{cite:pmid-1378742}}</p>",
+      "lede": "“Long” refers to a 13-amino-acid extension on IGF-1. “R3” refers to the amino acid arginine at position 3. LR3 is a peptide growth factor. Its name does not tell you how many hours it lasts. {{cite:pmid-1378742}} {{cite:pmid-7693845}}",
+      "legacy_anchors": [
+        "what"
+      ]
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>The time course in the literature is short and physiological: sodium transport in tissue within <strong>30 minutes</strong>{{cite:pmid-22227200}}; insulin suppression within <strong>90 minutes</strong> of infusion{{cite:pmid-37114757}}; organ growth and lower insulin after <strong>one week</strong>{{cite:pmid-33427051}}; amyloid remodelling after <strong>seven months</strong> in mice{{cite:pmid-39610283}}. Nothing was measured after treatment stopped in any study, so nothing is known about persistence or rebound. No pharmacokinetic study exists, so onset and duration after a subcutaneous injection, the questions people actually ask, have no data behind them in any species.</p>"
+      "heading": "Half-life, results timeline and monitoring",
+      "html": "<h3>How quickly did LR3 clear in rats?</h3><p>In the same experiment, nonpregnant female rats cleared LR3 at 9.84 ± 0.28 mL/min/kg and native IGF-I at 0.90 ± 0.05 mL/min/kg after intravenous administration. The figures are group means with standard errors. They cannot set a human injection interval. {{cite:pmid-7693845}}</p><figure><img src=\"/images/igf-1-lr3-rat-clearance.svg\" alt=\"Mean clearance after intravenous administration in nonpregnant female rats. IGF-1 LR3, 9.84 mL/min/kg. Native IGF-I, 0.90 mL/min/kg.\" width=\"480\" height=\"230\" style=\"width:100%;max-width:480px;height:auto\"><figcaption>Plasma clearance in nonpregnant female rats. <a href=\"/images/igf-1-lr3-rat-clearance.svg\">Open full-size clearance chart</a>. {{cite:pmid-7693845}}</figcaption></figure><h3>When did researchers assess results?</h3><p>In the nasal mouse study treatment ran from age 3 to 10 months. Researchers measured body composition at 8 months, tested behavior and memory at 8–9 months, and collected tissue at 10 months. Changes in brain plaques did not predict better memory. These dates describe mouse measurements. Human monitoring intervals remain unknown. {{cite:pmid-39610283}} {{cite:lr3-registry}}</p><p>For a cross-compound lookup of treatment periods and populations, see <a href=\"/cycles\">how long the published studies ran</a>.</p>",
+      "lede": "An elimination half-life is how long a level takes to fall by half. No verified human LR3 half-life was found. Rat researchers measured clearance, the volume of plasma cleared of a substance per unit of time. That measure alone does not give a half-life. {{cite:pmid-7693845}} {{cite:pmid-28668757}} {{cite:pmid-33587816}}",
+      "legacy_anchors": [
+        "timelines",
+        "reported_timelines",
+        "monitoring",
+        "biomarkers",
+        "biomarkers_monitored"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>As a cell-culture reagent IGF-1 LR3 has a manufacturer's data sheet: lyophilised powder stored frozen, reconstituted stock refrigerated and used within a stated period. That is the only handling guidance for this compound with a source behind it, and it was written for laboratory use.</p>"
+      "id": "troubleshooting",
+      "heading": "What to do with a vial, a missed dose or a result claim",
+      "html": "<div class=\"table-wrap\"><table><caption>IGF-1 LR3 questions readers can check</caption><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">Next step</th></tr></thead><tbody><tr><th scope=\"row\">I have a prescription and missed a dose.</th><td>Read the active ingredient. For INCRELEX, use that medicine’s instructions or call the dispensing pharmacist. There is no corresponding FDA-labelled catch-up schedule for LR3. {{cite:lr3-increlex}} {{cite:lr3-fda-search}}</td></tr><tr><th scope=\"row\">The vial has no verifiable label or was already mixed.</th><td>Keep the packaging. A clear solution or purity percentage cannot tell you whether the vial is sterile or contains LR3. For a possible exposure, see <a href=\"#safety\">who to call now</a>. {{cite:lr3-forensics}} {{cite:lr3-poison}}</td></tr><tr><th scope=\"row\">I saw a before-and-after photo.</th><td>Look for a measured endpoint, comparison group and verified substance. The mouse study measured body composition and the sheep study measured muscle precursor cells. Neither measured a bodybuilder’s results. {{cite:pmid-39610283}} {{cite:pmid-33427051}}</td></tr></tbody></table></div>",
+      "lede": "First identify the product and the source of the advice. The answer changes if it is prescription mecasermin, a lab reagent or an unidentified retail product.",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how IGF-1 LR3 is discussed",
-      "html": "<ol class=\"list\"><li><strong>Reading 'Long' as long-acting.</strong> It names the 13-amino-acid extension. No half-life has been measured, and the design predicts faster clearance than native IGF-1.</li><li><strong>Treating it as a drug candidate.</strong> It is a manufacturing reagent. No company has taken it into human development in more than thirty years, and the approved IGF-1 is a different molecule.</li><li><strong>Turning fetal-sheep organ growth into adult muscle growth.</strong> The sheep grew hearts, spleens and adrenals and multiplied muscle precursors; hindlimb muscle mass and protein synthesis did not change.</li><li><strong>Quoting a dose.</strong> The only doses are per kilogram per hour into a fetal vein, or per litre into a dish.{{cite:pmid-39679943}}{{cite:pmid-22227200}} The microgram figures that circulate come from forums.</li><li><strong>Assuming subcutaneous data exist.</strong> No study in any species has used that route.</li><li><strong>Calling the cancer question settled.</strong> It is untested. The mechanism and the approved hormone's label make it the most serious open question about this compound.</li></ol>"
+      "id": "comparisons",
+      "heading": "IGF-1 LR3 vs DES, mecasermin and HGH",
+      "html": "<div class=\"table-wrap\"><table><caption>Growth-related products · identity, human evidence and practical difference</caption><thead><tr><th scope=\"col\">Name</th><th scope=\"col\">What it is</th><th scope=\"col\">What that means</th></tr></thead><tbody><tr><th scope=\"row\">IGF-1 LR3</th><td>Extended IGF-1 analogue with a change at position 3.</td><td>Cell-culture reagent and animal research exposure. Human dose and performance benefit are unestablished. {{cite:pmid-1378742}} {{cite:lr3-registry}}</td></tr><tr><th scope=\"row\">IGF-1 DES</th><td>Des(1–3) IGF-I lacks the first three amino acids of IGF-I.</td><td>A separate, shortened analogue. The original cell experiments compared it with LR3. They do not establish which is better for a person. {{cite:pmid-1378742}} {{cite:pmid-33587816}}</td></tr><tr><th scope=\"row\">Mecasermin · INCRELEX</th><td>Prescription recombinant human IGF-1 with the same amino acid sequence as the body’s IGF-1.</td><td>Its US label covers specific pediatric growth disorders. Its dosing and safety findings belong to mecasermin. {{cite:lr3-increlex}}</td></tr><tr><th scope=\"row\">HGH · somatropin</th><td>Recombinant human growth hormone.</td><td>It acts directly and through IGF-1. A US somatropin label identifies its own indications. Neither that label nor the LR3 evidence establishes a bodybuilding advantage for LR3. {{cite:lr3-somatropin}} {{cite:lr3-registry}}</td></tr></tbody></table></div><p>For peptides studied for their effects on growth hormone release, see <a href=\"/compare/ipamorelin-vs-sermorelin\">ipamorelin vs sermorelin</a>. Those compounds have a different target.</p>",
+      "lede": "The active ingredient matters more than the words “growth factor.” These four names describe different substances and different evidence for human use.",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "IGF-1 LR3 vs IGF-1 DES, mecasermin and growth hormone",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>IGF-1 LR3 beside the molecules it is confused or compared with.</caption><thead><tr><th scope=\"col\">Molecule</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>IGF-1 LR3</strong></td><td>IGF-1 with a 13-amino-acid extension and Arg3; low binding-protein affinity</td><td>None</td><td>Cell-culture reagent; WADA S2</td></tr><tr><td>IGF-1 DES (des(1-3)IGF-1)</td><td>IGF-1 missing its first three amino acids; also low binding-protein affinity; from the same Adelaide programme</td><td>None</td><td>Research reagent; WADA S2; no record on this site</td></tr><tr><td>Mecasermin (Increlex)</td><td>Native recombinant human IGF-1</td><td>Approved 2005 for severe primary IGF-1 deficiency in children; trials and a label with hypoglycaemia, intracranial-hypertension and malignancy warnings</td><td>Prescription medicine; WADA S2; no record on this site</td></tr><tr><td>Growth hormone (somatropin)</td><td>The pituitary hormone that raises the body's own IGF-1, bound to its carrier proteins</td><td>Decades of trials in deficiency and other indications</td><td>Prescription medicine; WADA S2</td></tr><tr><td><a href=\"/compounds/cjc-1295\">CJC-1295</a> and <a href=\"/compounds/ipamorelin\">ipamorelin</a></td><td>Upstream: they make the pituitary release growth hormone</td><td>CJC-1295: 2006 trials; ipamorelin: small trials</td><td>Not approved; WADA S2</td></tr></tbody></table></div></div><p>The demand for 'IGF-1 LR3 vs IGF-1 DES' compares two reagents from the same laboratory, neither with a human study. The comparison that matters is with mecasermin, the approved native hormone, whose label is the closest thing to a human safety record for this receptor. <a href=\"/compounds/kisspeptin\">Kisspeptin</a> shares this site's growth-factor and reproductive class but acts on a different axis.</p>"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "html": ""
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and evidence checks",
+      "html": "<p>See <a href=\"/about\">how Dashnaiv evaluates clinical, animal and laboratory evidence</a> and its <a href=\"/glossary\">glossary of peptide research terms</a>.</p>",
+      "lede": "FDA records, ClinicalTrials.gov, the WADA list and the manufacturers’ handling documents were checked December 7, 2026. The human-sample studies below tested laboratory methods. Each animal result above identifies the species and comparison group.",
+      "legacy_anchors": [
+        "related"
+      ]
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-07.3"
 }

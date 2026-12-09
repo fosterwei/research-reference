@@ -8,8 +8,8 @@ import CompoundGuide from '../../layouts/CompoundGuide.astro';
 
 export async function getStaticPaths() {
   const entries = await records('compounds');
-  // Cagrilintide has its own authored compound page.
-  return entries.filter((entry) => entry.data.slug !== 'cagrilintide').map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+  // These two compounds have their own page entry points.
+  return entries.filter((entry) => !['cagrilintide', 'cjc-1295'].includes(entry.data.slug)).map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
 }
 const { entry } = Astro.props;
 ---

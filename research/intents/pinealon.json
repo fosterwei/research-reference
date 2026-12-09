@@ -1,13 +1,18 @@
 {
   "slug": "pinealon",
   "type": "compound",
-  "generated": "2026-09-24",
+  "generated": "2026-12-03",
   "sources": [
     "dataforseo-keyword-overview-clickstream",
     "dataforseo-serp-organic-live",
     "people-also-ask",
     "competitor-h2",
-    "competitor-faq"
+    "competitor-faq",
+    "primary-source-full-text",
+    "food-supplement-registration",
+    "clinicaltrials-gov",
+    "drugs-at-fda",
+    "firsthand-community-posts"
   ],
   "scope": "Informational intent only. 'where can i buy pinealon' (People also ask) declined as commercial.",
   "thin_serp": false,
@@ -40,9 +45,9 @@
     ],
     "note": "peptidedosingprotocols.com absent from the top 10; the SERP is a mix of vendors, one primary paper and two explainers, with an AI Overview drawn from them."
   },
-  "demand_findings": "Head term carries 8,445 clickstream and 'pinealon peptide' 2,747; 'pinealon reddit' (1,322) outranks 'pinealon dosage' (814), so what people report is the second question after the definition. 'pinealon vs epitalon' (407) is the only comparison with demand. Side effects (50) is small but is the only safety query. Google Ads shows 8,100 for the head and zero for every modifier. 'pinealon sleep' has 0 clickstream and 50 Ads; the video results on the SERP are about sleep, so it is answered in the mechanism boundary and the FAQ rather than given a section.",
-  "h1": "Pinealon peptide: what the two human studies and the rat work show, and what remains unverified",
-  "dek": "A Russian bioregulator tripeptide with a small literature. This page separates the two indexed human studies from the one case series everyone quotes, lists every dose a study gave, and reports the safety signals dosing guides leave out.",
+  "demand_findings": "September 2026 historical search observations: Head term carries 8,445 clickstream and 'pinealon peptide' 2,747; 'pinealon reddit' (1,322) outranks 'pinealon dosage' (814), so what people report is the second question after the definition. 'pinealon vs epitalon' (407) is the only comparison with demand. Side effects (50) is small but is the only safety query. Google Ads shows 8,100 for the head and zero for every modifier. 'pinealon sleep' has 0 clickstream and 50 Ads; the video results on the SERP are about sleep, so it is answered in the mechanism boundary and the FAQ rather than given a section.",
+  "h1": "Pinealon Dosage, Safety, Human Studies and Storage",
+  "dek": "Pinealon (EDR) has been studied in short human oral courses for neurological symptoms. The reports measured global ratings and laboratory changes. They leave its effects on memory, sleep and long-term health uncertain.",
   "queries": [
     {
       "query": "pinealon",
@@ -54,8 +59,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Pinealon is and how it acts"
+      "section": "quick-answer",
+      "heading": "Pinealon at a glance"
     },
     {
       "query": "pinealon peptide",
@@ -67,8 +72,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Pinealon is and how it acts"
+      "section": "quick-answer",
+      "heading": "Pinealon at a glance"
     },
     {
       "query": "pinealon reddit",
@@ -80,9 +85,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence; nothing described here has been tested in a controlled study."
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "anchor": "community-reported-dosage"
     },
     {
       "query": "pinealon dosage",
@@ -94,9 +99,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Pinealon doses in studies",
-      "boundary": "Every dose here is one a study administered. The only human figure anywhere is an oral 0.2 mg twice daily reported second-hand in a 2020 review; the injectable and nasal figures on vendor pages have never been tested."
+      "section": "dosage",
+      "heading": "Pinealon dosage chart and study schedules"
     },
     {
       "query": "pinealon vs epitalon",
@@ -108,8 +112,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "Pinealon vs Epitalon, Semax and Cortexin"
+      "section": "comparisons",
+      "heading": "Pinealon vs. Epitalon, Vesugen and melatonin"
     },
     {
       "query": "pinealon benefits",
@@ -121,9 +125,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Outcomes in two small Russian-language studies of older adults and in rats and cells. Neither human study was randomized or blinded, and neither abstract states a dose."
+      "section": "clinical-evidence",
+      "heading": "Human evidence for memory, sleep and brain injury"
     },
     {
       "query": "what is pinealon",
@@ -135,8 +138,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Pinealon?",
+      "section": "mechanism",
+      "heading": "How Pinealon may work",
       "answer": "Pinealon is the synthetic tripeptide glutamate-aspartate-arginine (Glu-Asp-Arg, or EDR), one of the short bioregulator peptides developed by Vladimir Khavinson's group at the St Petersburg Institute of Bioregulation and Gerontology. It is studied for neuroprotection and biological-age markers, mostly in Russian-language literature."
     },
     {
@@ -149,9 +152,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what has been recorded",
-      "boundary": "No study in the ledger recorded adverse events as such. The 2015 study of 32 patients did report two laboratory signals, described below, that dosing guides leave out."
+      "section": "safety",
+      "heading": "Side effects, safety and stacking"
     },
     {
       "query": "pinealon nasal",
@@ -163,9 +165,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: what the studies used",
-      "boundary": "Only the oral route appears in any human report. No study in the ledger describes an injected or intranasal dose."
+      "section": "reconstitution",
+      "heading": "Product formats and reconstitution"
     },
     {
       "query": "pinealon half life",
@@ -177,9 +178,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is the half-life of Pinealon?",
-      "answer": "Unknown. No pharmacokinetic study of Pinealon is indexed in Europe PMC, so no half-life, absorption or elimination figure exists for any route. Figures quoted for it online are assumptions carried over from other short peptides."
+      "section": "mechanism",
+      "heading": "How Pinealon may work",
+      "answer": "The reviewed human sources do not report a measured half-life or blood concentration after taking an oral product. Course length does not establish half-life."
     },
     {
       "query": "pinealon bioregulator",
@@ -191,8 +192,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Why is Pinealon called a bioregulator?",
+      "section": "mechanism",
+      "heading": "How Pinealon may work",
       "answer": "Bioregulator is the term Khavinson's group uses for short peptides derived from the amino-acid composition of organ extracts, here a pineal-gland complex, and proposed to regulate gene expression in the matching tissue. The label describes a hypothesis and a product family, not a demonstrated mechanism in people."
     },
     {
@@ -205,9 +206,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence; nothing described here has been tested in a controlled study."
+      "section": "timeline",
+      "heading": "When did studies measure changes?"
     },
     {
       "query": "what is pinealon used for",
@@ -219,9 +219,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Pinealon used for?",
-      "answer": "In the indexed literature it has been given to older adults with organic brain syndrome and multiple chronic conditions, as a proposed geroprotector, and (in one unverified report) to adults with consequences of traumatic brain injury. Outside the literature it circulates for memory, sleep and brain ageing; none of those uses has been tested in a controlled study.",
+      "section": "clinical-evidence",
+      "heading": "Human evidence for memory, sleep and brain injury",
+      "answer": "Investigators studied short oral courses in people with neurological conditions, older men and specific worker groups. A patent separately describes an intramuscular study with a saline group. Long-term benefits for memory or diagnosed insomnia remain uncertain.",
       "source": "people-also-ask"
     },
     {
@@ -234,10 +234,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "who",
-      "heading": "Who Pinealon is discussed for, and the cautions that recur",
-      "boundary": "No study defined exclusion criteria. What follows is what the studies themselves found and where no data exist, not a list of contraindications.",
-      "source": "people-also-ask"
+      "section": "eligibility",
+      "heading": "Who was studied and who was excluded?",
+      "source": "people-also-ask",
+      "answer": "The current Russian oral supplement certificates specify adults and list pregnancy, breastfeeding and ingredient intolerance as contraindications, with an additional bowel-related restriction for tablets."
     },
     {
       "query": "is pinealon legal to purchase",
@@ -249,9 +249,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Is Pinealon legal?",
-      "answer": "It is not an approved medicine anywhere. In Russia it is sold as a dietary supplement; in the United States, the EU and the UK it is sold only as a research chemical, not approved by the FDA or any equivalent for human use. Purchase legality depends on the country and is outside this page's scope.",
+      "section": "approval",
+      "heading": "Approval, supplement labels and purity",
+      "answer": "Russian registrations cover specified oral food supplements. Drugs@FDA lists no approved U.S. Pinealon medicine. Rules for a particular country or product must be checked in that jurisdiction.",
       "source": "people-also-ask"
     },
     {
@@ -278,9 +278,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "mechanism",
-      "heading": "How Pinealon is thought to work, and why sleep keeps coming up",
-      "boundary": "No human study has measured sleep, melatonin or circadian markers; the sleep framing comes from the pineal origin of the sequence."
+      "section": "clinical-evidence",
+      "heading": "Human evidence for memory, sleep and brain injury"
     }
   ],
   "competitors": [
@@ -294,7 +293,7 @@
       "sci_links": 4,
       "byline": "Garret Grant, B.S. Civil Engineering, no medical credential",
       "score": 24,
-      "gap": "Nine dosing, reconstitution and cycle tables for a compound whose only human dose is one second-hand case series; presents the 72-patient report as established; omits the 2015 study's prooxidant and CD34+ findings; not in the Google top 10 for 'pinealon' on 2026-09-24",
+      "gap": "The competitor makes subcutaneous preparation and cycle questions easy to find. Its planning example does not supply direct evidence for that route. Use the original oral reports, official format-specific shelf lives and neutral arithmetic.",
       "source": "fetched 2026-09-24, metrics measured; scored D8 F8 S5 U3"
     },
     {
@@ -339,50 +338,158 @@
       "source": "SERP result and snippet; fetch failed (socket hang up)"
     }
   ],
-  "information_gain": "The only page that separates Pinealon's two indexed human studies (both Russian-language, both in older adults with organic brain syndrome, neither randomized, neither stating a dose in its abstract) from the 72-patient traumatic-brain-injury series that every dosing guide quotes and that exists only second-hand in a 2020 review; that reports the 2015 study's own safety signals, prooxidant activity on chemiluminescence and a fall in CD34+ cells the authors called inhibition of hemopoiesis, which no ranking page mentions; and that states plainly that no pharmacokinetic, sleep or injected-dose study exists.",
-  "serp_format_rewarded": "Definitional explainer with an FAQ. The AI Overview leads with structure, mechanism and regulatory status, so a clear 'what it is / status / what was tested' opening fits; no ranking page has a table of the human studies.",
+  "information_gain": "Original human studies distinguish intact capsule counts from active EDR, the 74-person clinic comparison from the often-cited 72-person account, and Pinealon laboratory findings from those for Vesugen. Russian product certificates establish the three-year shelf life and the 10-day opened bottle rule. The clinic capsules contained 0.100 mg active substance per capsule. The 2015 paper instead gives the whole capsule mass. Two attributed firsthand accounts address the measured Reddit query. One distinguishes daily amounts from a cumulative total. The other shows how a nasal combination post can be misread as a Pinealon-specific dose.",
+  "serp_format_rewarded": "The September SERP snapshot favored a definition and FAQ. The December refresh adds a route-specific evidence table, study-day graphic, storage lookup and a first-screen approval note.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add the 2020 narrative review that reports the 72-patient series to the ledger once its Europe PMC record is identified, with the series marked as second-hand and uncontrolled.",
-    "Locate the 2026 'Short-Term Performance Assay' preprint's pinealon arm and record its dose and result; the ledger holds only the title.",
-    "Russian-language full texts of Meshchaninov 2015 and Myakotnykh 2016 may state doses and routes the abstracts omit; pending_source."
-  ]
+    "Recheck new peer-reviewed controlled trials of memory, insomnia, interactions and long-term safety at the next refresh."
+  ],
+  "research_checked": "2026-12-04",
+  "source_checks": [
+    {
+      "id": "pinealon-center-report",
+      "url": "https://peptides1.ru/upload/iblock/b07/1044iqi8zqiy9awk8d1aqlwf2t5vnpl5/brochure_clinical_researches_citomaxes_citogens.pdf#page=142",
+      "location": "Veretenko and Raigorodsky. Neurology center report, conducted 2005–06. Product strength, methods and Tables 1–2, PDF pp. 142–143. Signed 2011 report, reproduced in the 2022 PDF compilation"
+    },
+    {
+      "id": "pinealon-fulltext-2015",
+      "url": "https://www.gersociety.ru/netcat_files/userfiles/10/AG_2015-28-01.pdf#page=65",
+      "location": "Meshchaninov et al. Effects of synthetic peptides in patients with chronic conditions. Full methods and Tables 1–3, Advances in Gerontology 28 (2015), PDF pp. 65–67"
+    },
+    {
+      "id": "pinealon-oral-certificate",
+      "url": "https://peptides1.ru/upload/iblock/3ab/9en0okmu12t2in4xzub2qzzqx5j9fp06/SGR_Pinealon_2025.pdf#page=2",
+      "location": "State registration certificate for Pinealon food supplement capsules and tablets. Conditions and shelf life, p. 2"
+    },
+    {
+      "id": "pinealon-liquid-certificate",
+      "url": "https://peptides1.ru/upload/iblock/b8f/h7f3pkvgo0uerrzfnh8tagv6keasaqwd/SGR_Pinealon-lingval_2025.pdf#page=2",
+      "location": "State registration certificate for Pinealon Lingval (AC-5) oral liquid food supplement. Presentations and storage, p. 2"
+    },
+    {
+      "id": "pinealon-patent",
+      "url": "https://patents.google.com/patent/US8524674B2/en",
+      "location": "US8524674B2. Glutamyl-aspartyl-arginine peptide patent, Example 8. Intramuscular report after cranial trauma"
+    },
+    {
+      "id": "pinealon-neuropeptide-review",
+      "url": "https://sciencejournals.ru/view-article/?a=MolRus1902009Kuznik&j=molrus&n=2&v=53&y=2019",
+      "location": "Kuznik et al. Epigenetic Mechanisms of Peptide-Driven Regulation and Neuroprotective Protein FKBP1b. Molecular Biology, March–April 2019. Later account of 72 patients"
+    },
+    {
+      "id": "pinealon-thesis",
+      "url": "https://mydisser.com/dfiles/08020221.pdf#page=7",
+      "location": "A. V. Dudkov. Psychoemotional status and cerebral peptides in older men (2010 dissertation). Methods p. 7, memory tests Table 4 p. 15, follow-up p. 17"
+    },
+    {
+      "id": "pmid-23734521",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23734521/",
+      "location": "Bashkireva and Artamonova. The peptide correction of neurotic disorders among professional truck-drivers (2012), indexed abstract"
+    },
+    {
+      "id": "fda-drugs-database",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "location": "FDA. Drugs@FDA, U.S. prescription and over-the-counter drug approvals (searched December 3, 2026)"
+    },
+    {
+      "id": "pinealon-ndc",
+      "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:pinealon",
+      "location": "FDA National Drug Code Directory. Pinealon (bulk ingredient, UNFINISHED), active substance listed as peptide B27PD (accessed December 3, 2026)"
+    },
+    {
+      "id": "pinealon-ctgov",
+      "url": "https://clinicaltrials.gov/search?intr=Pinealon%20OR%20%22Glu-Asp-Arg%22",
+      "location": "ClinicalTrials.gov. Intervention search for Pinealon or Glu-Asp-Arg (accessed December 3, 2026)"
+    },
+    {
+      "id": "wada-s0",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "location": "World Anti-Doping Agency. 2026 Prohibited List, S0 non-approved substances"
+    },
+    {
+      "id": "pinealon-lab-sds",
+      "url": "https://particlepeptides.com/img/cms/msds/MSDS_Pinealon.pdf#page=3",
+      "location": "Particle Peptides. Pinealon safety data sheet, section 7.2. Storage of original closed laboratory container"
+    },
+    {
+      "id": "pinealon-mce",
+      "url": "https://file.medchemexpress.com/batch_PDF/HY-P4052/Pinealon-DataSheet-MedChemExpress.pdf",
+      "location": "MedChemExpress. Product data sheet, Pinealon HY-P4052 laboratory powder and in-solvent storage (accessed December 3, 2026)"
+    },
+    {
+      "id": "pinealon-center-outcomes",
+      "url": "https://peptides1.ru/upload/iblock/b07/1044iqi8zqiy9awk8d1aqlwf2t5vnpl5/brochure_clinical_researches_citomaxes_citogens.pdf#page=144",
+      "location": "St Petersburg Medical Center. Sleep, memory and the attention task, Tables 3–4 in the 2005–06 clinical report. Signed 2011 report, reproduced in the 2022 PDF compilation"
+    },
+    {
+      "id": "pmid-22708445",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22708445/",
+      "location": "Nazimko et al. Analysis of some parameters of biological age and adaptation possibilities of workers of locomotive brigades. Advances in Gerontology (2012)"
+    },
+    {
+      "id": "pinealon-locomotive-full",
+      "url": "https://old.gerontology.ru/PDF_YG/AG_2012-25-01.pdf#page=57",
+      "location": "Nazimko et al. 2012 locomotive study, complete journal article. Participants, working conditions and study design, pp. 57–62"
+    },
+    {
+      "id": "pinealon-peptideforum-2024",
+      "url": "https://www.reddit.com/r/PeptideForum/comments/1ficdc1/20_mg_pinealon_experience/",
+      "location": "September 16, 2024. Original post, opening paragraph and observations 1–5. The author later confirms their own use. Separate daily amounts from the intended total and record concurrent tirzepatide."
+    },
+    {
+      "id": "pinealon-biohackers-2026",
+      "url": "https://www.reddit.com/r/Biohackers/comments/1v7ilee/detailed_anecdotal_report_pinealon_semax_for/",
+      "location": "July 26, 2026. Original post, Regimen and Key Effects & Observations. One variable daily spray range for a two-product routine; no Pinealon-specific delivered amount. Semax, shift work and subjective observations."
+    }
+  ],
+  "reader_followups": [
+    {
+      "question": "pinealon capsule weight vs active peptide",
+      "section": "dosage",
+      "basis": "Editorial follow-up based on product certificates or clinical reports. No standalone volume measured."
+    },
+    {
+      "question": "pinealon reconstitution calculator",
+      "section": "calculator",
+      "basis": "Editorial follow-up based on product certificates or clinical reports. No standalone volume measured."
+    },
+    {
+      "question": "pinealon liquid ampoule oral or injectable",
+      "section": "reconstitution",
+      "basis": "Editorial follow-up based on product certificates or clinical reports. No standalone volume measured."
+    },
+    {
+      "question": "pinealon drops shelf life after opening",
+      "section": "storage",
+      "basis": "Editorial follow-up based on product certificates or clinical reports. No standalone volume measured."
+    },
+    {
+      "question": "pinealon certificate of analysis",
+      "section": "approval",
+      "basis": "Editorial follow-up based on product certificates or clinical reports. No standalone volume measured."
+    },
+    {
+      "question": "pinealon with vesugen or epitalon",
+      "section": "safety",
+      "basis": "Editorial follow-up based on product certificates or clinical reports. No standalone volume measured."
+    }
+  ],
+  "source_dates": "The center report shows 2011 on its title page (2005–06 observations, in a later PDF compilation). Year-only papers use January 1 for the required ISO source date. The 2019 paper is the March–April issue. Living database sources identify retrieval dates."
 }

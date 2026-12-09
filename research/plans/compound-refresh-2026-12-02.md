@@ -55,3 +55,14 @@ Within each group, reuse the measured order. Reclassify any product with a new a
 | Current reference | Cagrilintide, editorial review confirmed December 2 |
 
 Check the exact name and use in Drugs@FDA. Advisory proceedings, nominations for compounding and cosmetic marketing have different meanings from drug approval. [Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/) · [FDA compounding safety information](https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks) · [FDA pharmacy compounding advisory meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026)
+
+## December 9 editorial handoff
+
+The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his review of the four revisions below. Each guide displays December 2026. December 9 is the batch confirmation date. Epitalon is next in the refresh queue.
+
+| Compound | Reviewed revision | Audited draft |
+| --- | --- | --- |
+| Pinealon | `2026-12-04.1` | [#144](https://github.com/fosterwei/research-reference/pull/144) |
+| CJC-1295 | `2026-12-04.5` | [#152](https://github.com/fosterwei/research-reference/pull/152) |
+| IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
+| DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
