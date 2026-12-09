@@ -1,15 +1,19 @@
 {
   "slug": "epitalon",
   "type": "compound",
-  "generated": "2026-09-24",
+  "generated": "2026-12-09",
   "sources": [
     "dataforseo-keyword-overview-clickstream",
     "dataforseo-serp-organic-live",
     "people-also-ask",
     "competitor-h2",
-    "competitor-faq"
+    "competitor-faq",
+    "original human study reports",
+    "U.S. FDA and HHS records",
+    "manufacturer instructions and lot certificate",
+    "dated original community accounts"
   ],
-  "scope": "Informational intent only.",
+  "scope": "Synthetic Epitalon (Epithalon/AEDG, including clinical code BDM-E). Label the material, intended use, route and jurisdiction. Keep Epithalamin extract separate.",
   "thin_serp": false,
   "serp_2026-09-24": {
     "query": "epitalon",
@@ -33,8 +37,8 @@
     "note": "Two PMC papers, Wikipedia and an ADDF PDF rank: the SERP rewards evidence. A knowledge graph is present. The incumbent dosing guide is absent."
   },
   "demand_findings": "Two spellings split the head: 'epitalon' 9,005 (KD 17) and 'epithalon' 8,140 (KD 32, 12,100 Ads), plus 'epitalon peptide' 3,510 and 'epithalon peptide' 1,577; the page must carry both spellings. Reddit 763 and dosage 712 tie as the second question; benefits 305; nasal spray, side effects and 'dosage reddit' 203 each. Telomerase and telomere queries show zero clickstream although they are the compound's signature claim. KD on the heads is the highest in the unapproved queue so far.",
-  "h1": "Epitalon (Epithalon) peptide: what the mouse, cell and Russian extract studies show, and what has never been tested in people",
-  "dek": "A synthetic pineal tetrapeptide with a real animal literature and a famous telomerase claim. This page separates the synthetic peptide from the bovine extract it was modelled on, tabulates every dose a study gave, and says what the longevity use rests on: no randomized human trial and no human telomere measurement.",
+  "h1": "Epitalon (Epithalon) for Sleep and Longevity: Dose & Safety",
+  "dek": "Epitalon (Epithalon, or AEDG) is a synthetic peptide of four amino acids. Human studies found changes in body-clock markers, but no trial cited here shows better sleep or longer life. In a 192-person diabetic eye disease trial, Epitalon did not improve swelling or vision significantly more than placebo.",
   "queries": [
     {
       "query": "epitalon",
@@ -46,8 +50,13 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Epitalon is, and how it differs from Epithalamin"
+      "section": "quick-answer",
+      "heading": "Does Epitalon improve sleep or slow aging?",
+      "boundary": "The preferred name is Epitalon. AEDG is the synthetic tetrapeptide.",
+      "source_ids": [
+        "epi-fda",
+        "epi-cayman"
+      ]
     },
     {
       "query": "epithalon",
@@ -59,8 +68,13 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Epitalon is, and how it differs from Epithalamin"
+      "section": "quick-answer",
+      "heading": "Does Epitalon improve sleep or slow aging?",
+      "boundary": "Epithalon is an alternative spelling for synthetic AEDG. The extract is Epithalamin.",
+      "source_ids": [
+        "epi-fda",
+        "epi-im"
+      ]
     },
     {
       "query": "epitalon peptide",
@@ -72,8 +86,14 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Epitalon is, and how it differs from Epithalamin"
+      "section": "quick-answer",
+      "heading": "Does Epitalon improve sleep or slow aging?",
+      "boundary": "The synthetic peptide has four amino acids. It has been studied in humans for body-clock markers, retinal outcomes and diabetic macular edema.",
+      "source_ids": [
+        "epi-fda",
+        "epi-melatonin",
+        "epi-bdm"
+      ]
     },
     {
       "query": "epithalon peptide",
@@ -85,8 +105,16 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Epitalon is, and how it differs from Epithalamin"
+      "section": "quick-answer",
+      "heading": "Does Epitalon improve sleep or slow aging?",
+      "boundary": "Both spellings refer to synthetic AEDG. Original study preparations differ by route.",
+      "source_ids": [
+        "epi-fda",
+        "epi-eye",
+        "epi-spray",
+        "epi-im",
+        "epi-bdm"
+      ]
     },
     {
       "query": "epitalon reddit",
@@ -98,9 +126,13 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. The ten-day cycles people describe come from the Russian Epithalamin protocols, not from any study of the synthetic peptide."
+      "section": "dosage",
+      "heading": "Epitalon dosage chart and schedules",
+      "boundary": "The page quotes dated individual experiences for subcutaneous use for sleep and a self-made nasal spray. No standardized product, dosing recommendation or controlled comparison follows.",
+      "source_ids": [
+        "epi-sc-report",
+        "epi-nasal-report"
+      ]
     },
     {
       "query": "epitalon dosage",
@@ -111,10 +143,17 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "Epitalon dosing: what the human studies gave",
-      "boundary": "Every figure here was given to an animal, added to a dish, or is a dose of the extract Epithalamin in a Russian trial. No study has given synthetic Epitalon to a person at a stated dose, and the figures that circulate are not reproduced."
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Epitalon dosage chart and schedules",
+      "boundary": "Four route-specific fixed human schedules exist. No FDA-approved dose or established regimen for sleep or longevity was identified.",
+      "source_ids": [
+        "epi-bdm",
+        "epi-im",
+        "epi-spray",
+        "epi-eye",
+        "epi-fda"
+      ]
     },
     {
       "query": "epitalon benefits",
@@ -126,9 +165,15 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Outcomes in mice, rats and cell cultures, plus a handful of Russian human studies of the parent extract Epithalamin. No randomized trial of Epitalon itself in people exists, and no human study has measured telomere length."
+      "section": "clinical-evidence",
+      "heading": "Epitalon benefits in human studies",
+      "boundary": "Body-clock biomarkers changed in small samples. A randomized trial in diabetic macular edema found no significant benefit for retinal swelling or vision. No established benefit for insomnia or longevity.",
+      "source_ids": [
+        "epi-bdm",
+        "epi-spray",
+        "epi-im",
+        "epi-eye"
+      ]
     },
     {
       "query": "epitalon dosage reddit",
@@ -139,10 +184,14 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "Epitalon dosing: what the human studies gave",
-      "boundary": "Every figure here was given to an animal, added to a dish, or is a dose of the extract Epithalamin in a Russian trial. No study has given synthetic Epitalon to a person at a stated dose, and the figures that circulate are not reproduced."
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Epitalon dosage chart and schedules",
+      "boundary": "Keep each dated original anecdote in the marked community block outside clinical protocols, chart, calculator and structured data.",
+      "source_ids": [
+        "epi-sc-report",
+        "epi-nasal-report"
+      ]
     },
     {
       "query": "epitalon nasal spray",
@@ -154,9 +203,14 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: what the studies used",
-      "boundary": "Subcutaneous in the lifelong mouse studies, intranasal in rat brain and pineal studies, oral in one rat absorption study, intramuscular for the extract in the Russian cancer trial. No human study states a route for synthetic Epitalon."
+      "section": "dosage",
+      "heading": "Epitalon dosage chart and schedules",
+      "boundary": "No clinical nasal Epitalon regimen was verified. One dated self-made spray account mentions MOTS-c, uncertain absorption and no course length.",
+      "source_ids": [
+        "epi-nasal-report",
+        "epi-spray",
+        "epi-fda"
+      ]
     },
     {
       "query": "epitalon side effects",
@@ -168,9 +222,13 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what is known, and the telomerase question",
-      "boundary": "No human study of Epitalon recorded adverse events. What exists is the lifelong mouse study, which its authors read as evidence of safety, and the theoretical concern that anything raising telomerase in cancer cells raises."
+      "section": "safety",
+      "heading": "Epitalon side effects and interactions",
+      "boundary": "BDM-E serious adverse events were 3.1% vs 4.2% with placebo and none attributed to treatment. A study-specific short trial cannot quantify long-term or wellness-injection risks.",
+      "source_ids": [
+        "epi-bdm",
+        "epi-fda"
+      ]
     },
     {
       "query": "epitalon before and after",
@@ -182,9 +240,14 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. The ten-day cycles people describe come from the Russian Epithalamin protocols, not from any study of the synthetic peptide."
+      "section": "clinical-evidence",
+      "heading": "Epitalon benefits in human studies",
+      "boundary": "Use measured group-level changes in clinical trials. No evidence of a predictable visible anti-aging effect.",
+      "source_ids": [
+        "epi-bdm",
+        "epi-fda",
+        "epi-im"
+      ]
     },
     {
       "query": "epitalon sleep",
@@ -195,10 +258,16 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Does Epitalon help sleep?",
-      "answer": "No human study has measured sleep. The sleep reputation rests on the pineal origin of the sequence and on Russian studies in which the extract Epithalamin, and a related complex, Pineamin, raised night-time melatonin excretion in elderly people. Whether synthetic Epitalon does the same in people has not been tested."
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "Epitalon benefits in human studies",
+      "boundary": "Reported melatonin and gene-expression measurements do not demonstrate better sleep, function or insomnia relief.",
+      "source_ids": [
+        "epi-im",
+        "epi-melatonin",
+        "epi-spray",
+        "epi-fda"
+      ]
     },
     {
       "query": "what is epitalon",
@@ -210,9 +279,14 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Epitalon?",
-      "answer": "Epitalon (also spelled Epithalon; sequence Ala-Glu-Asp-Gly, AEDG) is a synthetic tetrapeptide designed by Vladimir Khavinson's group in St Petersburg from the amino-acid composition of Epithalamin, a bovine pineal extract used in Soviet and Russian medicine. It is studied for telomerase activation, melatonin restoration and lifespan in animals and cells; no randomized human trial of the peptide itself exists."
+      "section": "mechanism",
+      "heading": "What is Epitalon, and how does it affect telomeres?",
+      "boundary": "Epitalon, or AEDG, is a synthetic four-amino-acid peptide. Epithalamin is a different preparation, a pineal extract.",
+      "source_ids": [
+        "epi-fda",
+        "epi-im",
+        "epi-cayman"
+      ]
     },
     {
       "query": "epitalon cycle",
@@ -224,9 +298,15 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. The ten-day cycles people describe come from the Russian Epithalamin protocols, not from any study of the synthetic peptide."
+      "section": "timeline",
+      "heading": "When were results measured?",
+      "boundary": "Original human treatment courses lasted 10 or 20 days. Day 100 in the BioDiem trial was follow-up. No repeat-course interval for sleep or longevity was established.",
+      "source_ids": [
+        "epi-bdm",
+        "epi-im",
+        "epi-spray",
+        "epi-eye"
+      ]
     },
     {
       "query": "epitalon half life",
@@ -237,10 +317,13 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is the half-life of Epitalon?",
-      "answer": "Not measured in people. No pharmacokinetic study of Epitalon is indexed for any species in the ledger. In rats, intranasal doses changed cortical neuron firing within five to seven minutes, which says it acts quickly, not how long it lasts. Figures quoted online are guesses."
+      "policy": "evidence-with-boundary",
+      "section": "timeline",
+      "heading": "When were results measured?",
+      "boundary": "FDA found no human pharmacokinetic evidence for an established Epitalon half-life. Treatment duration cannot determine drug clearance.",
+      "source_ids": [
+        "epi-fda"
+      ]
     },
     {
       "query": "epitalon oral",
@@ -251,10 +334,15 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Can Epitalon be taken orally?",
-      "answer": "One rat study gave Epitalon by mouth and measured intestinal absorption of glucose and glycine, so the route has been used in an animal for a different question. No study has measured whether oral Epitalon reaches the blood or has any effect in people; a four-amino-acid peptide would be expected to be largely digested."
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution and product formats",
+      "boundary": "The night-shift trial used a sublingual spray. Its pump strength, trial data and dosing cannot be applied to swallowed or nasal products.",
+      "source_ids": [
+        "epi-spray",
+        "epi-fda",
+        "epi-nanopep"
+      ]
     },
     {
       "query": "epitalon pinealon",
@@ -266,9 +354,14 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Epitalon vs Epithalamin, Pinealon, melatonin and DSIP",
-      "boundary": "Epitalon is the synthetic tetrapeptide; Epithalamin is the bovine pineal extract it was modelled on; Pinealon is its sibling tripeptide; melatonin is the hormone the extract was shown to restore. No study has compared them in people."
+      "section": "comparisons",
+      "heading": "Epitalon vs Epithalamin, Pinealon and DSIP",
+      "boundary": "Pinealon is a separate tripeptide. Its oral product and neurological center report do not provide a dose or comparative sleep benefit for Epitalon.",
+      "source_ids": [
+        "pinealon-center-report",
+        "pinealon-oral-certificate",
+        "epi-spray"
+      ]
     },
     {
       "query": "epitalon results",
@@ -280,9 +373,15 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences, not evidence. The ten-day cycles people describe come from the Russian Epithalamin protocols, not from any study of the synthetic peptide."
+      "section": "clinical-evidence",
+      "heading": "Epitalon benefits in human studies",
+      "boundary": "Place biomarker changes beside their comparator, timing and limitations. Place the negative randomized BDM-E clinical result above preliminary observations.",
+      "source_ids": [
+        "epi-bdm",
+        "epi-spray",
+        "epi-eye",
+        "epi-im"
+      ]
     },
     {
       "query": "epithalamin",
@@ -294,8 +393,13 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Epitalon is, and how it differs from Epithalamin"
+      "section": "comparisons",
+      "heading": "Epitalon vs Epithalamin, Pinealon and DSIP",
+      "boundary": "Korkushko studied separate groups receiving synthetic Epitalon, pineal extract or saline. The two active products and their doses are not interchangeable.",
+      "source_ids": [
+        "epi-im",
+        "epi-fda"
+      ]
     },
     {
       "query": "epitalon cancer",
@@ -306,10 +410,15 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Does Epitalon cause or prevent cancer?",
-      "answer": "Both directions have animal data and neither has human data for the peptide. In 54 mice injected monthly for life, total tumour incidence did not change and leukaemia fell sixfold; in a rat colon-cancer model it slowed tumour cell proliferation. Against that, a 2025 cell study found it lengthened telomeres in breast-cancer lines through the ALT pathway, which is the mechanism cancers use to keep dividing. The one human trial is of the extract Epithalamin added to cervical-cancer treatment."
+      "policy": "evidence-with-boundary",
+      "section": "safety",
+      "heading": "Epitalon side effects and interactions",
+      "boundary": "Cultured normal and cancer cell lines showed different telomere-lengthening pathways. The evidence does not establish cancer risk in treated humans.",
+      "source_ids": [
+        "pmid-40908429",
+        "epi-correction",
+        "epi-fda"
+      ]
     },
     {
       "query": "epitalon telomerase",
@@ -322,7 +431,13 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How Epitalon is thought to work: telomerase, histones and the pineal gland"
+      "heading": "What is Epitalon, and how does it affect telomeres?",
+      "boundary": "A laboratory change in telomere length is not a human survival outcome. Cite corrected 2025 figures.",
+      "source_ids": [
+        "pmid-40908429",
+        "epi-correction",
+        "pmid-12937682"
+      ]
     },
     {
       "query": "epitalon reconstitution",
@@ -333,10 +448,15 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution and product formats",
+      "boundary": "Use neutral unit arithmetic only and verify the actual dispensing or trial label. A research-reagent insert cannot give a human mixing schedule.",
+      "source_ids": [
+        "epi-hhs",
+        "epi-cayman",
+        "epi-fda"
+      ]
     },
     {
       "query": "epitalon fda",
@@ -348,8 +468,15 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: not approved, and named in FDA's 2023 compounding action"
+      "section": "approval",
+      "heading": "Is Epitalon FDA-approved? Compounding and purity",
+      "boundary": "No U.S. approved product. Distinguish the withdrawn orphan designation and conditional interim HHS enforcement policy from a drug approval or an entry on the final bulk list.",
+      "source_ids": [
+        "epi-hhs",
+        "epi-fr",
+        "epi-fda",
+        "epi-orphan"
+      ]
     },
     {
       "query": "what does epithalon peptide do",
@@ -361,10 +488,16 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Outcomes in mice, rats and cell cultures, plus a handful of Russian human studies of the parent extract Epithalamin. No randomized trial of Epitalon itself in people exists, and no human study has measured telomere length.",
-      "source": "people-also-ask"
+      "section": "clinical-evidence",
+      "heading": "Epitalon benefits in human studies",
+      "source": "people-also-ask",
+      "boundary": "Small human studies measured changes in melatonin, blood-cell genes or retinal responses. No meaningful change in the randomized diabetic macular edema study.",
+      "source_ids": [
+        "epi-im",
+        "epi-spray",
+        "epi-eye",
+        "epi-bdm"
+      ]
     },
     {
       "query": "does epitalon make you look younger",
@@ -375,11 +508,16 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-only",
+      "policy": "evidence-with-boundary",
       "section": "faq",
-      "heading": "Does Epitalon make you look younger?",
-      "answer": "No study has measured skin, appearance or any visible marker of ageing in people. The anti-ageing claim rests on telomere lengthening in cell cultures, on a 13% extension of maximum lifespan in one mouse study that did not change mean lifespan, and on Russian reports about the extract Epithalamin.",
-      "source": "people-also-ask"
+      "heading": "Can Epitalon reverse aging or make me look younger?",
+      "source": "people-also-ask",
+      "boundary": "No trial cited establishes a visible skin or age-reversal effect in people. Laboratory telomere findings cannot predict appearance or survival.",
+      "source_ids": [
+        "pmid-40908429",
+        "epi-correction",
+        "epi-fda"
+      ]
     },
     {
       "query": "how long does it take for epithalon to work",
@@ -390,10 +528,16 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-only",
+      "policy": "evidence-with-boundary",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "source": "people-also-ask"
+      "heading": "When were results measured?",
+      "source": "people-also-ask",
+      "boundary": "The cited studies measured outcomes after 10 or 20 days and after diabetic macular edema follow-up at days 17, 40 and 100. A durable sleep response or onset time was not established.",
+      "source_ids": [
+        "epi-spray",
+        "epi-im",
+        "epi-bdm"
+      ]
     },
     {
       "query": "how safe is epitalon",
@@ -405,10 +549,14 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what is known, and the telomerase question",
-      "boundary": "No human study of Epitalon recorded adverse events. What exists is the lifelong mouse study, which its authors read as evidence of safety, and the theoretical concern that anything raising telomerase in cancer cells raises.",
-      "source": "people-also-ask"
+      "section": "safety",
+      "heading": "Epitalon side effects and interactions",
+      "source": "people-also-ask",
+      "boundary": "The sponsor reported short-term adverse events. Human data do not establish risk with repeated cycles or across wellness products. FDA flags formulation and immunogenicity concerns.",
+      "source_ids": [
+        "epi-bdm",
+        "epi-fda"
+      ]
     }
   ],
   "competitors": [
@@ -470,53 +618,91 @@
       "source": "SERP result; not fetched"
     }
   ],
-  "information_gain": "The only page that separates Epitalon, the synthetic tetrapeptide, from Epithalamin, the bovine pineal extract, and shows that every human result cited for Epitalon (melatonin restoration, the cervical-cancer trial, the coronary-disease rhythm study) is a result for the extract; that reports the lifelong mouse study in full, including that mean lifespan did not change, that total tumour incidence did not change, and that the 13% gain was in the last 10% of survivors; that states the 2025 finding that Epitalon lengthened telomeres in breast-cancer cells through the ALT pathway, the concern no dosing page raises; and that says no human study has measured telomere length or given the synthetic peptide at a stated dose.",
-  "serp_format_rewarded": "Evidence explainer. Two PMC papers and Wikipedia rank above the fold, so a cited page that reads like a review, with the extract-versus-peptide distinction as its spine, fits.",
+  "information_gain": [
+    "Recovered the randomized 192-participant subcutaneous BDM-E trial and linked the sponsor code to Epitalon.",
+    "Four fixed human schedules have original routes, days, endpoints and comparators. No source establishes a sleep or longevity regimen.",
+    "Separate the dry TFA reagent and its lab solution from the oral supplement, its lot-specific expiry and the study formulation."
+  ],
+  "serp_format_rewarded": "The September 24 U.S. search snapshot favored evidence explainers. Preserve its search demand as measured. Add route-specific lookup tables, readable outcomes, dated original anecdotes and a fiction-only calculator example.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "extract",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add Khavinson 2003 (Bull Exp Biol Med), the fibroblast telomerase paper, and Khavinson 2004 (Neuro Endocrinol Lett), the elderly melatonin study, to the ledger; both are cited editorially.",
-    "Add FDA's September 2023 503A category 2 notice naming epitalon; pending_source.",
-    "Russian-language full texts (Vishnevskaia 1999; Trofimova 2017; Khavinson 2013 review) may state doses and routes the abstracts omit.",
-    "The drafter's interactions regex matched 'concomitant effect' and 'co-administration of alpha-methyl-p-tyrosine'; two claims removed at triage, same regex item."
-  ]
+    "Awaiting a human editor’s confirmation of the exact guide revision before public attribution."
+  ],
+  "dose_schedule_check": {
+    "checked": "2026-12-09",
+    "primary": [
+      "epi-spray",
+      "epi-im",
+      "epi-eye",
+      "epi-bdm",
+      "epi-bdm-name"
+    ],
+    "result": "The four human schedules were fixed. The accompanying duration chart uses days only. No titration curve, syringe-unit conversion or pooled dose."
+  },
+  "community_dosage_check": {
+    "checked": "2026-12-09",
+    "clinical_scope": "No applicable nasal, swallowed, topical or subcutaneous sleep or longevity regimen identified. Sublingual, subcutaneous, intramuscular and parabulbar clinical schedules belong to other outcomes.",
+    "originals": [
+      {
+        "source": "epi-sc-report",
+        "route": "subcutaneous for sleep",
+        "date": "2023-08-23",
+        "context": "Three amounts over 11 nights, original author, other sleep products and uncertain overlap."
+      },
+      {
+        "source": "epi-nasal-report",
+        "route": "nasal",
+        "date": "2024-11-17",
+        "context": "Morning and evening report with self-made spray, other product MOTS-c, unknown absorption."
+      }
+    ],
+    "unresolved": "No traceable first-person swallowed or topical schedule selected. Keep anecdotes out of protocol, calculator, clinical figure and schema."
+  },
+  "storage_check": {
+    "checked": "2026-12-09",
+    "products": {
+      "Cayman 39177 · dry and dissolved research reagent": [
+        "epi-cayman"
+      ],
+      "Nanopep 30 mL oral supplement and lot 04550": [
+        "epi-nanopep",
+        "epi-spray-coa"
+      ],
+      "study drugs and dispensed acetate": [
+        "epi-bdm",
+        "epi-spray",
+        "epi-eye",
+        "epi-im",
+        "epi-hhs"
+      ],
+      "nasal, swallowed, topical": "No verified product-specific temperature or shelf life in the regulator and manufacturer sources checked."
+    }
+  },
+  "regulatory_check": {
+    "checked": "2026-12-09",
+    "scope": "United States, free base and acetate. Separate withdrawn orphan designation, conditional 503A interim enforcement discretion and FDA approval.",
+    "source_ids": [
+      "epi-fda",
+      "epi-orphan",
+      "epi-hhs",
+      "epi-fr"
+    ]
+  }
 }

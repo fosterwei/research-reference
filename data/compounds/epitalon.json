@@ -2,158 +2,176 @@
   "type": "compound",
   "preferred_name": "Epitalon",
   "aliases": [
-    "epithalamin",
-    "epithalon"
+    "Epithalon",
+    "AEDG"
   ],
   "slug": "epitalon",
   "status": "draft",
   "evidence_tier": "human-clinical-trial",
-  "summary": "Epitalon is a peptide in the bioregulator short peptides class (telomerase activation claimed; mechanism unconfirmed). Europe PMC indexes 170 publications naming it or a listed alias in a title or abstract, including 5 randomized controlled trials and 5 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "Epitalon (Epithalon, or AEDG) is a synthetic peptide of four amino acids. Human studies found changes in body-clock markers, but no trial cited here shows better sleep or longer life. In a 192-person diabetic eye disease trial, Epitalon did not improve swelling or vision significantly more than placebo.",
   "seo": {
-    "title": "Epitalon (Epithalon): Studies, Dose, Telomeres, Status",
-    "description": "Epitalon (Epithalon): the lifelong mouse study, telomere cell studies, why the human results belong to Epithalamin, every study dose, side effects, and status."
+    "title": "Epitalon (Epithalon) for Sleep and Longevity: Dose & Safety",
+    "description": "See what Epitalon studies measured in people, how trial doses differed by route, and what FDA and product records say about safety, mixing and storage."
   },
   "attributes": {
     "routes_studied": [
       {
-        "value": "Randomized controlled trial, humans, n=100, 1999: administration by intramuscular route reported. The modality also included immunotherapy with epithalamin 100 mg, intramuscularly, neoadjuvant intraarterial polychemotherapy with 5-fluorouracil 2 g/m2 and cisplatin 100 mg/m2, concurrent radiotherapy with an interval and 4-6 courses of adjuvant polychemotherapy.",
+        "value": "BioDiem, placebo-controlled diabetic macular edema trial, 2007: In the active treatment arm, patients received 10µg of BDM-E per dose.",
+        "plain": "BioDiem assigned its BDM-E study drug at 10 micrograms under the skin once daily for 10 days. The trial tested diabetic macular edema.",
+        "source_excerpt": "In the active treatment arm, patients received 10µg of BDM-E per dose.",
+        "drafting": "extractive",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-10532103"
-        ],
-        "source_excerpt": "The modality also included immunotherapy with epithalamin 100 mg, intramuscularly, neoadjuvant intraarterial polychemotherapy with 5-fluorouracil 2 g/m2 and cisplatin 100 mg/m2, concurrent radiotherapy with an interval and 4-6 courses of adjuvant polychemotherapy.",
-        "drafting": "extractive",
-        "plain": "In a 1999 randomized trial of combined treatment for poor-prognosis cervical cancer, epithalamin (a pineal gland extract, not synthetic Epitalon) 100 mg was injected into muscle alongside chemotherapy and radiotherapy."
+          "epi-bdm",
+          "epi-bdm-name"
+        ]
       },
       {
-        "value": "Human study, humans, 2020: administration by oral route reported. Issues related to the immunopharmacological effect and clinical use of natural and synthetic peptide thymomimetics (thymalin, thymogen, vilon, epithalamin, cortexin) and peptide bioregulators from cartilaginous (sigumir, chondrolux) and other tissues in case of trauma, as well as inflammatory, inflammatory and other pathological processes of tissues of the oral cavity and maxillofacial region.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-32362097"
-        ],
-        "source_excerpt": "Issues related to the immunopharmacological effect and clinical use of natural and synthetic peptide thymomimetics (thymalin, thymogen, vilon, epithalamin, cortexin) and peptide bioregulators from cartilaginous (sigumir, chondrolux) and other tissues in case of trauma, as well as inflammatory, inflammatory and other pathological processes of tissues of the oral cavity and maxillofacial region.",
+        "value": "Khavinson et al., study in female night-shift workers, 2021: 1 ml of the solution corresponded to a daily intake of the peptide at a dosage of 0.5 mg",
+        "plain": "The study assigned a total of 0.5 mg of AEDG daily by sublingual spray over 20 days. The researchers used the same daily amount throughout.",
+        "source_excerpt": "1 ml of the solution corresponded to a daily intake of the peptide at a dosage of 0.5 mg",
         "drafting": "extractive",
-        "plain": "Background: a 2020 dental review discusses peptide products, including epithalamin, for injury and inflammation of the mouth and jaw; the excerpt does not state that any were given by mouth."
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-spray"
+        ]
       },
       {
-        "value": "Animal study, rats, 2007: administration by intranasal route reported. Intranasal administration of epitalon was selected as a noninvasive means of applying the agent to the CNS by bypassing the blood-brain barrier.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-17955380"
-        ],
-        "source_excerpt": "Intranasal administration of epitalon was selected as a noninvasive means of applying the agent to the CNS by bypassing the blood-brain barrier.",
+        "value": "Khavinson et al., clinic study in adults with retinitis pigmentosa, 2002: at the dose of 5.0 μg into each eye daily once a day for 10 days",
+        "plain": "The ophthalmology study reported 5 micrograms per eye daily for 10 days, using specialist injections around the eye.",
+        "source_excerpt": "at the dose of 5.0 μg into each eye daily once a day for 10 days",
         "drafting": "extractive",
-        "plain": "In rats, Epitalon was given into the nose as a noninvasive way to reach the brain by bypassing the blood-brain barrier."
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-eye"
+        ]
       },
       {
-        "value": "Animal study, mice, 2005: administration by subcutaneous route reported. (prone) and SAMR-1 (resistant) were exposed 5 times a week monthly to melatonin (with drinking water 20mg/ml during the night hours) or to s.c. injections of epitalon (Ala-Glu-Asp-Gly) at a single dose 1mkg/mouse.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-15909815"
-        ],
-        "source_excerpt": "(prone) and SAMR-1 (resistant) were exposed 5 times a week monthly to melatonin (with drinking water 20mg/ml during the night hours) or to s.c. injections of epitalon (Ala-Glu-Asp-Gly) at a single dose 1mkg/mouse.",
+        "value": "Korkushko et al., older adult trial, 2007: Эпиталон применяли внутримышечно ежедневно в 10 ч утра в дозе 0,01 мг",
+        "plain": "The study assigned 0.01 mg into muscle once daily for 10 days. Participants were older adults.",
+        "source_excerpt": "Эпиталон применяли внутримышечно ежедневно в 10 ч утра в дозе 0,01 мг",
         "drafting": "extractive",
-        "plain": "In senescence-accelerated mice, Epitalon was injected under the skin at 1 microgram per mouse, 5 times a week each month; another group got melatonin in drinking water."
-      },
-      {
-        "value": "Animal study, mice, n=54, 2003: administration by subcutaneous route reported. From the age of 3 months until their natural deaths, female outbred Swiss-derived SHR mice were subcutaneously injected on 5 consecutive days every month with 0.1 ml of normal saline (control) or with 1.0 microg/mouse (approximately 30-40 microg/kg) of tetrapeptide Epitalon (Ala-Glu-Asp-Gly) dissolved in 0.1 ml saline.",
-        "evidence_label": "animal-preclinical",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-14501183"
-        ],
-        "source_excerpt": "From the age of 3 months until their natural deaths, female outbred Swiss-derived SHR mice were subcutaneously injected on 5 consecutive days every month with 0.1 ml of normal saline (control) or with 1.0 microg/mouse (approximately 30-40 microg/kg) of tetrapeptide Epitalon (Ala-Glu-Asp-Gly) dissolved in 0.1 ml saline.",
-        "drafting": "extractive",
-        "plain": "In female SHR mice, Epitalon 1.0 microgram per mouse (about 30-40 micrograms/kg) was injected under the skin on 5 days in a row each month, from 3 months of age until death."
-      },
-      {
-        "value": "Animal study, rats, 2002: administration by intranasal route reported. The content of C-Fos protein was tested in rat pinealocytes in the norm and stress and in case of intranasal administration of Epitalon (Ala-Glu-Asp-Gly), which regulated pineal secretion processes, presumably, via protooncogenes.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12500171"
-        ],
-        "source_excerpt": "The content of C-Fos protein was tested in rat pinealocytes in the norm and stress and in case of intranasal administration of Epitalon (Ala-Glu-Asp-Gly), which regulated pineal secretion processes, presumably, via protooncogenes.",
-        "drafting": "extractive",
-        "plain": "In rats under stress, Epitalon was given into the nose and the C-Fos protein was measured in pineal gland cells."
+          "epi-im"
+        ]
       }
     ],
     "study_doses": [
       {
-        "value": "Female SHR mice received 1 microgram of Epitalon (about 30 to 40 micrograms per kilogram) subcutaneously on five consecutive days each month from age three months until death.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-14501183"
-        ],
-        "source_excerpt": "From the age of 3 months until their natural deaths, female outbred Swiss-derived SHR mice were subcutaneously injected on 5 consecutive days every month with 0.1 ml of normal saline (control) or with 1.0 microg/mouse (approximately 30-40 microg/kg) of tetrapeptide Epitalon (Ala-Glu-Asp-Gly) dissolved in 0.1 ml saline.",
+        "value": "BioDiem, placebo-controlled diabetic macular edema trial, 2007: In the active treatment arm, patients received 10µg of BDM-E per dose.",
+        "plain": "BioDiem assigned its BDM-E study drug at 10 micrograms under the skin once daily for 10 days. The trial tested diabetic macular edema.",
+        "source_excerpt": "In the active treatment arm, patients received 10µg of BDM-E per dose.",
         "drafting": "extractive",
-        "plain": "In female SHR mice, Epitalon was injected under the skin at 1.0 microgram per mouse (about 30-40 micrograms/kg) on 5 days in a row each month, from 3 months of age until natural death."
-      },
-      {
-        "value": "Senescence-accelerated mice received the same 1 microgram subcutaneous dose five times a week, monthly.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-15909815"
-        ],
-        "source_excerpt": "Female senescence accelerated mice SAMP-1. (prone) and SAMR-1 (resistant) were exposed 5 times a week monthly to melatonin (with drinking water 20mg/ml during the night hours) or to s.c. injections of epitalon (Ala-Glu-Asp-Gly) at a single dose 1mkg/mouse.",
-        "drafting": "extractive",
-        "plain": "In senescence-accelerated mice, Epitalon was injected under the skin at a single dose of 1 microgram per mouse, 5 times a week monthly."
-      },
-      {
-        "value": "Rats in a chemical colon-cancer model received 1 microgram five times a week for six months.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12964022"
-        ],
-        "source_excerpt": "Rats in group 2 were treated with Epitalon at a dose of 1 micro g, five times a week, for 6 months, from the first injection of DMH till the end of the experiment.",
-        "drafting": "extractive",
-        "plain": "In rats given a chemical that causes colon cancer, Epitalon was given at 1 microgram five times a week for 6 months."
-      },
-      {
-        "value": "Anaesthetised rats received 30 nanograms intranasally, after which cortical neuron firing rose within minutes.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-17955380"
-        ],
-        "source_excerpt": "Recording of spontaneous neuron discharges for 10-15 min was followed by intranasal administration of epitalon solution and recording of neuron activity to 30 min after doses of 30 ng per animal.",
-        "drafting": "extractive",
-        "plain": "In rats, Epitalon was given into the nose at 30 ng (nanograms) per animal, with brain nerve cell activity recorded for up to 30 minutes afterward."
-      },
-      {
-        "value": "In the one randomized human trial in the ledger, the extract Epithalamin, not synthetic Epitalon, was given at 100 mg intramuscularly as one component of combined cervical-cancer treatment.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-10532103"
-        ],
-        "source_excerpt": "The modality also included immunotherapy with epithalamin 100 mg, intramuscularly, neoadjuvant intraarterial polychemotherapy with 5-fluorouracil 2 g/m2 and cisplatin 100 mg/m2, concurrent radiotherapy with an interval and 4-6 courses of adjuvant polychemotherapy.",
-        "drafting": "extractive",
-        "plain": "In a 1999 randomized cervical cancer trial, epithalamin (a pineal gland extract, not synthetic Epitalon) was given at 100 mg into muscle as one part of combined treatment with chemotherapy and radiotherapy."
+          "epi-bdm",
+          "epi-bdm-name"
+        ]
       },
       {
-        "value": "Mouse oocytes were cultured with 0.1 millimolar Epitalon.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-35413689"
-        ],
-        "source_excerpt": "We found that 0.1mM Epitalon reduced intracellular reactive oxygen species.",
+        "value": "Khavinson et al., study in female night-shift workers, 2021: 1 ml of the solution corresponded to a daily intake of the peptide at a dosage of 0.5 mg",
+        "plain": "The study assigned a total of 0.5 mg of AEDG daily by sublingual spray over 20 days. The researchers used the same daily amount throughout.",
+        "source_excerpt": "1 ml of the solution corresponded to a daily intake of the peptide at a dosage of 0.5 mg",
         "drafting": "extractive",
-        "plain": "In mouse egg cells grown in a lab, Epitalon at 0.1 mM (millimolar) reduced reactive oxygen species (harmful oxygen by-products) inside the cells."
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-spray"
+        ]
+      },
+      {
+        "value": "Khavinson et al., clinic study in adults with retinitis pigmentosa, 2002: at the dose of 5.0 μg into each eye daily once a day for 10 days",
+        "plain": "The ophthalmology study reported 5 micrograms per eye daily for 10 days, using specialist injections around the eye.",
+        "source_excerpt": "at the dose of 5.0 μg into each eye daily once a day for 10 days",
+        "drafting": "extractive",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-eye"
+        ]
+      },
+      {
+        "value": "Korkushko et al., older adult trial, 2007: Эпиталон применяли внутримышечно ежедневно в 10 ч утра в дозе 0,01 мг",
+        "plain": "The study assigned 0.01 mg into muscle once daily for 10 days. Participants were older adults.",
+        "source_excerpt": "Эпиталон применяли внутримышечно ежедневно в 10 ч утра в дозе 0,01 мг",
+        "drafting": "extractive",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-im"
+        ]
       }
     ],
     "protocol": [
       {
-        "value": "Randomised trial of combined treatment for cervical cancer with poor prognosis, 1999, using the extract Epithalamin, not synthetic Epitalon: The modality also included immunotherapy with epithalamin 100 mg, intramuscularly, neoadjuvant intraarterial polychemotherapy with 5-fluorouracil 2 g/m2 and cisplatin 100 mg/m2, concurrent radiotherapy with an interval and 4-6 courses of adjuvant polychemotherapy.",
+        "value": "BioDiem, placebo-controlled diabetic macular edema trial, 2007: In the active treatment arm, patients received 10µg of BDM-E per dose.",
+        "plain": "BioDiem assigned its BDM-E study drug at 10 micrograms under the skin once daily for 10 days. The trial tested diabetic macular edema.",
+        "source_excerpt": "In the active treatment arm, patients received 10µg of BDM-E per dose.",
+        "drafting": "extractive",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-10532103"
+          "epi-bdm",
+          "epi-bdm-name"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "The modality also included immunotherapy with epithalamin 100 mg, intramuscularly, neoadjuvant intraarterial polychemotherapy with 5-fluorouracil 2 g/m2 and cisplatin 100 mg/m2, concurrent radiotherapy with an interval and 4-6 courses of adjuvant polychemotherapy.",
         "fields": {
-          "phase": "single",
-          "dose": "100 mg (Epithalamin extract)",
-          "frequency": "not stated in abstract",
-          "route": "intramuscular",
-          "duration": "not stated in abstract",
-          "population": "Patients with cervical cancer with poor prognosis, receiving combined chemotherapy and radiotherapy"
+          "phase": "maintenance",
+          "dose": "10 µg",
+          "frequency": "once daily",
+          "route": "under the skin (subcutaneous)",
+          "duration": "10 days",
+          "population": "People with diabetic macular edema in the BioDiem trial"
+        }
+      },
+      {
+        "value": "Khavinson et al., study in female night-shift workers, 2021: 1 ml of the solution corresponded to a daily intake of the peptide at a dosage of 0.5 mg",
+        "plain": "The study assigned a total of 0.5 mg of AEDG daily by sublingual spray over 20 days. The researchers used the same daily amount throughout.",
+        "source_excerpt": "1 ml of the solution corresponded to a daily intake of the peptide at a dosage of 0.5 mg",
+        "drafting": "extractive",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-spray"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.5 mg/day",
+          "frequency": "daily total across two administrations",
+          "route": "sublingual spray",
+          "duration": "20 days",
+          "population": "Female night-shift workers with low urinary melatonin metabolite levels"
+        }
+      },
+      {
+        "value": "Khavinson et al., clinic study in adults with retinitis pigmentosa, 2002: at the dose of 5.0 μg into each eye daily once a day for 10 days",
+        "plain": "The ophthalmology study reported 5 micrograms per eye daily for 10 days, using specialist injections around the eye.",
+        "source_excerpt": "at the dose of 5.0 μg into each eye daily once a day for 10 days",
+        "drafting": "extractive",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-eye"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "5.0 µg per eye",
+          "frequency": "once daily",
+          "route": "parabulbar injection at the eye clinic",
+          "duration": "10 days",
+          "population": "Adults with congenital retinitis pigmentosa"
+        }
+      },
+      {
+        "value": "Korkushko et al., older adult trial, 2007: Эпиталон применяли внутримышечно ежедневно в 10 ч утра в дозе 0,01 мг",
+        "plain": "The study assigned 0.01 mg into muscle once daily for 10 days. Participants were older adults.",
+        "source_excerpt": "Эпиталон применяли внутримышечно ежедневно в 10 ч утра в дозе 0,01 мг",
+        "drafting": "extractive",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-im"
+        ],
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.01 mg",
+          "frequency": "once daily at 10 a.m.",
+          "route": "intramuscular injection",
+          "duration": "10 days",
+          "population": "Older adults in the pineal-function study"
         }
       }
     ],
@@ -162,718 +180,230 @@
     "exclusion_criteria": [],
     "adverse_events": [
       {
-        "value": "The lifelong mouse study found no effect on food intake, body weight or total tumour incidence, and its authors read that as evidence of safety with long-term dosing in mice.",
-        "evidence_label": "animal-preclinical",
+        "value": "The sponsor reported serious events in 3.1% of BDM-E recipients and 4.2% of placebo recipients. Investigators attributed none to study treatment. One person receiving BDM-E reported drug-related mild injection-site pain.",
+        "plain": "The sponsor reported serious events in 3.1% of BDM-E recipients and 4.2% of placebo recipients. Investigators attributed none to study treatment. One person receiving BDM-E reported drug-related mild injection-site pain.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-14501183"
+          "epi-bdm"
         ],
-        "source_excerpt": "We also found that treatment with Epitalon did not influence total spontaneous tumor incidence, but inhibited the development of leukemia (6.0-fold), as compared with the control group. The data obtained suggest a geroprotector activity of Epitalon and the safety of its long-term administration in mice.",
-        "drafting": "extractive",
-        "plain": "In female mice treated lifelong, Epitalon did not change total tumor rates but cut leukemia 6.0-fold against controls; the authors read this as a sign of safety for long-term use in mice."
+        "drafting": "editorial"
       },
       {
-        "value": "A 2025 cell study found Epitalon lengthened telomeres in breast-cancer lines through the alternative lengthening pathway, the mechanism cancers use to keep dividing.",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "Researchers recorded no complications in the specialist eye injection study. The report provides no long-term rate.",
+        "plain": "Researchers recorded no complications in the specialist eye injection study. The report provides no long-term rate.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-40908429"
+          "epi-eye"
         ],
-        "source_excerpt": "In cancer cells, significant telomere length extension also occurred through ALT (Alternative Lengthening of Telomeres) activation.",
-        "drafting": "extractive",
-        "plain": "In cancer cells grown in a lab, Epitalon significantly lengthened telomeres (protective chromosome ends) through ALT, an alternative lengthening pathway."
-      },
-      {
-        "value": "No human study of synthetic Epitalon recorded adverse events, because no such study exists at a stated dose. The Russian trials of the extract Epithalamin report tolerability in passing. Forum complaints are limited to injection-site reactions and vivid dreams. The open safety question is not a side effect but the mechanism itself: an agent that raises telomerase or activates ALT in cells that already have cancer is doing what the cancer wants, and no study has looked for that in a person.",
-        "evidence_label": "editorial",
-        "source_ids": [],
         "drafting": "editorial"
       }
     ],
     "biomarkers_monitored": [
       {
-        "value": "Animal study, rats, 2007: At least the first peak of increased neuron activity following exposure to epitalon was found to be associated with the direct action of the peptide on cortical cells.",
-        "evidence_label": "animal-preclinical",
+        "value": "Women with low melatonin metabolite levels who received AEDG under the tongue had 1.2 times the placebo group’s level of Cry2 gene expression in white blood cells after 20 days. Sleep quality was not measured.",
+        "plain": "Women with low melatonin metabolite levels who received AEDG under the tongue had 1.2 times the placebo group’s level of Cry2 gene expression in white blood cells after 20 days. Sleep quality was not measured.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-17955380"
+          "epi-spray"
         ],
-        "source_excerpt": "At least the first peak of increased neuron activity following exposure to epitalon was found to be associated with the direct action of the peptide on cortical cells.",
-        "drafting": "extractive",
-        "plain": "In rats, the researchers linked at least the first peak in brain cortex nerve activity after Epitalon to a direct action of the peptide on cortex cells."
+        "drafting": "editorial"
       },
       {
-        "value": "Animal study, mice, 2005: Melatonin or epitalon treatment was followed by longer mean and maximum survival in the 10% of the last survivors among SAMP-1.",
-        "evidence_label": "animal-preclinical",
+        "value": "After the eye study’s 10-day course, the first retinal electrical response rose from 22.4 to 27.3 µV with Epitalon and fell from 19.9 to 18.8 µV with conventional care. The authors did not describe random allocation.",
+        "plain": "After the eye study’s 10-day course, the first retinal electrical response rose from 22.4 to 27.3 µV with Epitalon and fell from 19.9 to 18.8 µV with conventional care. The authors did not describe random allocation.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-15909815"
+          "epi-eye"
         ],
-        "source_excerpt": "Melatonin or epitalon treatment was followed by longer mean and maximum survival in the 10% of the last survivors among SAMP-1.",
-        "drafting": "extractive",
-        "plain": "In senescence-prone mice (SAMP-1), melatonin or Epitalon was followed by longer mean and maximum survival in the last 10% of survivors."
+        "drafting": "editorial"
       },
       {
-        "value": "Animal study, mice, n=54, 2003: The results of this study show that treatment with Epitalon did not influence food consumption, body weight or mean life span of mice.",
-        "evidence_label": "animal-preclinical",
+        "value": "In older adults with low pretreatment melatonin, the 3 a.m. blood level rose from 20 to 49 pg/mL with synthetic Epitalon (12 people) and fell from 27 to 25 pg/mL with saline (8 people). The study did not measure sleep quality.",
+        "plain": "In older adults with low pretreatment melatonin, the 3 a.m. blood level rose from 20 to 49 pg/mL with synthetic Epitalon (12 people) and fell from 27 to 25 pg/mL with saline (8 people). The study did not measure sleep quality.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-14501183"
+          "epi-im"
         ],
-        "source_excerpt": "The results of this study show that treatment with Epitalon did not influence food consumption, body weight or mean life span of mice.",
-        "drafting": "extractive",
-        "plain": "In female SHR mice treated lifelong, Epitalon did not change food intake, body weight or mean life span."
-      },
-      {
-        "value": "Animal study, rats, 2002: All animals were intranasally administered with Epitalon, the last infusion made in two hours before the biopsy.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12500171"
-        ],
-        "source_excerpt": "All animals were intranasally administered with Epitalon, the last infusion made in two hours before the biopsy.",
-        "drafting": "extractive",
-        "plain": "In rats, all animals received Epitalon into the nose, the last dose two hours before pineal gland tissue was sampled."
-      },
-      {
-        "value": "Animal study, rats, 1999: The effects of a single-shot intraperitoneally administration of melatonin in a dose of 1 mg per kg body weight and epithalamin in a dose of 2.5 mg per kg body weight on the activities of Na+, K(+)-ATPase and 5'-nucleotidase were investigated in the forebrain of juvenile male white rats under the acute hypobaric hypoxia.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-10820844"
-        ],
-        "source_excerpt": "The effects of a single-shot intraperitoneally administration of melatonin in a dose of 1 mg per kg body weight and epithalamin in a dose of 2.5 mg per kg body weight on the activities of Na+, K(+)-ATPase and 5'-nucleotidase were investigated in the forebrain of juvenile male white rats under the acute hypobaric hypoxia.",
-        "drafting": "extractive",
-        "plain": "In young male rats under low-oxygen conditions, a single injection of melatonin 1 mg/kg or epithalamin (a pineal gland extract, not synthetic Epitalon) 2.5 mg/kg was tested on two brain cell membrane enzymes."
-      },
-      {
-        "value": "In vitro study, humans, 2025: Epitalon has been the subject of several anti-aging studies however, quantitative data on the biomolecular pathway leading to telomere length increase, hTERT mRNA expression, telomerase enzyme activity, and ALT activation have not been extensively studied in different cell types.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-40908429"
-        ],
-        "source_excerpt": "Epitalon has been the subject of several anti-aging studies however, quantitative data on the biomolecular pathway leading to telomere length increase, hTERT mRNA expression, telomerase enzyme activity, and ALT activation have not been extensively studied in different cell types.",
-        "drafting": "extractive",
-        "plain": "Background: a 2025 study in cells grown in a lab notes that telomere lengthening, hTERT gene activity, telomerase activity and ALT activation with Epitalon have not been widely measured across cell types."
+        "drafting": "editorial"
       }
     ],
     "reported_timelines": [
       {
-        "value": "After an intranasal dose in rats, cortical neuron discharge rose two- to two-and-a-half-fold within five to seven minutes, sometimes in several waves over 20 minutes.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-17955380"
-        ],
-        "source_excerpt": "Significant activation of neuron activity was seen several minutes after dosage, with an increase (by factors of 2-2.5) in discharge frequency. In some experiments, the effect of epitalon was multiphasic. The first peak of increased neuron discharge frequency at 5-7 min was followed by peaks at 11-12 and 17-18 min.",
-        "drafting": "extractive",
-        "plain": "In rats, brain nerve cell firing rose 2-2.5 times within several minutes of Epitalon given into the nose; in some, peaks came at 5-7, 11-12 and 17-18 minutes."
-      },
-      {
-        "value": "In the lifelong mouse study the measurable differences were at the end of life: the last 10% of survivors lived 13.3% longer and maximum lifespan was 12.3% longer, while mean lifespan did not change.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-14501183"
-        ],
-        "source_excerpt": "The results of this study show that treatment with Epitalon did not influence food consumption, body weight or mean life span of mice. However, it slowed down the age-related switching-off of estrous function and decreased the frequency of chromosome aberrations in bone marrow cells (by 17.1%, P<0.05). It also increased by 13.3% the life span of the last 10% of the survivors (P<0.01) and by 12.3% the maximum life span in comparison with the control group.",
-        "drafting": "extractive",
-        "plain": "In female mice treated lifelong, Epitalon did not change mean life span but lengthened life of the last 10% of survivors by 13.3% and maximum life span by 12.3%."
-      }
-    ],
-    "storage": [],
-    "study_durations": [
-      {
-        "value": "Lifelong: from age three months until natural death, in 54 treated and 54 control mice.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-14501183"
-        ],
-        "source_excerpt": "From the age of 3 months until their natural deaths, female outbred Swiss-derived SHR mice were subcutaneously injected on 5 consecutive days every month",
-        "drafting": "extractive",
-        "plain": "In female SHR mice, Epitalon injections ran lifelong, from 3 months of age until natural death, on 5 days in a row each month."
-      },
-      {
-        "value": "Six months in the rat colon-cancer model, or shorter windows during initiation or promotion.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12964022"
-        ],
-        "source_excerpt": "Rats in group 2 were treated with Epitalon at a dose of 1 micro g, five times a week, for 6 months, from the first injection of DMH till the end of the experiment.",
-        "drafting": "extractive",
-        "plain": "In rats with chemically induced colon cancer, Epitalon was given five times a week for 6 months, from the first carcinogen injection to the end of the experiment."
-      },
-      {
-        "value": "Six courses of the extract Epithalamin over 30 months of observation in elderly coronary patients.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-18214303"
-        ],
-        "source_excerpt": "the rhythms of changes in the thymic serum factor and hydrocortisone were retained in patients with chronic coronary disease after 6 courses of epithalamin by the optimal protocol (period of observation 30 months)",
-        "drafting": "extractive",
-        "plain": "In an observational study, people with chronic coronary disease received 6 courses of epithalamin (a pineal gland extract, not synthetic Epitalon) with 30 months of observation."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=100, 1999: durations stated: 3 year. The adjuvant polychemotherapy component was thought to be responsible for a 25.4% increase in one-year survival and 12.5%--in 3-year survival.",
+        "value": "Night-shift workers were assigned a daily sublingual spray for 20 days. The study provides no long-term sleep or survival follow-up.",
+        "plain": "Night-shift workers were assigned a daily sublingual spray for 20 days. The study provides no long-term sleep or survival follow-up.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-10532103"
+          "epi-spray"
         ],
-        "source_excerpt": "The adjuvant polychemotherapy component was thought to be responsible for a 25.4% increase in one-year survival and 12.5%--in 3-year survival.",
-        "drafting": "extractive",
-        "plain": "Background: in a 1999 cervical cancer trial, the chemotherapy part, not epithalamin, was credited with a 25.4% rise in one-year survival and 12.5% in 3-year survival."
-      }
-    ],
-    "weight_normalized_doses": [
+        "drafting": "editorial"
+      },
       {
-        "value": "About 30 to 40 micrograms per kilogram, subcutaneous, in the lifelong mouse study.",
-        "evidence_label": "animal-preclinical",
+        "value": "Patients in the eye clinic study received parabulbar injections for 10 days. The paper does not establish a repeat-course schedule.",
+        "plain": "Patients in the eye clinic study received parabulbar injections for 10 days. The paper does not establish a repeat-course schedule.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-14501183"
+          "epi-eye"
         ],
-        "source_excerpt": "1.0 microg/mouse (approximately 30-40 microg/kg) of tetrapeptide Epitalon",
-        "drafting": "extractive",
-        "plain": "In female SHR mice, the Epitalon dose was 1.0 microgram per mouse, about 30-40 micrograms per kg of body weight."
+        "drafting": "editorial"
+      },
+      {
+        "value": "In the diabetic macular edema study, BioDiem assigned ten daily injections. Day 100 was a follow-up visit, not the length of the dosing course.",
+        "plain": "In the diabetic macular edema study, BioDiem assigned ten daily injections. Day 100 was a follow-up visit, not the length of the dosing course.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-bdm"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "Korkushko and colleagues assigned older adults ten daily intramuscular injections. The study measured melatonin and included separate synthetic-peptide, pineal-extract and saline groups.",
+        "plain": "Korkushko and colleagues assigned older adults ten daily intramuscular injections. The study measured melatonin and included separate synthetic-peptide, pineal-extract and saline groups.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-im"
+        ],
+        "drafting": "editorial"
       }
     ],
+    "storage": [
+      {
+        "value": "Cayman lists its dry research reagent, Epitalon trifluoroacetate item 39177, at −20 °C for at least four years. It advises against keeping an aqueous laboratory solution longer than one day.",
+        "plain": "Cayman lists its dry research reagent, Epitalon trifluoroacetate item 39177, at −20 °C for at least four years. It advises against keeping an aqueous laboratory solution longer than one day.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "epi-cayman"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "Nanopep specifies a cool, dry place for the 30 mL supplement spray. Lecifarma gives March 2028 as the expiry for lot 04550. The certificate supplies no after-opening interval.",
+        "plain": "Nanopep specifies a cool, dry place for the 30 mL supplement spray. Lecifarma gives March 2028 as the expiry for lot 04550. The certificate supplies no after-opening interval.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "epi-nanopep",
+          "epi-spray-coa"
+        ],
+        "drafting": "editorial"
+      }
+    ],
+    "study_durations": [
+      {
+        "value": "Night-shift workers were assigned a daily sublingual spray for 20 days. The study provides no long-term sleep or survival follow-up.",
+        "plain": "Night-shift workers were assigned a daily sublingual spray for 20 days. The study provides no long-term sleep or survival follow-up.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-spray"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "Patients in the eye clinic study received parabulbar injections for 10 days. The paper does not establish a repeat-course schedule.",
+        "plain": "Patients in the eye clinic study received parabulbar injections for 10 days. The paper does not establish a repeat-course schedule.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-eye"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "In the diabetic macular edema study, BioDiem assigned ten daily injections. Day 100 was a follow-up visit, not the length of the dosing course.",
+        "plain": "In the diabetic macular edema study, BioDiem assigned ten daily injections. Day 100 was a follow-up visit, not the length of the dosing course.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-bdm"
+        ],
+        "drafting": "editorial"
+      },
+      {
+        "value": "Korkushko and colleagues assigned older adults ten daily intramuscular injections. The study measured melatonin and included separate synthetic-peptide, pineal-extract and saline groups.",
+        "plain": "Korkushko and colleagues assigned older adults ten daily intramuscular injections. The study measured melatonin and included separate synthetic-peptide, pineal-extract and saline groups.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "epi-im"
+        ],
+        "drafting": "editorial"
+      }
+    ],
+    "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere as a medicine. The parent extract Epithalamin was registered as a drug in Russia; synthetic Epitalon has no registration documented in the ledger in any country. In the United States it is sold as a research chemical and is reported to have been placed in category 2 of FDA's interim 503A bulk-substances list in September 2023, which bars compounding; the live list should be checked. Not named on the WADA Prohibited List, but as an unapproved substance it falls under S0 at all times.",
+        "value": "Neither Epitalon free base nor its acetate is an ingredient in an FDA-approved drug. HHS describes conditional enforcement discretion for specific compounded acetate products.",
+        "plain": "Neither Epitalon free base nor its acetate is an ingredient in an FDA-approved drug. HHS describes conditional enforcement discretion for specific compounded acetate products.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "epi-fda",
+          "epi-fr",
+          "epi-hhs"
+        ],
+        "drafting": "editorial"
       }
     ],
     "evidence_table": [
       {
-        "value": "Randomized controlled trial, humans, n=100, 1999: As a consequence, short-term results improved by 18.8% in cases tumor size under T3; end-results--by 14%.",
+        "value": "In a sponsor-reported randomized trial, 21 of 95 BDM-E recipients and 16 of 95 placebo recipients met the retinal-thickness response threshold on day 17. The difference was not statistically significant.",
+        "plain": "In a sponsor-reported randomized trial, 21 of 95 BDM-E recipients and 16 of 95 placebo recipients met the retinal-thickness response threshold on day 17. The difference was not statistically significant.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-10532103"
+          "epi-bdm",
+          "epi-bdm-name"
         ],
-        "source_excerpt": "As a consequence, short-term results improved by 18.8% in cases tumor size under T3; end-results--by 14%.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Vishnevskaia 1999",
-          "year": "1999",
-          "design": "Randomized controlled trial",
-          "n": 100,
-          "species": "Humans",
-          "dose": "100 mg",
-          "route": "intramuscular",
-          "duration": "3 year",
-          "outcome": "As a consequence, short-term results improved by 18.8% in cases tumor size under T3; end-results--by 14%."
-        },
-        "plain": "In a 1999 randomized trial of 100 cervical cancer patients (Vishnevskaia), combined treatment including epithalamin (a pineal gland extract, not synthetic Epitalon) improved short-term results by 18.8% and long-term results by 14%."
+        "drafting": "editorial"
       },
       {
-        "value": "Human study, humans, 2020: Issues related to the immunopharmacological effect and clinical use of natural and synthetic peptide thymomimetics (thymalin, thymogen, vilon, epithalamin, cortexin) and peptide bioregulators from cartilaginous (sigumir, chondrolux) and other tissues in case of trauma, as well as inflammatory, inflammatory and other pathological processes of tissues of the oral cavity and maxillofacial region.",
-        "evidence_label": "observational-human",
+        "value": "Women with low melatonin metabolite levels who received AEDG under the tongue had 1.2 times the placebo group’s level of Cry2 gene expression in white blood cells after 20 days. Sleep quality was not measured.",
+        "plain": "Women with low melatonin metabolite levels who received AEDG under the tongue had 1.2 times the placebo group’s level of Cry2 gene expression in white blood cells after 20 days. Sleep quality was not measured.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-32362097"
+          "epi-spray"
         ],
-        "source_excerpt": "Issues related to the immunopharmacological effect and clinical use of natural and synthetic peptide thymomimetics (thymalin, thymogen, vilon, epithalamin, cortexin) and peptide bioregulators from cartilaginous (sigumir, chondrolux) and other tissues in case of trauma, as well as inflammatory, inflammatory and other pathological processes of tissues of the oral cavity and maxillofacial region.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Pinelis 2020",
-          "year": "2020",
-          "design": "Human study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "oral",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background: a 2020 dental review (Pinelis) discusses peptide products including epithalamin for mouth and jaw injury and inflammation; the excerpt reports no Epitalon result."
+        "drafting": "editorial"
       },
       {
-        "value": "Human study, humans, 2017: Similar effect was obtained early for medical drug Epithalamin.",
-        "evidence_label": "observational-human",
+        "value": "After the eye study’s 10-day course, the first retinal electrical response rose from 22.4 to 27.3 µV with Epitalon and fell from 19.9 to 18.8 µV with conventional care. The authors did not describe random allocation.",
+        "plain": "After the eye study’s 10-day course, the first retinal electrical response rose from 22.4 to 27.3 µV with Epitalon and fell from 19.9 to 18.8 µV with conventional care. The authors did not describe random allocation.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-28849889"
+          "epi-eye"
         ],
-        "source_excerpt": "Similar effect was obtained early for medical drug Epithalamin.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Trofimova 2017",
-          "year": "2017",
-          "design": "Human study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background: a 2017 report on Pineamin in elderly people (Trofimova) states that a similar effect on melatonin had been found earlier with epithalamin, a pineal extract."
+        "drafting": "editorial"
       },
       {
-        "value": "Human study, humans, 2007: On the other hand, the rhythms of changes in the thymic serum factor and hydrocortisone were retained in patients with chronic coronary disease after 6 courses of epithalamin by the optimal protocol (period of observation 30 months) and blood T cell count increased in the fall.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-18214303"
-        ],
-        "source_excerpt": "On the other hand, the rhythms of changes in the thymic serum factor and hydrocortisone were retained in patients with chronic coronary disease after 6 courses of epithalamin by the optimal protocol (period of observation 30 months) and blood T cell count increased in the fall.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Labunets 2007",
-          "year": "2007",
-          "design": "Human study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "On the other hand, the rhythms of changes in the thymic serum factor and hydrocortisone were retained in patients with chronic coronary disease after 6 courses of epithalamin by the optimal protocol (period of observation 30 months) and blood T cell count increased in the fall."
-        },
-        "plain": "In an observational study with no control group described (Labunets, 2007), people with chronic coronary disease kept daily hormone and immune rhythms after 6 courses of epithalamin (a pineal gland extract, not synthetic Epitalon) over 30 months."
-      },
-      {
-        "value": "Animal study, mice, 2026: Of these, LCP2 expression was significantly reduced in the plasma of R/R NKTCL patients and in chemoresistant cells, correlating inversely with senescence marker SA-β-gal.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42209466"
-        ],
-        "source_excerpt": "Of these, LCP2 expression was significantly reduced in the plasma of R/R NKTCL patients and in chemoresistant cells, correlating inversely with senescence marker SA-β-gal.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zhang 2026",
-          "year": "2026",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Of these, LCP2 expression was significantly reduced in the plasma of R/R NKTCL patients and in chemoresistant cells, correlating inversely with senescence marker SA-β-gal."
-        },
-        "plain": "Background: this 2026 lymphoma paper (Zhang) reports lower LCP2 in patient plasma and drug-resistant cells; the excerpt contains no Epitalon or animal finding."
-      },
-      {
-        "value": "Animal study, mice, 2022: We found that 0.1mM Epitalon reduced intracellular reactive oxygen species.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-35413689"
-        ],
-        "source_excerpt": "We found that 0.1mM Epitalon reduced intracellular reactive oxygen species.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Yue 2022",
-          "year": "2022",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "We found that 0.1mM Epitalon reduced intracellular reactive oxygen species."
-        },
-        "plain": "In mouse egg cells grown in a lab (Yue, 2022), Epitalon at 0.1 mM reduced reactive oxygen species (harmful oxygen by-products) inside the cells."
-      },
-      {
-        "value": "Animal study, rats, 2008: They also elevate the stationary level of intracellular reactive oxygen species and at the same time decrease (all excepting epitalon) percent of dead cells in neuronal population.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-18546826"
-        ],
-        "source_excerpt": "They also elevate the stationary level of intracellular reactive oxygen species and at the same time decrease (all excepting epitalon) percent of dead cells in neuronal population.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Kozina 2008",
-          "year": "2008",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "They also elevate the stationary level of intracellular reactive oxygen species and at the same time decrease (all excepting epitalon) percent of dead cells in neuronal population."
-        },
-        "plain": "In rat nerve cells grown in a lab (Kozina, 2008), the peptides tested raised reactive oxygen species; all except Epitalon also lowered the share of dead cells."
-      },
-      {
-        "value": "Animal study, rats, 2008: The maximal number of significant changes in antioxidant system parameters was found under continuous light exposure.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-19432171"
-        ],
-        "source_excerpt": "The maximal number of significant changes in antioxidant system parameters was found under continuous light exposure.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Il'ina 2008",
-          "year": "2008",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "The maximal number of significant changes in antioxidant system parameters was found under continuous light exposure."
-        },
-        "plain": "In rats (Il'ina, 2008), anti-aging compound treatment produced the most significant changes in liver antioxidant measures under continuous light; the excerpt does not single out Epitalon."
-      },
-      {
-        "value": "Animal study, rats, 2007: At least the first peak of increased neuron activity following exposure to epitalon was found to be associated with the direct action of the peptide on cortical cells.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-17955380"
-        ],
-        "source_excerpt": "At least the first peak of increased neuron activity following exposure to epitalon was found to be associated with the direct action of the peptide on cortical cells.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Sibarov 2007",
-          "year": "2007",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "intranasal",
-          "duration": "not stated in abstract",
-          "outcome": "At least the first peak of increased neuron activity following exposure to epitalon was found to be associated with the direct action of the peptide on cortical cells."
-        },
-        "plain": "In rats (Sibarov, 2007), the first peak in brain cortex nerve activity after Epitalon given into the nose was linked to direct action of the peptide on cortex cells."
-      },
-      {
-        "value": "Animal study, mice, 2005: The mean life span of the 10% of the last survivors among treated SAMP-1 was shorter than that of SAMR-1, aging rate increased and mortality doubling time decreased.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-15909815"
-        ],
-        "source_excerpt": "The mean life span of the 10% of the last survivors among treated SAMP-1 was shorter than that of SAMR-1, aging rate increased and mortality doubling time decreased.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Anisimov 2005",
-          "year": "2005",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "subcutaneous",
-          "duration": "not stated in abstract",
-          "outcome": "The mean life span of the 10% of the last survivors among treated SAMP-1 was shorter than that of SAMR-1, aging rate increased and mortality doubling time decreased."
-        },
-        "plain": "In senescence-accelerated mice (Anisimov, 2005), the last 10% of survivors among treated prone mice lived shorter than resistant mice, with faster aging rate."
-      },
-      {
-        "value": "Animal study, rats, 2003: Mitotic activity of tumor cells was significantly inhibited by Epitalon when the treatment was given throughout the experiment (group 2).",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12964022"
-        ],
-        "source_excerpt": "Mitotic activity of tumor cells was significantly inhibited by Epitalon when the treatment was given throughout the experiment (group 2).",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Kossoy 2003",
-          "year": "2003",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "6 months; 5 weeks",
-          "outcome": "Mitotic activity of tumor cells was significantly inhibited by Epitalon when the treatment was given throughout the experiment (group 2)."
-        },
-        "plain": "In rats with chemically induced colon cancer (Kossoy, 2003), Epitalon given throughout the experiment significantly reduced tumor cell division."
-      },
-      {
-        "value": "Animal study, mice, n=54, 2003: We also found that treatment with Epitalon did not influence total spontaneous tumor incidence, but inhibited the development of leukemia (6.0-fold), as compared with the control group.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-14501183"
-        ],
-        "source_excerpt": "We also found that treatment with Epitalon did not influence total spontaneous tumor incidence, but inhibited the development of leukemia (6.0-fold), as compared with the control group.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Anisimov 2003",
-          "year": "2003",
-          "design": "Animal study",
-          "n": 54,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "subcutaneous",
-          "duration": "not stated in abstract",
-          "outcome": "We also found that treatment with Epitalon did not influence total spontaneous tumor incidence, but inhibited the development of leukemia (6.0-fold), as compared with the control group."
-        },
-        "plain": "In female SHR mice (Anisimov, 2003), lifelong Epitalon did not change total tumor rates but cut leukemia 6.0-fold against controls."
-      },
-      {
-        "value": "Animal study, rats, 2002: The dilation of capillaries and pericapillary space induced by an osmotic stress was partially reduced by the intranasal infusions of Epitalon.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12500171"
-        ],
-        "source_excerpt": "The dilation of capillaries and pericapillary space induced by an osmotic stress was partially reduced by the intranasal infusions of Epitalon.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Sibarov 2002",
-          "year": "2002",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "intranasal",
-          "duration": "not stated in abstract",
-          "outcome": "The dilation of capillaries and pericapillary space induced by an osmotic stress was partially reduced by the intranasal infusions of Epitalon."
-        },
-        "plain": "In rats (Sibarov, 2002), Epitalon given into the nose partly reduced the widening of small blood vessels in the pineal gland caused by osmotic stress."
-      },
-      {
-        "value": "Animal study, mice, 2002: The investigation demonstrated that Epitalon increased thymocyte proliferative activity, both enhanced under rotation stress and suppressed under combined one.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12500162"
-        ],
-        "source_excerpt": "The investigation demonstrated that Epitalon increased thymocyte proliferative activity, both enhanced under rotation stress and suppressed under combined one.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Khavinson 2002",
-          "year": "2002",
-          "design": "Animal study",
-          "n": null,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "The investigation demonstrated that Epitalon increased thymocyte proliferative activity, both enhanced under rotation stress and suppressed under combined one."
-        },
-        "plain": "In mice (Khavinson, 2002), Epitalon raised thymus immune cell growth activity, both when stress had boosted it and when combined stress had suppressed it."
-      },
-      {
-        "value": "Animal study, rats, 2002: Glycine absorption increased only in the proximal intestinal segment under the effect of Epithalon.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-12420071"
-        ],
-        "source_excerpt": "Glycine absorption increased only in the proximal intestinal segment under the effect of Epithalon.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Khavinson 2002",
-          "year": "2002",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "oral",
-          "duration": "1 month",
-          "outcome": "Glycine absorption increased only in the proximal intestinal segment under the effect of Epithalon."
-        },
-        "plain": "In aged rats (Khavinson, 2002), Epitalon increased glycine absorption only in the upper part of the small intestine."
-      },
-      {
-        "value": "Animal study, rats, 2001: Immunohistochemical and morphometric analysis showed that epithalamin and epithalon produced similar effects on the functional morphology of the spleen in pinealectomized rats.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-11865335"
-        ],
-        "source_excerpt": "Immunohistochemical and morphometric analysis showed that epithalamin and epithalon produced similar effects on the functional morphology of the spleen in pinealectomized rats.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Khavinson 2001",
-          "year": "2001",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "In old rats with the pineal gland removed (Khavinson, 2001), epithalamin (a pineal extract) and Epitalon had similar effects on spleen structure."
-      },
-      {
-        "value": "Animal study, rats, 2000: Administration of epithalamin caused an increase of pineal cGMP.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-10802883"
-        ],
-        "source_excerpt": "Administration of epithalamin caused an increase of pineal cGMP.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zamorskiĭ 2000",
-          "year": "2000",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Administration of epithalamin caused an increase of pineal cGMP."
-        },
-        "plain": "In rats (Zamorskii, 2000), epithalamin (a pineal extract, not synthetic Epitalon) raised cGMP, a signaling molecule, in the pineal gland."
-      },
-      {
-        "value": "Animal study, rats, 1999: The melatonin and epithalamin administration against the background of acute hypoxia prevented an acute hypoxia inducing decrease in the activity of Na+, K(+)-ATPase as well as increased in the activity of 5'-nucleotidase.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-10820844"
-        ],
-        "source_excerpt": "The melatonin and epithalamin administration against the background of acute hypoxia prevented an acute hypoxia inducing decrease in the activity of Na+, K(+)-ATPase as well as increased in the activity of 5'-nucleotidase.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Zamors'kyĭ 1999",
-          "year": "1999",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "2.5 mg",
-          "route": "intraperitoneal",
-          "duration": "not stated in abstract",
-          "outcome": "The melatonin and epithalamin administration against the background of acute hypoxia prevented an acute hypoxia inducing decrease in the activity of Na+, K(+)-ATPase as well as increased in the activity of 5'-nucleotidase."
-        },
-        "plain": "In rats under acute low oxygen (1999), melatonin and epithalamin (a pineal extract, not Epitalon) prevented the drop in Na+,K+-ATPase brain enzyme activity and raised 5'-nucleotidase activity."
-      },
-      {
-        "value": "In vitro study, humans, 2025: Epitalon has been the subject of several anti-aging studies however, quantitative data on the biomolecular pathway leading to telomere length increase, hTERT mRNA expression, telomerase enzyme activity, and ALT activation have not been extensively studied in different cell types.",
+        "value": "Two normal human cell lines showed longer telomeres with increased telomerase activity. Two breast cancer cell lines used a different pathway for lengthening telomeres. This laboratory study cannot estimate human cancer risk.",
+        "plain": "Two normal human cell lines showed longer telomeres with increased telomerase activity. Two breast cancer cell lines used a different pathway for lengthening telomeres. This laboratory study cannot estimate human cancer risk.",
         "evidence_label": "mechanistic-in-vitro",
         "source_ids": [
-          "pmid-40908429"
+          "pmid-40908429",
+          "epi-correction"
         ],
-        "source_excerpt": "Epitalon has been the subject of several anti-aging studies however, quantitative data on the biomolecular pathway leading to telomere length increase, hTERT mRNA expression, telomerase enzyme activity, and ALT activation have not been extensively studied in different cell types.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Al-Dulaimi 2025",
-          "year": "2025",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Epitalon has been the subject of several anti-aging studies however, quantitative data on the biomolecular pathway leading to telomere length increase, hTERT mRNA expression, telomerase enzyme activity, and ALT activation have not been extensively studied in different cell types."
-        },
-        "plain": "Background: a 2025 study in human cells grown in a lab (Al-Dulaimi) notes that how Epitalon lengthens telomeres has not been widely measured across cell types."
+        "drafting": "editorial"
       },
       {
-        "value": "In vitro study, humans, 2025: These findings support using the antioxidant agent Epitalon as a promising therapeutic strategy for DR to improve retinal wound healing compromised by hyperglycemia.",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "In older adults with low pretreatment melatonin, the 3 a.m. blood level rose from 20 to 49 pg/mL with synthetic Epitalon (12 people) and fell from 27 to 25 pg/mL with saline (8 people). The study did not measure sleep quality.",
+        "plain": "In older adults with low pretreatment melatonin, the 3 a.m. blood level rose from 20 to 49 pg/mL with synthetic Epitalon (12 people) and fell from 27 to 25 pg/mL with saline (8 people). The study did not measure sleep quality.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-40493162"
+          "epi-im"
         ],
-        "source_excerpt": "These findings support using the antioxidant agent Epitalon as a promising therapeutic strategy for DR to improve retinal wound healing compromised by hyperglycemia.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Gatta 2025",
-          "year": "2025",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "These findings support using the antioxidant agent Epitalon as a promising therapeutic strategy for DR to improve retinal wound healing compromised by hyperglycemia."
-        },
-        "plain": "In a 2025 lab model of diabetic retinopathy using cells (Gatta), the authors concluded Epitalon may help retinal wound healing impaired by high blood sugar."
-      },
-      {
-        "value": "In vitro study, humans, 2022: Lastly, by incubating the THP1 cells, treated with the peptides, on a layer of activated endothelial cells (HUVECs activated by LPS), we observed a reduction in cell adhesion, a typical pro-inflammatory mechanism.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-35408963"
-        ],
-        "source_excerpt": "Lastly, by incubating the THP1 cells, treated with the peptides, on a layer of activated endothelial cells (HUVECs activated by LPS), we observed a reduction in cell adhesion, a typical pro-inflammatory mechanism.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Avolio 2022",
-          "year": "2022",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Lastly, by incubating the THP1 cells, treated with the peptides, on a layer of activated endothelial cells (HUVECs activated by LPS), we observed a reduction in cell adhesion, a typical pro-inflammatory mechanism."
-        },
-        "plain": "In human immune cells grown in a lab (Avolio, 2022), THP-1 cells treated with the peptides stuck less to activated blood vessel lining cells, a sign of lower inflammation."
-      },
-      {
-        "value": "In vitro study, humans, 2020: AEDG peptide increased Nestin, GAP43, β Tubulin III and Doublecortin mRNA expression by 1.6-1.8 times in hGMSCs.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-32019204"
-        ],
-        "source_excerpt": "AEDG peptide increased Nestin, GAP43, β Tubulin III and Doublecortin mRNA expression by 1.6-1.8 times in hGMSCs.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Khavinson 2020",
-          "year": "2020",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "AEDG peptide increased Nestin, GAP43, β Tubulin III and Doublecortin mRNA expression by 1.6-1.8 times in hGMSCs."
-        },
-        "plain": "In human gum-derived stem cells grown in a lab (Khavinson, 2020), Epitalon (AEDG peptide) raised mRNA of four nerve-development genes by 1.6-1.8 times."
-      },
-      {
-        "value": "In vitro study, 2017: Exogenous short biologically active peptides epitalon (Ala-Glu-Asp-Gly), bronchogen (Ala-Glu-Asp-Leu), and vilon (Lys-Glu) at concentrations 10 -7 -10 -9 M significantly influence growth, development, and differentiation of tobacco (Nicotiana tabacum) callus cultures.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-28371610"
-        ],
-        "source_excerpt": "Exogenous short biologically active peptides epitalon (Ala-Glu-Asp-Gly), bronchogen (Ala-Glu-Asp-Leu), and vilon (Lys-Glu) at concentrations 10 -7 -10 -9 M significantly influence growth, development, and differentiation of tobacco (Nicotiana tabacum) callus cultures.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Fedoreyeva 2017",
-          "year": "2017",
-          "design": "In vitro study",
-          "n": null,
-          "species": "not indexed",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Exogenous short biologically active peptides epitalon (Ala-Glu-Asp-Gly), bronchogen (Ala-Glu-Asp-Leu), and vilon (Lys-Glu) at concentrations 10 -7 -10 -9 M significantly influence growth, development, and differentiation of tobacco (Nicotiana tabacum) callus cultures."
-        },
-        "plain": "In tobacco plant tissue grown in a lab (Fedoreyeva, 2017), Epitalon, bronchogen and vilon at very low concentrations significantly affected growth and development."
-      },
-      {
-        "value": "In vitro study, humans, 2013: As for epithalon, it appears that was shown a pronounced protective effect after treatment, on the test of chromosome aberrations, by reducing both overall mean frequency aberrant cells and indicators for all individuals.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-24323970"
-        ],
-        "source_excerpt": "As for epithalon, it appears that was shown a pronounced protective effect after treatment, on the test of chromosome aberrations, by reducing both overall mean frequency aberrant cells and indicators for all individuals.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Dzhokhadze 2013",
-          "year": "2013",
-          "design": "In vitro study",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "As for epithalon, it appears that was shown a pronounced protective effect after treatment, on the test of chromosome aberrations, by reducing both overall mean frequency aberrant cells and indicators for all individuals."
-        },
-        "plain": "In a 2013 study of chromosome damage in pulmonary tuberculosis (Dzhokhadze), epithalon appeared to lower the share of cells with chromosome aberrations; the excerpt does not say if samples or patients were treated."
+        "drafting": "editorial"
       }
     ],
     "mechanism": [
       {
-        "value": "Epitalon is the tetrapeptide alanine-glutamate-aspartate-glycine (AEDG). Khavinson's group in St Petersburg designed it in the 1990s from the amino-acid composition of Epithalamin, a polypeptide extract of bovine pineal gland that had been used as a medicine in the Soviet Union since the 1980s. The two are not the same substance: Epithalamin is a mixture of pineal peptides given by injection at milligram doses; Epitalon is one synthetic molecule given to animals at micrograms. Most of the human literature cited for Epitalon is about Epithalamin.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "Three mechanisms are proposed. First, telomerase: a 2003 report from the developers found Epitalon induced telomerase activity and telomere elongation in human fibroblast cultures, and a 2025 independent study confirmed telomere lengthening in normal cells through hTERT upregulation, while finding that in breast-cancer lines the lengthening ran through the ALT pathway instead. Second, the pineal gland and melatonin: in rats, intranasal Epitalon changed pinealocyte activity only under stress, and the extract restored night-time melatonin in elderly people. Third, gene regulation: molecular modelling suggests the peptide binds histone H1 at DNA-contacting sites, and it changes gene expression in cells from thymus to tobacco plants, which argues for a broad, not specific, effect.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "What is not established is any of this in a living person. No human study has measured telomere length, telomerase activity, or melatonin after synthetic Epitalon. The lifelong mouse study, the strongest whole-animal evidence, found no change in mean lifespan and a 12 to 13% gain at the tail of the survival curve, alongside fewer chromosome aberrations and less leukaemia.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "value": "Two normal human cell lines showed longer telomeres with increased telomerase activity. Two breast cancer cell lines used a different pathway for lengthening telomeres. This laboratory study cannot estimate human cancer risk.",
+        "plain": "Two normal human cell lines showed longer telomeres with increased telomerase activity. Two breast cancer cell lines used a different pathway for lengthening telomeres. This laboratory study cannot estimate human cancer risk.",
+        "evidence_label": "mechanistic-in-vitro",
+        "source_ids": [
+          "pmid-40908429",
+          "epi-correction"
+        ],
         "drafting": "editorial"
       }
     ],
-    "reported_use": [
-      {
-        "value": "Epitalon circulates for longevity, sleep and 'telomere health', injected subcutaneously in short courses, often paired with Pinealon or DSIP and repeated once or twice a year. Reports describe deeper sleep, vivid dreams and a sense of calm, and, as often, no noticeable effect; the ten-day cycle structure comes from the Russian Epithalamin protocols, not from any study of the synthetic peptide. None of this comes from a controlled study. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually administered.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      }
-    ]
+    "reported_use": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-14",
-    "source": "Europe PMC, ChEMBL",
+    "source": "Historical September 2026 Europe PMC/ChEMBL retrieval using the then-listed aliases, including Epithalamin extract. Counts are search hits across substances and cannot count clinical trials of synthetic Epitalon.",
     "publications": {
       "total": 170,
       "randomized_controlled_trials": 5,
@@ -898,14 +428,15 @@
       "date": "2026-09-14",
       "papers_analysed": 29,
       "claims": 20,
-      "evidence_table_rows": 24
+      "evidence_table_rows": 24,
+      "scope": "Historical September database draft, superseded by the December primary-source review."
     }
   },
   "comparison_peers": [],
   "open_questions": [
-    "No human study has given synthetic Epitalon at a stated dose or measured a telomere, melatonin or an adverse event after it.",
-    "Whether telomere lengthening through the ALT pathway in cancer cells has any consequence in a person is untested in either direction.",
-    "The elderly melatonin study and FDA's 2023 compounding notice are cited from summaries and are not yet in the ledger. Khavinson 2003, which reported telomerase induction and telomere elongation in human somatic cells, was added to it on 29 September 2026 (pmid-12937682)."
+    "Do changes in melatonin markers translate into better sleep or daytime function?",
+    "What are the short- and long-term risks of epitalon acetate injected under the skin or into muscle?",
+    "Do the telomere findings in cultured cells have a measurable clinical effect in people?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -913,75 +444,136 @@
   },
   "faq": [
     {
-      "question": "Has Epitalon been tested in humans?",
-      "answer": "Not the synthetic peptide at a stated dose. The human studies cited for it are of Epithalamin, the bovine pineal extract it was modelled on: a randomized cervical-cancer trial where the extract was one of five treatments, a 30-month study of immune and cortisol rhythms in elderly coronary patients, and melatonin restoration in elderly people. One in vitro study used cultured cells from tuberculosis patients."
+      "question": "Is Epitalon proven to improve sleep?",
+      "answer": "Human studies found changes in melatonin or body-clock genes in older adults and night-shift workers. The reported measurements do not establish that people with insomnia slept longer, fell asleep faster or felt better. {{cite:epi-im}} {{cite:epi-spray}} {{cite:epi-melatonin}} {{cite:epi-fda}}"
     },
     {
-      "question": "Does Epitalon lengthen telomeres?",
-      "answer": "In cell cultures, yes. The developers reported telomerase activation in human fibroblasts in 2003, and an independent 2025 study confirmed dose-dependent telomere lengthening in normal cells through hTERT and telomerase, while finding that breast-cancer cell lines lengthened their telomeres through the ALT pathway instead. No human study has measured telomere length after Epitalon."
+      "question": "Can Epitalon reverse aging or make me look younger?",
+      "answer": "Researchers observed changes in telomeres in cultured human cells. The human studies cited here did not demonstrate longer life or a visible change in skin aging. {{cite:pmid-40908429}} {{cite:epi-correction}} {{cite:epi-fda}}"
     },
     {
-      "question": "Does Epitalon extend lifespan?",
-      "answer": "In the one lifelong study, 54 female mice injected on five days a month from age three months showed no change in mean lifespan. The last 10% of survivors lived 13.3% longer and maximum lifespan was 12.3% longer, chromosome aberrations fell 17% and leukaemia was six times rarer. Total tumour incidence did not change. No human lifespan data exist."
+      "question": "Is there a standard Epitalon injection dose or cycle?",
+      "answer": "There is no FDA-approved injection schedule. Researchers used fixed courses for specific conditions. The BioDiem diabetic eye study used a subcutaneous formulation and found no significant benefit over placebo. {{cite:epi-fda}} {{cite:epi-bdm}} {{cite:epi-bdm-name}}"
     },
     {
-      "question": "Is there an Epitalon dose?",
-      "answer": "For people, no. The mouse dose was 1 microgram per mouse, about 30 to 40 micrograms per kilogram, subcutaneously on five consecutive days a month; rats received 1 microgram five times a week or 30 nanograms intranasally. The extract Epithalamin was given at 100 mg intramuscular courses in Russian trials. The milligram courses that circulate for the peptide come from the extract's regimen and were never studied."
+      "question": "Is an Epitalon oral spray the same as a nasal spray or capsule?",
+      "answer": "The night-shift study used a spray under the tongue. The researchers did not establish how much is absorbed from a nasal spray or a swallowed tablet. Pump counts apply to the device tested. {{cite:epi-spray}} {{cite:epi-fda}}"
     },
     {
-      "question": "What are the side effects of Epitalon?",
-      "answer": "Unmeasured in people. The lifelong mouse study found no effect on weight, food intake or total tumours. The open question is mechanistic: an agent that activates telomerase or the ALT pathway in cells that already have cancer may help the cancer, and no study has looked for that in a person. Forum complaints are limited to injection-site reactions and vivid dreams."
+      "question": "What is the half-life of Epitalon?",
+      "answer": "FDA’s review found no pharmacokinetic data for the free base or acetate that would establish a human half-life. Ten days of treatment in a trial does not tell you how quickly a dose leaves the body. {{cite:epi-fda}} {{cite:epi-bdm}}"
     },
     {
-      "question": "Is Epitalon the same as Epithalamin?",
-      "answer": "No. Epithalamin is a polypeptide extract of bovine pineal gland, a registered Russian medicine given at milligram doses. Epitalon is a single synthetic tetrapeptide designed from the extract's amino-acid composition and given to animals at micrograms. Their evidence does not transfer either way."
+      "question": "Does Epitalon cause cancer?",
+      "answer": "The available human studies cannot estimate cancer risk. Researchers observed changes in telomere length in cultured normal and cancer cells. A cell experiment cannot predict whether someone taking Epitalon will develop cancer. {{cite:pmid-40908429}} {{cite:epi-correction}} {{cite:epi-fda}}"
     },
     {
-      "question": "Does Epitalon raise melatonin?",
-      "answer": "In people, the melatonin data are for the extract Epithalamin and the complex Pineamin, which raised night-time melatonin excretion 1.9-fold in 55 elderly patients. For the peptide, rats showed pineal activation only under stress and none in the normal state; no human melatonin measurement after Epitalon exists."
+      "question": "How do I use the calculator to check syringe units?",
+      "answer": "Open the <a href=\"#calculator\">reconstitution calculator</a>. Enter the labelled vial mass, final liquid volume, a known target mass and the syringe calibration. The <a href=\"#calculator-example\">fictional worked example</a> shows how these values produce a concentration, a volume and a syringe marking. It does not set an Epitalon dose."
     },
     {
-      "question": "Is Epitalon FDA approved?",
-      "answer": "No. It has never been approved anywhere. It is reported to have been placed in category 2 of FDA's interim 503A bulk-substances list in September 2023, which bars compounding; check the live list."
-    },
-    {
-      "question": "Is Epitalon banned in sport?",
-      "answer": "It is not named on the WADA Prohibited List, but as a substance with no regulatory approval it falls under the list's S0 category, prohibited at all times."
-    },
-    {
-      "question": "Can Epitalon be taken as a nasal spray?",
-      "answer": "Rats have received it intranasally, at 30 nanograms per animal, with cortical neurons firing within minutes and pineal cells responding under stress. No human study has used any route, so nothing is known about nasal absorption or effect in people."
-    },
-    {
-      "question": "Who developed Epitalon?",
-      "answer": "Vladimir Khavinson's group at the St Petersburg Institute of Bioregulation and Gerontology, in the 1990s, from the composition of the Soviet pineal extract Epithalamin. Most of the literature is theirs; independent work since 2020 includes the Italian cell studies and the 2025 telomere study in London."
-    },
-    {
-      "question": "Which species has Epitalon been studied in?",
-      "answer": "Mice, for lifespan, tumours and oocytes; rats, for colon cancer, cortex, pineal gland and intestine; human cell lines, for telomeres, retinal cells, monocytes and gingival stem cells; and tobacco plants, where it also changed gene expression. No human has received it in a published study at a stated dose."
+      "question": "How long does Epitalon last after mixing?",
+      "answer": "There is no verified universal shelf life for a mixed injectable. Cayman advises against storing its aqueous laboratory solution for more than one day. Check the dispensing label for the actual preparation. {{cite:epi-cayman}} {{cite:epi-hhs}}"
     }
   ],
   "sources": [
     {
-      "id": "doi-10-20944-preprints202609-0801-v1",
-      "title": "Epitalon and Epithalamin in Regenerative and Longevity Medicine: Mechanisms, Evidence, and Translational Gaps",
-      "url": "https://doi.org/10.20944/preprints202609.0801.v1",
-      "published": "2026-09-09",
-      "kind": "preprint"
+      "id": "epi-bdm",
+      "title": "BioDiem · Sponsor results appendix · randomized BDM-E diabetic macular edema trial, protocol BDM-BDME-05-01, pp. 3–6",
+      "url": "https://www.aspecthuntley.com.au/asxdata/20071009/pdf/00767785.pdf#page=3",
+      "published": "2007-10-09",
+      "kind": "manufacturer"
     },
     {
-      "id": "doi-10-20944-preprints202607-2123-v1",
-      "title": "From Cellular Aging to Tissue Protection: Epitalon in Regenerative and Longevity Medicine",
-      "url": "https://doi.org/10.20944/preprints202607.2123.v1",
-      "published": "2026-07-29",
-      "kind": "preprint"
+      "id": "epi-bdm-name",
+      "title": "BioDiem · Prospectus glossary, p. 27 · identifies the clinical compound BDM-E as Epitalon",
+      "url": "https://announcements.asx.com.au/asxpdf/20100326/pdf/31pgwkbpy5n3wt.pdf#page=27",
+      "published": "2010-03-26",
+      "kind": "manufacturer"
     },
     {
-      "id": "pmid-42209466",
-      "title": "LCP2 mediates SUV39H1-driven cellular senescence-related chemoresistance in natural killer/T-cell lymphoma.",
-      "url": "https://europepmc.org/article/MED/42209466",
-      "published": "2026-05-28",
+      "id": "epi-im",
+      "title": "Korkushko et al. · Epitalon and pineal function in older adults · methods pp. 75–76 and Table 7 p. 79 (2007, Russian)",
+      "url": "https://khavinson.info/assets/files/skan/2007-korkushko_lapin_goncharova.pdf#page=2",
+      "published": "2007-01-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "epi-spray",
+      "title": "Khavinson, Linkova & Ivko · AEDG and circadian genes in night-shift workers · World Heart Journal 13(1), pp. 189–191 (2021 issue)",
+      "url": "https://khavinson.info/assets/files/skan/2021-khavinson_linkova_ivko.pdf",
+      "published": "2021-01-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "epi-melatonin",
+      "title": "Ivko et al. · AEDG and circadian-rhythm markers in humans · original report, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33280326/",
+      "published": "2020-01-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "epi-eye",
+      "title": "Khavinson et al. · Epitalon and congenital retinitis pigmentosa · human methods p. 366 and Table II, August 2002",
+      "url": "https://khavinson.info/downloads/2002-Khavinson_Razumovsky-Pineal.pdf#page=2",
+      "published": "2002-08-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "epi-fda",
+      "title": "FDA · Epitalon and epitalon acetate · July 2026 advisory briefing, sections II.B–D",
+      "url": "https://www.fda.gov/media/193345/download",
+      "published": "2026-07-23",
+      "kind": "regulatory"
+    },
+    {
+      "id": "epi-hhs",
+      "title": "HHS · Patient-specific section 503A interim enforcement discretion policy · conditions and Appendix B, pp. 7–8",
+      "url": "https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy-appendix-b.pdf",
+      "published": "2026-10-30",
+      "kind": "regulatory"
+    },
+    {
+      "id": "epi-fr",
+      "title": "Federal Register · Notice on HHS section 503A interim enforcement policy · October 30, 2026",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-30/html/2026-22192.htm",
+      "published": "2026-10-30",
+      "kind": "regulatory"
+    },
+    {
+      "id": "epi-orphan",
+      "title": "FDA orphan drug designation index · Epitalon for retinitis pigmentosa · withdrawal recorded January 6, 2016",
+      "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=312010",
+      "published": "2016-01-06",
+      "kind": "regulatory"
+    },
+    {
+      "id": "epi-sport",
+      "title": "World Anti-Doping Agency · 2026 Prohibited List · Section S0, in effect January 1, 2026",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf",
+      "published": "2026-01-01",
+      "kind": "regulatory"
+    },
+    {
+      "id": "epi-cayman",
+      "title": "Cayman Chemical · Epitalon trifluoroacetate research reagent, item 39177 · Product Information",
+      "url": "https://cdn.caymanchem.com/cdn/insert/39177.pdf",
+      "published": "2023-06-27",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "epi-nanopep",
+      "title": "Nanopep · Current 30 mL Epitalon oral dietary supplement · product and storage information, accessed December 9, 2026",
+      "url": "https://nanopep.net/products/epitalon-spray/",
+      "published": "2026-12-09",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "epi-spray-coa",
+      "title": "Lecifarma · Certificate of analysis 25220163 for Nanopep 30 mL Epitalon solution, lot 04550",
+      "url": "https://nanopep.net/wp-content/uploads/2020/09/ca_25220163_l_04550.pdf",
+      "published": "2025-04-15",
+      "kind": "manufacturer"
     },
     {
       "id": "pmid-40908429",
@@ -991,129 +583,10 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "doi-10-21203-rs-3-rs-7066545-v1",
-      "title": "Epitalon increases telomere length in human cell lines through telomerase upregulation or ALT activity",
-      "url": "https://doi.org/10.21203/rs.3.rs-7066545/v1",
-      "published": "2025-07-15",
-      "kind": "preprint"
-    },
-    {
-      "id": "pmid-40493162",
-      "title": "The Antioxidant Tetrapeptide Epitalon Enhances Delayed Wound Healing in an in Vitro Model of Diabetic Retinopathy.",
-      "url": "https://europepmc.org/article/MED/40493162",
-      "published": "2025-06-10",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-40141333",
-      "title": "Overview of Epitalon-Highly Bioactive Pineal Tetrapeptide with Promising Properties.",
-      "url": "https://europepmc.org/article/MED/40141333",
-      "published": "2025-03-17",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-35413689",
-      "title": "Epitalon protects against post-ovulatory aging-related damage of mouse oocytes in vitro .",
-      "url": "https://europepmc.org/article/MED/35413689",
-      "published": "2022-04-12",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-35408963",
-      "title": "Peptides Regulating Proliferative Activity and Inflammatory Pathways in the Monocyte/Macrophage THP-1 Cell Line.",
-      "url": "https://europepmc.org/article/MED/35408963",
-      "published": "2022-03-25",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-32019204",
-      "title": "AEDG Peptide (Epitalon) Stimulates Gene Expression and Protein Synthesis during Neurogenesis: Possible Epigenetic Mechanism.",
-      "url": "https://europepmc.org/article/MED/32019204",
-      "published": "2020-01-30",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-32362097",
-      "title": "[Age features of bioregulatory therapy of dental diseases.]",
-      "url": "https://europepmc.org/article/MED/32362097",
-      "published": "2020-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-28371610",
-      "title": "Short Exogenous Peptides Regulate Expression of CLE, KNOX1, and GRF Family Genes in Nicotiana tabacum.",
-      "url": "https://europepmc.org/article/MED/28371610",
-      "published": "2017-04-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-28849889",
-      "title": "[Pineamin increased pineal melatonin synthesis in elderly people].",
-      "url": "https://europepmc.org/article/MED/28849889",
-      "published": "2017-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-24323970",
-      "title": "[Genome instability in pulmonary tuberculosis before and after treatment].",
-      "url": "https://europepmc.org/article/MED/24323970",
-      "published": "2013-11-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-24003726",
-      "title": "[Peptide bioregulators: the new class of geroprotectors. Message 2. Clinical studies results].",
-      "url": "https://europepmc.org/article/MED/24003726",
-      "published": "2013-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-21510076",
-      "title": "[Influence of peptides from pineal gland on thymus function at aging].",
-      "url": "https://europepmc.org/article/MED/21510076",
-      "published": "2010-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-18546826",
-      "title": "[Biological activity of regulatory peptides in model experiments in vitro].",
-      "url": "https://europepmc.org/article/MED/18546826",
-      "published": "2008-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-19432171",
-      "title": "[The influences of geroprotectors on age-related changes of antioxidant system in rats liver under different light condition].",
-      "url": "https://europepmc.org/article/MED/19432171",
-      "published": "2008-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-17955380",
-      "title": "Effects of intranasal administration of epitalon on neuron activity in the rat neocortex.",
-      "url": "https://europepmc.org/article/MED/17955380",
-      "published": "2007-11-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-18214303",
-      "title": "Effect of epithalamin on the rhythm of immune and endocrine systems functioning in patients with chronic coronary disease.",
-      "url": "https://europepmc.org/article/MED/18214303",
-      "published": "2007-04-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-15909815",
-      "title": "[Effect of epitalon and melatonin on life span and spontaneous carcinogenesis in senescence accelerated mice (SAM)].",
-      "url": "https://europepmc.org/article/MED/15909815",
-      "published": "2005-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-12964022",
-      "title": "Epitalon and colon carcinogenesis in rats: proliferative activity and apoptosis in colon tumors and mucosa.",
-      "url": "https://europepmc.org/article/MED/12964022",
-      "published": "2003-10-01",
+      "id": "epi-correction",
+      "title": "Al-Dulaimi et al. · Correction to the 2025 human-cell study · replacement of Figures 1–3",
+      "url": "https://doi.org/10.1007/s10522-025-10326-8",
+      "published": "2025-11-15",
       "kind": "peer-reviewed"
     },
     {
@@ -1121,76 +594,6 @@
       "title": "Epithalon peptide induces telomerase activity and telomere elongation in human somatic cells.",
       "url": "https://europepmc.org/article/MED/12937682",
       "published": "2003-06-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-14501183",
-      "title": "Effect of Epitalon on biomarkers of aging, life span and spontaneous tumor incidence in female Swiss-derived SHR mice.",
-      "url": "https://europepmc.org/article/MED/14501183",
-      "published": "2003-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-12500171",
-      "title": "Epitalon influences pineal secretion in stress-exposed rats in the daytime.",
-      "url": "https://europepmc.org/article/MED/12500171",
-      "published": "2002-10-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-12500162",
-      "title": "Effect of epitalon on interleukin-1beta signal transduction and the reaction of thymocyte blast transformation under stress.",
-      "url": "https://europepmc.org/article/MED/12500162",
-      "published": "2002-10-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-12420071",
-      "title": "Effect of Vilon and Epithalon on glucose and glycine absorption in various regions of small intestine in aged rats.",
-      "url": "https://europepmc.org/article/MED/12420071",
-      "published": "2002-05-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-12374906",
-      "title": "Peptides and Ageing.",
-      "url": "https://europepmc.org/article/MED/12374906",
-      "published": "2002-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-11865335",
-      "title": "Modulating effects of epithalamin and epithalon on the functional morphology of the spleen in old pinealectomized rats.",
-      "url": "https://europepmc.org/article/MED/11865335",
-      "published": "2001-11-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-11335874",
-      "title": "Effects of pineal peptide preparation Epithalamin on free-radical processes in humans and animals.",
-      "url": "https://europepmc.org/article/MED/11335874",
-      "published": "2001-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-10802883",
-      "title": "[The role on non-adrenergic regulation in the reaction of the rat pineal body to acute hypoxia and epithalamine administration].",
-      "url": "https://europepmc.org/article/MED/10802883",
-      "published": "2000-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-10820844",
-      "title": "[Effect of melatonin and epithalamin on activity of marker enzymes in the cell membrane in the forebrain of rats under acute hypoxia].",
-      "url": "https://europepmc.org/article/MED/10820844",
-      "published": "1999-11-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-10532103",
-      "title": "[Long-term results of comprehensive treatment for cervical cancer with poor prognosis].",
-      "url": "https://europepmc.org/article/MED/10532103",
-      "published": "1999-01-01",
       "kind": "peer-reviewed"
     },
     {
@@ -1206,10 +609,39 @@
       "url": "https://peptides1.ru/upload/iblock/3ab/9en0okmu12t2in4xzub2qzzqx5j9fp06/SGR_Pinealon_2025.pdf#page=2",
       "published": "2025-08-12",
       "kind": "regulatory"
+    },
+    {
+      "id": "pmid-1299794",
+      "title": "Effects of delta sleep-inducing peptide on sleep of chronic insomniac patients. A double-blind study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1299794/",
+      "published": "1992-01-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "dsip-poison",
+      "title": "U.S. Poison Control · emergency and exposure triage",
+      "url": "https://www.poison.org/need-immediate-assistance",
+      "kind": "other",
+      "published": "2026-12-08",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "epi-sc-report",
+      "title": "Community self-report · koy2323 · Quest to sleep · August 23, 2023",
+      "url": "https://www.reddit.com/r/Peptides/comments/15zjq4q/quest_to_sleep/",
+      "published": "2023-08-23",
+      "kind": "community"
+    },
+    {
+      "id": "epi-nasal-report",
+      "title": "Community self-report · Gilgamesh2062 · nasal Epitalon and MOTS-c · November 17, 2024",
+      "url": "https://www.reddit.com/r/PeptideForum/comments/1gp5lsp/comment/lxivupy/",
+      "published": "2024-11-17",
+      "kind": "community"
     }
   ],
   "related": [],
-  "uniqueness_pct": 86.5,
+  "uniqueness_pct": 100.0,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1285,52 +717,176 @@
     {
       "date": "2026-12-03",
       "change": "Corrected the Pinealon comparison with the original 74-person oral report and the food supplement registration. The revised comparison is awaiting editorial review."
+    },
+    {
+      "date": "2026-12-09",
+      "change": "Replaced extract-based schedules with four route-specific human studies of synthetic Epitalon. Added the placebo-controlled eye-disease result, sublingual and intramuscular biomarker data, formulation-specific safety, U.S. policy, storage and original community reports."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "Epitalon in two minutes",
-      "html": "<p><strong>What it is.</strong> A synthetic four-amino-acid peptide, Ala-Glu-Asp-Gly, designed in St Petersburg from the composition of Epithalamin, a bovine pineal extract used as a Soviet medicine. Also spelled Epithalon.</p><p><strong>What the research actually shows.</strong> 170 indexed publications. In cells it lengthens telomeres, in normal cells through telomerase and in breast-cancer cells through the ALT pathway.{{cite:pmid-40908429}} In 54 mice injected monthly for life, mean lifespan did not change, total tumours did not change, the longest-lived 10% lived 13% longer and leukaemia was six times rarer.{{cite:pmid-14501183}} Every human result in the ledger is for the extract Epithalamin or a related complex, not the synthetic peptide.</p><p><strong>The confusion at the centre.</strong> Pages that cite 'human studies of Epitalon' are citing Epithalamin: a cervical-cancer trial where it was one of five treatments, a coronary-disease rhythm study, and melatonin restoration in elderly people.{{cite:pmid-10532103}}{{cite:pmid-18214303}}{{cite:pmid-28849889}}</p><p><strong>Status.</strong> Not approved anywhere; reported to be on FDA's 2023 compounding category 2 list; caught by WADA's S0 rule.</p><p><strong>Where the evidence is thinnest.</strong> In people: no study has given synthetic Epitalon at a stated dose, measured a telomere, or recorded a side effect.</p>"
+      "heading": "Does Epitalon improve sleep or slow aging?",
+      "lede": "Epitalon (Epithalon, or AEDG) is a synthetic peptide of four amino acids. Human studies found changes in body-clock markers, but no trial cited here shows better sleep or longer life. In a 192-person diabetic eye disease trial, Epitalon did not improve swelling or vision significantly more than placebo. {{cite:epi-spray}} {{cite:epi-melatonin}} {{cite:epi-bdm}} {{cite:epi-bdm-name}}",
+      "html": "<ul><li><b>Sleep.</b> A study found changes in a melatonin marker after a sublingual spray. It did not test whether people fell asleep sooner or felt more rested. {{cite:epi-melatonin}} {{cite:epi-fda}}</li><li><b>Longevity.</b> The telomere results come from cells grown in a laboratory. No human survival benefit has been shown. {{cite:pmid-40908429}} {{cite:epi-correction}} {{cite:epi-fda}}</li><li><b>If you have a vial.</b> There is no FDA-approved Epitalon product or home mixing schedule. Check the exact formulation and dispensing label before using a calculator. {{cite:epi-fda}} {{cite:epi-hhs}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "what",
+        "reference-card"
+      ]
     },
     {
-      "id": "extract",
-      "heading": "Epitalon vs Epithalamin: which studies are about which",
-      "lede": "The two names are used interchangeably online. They are different substances with different evidence, and sorting the studies by name changes the picture.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Human and animal studies in the ledger, sorted by the substance actually given.</caption><thead><tr><th scope=\"col\">Substance</th><th scope=\"col\">What it is</th><th scope=\"col\">Human studies</th><th scope=\"col\">Animal and cell studies</th></tr></thead><tbody><tr><td><strong>Epithalamin</strong></td><td>Polypeptide extract of bovine pineal gland; a registered Soviet and Russian medicine given by injection at milligram doses</td><td>Cervical cancer (100 patients, randomized, 100 mg IM as one of five components); elderly coronary patients (6 courses, 30 months, immune and cortisol rhythms); free-radical review; melatonin restoration in the elderly (cited, not in ledger){{cite:pmid-10532103}}{{cite:pmid-18214303}}{{cite:pmid-11335874}}</td><td>Hypoxia in rats (2.5 mg intraperitoneal); free radicals in aged rats{{cite:pmid-10820844}}{{cite:pmid-11335874}}</td></tr><tr><td><strong>Epitalon (AEDG)</strong></td><td>Single synthetic tetrapeptide modelled on the extract's amino-acid composition</td><td><strong>None at a stated dose.</strong> One in vitro study used cultured cells from tuberculosis patients{{cite:pmid-24323970}}</td><td>Lifelong mouse study; senescence-accelerated mice; rat colon cancer; rat cortex and pineal (intranasal); rat intestine (oral); thymocytes; telomeres in human cell lines; oocytes; retinal cells; gingival stem cells; tobacco plants</td></tr><tr><td><strong>Pineamin</strong></td><td>A newer pineal polypeptide complex</td><td>55 elderly patients: night melatonin metabolite up 1.9-fold after a 100 mg course{{cite:pmid-28849889}}</td><td>—</td></tr></tbody></table></div></div><p>The practical consequence: the dosing, the ten-day courses and the melatonin claim belong to the extract. The telomere and lifespan claims belong to the peptide, in cells and mice. Nothing belongs to both.</p>"
+      "id": "safety",
+      "heading": "Epitalon side effects and interactions",
+      "lede": "Reliable side-effect rates for repeated wellness use are unknown. FDA flagged impurities and clumping in injectable peptide products as potential causes of immune reactions. {{cite:epi-fda}}",
+      "html": "<table><caption>Adverse events reported by BioDiem, 10 days of treatment and follow-up through day 100</caption><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">BDM-E</th><th scope=\"col\">Placebo</th></tr></thead><tbody><tr><th scope=\"row\">Serious adverse events</th><td>3 participants (3.1%)</td><td>4 participants (4.2%). Investigators attributed none of the serious events to treatment. {{cite:epi-bdm}}</td></tr><tr><th scope=\"row\">Mild drug-related injection-site pain</th><td>1 participant</td><td>No drug-related events reported. {{cite:epi-bdm}}</td></tr><tr><th scope=\"row\">Stopped because of adverse events</th><td>0 participants</td><td>2 participants. {{cite:epi-bdm}}</td></tr></tbody></table><table><caption>What the safety evidence can tell you</caption><thead><tr><th scope=\"col\">Setting</th><th scope=\"col\">Finding</th><th scope=\"col\">What remains uncertain</th></tr></thead><tbody><tr><th scope=\"row\">Eye clinic</th><td>The researchers recorded no complications after the specialist course. {{cite:epi-eye}}</td><td>The report gives no detailed adverse-event comparison or long-term rate.</td></tr><tr><th scope=\"row\">Cancer or reproductive safety</th><td>Cell and animal findings prompted further questions about telomere biology. FDA found no adequate reproductive toxicity evidence. {{cite:epi-fda}} {{cite:pmid-40908429}} {{cite:epi-correction}}</td><td>The available data cannot estimate cancer risk, fertility effects or the safety of exposure during pregnancy.</td></tr></tbody></table><h3 id=\"interactions-stacking\">Can Epitalon be stacked with melatonin, Pinealon or DSIP?</h3><p>The human studies below did not test these combinations for sleep or establish how to adjust an existing medicine. See how <a href=\"/stacks\">peptide combinations are evaluated</a>. Bring the product label and a list of medicines and supplements to a pharmacist. {{cite:epi-spray}} {{cite:epi-eye}} {{cite:epi-fda}}</p><p><b>Possible exposure in the U.S.</b> Call Poison Control at 1-800-222-1222. If someone collapses, has a seizure, cannot breathe normally or cannot be awakened, call 911. {{cite:dsip-poison}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "adverse_events",
+        "interactions",
+        "combination"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Every Epitalon and Epithalamin dose in the literature, in one table",
-      "lede": "Every figure here was given to an animal, added to a culture, or is the extract in a Russian trial. No human dose of synthetic Epitalon exists.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Doses administered in studies of Epitalon and its parent extract.</caption><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Substance and model</th><th scope=\"col\">Route and dose</th><th scope=\"col\">Schedule</th><th scope=\"col\">What was found</th></tr></thead><tbody><tr><td>Anisimov 2003</td><td>Epitalon; 54 female SHR mice</td><td>Subcutaneous, 1 mcg per mouse (about 30 to 40 mcg/kg)</td><td>5 consecutive days a month, from 3 months of age for life</td><td>Mean lifespan unchanged; last 10% lived 13.3% longer; chromosome aberrations down 17%; leukaemia 6-fold rarer; total tumours unchanged{{cite:pmid-14501183}}</td></tr><tr><td>Anisimov 2005</td><td>Epitalon; senescence-accelerated mice</td><td>Subcutaneous, 1 mcg per mouse</td><td>5 times a week, monthly</td><td>Prevented irregular oestrous cycles; no effect on weight, food or temperature{{cite:pmid-15909815}}</td></tr><tr><td>Kossoy 2003</td><td>Epitalon; rats with chemically induced colon cancer</td><td>Subcutaneous, 1 mcg</td><td>5 times a week for 6 months, or during initiation or promotion only</td><td>Tumour-cell mitotic activity inhibited{{cite:pmid-12964022}}</td></tr><tr><td>Sibarov 2007</td><td>Epitalon; anaesthetised rats</td><td>Intranasal, 30 ng per rat</td><td>Single</td><td>Cortical neuron firing 2 to 2.5-fold within 5 to 7 minutes{{cite:pmid-17955380}}</td></tr><tr><td>Sibarov 2002</td><td>Epitalon; stressed rats</td><td>Intranasal; dose not stated</td><td>Repeated, last 2 hours before sampling</td><td>C-Fos rose in pinealocytes under stress only{{cite:pmid-12500171}}</td></tr><tr><td>Khavinson 2002</td><td>Epitalon; rats</td><td>Oral; dose not stated</td><td>One month</td><td>Glycine absorption up in the proximal intestine{{cite:pmid-12420071}}</td></tr><tr><td>Vishnevskaia 1999</td><td><em>Epithalamin</em>; 100 women with advanced cervical cancer</td><td>Intramuscular, 100 mg, with chemotherapy and radiotherapy</td><td>Course within combined treatment</td><td>Combined therapy improved outcomes; the extract's own contribution cannot be separated{{cite:pmid-10532103}}</td></tr><tr><td>Trofimova 2017</td><td><em>Pineamin</em>; 55 elderly patients</td><td>Course dose 100 mg</td><td>Course</td><td>Night melatonin metabolite 1.9-fold higher{{cite:pmid-28849889}}</td></tr><tr><td>Al-Dulaimi 2025; Yue 2022; Gatta 2025</td><td>Epitalon; human cell lines, mouse oocytes, retinal cells</td><td>In culture; 0.1 mM in oocytes; others dose-dependent</td><td>Hours to days</td><td>Telomere lengthening; less reactive oxygen; wound closure restored{{cite:pmid-40908429}}{{cite:pmid-35413689}}{{cite:pmid-40493162}}</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table holds every dose a study actually administered. The mouse dose, scaled by body weight, is a fraction of a milligram for an adult; the courses that circulate are hundreds of times larger and were never given to any animal in a study.</p>"
+      "id": "approval",
+      "heading": "Is Epitalon FDA-approved? Compounding and purity",
+      "lede": "FDA lists no approved drug containing Epitalon free base or acetate. Its U.S. orphan designation for retinitis pigmentosa was granted in 2010 and withdrawn or revoked in 2016. The designation never became an approval. Checked December 9, 2026. {{cite:epi-fda}} {{cite:epi-orphan}}",
+      "html": "<h3>Can a pharmacy compound epitalon acetate?</h3><p>HHS describes interim enforcement discretion for certain <b>patient-specific, single-ingredient</b> acetate preparations given under the skin or into muscle in intermittent courses. The October notice calls the policy a nonbinding draft. The permanent 503A bulk substances list is still subject to rulemaking. Ask the dispensing pharmacist which conditions and state rules apply to your prescription. {{cite:epi-hhs}} {{cite:epi-fr}}</p><h3 id=\"purity-coa\">What does a certificate of analysis establish?</h3><ol><li><b>Match the lot.</b> Check the manufacturer, exact salt, sample and batch number. A generic report cannot establish what your vial contains. {{cite:epi-hhs}} {{cite:epi-cayman}}</li><li><b>Read the individual tests.</b> Identity, amount and chemical purity answer different questions. Sterility and bacterial endotoxins require their own testing. A purity percentage cannot verify either for the finished vial. {{cite:epi-fda}} {{cite:epi-hhs}}</li></ol><p>For example, Nanopep publishes a <b>lot-specific certificate</b> for its 30 mL spray, lot 04550. Lecifarma reports a peptide assay and selected microbial counts. The certificate lists neither sterility nor endotoxin testing, and applies only to that oral product lot. {{cite:epi-spray-coa}} {{cite:epi-nanopep}}</p><h3>Tested sport</h3><p>The 2026 <abbr title=\"World Anti-Doping Agency\">WADA</abbr> list prohibits pharmacological substances under S0 at all times when they lack governmental approval anywhere for therapeutic use in humans and are outside its other categories. Athletes should check the exact substance with their anti-doping authority. {{cite:epi-sport}} {{cite:epi-fda}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "regulatory_status",
+        "method-coa"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who Epitalon is discussed for, and the cautions that recur",
-      "html": "<p><strong>Studied:</strong> mice and rats, for lifespan, tumours and pineal function; human cells, for telomeres. <strong>Studied with the extract:</strong> elderly Russian patients with coronary disease or low melatonin, and women with advanced cervical cancer. <strong>Community:</strong> people seeking longevity, better sleep or 'telomere health'.</p><p>No human study of the peptide set exclusion criteria. The cautions below come from the mechanism and from what was never measured:</p><ul class=\"list\"><li><strong>Cancer, present or past.</strong> Telomerase activation and, in breast-cancer cells, ALT activation are the two ways tumours escape the limit on cell division. The mouse study found fewer leukaemias;{{cite:pmid-14501183}} the cell study found cancer cells lengthening their telomeres.{{cite:pmid-40908429}} No human data resolve this.</li><li><strong>Anyone reading the extract's trials as their own evidence.</strong> Epithalamin's human studies were in specific elderly and oncology populations, at milligram doses of a mixture, in Russia; none transfers to synthetic Epitalon at any dose.</li><li><strong>Pregnancy and fertility.</strong> The peptide altered oestrous function in mice{{cite:pmid-14501183}} and protected mouse oocytes in culture;{{cite:pmid-35413689}} nothing in people.</li><li><strong>Sleep expectations.</strong> No human sleep or melatonin measurement exists for the peptide; the same gap holds for <a href=\"/compounds/dsip\">DSIP</a>, the other sleep peptide it is paired with.</li><li><strong>Injection technique and vial content.</strong> Research-chemical vials are unverified; the mouse dose was 1 microgram,{{cite:pmid-14501183}} so any vial sold for human use is dosed by convention, not by data.</li><li><strong>Tested athletes.</strong> Unapproved substances are prohibited under WADA S0 at all times.</li></ul>"
+      "id": "clinical-evidence",
+      "heading": "Epitalon benefits in human studies",
+      "lede": "The most informative placebo-controlled eye trial found no significant advantage in retinal swelling or corrected vision. A separate study in night-shift workers measured body-clock signals. Neither study tested whether people lived longer. {{cite:epi-bdm}} {{cite:epi-spray}}",
+      "html": "<table><caption>What changed in the human studies</caption><thead><tr><th scope=\"col\">People and product</th><th scope=\"col\">Time point and comparison</th><th scope=\"col\">What the result means</th></tr></thead><tbody><tr><th scope=\"row\">Diabetic macular edema · BDM-E, the sponsor’s name for Epitalon {{cite:epi-bdm-name}}</th><td>Day 17: 21 of 95 in the BDM-E group had a retinal-thickness decrease of at least 50 µm versus 16 of 95 with placebo (p = 0.464). {{cite:epi-bdm}}</td><td>The difference could be due to chance. The sponsor also reported no significant improvement in best-corrected vision versus placebo.</td></tr><tr><th scope=\"row\">Female night-shift workers · sublingual AEDG</th><td>After 20 days, expression of the body-clock gene Cry2 in white blood cells was 1.2 times the placebo group’s level. A related report found a urinary melatonin marker rose 1.7-fold from baseline. {{cite:epi-spray}} {{cite:epi-melatonin}} {{cite:epi-fda}}</td><td>The findings concern biomarkers. The related reports do not establish independent replication or improvement in insomnia.</td></tr><tr><th scope=\"row\">Adults with congenital retinitis pigmentosa · specialist eye injection</th><td>Before and after the 10-day course, the first electrical response of the retina rose from 22.4 to 27.3 µV with Epitalon and went from 19.9 to 18.8 µV with conventional care. {{cite:epi-eye}}</td><td>The groups started at different levels. The authors did not describe randomization or blinding, or establish how long a change lasted.</td></tr><tr><th scope=\"row\">Older adults with low nighttime melatonin · injection into muscle</th><td>At 3 a.m., blood melatonin rose from 20 to 49 pg/mL in 12 Epitalon recipients and fell from 27 to 25 pg/mL in 8 saline recipients. {{cite:epi-im}}</td><td>The result concerns a small subgroup and a blood measurement. The study did not establish better sleep.</td></tr></tbody></table><h3 id=\"research-gaps\">What we still don’t know</h3><ul><li>Whether someone with insomnia sleeps longer or feels better after taking Epitalon. {{cite:epi-fda}} {{cite:epi-spray}}</li><li>Whether telomeres lengthen in treated people, whether that improves health, or whether Epitalon extends human lifespan. {{cite:pmid-40908429}} {{cite:epi-correction}} {{cite:epi-fda}}</li><li>How repeated courses affect people over years. The study durations below cannot answer that question. {{cite:epi-bdm}} {{cite:epi-spray}} {{cite:epi-eye}}</li></ul>",
+      "legacy_anchors": [
+        "trials",
+        "evidence",
+        "assessment",
+        "assessment-title",
+        "human-trials",
+        "open",
+        "evmix-note"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution calculator",
+      "lede": "Use the calculator to check concentration and volume when the vial mass, final volume, target mass and syringe calibration are known. It cannot verify a vial or choose an Epitalon dose.",
+      "html": "<p>Try the <a href=\"#calculator-example\">worked example</a> using practice numbers. The example is independent of the trial doses below. If a prescription’s units are unclear, confirm them with the dispensing pharmacy.</p>",
+      "legacy_anchors": [
+        "calculator-tool",
+        "method-equipment"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Epitalon dosage chart and schedules",
+      "lede": "There is no established dose for insomnia or longer life. The numbers below belong to different trial products, routes and indications. A dose injected near an eye cannot be converted into a nasal spray schedule. {{cite:epi-bdm}} {{cite:epi-spray}} {{cite:epi-eye}} {{cite:epi-fda}}",
+      "html": "<table><caption>As studied · fixed doses for different products and clinical questions</caption><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Amount and route</th><th scope=\"col\">Timing</th><th scope=\"col\">What the schedule establishes</th></tr></thead><tbody><tr><th scope=\"row\">BioDiem BDM-E · diabetic macular edema</th><td>10 µg via injection under the skin</td><td>Once daily, days 1–10</td><td>No dose change. Sponsor-reported, double-blind trial. {{cite:epi-bdm}} {{cite:epi-bdm-name}}</td></tr><tr><th scope=\"row\">Nanopep trial spray · night-shift workers</th><td>0.5 mg total per day under the tongue</td><td>Three sprays twice daily, days 1–20</td><td>The study used the 20 mL presentation. A different pump can deliver a different amount. {{cite:epi-spray}}</td></tr><tr><th scope=\"row\">Eye clinic · inherited retinitis pigmentosa</th><td>5.0 µg per eye, injected around the eye</td><td>Once daily, days 1–10</td><td>Specialist administration. This dose was per eye, not per kilogram or per pump. {{cite:epi-eye}}</td></tr><tr><th scope=\"row\">Older adult pineal-function study</th><td>0.01 mg injected into muscle</td><td>Once daily at 10 a.m., days 1–10</td><td>The study kept the dose fixed. A separate study arm received pineal extract. {{cite:epi-im}}</td></tr></tbody></table><figure style=\"margin-inline:0\"><img loading=\"lazy\" decoding=\"async\" src=\"/images/epitalon-study-schedules.svg\" width=\"336\" height=\"366\" style=\"display:block;width:100%;max-width:28rem;height:auto\" alt=\"Epitalon study schedules. BioDiem injection and the specialist eye and muscle injections lasted 10 days; the sublingual spray lasted 20 days. Each study kept its dose fixed.\"><figcaption>Fixed study courses by route. Bar length shows days on treatment. {{cite:epi-bdm}} {{cite:epi-spray}} {{cite:epi-eye}} {{cite:epi-im}} · <a href=\"/images/epitalon-study-schedules.svg\">Open full-size dosage chart</a></figcaption></figure><p>No applicable human schedule for a swallowed tablet, nasal spray or topical preparation was verified in the clinical and regulatory sources checked. Swallowing a tablet and spraying under the tongue are different routes. {{cite:epi-fda}} {{cite:epi-spray}}</p><aside style=\"border-inline-start:4px solid #9a630e;padding:0.6rem 1rem;background:#fff7e5\"><h3 id=\"community-doses\">Community-reported doses</h3><p>These original posts describe individual experiences. They cannot establish a safe dose, absorbed amount or benefit.</p><table><caption>Unverified accounts for sleep or wellness</caption><thead><tr><th scope=\"col\">Type and route</th><th scope=\"col\">What the author reported</th><th scope=\"col\">What the post leaves uncertain</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · under the skin</th><td>On <time datetime=\"2023-08-23\">August 23, 2023</time>, one person seeking sleep relief listed 0.1 mg, 0.25 mg and 0.5 mg across 11 nights and marked the attempt unsuccessful. {{cite:epi-sc-report}}</td><td>The post gives no dates for individual amounts. The writer also discussed other sleep products, with unclear overlap.</td></tr><tr><th scope=\"row\">Community self-report · nasal</th><td>On <time datetime=\"2024-11-17\">November 17, 2024</time>, a commenter described 0.4 mg (400 mcg) daily, split as 200 mcg in the morning and 200 mcg at night. {{cite:epi-nasal-report}}</td><td>The writer also used <a href=\"/compounds/mots-c\">MOTS-c</a>, made the nasal spray themselves, did not know the absorbed amount and gave no duration.</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "dosage-chart",
+        "doses",
+        "protocol",
+        "weight",
+        "escalation",
+        "reported-use",
+        "reported_use"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution and product formats",
+      "lede": "No FDA-approved Epitalon vial specifies a bacteriostatic-water volume or a home mixing procedure. A study’s dose alone cannot tell you how much water belongs in a different container. {{cite:epi-fda}} {{cite:epi-bdm}} {{cite:epi-eye}}",
+      "html": "<table><caption>Match the preparation question to the product in hand</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">Patient-specific pharmacy preparation</th><td>Ask the dispensing pharmacist to confirm the salt, concentration, route, instructions and beyond-use date on your own label. A research-reagent insert cannot supply missing prescription instructions. {{cite:epi-hhs}} {{cite:epi-cayman}}</td></tr><tr><th scope=\"row\">Unlabeled powder, research vial or already-mixed liquid</th><td>Leave it unused when the contents or preparation instructions cannot be verified. Keep the packaging if you need help after an exposure. {{cite:epi-fda}} {{cite:dsip-poison}}</td></tr><tr><th scope=\"row\">Oral/sublingual spray</th><td>The current Nanopep 30 mL supplement is a ready-made spray for under the tongue and needs no mixing. The research team used a 20 mL presentation. Pump counts depend on the device. {{cite:epi-nanopep}} {{cite:epi-spray}}</td></tr><tr><th scope=\"row\">Nasal spray, swallowed capsule or topical product</th><td>The oral spray does not provide nasal pump calibration, an absorbed capsule dose or instructions for skin application. Check the actual product and route before relying on a label. {{cite:epi-nanopep}} {{cite:epi-fda}}</td></tr></tbody></table><p>To convert between <b>milligrams and micrograms</b>, use the <a href=\"/tools/unit-converter\">unit converter</a>. For calculations that also use liquid volume, see the <a href=\"/tools/reconstitution-calculator\">standalone reconstitution calculator</a>.</p>",
+      "legacy_anchors": [
+        "routes",
+        "routes_studied",
+        "method",
+        "method-recon"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Epitalon storage and shelf life by format",
+      "lede": "Look for the exact salt, container, lot and whether the product has been opened or mixed. A dry research chemical, a finished prescription and an oral spray have different storage instructions. {{cite:epi-cayman}} {{cite:epi-hhs}} {{cite:epi-nanopep}}",
+      "html": "<table><caption>Temperature, time limit and what to do next</caption><thead><tr><th scope=\"col\">Exact product and state</th><th scope=\"col\">Temperature and shelf life</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><th scope=\"row\">Cayman item 39177 · dry crystalline trifluoroacetate research reagent</th><td>−20 °C. The maker lists stability of at least four years without specifying the start date.</td><td>Check the lot documentation for a dated expiry. These specifications apply only to this lab product. {{cite:epi-cayman}}</td></tr><tr><th scope=\"row\">Same reagent · aqueous lab solution</th><td>The maker advises against storing it longer than one day after preparation and gives no storage temperature for that solution.</td><td>Apply the lab insert only to this material. It supplies no beyond-use date for a mixed injectable. {{cite:epi-cayman}}</td></tr><tr><th scope=\"row\">Nanopep · current 30 mL oral supplement spray</th><td>The maker specifies a cool, dry place. Its public product page gives no numerical temperature or after-opening interval.</td><td>The certificate for lot 04550 gives <time datetime=\"2028-03\">March 2028</time> as its expiry. Match that lot to the bottle. Thirty servings is a package count. {{cite:epi-nanopep}} {{cite:epi-spray-coa}}</td></tr><tr><th scope=\"row\">Patient-specific acetate injection · unopened, opened or temperature excursion</th><td>No universal temperature or shelf life was verified for a pharmacy-dispensed preparation.</td><td>Use the dispensing label. After a warm shipment, tell the pharmacy the lot, time and known temperature before using it. {{cite:epi-hhs}} {{cite:epi-fda}}</td></tr><tr><th scope=\"row\">Trial spray or eye preparation</th><td>The cited clinical methods do not establish home storage temperatures or after-opening limits for a different device or container.</td><td>Contact the study team for study supplies. {{cite:epi-eye}} {{cite:epi-spray}} {{cite:epi-bdm}}</td></tr><tr><th scope=\"row\">Nasal spray, swallowed capsule or topical product</th><td>No product-specific temperature or shelf life for these formats was verified in the authorities and clinical sources checked.</td><td>Match the named product to its own official instructions. Do not apply the oral-spray directions or the laboratory freezer specification. {{cite:epi-fda}} {{cite:epi-nanopep}} {{cite:epi-cayman}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who should avoid it?",
+      "lede": "The human studies enrolled people with eye disease, female night-shift workers and older adults. Their results give little guidance to healthy adults seeking anti-aging treatment. {{cite:epi-spray}} {{cite:epi-eye}} {{cite:epi-bdm}}",
+      "html": "<ul><li><b>Night-shift workers.</b> The study screened 75 female doctors and nurses aged 40–59. The 40 with low melatonin markers were randomized, and 35 with levels in the reference range served as a reference group. {{cite:epi-spray}}</li><li><b>Eye disease.</b> The 2002 study examined adults aged 18–72 with congenital retinitis pigmentosa. The separate BioDiem study enrolled 192 people with diabetic macular edema. {{cite:epi-eye}} {{cite:epi-bdm}}</li><li><b>Older adults.</b> In the pineal-function study, 40 older adults were randomized across three groups. Fifteen received synthetic Epitalon, 15 received a pineal extract and 10 received saline. {{cite:epi-im}}</li><li><b>Pregnancy or breastfeeding.</b> Nanopep excludes these users in its current oral supplement instructions. FDA identified major gaps in reproductive safety data for the drug substance. {{cite:epi-nanopep}} {{cite:epi-fda}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What is Epitalon, and how does it affect telomeres?",
+      "lede": "Epitalon is the four-amino-acid chain alanine, glutamic acid, aspartic acid and glycine, abbreviated AEDG. Epithalon is another spelling. Epithalamin is a pineal gland extract with multiple components. {{cite:epi-fda}} {{cite:epi-cayman}}",
+      "html": "<dl><dt><b>Telomeres</b></dt><dd>Protective stretches of DNA at the ends of chromosomes. Researchers observed longer telomeres in cultured human cells exposed to AEDG. {{cite:pmid-12937682}} {{cite:pmid-40908429}} {{cite:epi-correction}}</dd><dt><b>Telomerase</b></dt><dd>An enzyme that can extend telomeres. In the 2025 study, normal cell lines and breast cancer cell lines used different lengthening pathways. A change in cell culture cannot predict lifespan or cancer risk in a person. {{cite:pmid-40908429}} {{cite:epi-correction}}</dd></dl><p>Epitalon is a peptide. Melatonin is a <b>hormone</b> the body produces. Changes in a urinary melatonin marker do not make the two products interchangeable or establish an anabolic-steroid effect. {{cite:epi-cayman}} {{cite:epi-melatonin}}</p><p>The <a href=\"/glossary\">peptide research glossary</a> also explains half-life and bioavailability.</p>",
+      "legacy_anchors": [
+        "extract"
+      ]
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>The time course in the literature spans <strong>minutes</strong>, in rat cortex after an intranasal dose, to <strong>a lifetime</strong>, in the mouse study where the only differences appeared at the end of life.{{cite:pmid-17955380}}{{cite:pmid-14501183}} Nothing was measured in between that a person would notice. The extract's human studies ran <strong>30 months</strong> with six courses and reported the persistence of immune and cortisol rhythms, not how anyone felt.{{cite:pmid-18214303}} 'How long does Epitalon take to work' therefore has no human answer; the honest one is that the mouse outcomes took a lifetime to show and were modest.</p>"
+      "heading": "When were results measured?",
+      "lede": "Ten days of treatment did not mean ten days to a result. BioDiem continued measuring vision and retinal thickness after injections stopped. The sublingual study used a different endpoint at the end of its 20-day course. {{cite:epi-bdm}} {{cite:epi-spray}}",
+      "html": "<table><caption>Treatment duration versus outcome measurement</caption><thead><tr><th scope=\"col\">Time point</th><th scope=\"col\">What was measured</th><th scope=\"col\">How to interpret it</th></tr></thead><tbody><tr><th scope=\"row\">Days 17, 40 and 100 from the start of the BioDiem trial</th><td>Retinal thickness and corrected vision after the ten-day course. {{cite:epi-bdm}}</td><td>The trial found no significant benefit versus placebo at these visits. Day 100 was follow-up, not a 100-day cycle.</td></tr><tr><th scope=\"row\">Before and after the ten-day specialist-eye course</th><td>Retinal electrical activity and vision. {{cite:epi-eye}}</td><td>The study did not establish how long changes lasted.</td></tr><tr><th scope=\"row\">After 20 days of sublingual treatment</th><td>Body-clock gene expression in blood cells and, in a related report, the urinary melatonin metabolite. {{cite:epi-spray}} {{cite:epi-melatonin}}</td><td>These were research measurements. They cannot predict when an individual will sleep better.</td></tr><tr><th scope=\"row\">After 10 daily intramuscular injections</th><td>Overnight blood melatonin was sampled in older adults, including a subgroup with low levels at baseline. {{cite:epi-im}}</td><td>The study calendar gives no recommended dose interval or washout for subsequent courses.</td></tr></tbody></table><p><b>Half-life or repeat cycles.</b> FDA found no pharmacokinetic data for the free base or acetate. The cited studies give no established human half-life, washout period or repeat schedule for insomnia or longevity. See how <a href=\"/cycles\">study durations are reported</a>. {{cite:epi-fda}} {{cite:epi-bdm}} {{cite:epi-spray}}</p>",
+      "legacy_anchors": [
+        "biomarkers",
+        "timelines",
+        "durations",
+        "monitoring"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>No storage or stability study of Epitalon for human use is indexed. Vendor sheets follow general practice for lyophilised peptides. The developers' hydrogel and iontophoresis papers concern delivery formats, not storage.</p>"
+      "id": "troubleshooting",
+      "heading": "Missed doses, storage problems and possible exposure",
+      "lede": "Keep the product label, lot number, route, amount and time available. The next step depends on whether this is trial material, a dispensed product or an unidentified vial.",
+      "html": "<ol><li><b>Missed a dose or the label is unclear?</b> Ask the prescriber, trial team or dispensing pharmacist for the instructions for that product. The study schedules give no catch-up rule for home use. {{cite:epi-hhs}} {{cite:epi-bdm}} {{cite:epi-spray}}</li><li><b>A mixed vial was warm or its age is unknown?</b> Keep it aside and ask the dispenser to assess the actual product, temperature and time elapsed. A dry-reagent specification cannot resolve this. {{cite:epi-hhs}} {{cite:epi-cayman}}</li><li><b>Used an unknown product or the wrong amount?</b> In the U.S., contact Poison Control at 1-800-222-1222 with the container and timing. For collapse, seizure, trouble breathing or inability to awaken, call 911. {{cite:dsip-poison}}</li></ol>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how Epitalon is discussed",
-      "html": "<ol class=\"list\"><li><strong>Merging Epitalon with Epithalamin.</strong> Every human result cited for the peptide belongs to the extract. Sorting the studies by name is the single most useful thing a reader can do; the same confusion recurs with <a href=\"/compounds/pinealon\">Pinealon</a> and its parent complex.</li><li><strong>Saying it extends lifespan.</strong> In the one lifelong study, mean lifespan did not change. The gain was in the last 10% of survivors and in maximum lifespan.{{cite:pmid-14501183}}</li><li><strong>Treating telomere lengthening as unambiguously good.</strong> The 2025 study found cancer cells lengthening telomeres through ALT.{{cite:pmid-40908429}} Longer telomeres in a tumour are the tumour's advantage.</li><li><strong>Quoting a ten-day course as a study protocol.</strong> The ten-day pattern is the extract's Russian regimen. No study gave synthetic Epitalon to a person on any schedule.</li><li><strong>Calling it a melatonin booster.</strong> The melatonin restoration was measured after Epithalamin and Pineamin, not after Epitalon,{{cite:pmid-28849889}} and in rats the peptide changed pineal activity only under stress.{{cite:pmid-12500171}}</li><li><strong>Reading gene-expression results as specificity.</strong> Epitalon changes gene expression in thymocytes, stem cells and tobacco plants alike,{{cite:pmid-32019204}}{{cite:pmid-28371610}} which argues for a broad chemical effect rather than a targeted one.</li></ol>"
+      "id": "comparisons",
+      "heading": "Epitalon vs Epithalamin, Pinealon and DSIP",
+      "lede": "Epithalon is another spelling of Epitalon. Epithalamin, Pinealon and DSIP are different substances with different human evidence. There is no head-to-head sleep or longevity result among these four to guide a choice. {{cite:epi-im}} {{cite:epi-fda}} {{cite:pinealon-center-report}} {{cite:pmid-1299794}}",
+      "html": "<table><caption>Similar names and claims, different study products</caption><thead><tr><th scope=\"col\">Substance</th><th scope=\"col\">What was actually studied</th><th scope=\"col\">What that means for a reader</th></tr></thead><tbody><tr><th scope=\"row\">Epitalon (Epithalon, AEDG)</th><td>Four-amino-acid synthetic peptide. A shift-worker study measured body-clock genes. A controlled eye-disease trial measured retinal swelling and vision. {{cite:epi-spray}} {{cite:epi-bdm}} {{cite:epi-bdm-name}}</td><td>These endpoints cannot tell you whether it improves insomnia or extends life.</td></tr><tr><th scope=\"row\">Epithalamin</th><td>Pineal gland extract. An older-adult trial assigned separate groups to the extract, synthetic Epitalon and saline. {{cite:epi-im}}</td><td>Check which name is in the methods before quoting a dose or claiming a human benefit.</td></tr><tr><th scope=\"row\"><a href=\"/compounds/pinealon\">Pinealon</a></th><td>A neurology-center report compared 42 patients who received oral Pinealon alongside usual care with 32 who received usual care. A Russian registration covers food-supplement tablets and capsules. {{cite:pinealon-center-report}} {{cite:pinealon-oral-certificate}}</td><td>This is a different peptide and oral product. Its records do not supply an Epitalon capsule dose.</td></tr><tr><th scope=\"row\"><a href=\"/compounds/dsip\">DSIP</a></th><td>A small double-blind study tested intravenous delta sleep-inducing peptide in people with chronic insomnia. {{cite:pmid-1299794}}</td><td>The DSIP findings do not establish the effect or compatibility of Epitalon.</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "Epitalon vs Epithalamin, Pinealon, melatonin and DSIP",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Epitalon beside the substances it is confused with or paired with.</caption><thead><tr><th scope=\"col\">Substance</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>Epitalon</strong></td><td>Synthetic tetrapeptide AEDG</td><td>None at a stated dose; telomeres in cells; lifespan in mice</td><td>Research chemical; reported FDA category 2; WADA S0</td></tr><tr><td>Epithalamin</td><td>Bovine pineal polypeptide extract</td><td>Russian trials in elderly and oncology patients at 100 mg courses{{cite:pmid-10532103}}{{cite:pmid-18214303}}</td><td>Registered medicine in Russia; not approved elsewhere</td></tr><tr><td><a href=\"/compounds/pinealon\">Pinealon</a></td><td>Tripeptide Glu-Asp-Arg (EDR) from the same research program</td><td>An oral clinic report compared 42 Pinealon recipients on usual care with 32 on usual care alone. {{cite:pinealon-center-report}}</td><td>Named Russian oral products are registered as food supplements. {{cite:pinealon-oral-certificate}}</td></tr><tr><td>Melatonin</td><td>The pineal hormone the extract was shown to restore</td><td>Dozens of randomized sleep trials</td><td>Prescription medicine in the EU and UK; supplement in the US; no record on this site</td></tr><tr><td><a href=\"/compounds/dsip\">DSIP</a></td><td>Nine-amino-acid sleep peptide of disputed origin; 559 indexed publications</td><td>16 small intravenous studies, split on sleep</td><td>Research chemical; reported FDA category 2</td></tr></tbody></table></div></div><p>The pairings that circulate, Epitalon with Pinealon or with DSIP, have no study behind them in any species. The one comparison with data is Epitalon against its own extract, and the data favour the extract, because the extract is the one that was given to people.</p>",
-      "added_after_review": "2026-12-03"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and verification dates",
+      "lede": "U.S. regulatory records, original human studies, manufacturer documents and the original community posts were checked on December 9, 2026. The clinical tables identify the setting and product for each result.",
+      "html": "<p>See <a href=\"/about\">how Dashnaiv evaluates sources</a> for the difference between a trial result, a laboratory finding and a personal account.</p>",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-09.2"
 }
