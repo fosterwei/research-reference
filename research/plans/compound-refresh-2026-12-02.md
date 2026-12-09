@@ -66,3 +66,14 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | CJC-1295 | `2026-12-04.5` | [#152](https://github.com/fosterwei/research-reference/pull/152) |
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
+
+
+[PR #155](https://github.com/fosterwei/research-reference/pull/155) merged the four reviewed revisions. Production verification on December 9 found the linked byline “Reviewed by Adam Mirando, PharmD · December 2026” and matching Article editor on [Pinealon](https://www.dashnaiv.com/compounds/pinealon), [CJC-1295](https://www.dashnaiv.com/compounds/cjc-1295), [IGF-1 LR3](https://www.dashnaiv.com/compounds/igf-1-lr3), and [DSIP](https://www.dashnaiv.com/compounds/dsip). Their titles, descriptions, canonical URLs, indexing directives and sitemap entries matched the release. The three referenced guide images returned HTTP 200 with image content types.
+
+During the queued Cartalax revision, check its claim that synthetic Epitalon lacks human reports against the [retinal study](https://khavinson.info/downloads/2002-Khavinson_Razumovsky-Pineal.pdf) and the [sublingual study](https://khavinson.info/assets/files/skan/2021-khavinson_linkova_ivko.pdf).
+
+### Epitalon
+
+One new draft reached independent audit on December 9. Epitalon revision **2026-12-09.2** is ready for human review. [Review the draft](http://127.0.0.1:56309/compounds/epitalon/) · [Audited content commit](https://github.com/fosterwei/research-reference/commit/355c8ef53aa8bbc9ab22e624a0b5c26874838803) · [Audit and gate results](../audits/epitalon-2026-12-09.md)
+
+The prior September credit remains historical. Confirmation of the current reviewer, production merge and verification of the live Epitalon revision are pending. Kisspeptin is the next unapproved candidate after verifying its current product status.
