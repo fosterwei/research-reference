@@ -9,7 +9,7 @@
     "competitor-h2",
     "competitor-faq"
   ],
-  "scope": "Informational intent only.",
+  "scope": "Informational and product-specific research for U.S. readers. Keep historical US/en search-demand measurements as collected.",
   "thin_serp": false,
   "serp_2026-09-24": {
     "query": "kisspeptin peptide",
@@ -32,9 +32,9 @@
     ],
     "note": "Two PMC papers and a Society for Endocrinology page rank alongside two clinics and two vendors. The AI Overview cites PMC and the clinics. The incumbent dosing guide is absent."
   },
-  "demand_findings": "Head 9,056 clickstream (KD 10; 22,200 Ads, the largest Ads figure after IGF-1 LR3); 'kisspeptin-10' 2,340 and 'kisspeptin peptide' 1,068 are the research-chemical phrasings. Reddit 661 and 'what is' 457 outrank dosage (305), so the definitional and community questions lead. Testosterone (101) is the only outcome query with clickstream; libido, fertility, PCT and 'vs PT-141' show Ads only. Google Ads sees a broader searcher (fertility clinics) than clickstream does.",
-  "h1": "Kisspeptin (KP-10, KP-54) peptide: what the human trials measured, the desensitisation problem, and what the testosterone and libido uses rest on",
-  "dek": "A hormone with a real clinical trial programme, mostly at one London centre, and a research-chemical afterlife. This page lines up every human study by dose, route and duration, explains why continuous dosing switches the system off, and says what the 'testosterone restart' and libido uses have behind them.",
+  "demand_findings": "Head 9,056 clickstream (KD 10; 22,200 Ads, the largest Ads figure after IGF-1 LR3); 'kisspeptin-10' 2,340 and 'kisspeptin peptide' 1,068 are the research-chemical phrasings. Reddit 661 and 'what is' 457 outrank dosage (305), so the guide answers the definition up front and gives the original community accounts a direct home under Dosage. Testosterone (101) is the only outcome query with clickstream; libido, fertility, PCT and 'vs PT-141' show Ads only. Google Ads sees a broader searcher (fertility clinics) than clickstream does.",
+  "h1": "Kisspeptin-10 and Kisspeptin-54: Dosage, Benefits and Risks",
+  "dek": "Kisspeptin stimulates hormones involved in puberty and reproduction. In a monitored IVF trial, 95% of 60 women given kisspeptin-54 produced mature eggs. Studies of kisspeptin-10 in healthy men measured testosterone and other hormones. Neither form has a U.S. drug approval.",
   "queries": [
     {
       "query": "kisspeptin",
@@ -46,8 +46,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What kisspeptin is, and what KP-10 and KP-54 mean"
+      "section": "quick-answer",
+      "heading": "Does kisspeptin work for fertility, testosterone or libido?"
     },
     {
       "query": "kisspeptin-10",
@@ -59,8 +59,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What kisspeptin is, and what KP-10 and KP-54 mean"
+      "section": "mechanism",
+      "heading": "What are kisspeptin-10 and kisspeptin-54?"
     },
     {
       "query": "kisspeptin peptide",
@@ -72,8 +72,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What kisspeptin is, and what KP-10 and KP-54 mean"
+      "section": "quick-answer",
+      "heading": "Does kisspeptin work for fertility, testosterone or libido?"
     },
     {
       "query": "kisspeptin reddit",
@@ -85,9 +85,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe use to restart testosterone after steroids or to raise libido. Neither use has a trial behind it, and the desensitisation finding cuts against the first."
+      "section": "dosage",
+      "heading": "Kisspeptin dosage chart and study schedules",
+      "boundary": "Keep routes and isoforms separate; community self-reports are labelled in their own block."
     },
     {
       "query": "what is kisspeptin",
@@ -101,7 +101,7 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "What is kisspeptin?",
-      "answer": "Kisspeptin is a family of peptides cut from the product of the KISS1 gene, first found as a tumour-suppressing factor (metastin) and then identified in 2003 as the switch that starts puberty: it acts on the KISS1 receptor on GnRH neurons in the hypothalamus, which release GnRH, which makes the pituitary release LH and FSH, which drive testosterone and oestrogen. Kisspeptin-54 is the main circulating form; kisspeptin-10 is its ten-amino-acid active tail. Both are made synthetically for research."
+      "answer": "Kisspeptin is a family of hormones involved in puberty and reproduction. The two forms commonly discussed are KP-54 and its shorter active fragment KP-10. {{cite:pmid-16174713}} {{cite:pmid-22811428}}"
     },
     {
       "query": "kisspeptin dosage",
@@ -113,9 +113,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every kisspeptin dose in the trials, in one table",
-      "boundary": "Every figure here is a dose a trial gave, by body weight in nanomoles, of kisspeptin-54 or kisspeptin-10 or an analogue. The microgram figures on vendor pages were not derived from these trials and are not reproduced."
+      "section": "dosage",
+      "heading": "Kisspeptin dosage chart and study schedules",
+      "boundary": "Keep routes and isoforms separate; community self-reports are labelled in their own block."
     },
     {
       "query": "kisspeptin benefits",
@@ -127,9 +127,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what kisspeptin did in people",
-      "boundary": "Hormone and brain-imaging results from controlled trials, almost all single infusions or injections in a laboratory. No trial has treated anyone with kisspeptin for more than 12 days, and none has measured fertility, libido or testosterone as a long-term outcome."
+      "section": "clinical-evidence",
+      "heading": "Human evidence for IVF, testosterone and sexual desire",
+      "boundary": "Distinguish measured clinical endpoints from durable benefits or cross-product extrapolation."
     },
     {
       "query": "kisspeptin side effects",
@@ -141,9 +141,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what the trials recorded, and the desensitisation problem",
-      "boundary": "From placebo-controlled trials in healthy volunteers and patients. The one effect that matters is not a side effect but a loss of effect: high-dose continuous kisspeptin desensitises the system it stimulates."
+      "section": "safety",
+      "heading": "Kisspeptin side effects and interactions",
+      "boundary": "Human findings and regulator concerns belong to the studied preparation."
     },
     {
       "query": "kisspeptin 54",
@@ -155,8 +155,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What kisspeptin is, and what KP-10 and KP-54 mean"
+      "section": "mechanism",
+      "heading": "What are kisspeptin-10 and kisspeptin-54?"
     },
     {
       "query": "kisspeptin testosterone",
@@ -170,7 +170,7 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "Does kisspeptin increase testosterone?",
-      "answer": "Acutely, yes, in men: subcutaneous kisspeptin-10 infusions raised LH, FSH and testosterone dose-dependently, and a 2026 study kept testosterone raised through 12 days of daily eight-hour infusions in healthy men. No study has measured testosterone after weeks of intermittent injection, and older work found that continuous high-dose kisspeptin desensitises the response. Nothing has been tested in men with low testosterone or after anabolic steroids."
+      "answer": "Yes, testosterone rose in healthy men during monitored KP-10 infusions. This finding does not establish recovery of testosterone or sperm production after stopping TRT. {{cite:pmid-42549827}} {{cite:kp-fda-review}}"
     },
     {
       "query": "kisspeptin gnrh",
@@ -183,7 +183,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How kisspeptin works: the switch above GnRH"
+      "heading": "What are kisspeptin-10 and kisspeptin-54?"
     },
     {
       "query": "kisspeptin half life",
@@ -197,7 +197,7 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "What is the half-life of kisspeptin?",
-      "answer": "Short. The kisspeptin receptor agonist MVT-602 had a measured elimination half-life of 1.3 to 2.2 hours in women; native kisspeptin-54 is cleared faster still, which is why the trials infuse it for 75 minutes or longer, and why one subcutaneous dose produces an LH surge lasting about 12 to 14 hours rather than days. Kisspeptin-10 is shorter-lived than kisspeptin-54. No abstract in the ledger states a figure for the native peptides."
+      "answer": "In healthy men, the reported plasma half-lives after IV administration were 3.8 minutes for KP-10 and 27.6 minutes for KP-54. Dosing intervals cannot be read from these numbers. {{cite:kp10-half-life}} {{cite:pmid-16174713}}"
     },
     {
       "query": "kisspeptin injection",
@@ -209,9 +209,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: what the trials used",
-      "boundary": "Intravenous infusion in most trials, single subcutaneous injection for IVF triggering, subcutaneous infusion by pump, and, since 2025, an intranasal spray. Daily subcutaneous injection for weeks, the community pattern, has been studied once, for 12 days."
+      "section": "reconstitution",
+      "heading": "Kisspeptin reconstitution and product formats",
+      "boundary": "Distinguish exact clinical material from a retail vial or pump."
     },
     {
       "query": "kisspeptin nasal spray",
@@ -223,9 +223,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: what the trials used",
-      "boundary": "Intravenous infusion in most trials, single subcutaneous injection for IVF triggering, subcutaneous infusion by pump, and, since 2025, an intranasal spray. Daily subcutaneous injection for weeks, the community pattern, has been studied once, for 12 days."
+      "section": "dosage",
+      "heading": "Kisspeptin dosage chart and study schedules",
+      "boundary": "Keep routes and isoforms separate; community self-reports are labelled in their own block."
     },
     {
       "query": "kisspeptin vs hcg",
@@ -237,8 +237,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "Kisspeptin vs hCG, clomiphene, GnRH, PT-141 and the kisspeptin-pathway drugs"
+      "section": "comparisons",
+      "heading": "Kisspeptin vs hCG and PT-141"
     },
     {
       "query": "kisspeptin vs pt-141",
@@ -250,8 +250,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "Kisspeptin vs hCG, clomiphene, GnRH, PT-141 and the kisspeptin-pathway drugs"
+      "section": "comparisons",
+      "heading": "Kisspeptin vs hCG and PT-141"
     },
     {
       "query": "kisspeptin fertility",
@@ -263,9 +263,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what kisspeptin did in people",
-      "boundary": "Hormone and brain-imaging results from controlled trials, almost all single infusions or injections in a laboratory. No trial has treated anyone with kisspeptin for more than 12 days, and none has measured fertility, libido or testosterone as a long-term outcome."
+      "section": "clinical-evidence",
+      "heading": "Human evidence for IVF, testosterone and sexual desire",
+      "boundary": "Distinguish measured clinical endpoints from durable benefits or cross-product extrapolation."
     },
     {
       "query": "kisspeptin libido",
@@ -279,7 +279,7 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "Does kisspeptin increase libido?",
-      "answer": "In two randomized crossover trials, a single 75-minute infusion of kisspeptin-54 changed activity in sexual-processing brain regions in women and men with hypoactive sexual desire disorder, and in men increased penile tumescence and self-rated desire during the session. These are mechanistic single-dose results, not a treatment trial; nobody has been given kisspeptin for low desire over weeks."
+      "answer": "A single infusion of KP-54 changed responses to erotic cues in adults with diagnosed low desire. Whether repeated use improves day-to-day desire and distress remains uncertain. {{cite:pmid-36287566}} {{cite:pmid-36735255}}"
     },
     {
       "query": "kisspeptin puberty",
@@ -292,7 +292,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How kisspeptin works: the switch above GnRH"
+      "heading": "What are kisspeptin-10 and kisspeptin-54?"
     },
     {
       "query": "kisspeptin trt",
@@ -304,9 +304,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe use to restart testosterone after steroids or to raise libido. Neither use has a trial behind it, and the desensitisation finding cuts against the first."
+      "section": "safety",
+      "heading": "Kisspeptin side effects and interactions",
+      "boundary": "Human findings and regulator concerns belong to the studied preparation."
     },
     {
       "query": "kisspeptin hormone",
@@ -318,8 +318,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What kisspeptin is, and what KP-10 and KP-54 mean"
+      "section": "mechanism",
+      "heading": "What are kisspeptin-10 and kisspeptin-54?"
     },
     {
       "query": "kisspeptin fda",
@@ -331,8 +331,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: not approved; the approved drugs act on its pathway"
+      "section": "approval",
+      "heading": "FDA status, vial quality and the sports rules"
     },
     {
       "query": "kisspeptin reconstitution",
@@ -343,10 +343,10 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Kisspeptin reconstitution and product formats",
+      "boundary": "No FDA-approved home mixing instructions identified; the embedded calculator is arithmetic only."
     },
     {
       "query": "what do kisspeptin peptides do",
@@ -358,9 +358,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What do kisspeptin peptides do?",
-      "answer": "They make the hypothalamus release GnRH, which within minutes raises LH and then FSH, and over hours raises testosterone in men and oestradiol in women. In trials that has been used to trigger egg maturation in IVF, to restore LH pulses in women whose periods have stopped, and to probe sexual brain processing. Given continuously at high dose, the effect fades.",
+      "section": "mechanism",
+      "heading": "What are kisspeptin-10 and kisspeptin-54?",
       "source": "people-also-ask"
     },
     {
@@ -374,7 +373,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not",
+      "heading": "How fast does kisspeptin work, and how long does it last?",
       "source": "people-also-ask"
     },
     {
@@ -389,7 +388,7 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "Can kisspeptin be taken every day?",
-      "answer": "Trials have given it daily for at most 12 days, as eight-hour subcutaneous infusions in healthy men, and gonadotropins stayed raised. The older finding that continuous high-dose kisspeptin-54 desensitises the response in women with hypothalamic amenorrhoea is why the field uses pulses and low doses. No study has tested daily injection for weeks or months, which is what the community does.",
+      "answer": "No U.S. label establishes a daily regimen. Researchers studied repeated doses under close monitoring. The response varied with the peptide, schedule and population. {{cite:kp-fda-db}} {{cite:pmid-20980998}} {{cite:pmid-42549827}}",
       "source": "people-also-ask"
     }
   ],
@@ -453,52 +452,57 @@
       "source": "SERP result; not fetched"
     }
   ],
-  "information_gain": "The only page that tabulates every human kisspeptin study in the ledger by isoform (KP-54, KP-10, analogue), dose in nmol/kg, route and duration, showing that almost all are single infusions or injections and the longest exposure is 12 days; that puts the desensitisation finding at the centre, since it is the reason the trials use pulses and the reason the community 'restart' use runs against the physiology; that separates kisspeptin itself from the drugs acting on its pathway (fezolinetant, an approved NK3 antagonist for hot flushes; MVT-602, a receptor agonist in IVF development); and that states the HSDD results for what they are, brain-imaging changes after one 75-minute infusion.",
-  "serp_format_rewarded": "Evidence explainer. Primary literature and an endocrinology society page rank; a cited page with a trial table and a plain mechanism section fits, and the clinics ranking above it have no such table.",
+  "information_gain": "Four independent IVF groups with participant counts, exact routes and units, distinct five-day and twelve-day KP-10 pump schedules, an eight-week KP-54 study, native peptide half-lives, nasal formulation stability, and the separate question of testosterone recovery. Reports from community users stay in the dosage section.",
+  "serp_format_rewarded": "September 24, 2026 U.S. search results included primary studies and a patient explainer. The guide pairs a concise definition with product-specific clinical, dosage and storage tables.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add Dhillo 2005 (kisspeptin-54 in men), George 2011 (kisspeptin-10 in men) and Jayasena 2009 (desensitisation with twice-daily kisspeptin-54 in hypothalamic amenorrhoea) to the ledger; the first two are the most-cited testosterone papers and are cited editorially here.",
-    "Add FDA's September 2023 503A category 2 notice if it names kisspeptin-10; pending_source.",
-    "Several evidence rows are studies that measured kisspeptin levels or tested other drugs (fezolinetant; a GnRH test; placenta previa); the trial table labels them, and the drafter should learn to separate 'measured' from 'administered'.",
-    "The drafter's dose regex missed every nmol/kg figure in the abstracts; study_doses written by hand, regex item open."
-  ]
+    "Human editorial review of this revision is pending."
+  ],
+  "updated": "2026-12-10",
+  "format_checks": {
+    "sources_checked_on": "2026-12-10",
+    "united_states": [
+      "Drugs@FDA queries for kisspeptin/metastin returned no matching medicines. FDA 503A Category 2 specifically names KP-10.",
+      "FDA documents historical compounded troches and injectables without a validated home dose or retail expiry."
+    ],
+    "formats": {
+      "IV/SC": "Separate native peptides, boluses and pump infusions. No verified U.S. patient drug label.",
+      "nasal": "KP-54 clinical delivery and refrigerated chemical stability study, PMID 40215751, compared to anecdotal retail KP-10 exposure.",
+      "oral/buccal": "FDA described historical KP-10 troches. No validated patient dose or storage period found.",
+      "swallowed/topical": "No authoritative product-specific patient storage instructions identified.",
+      "laboratory standards": "Cayman 20905 and 24477, independent laboratory inserts. Never assign these dates to dispensed products."
+    },
+    "foreign_status": "United Arab Emirates EDE Circular 46/2026, annex p24. Authorized clinical studies only for both KP-10 and KP-54."
+  },
+  "community_dosage_check": {
+    "checked": "2026-12-10",
+    "post_ids": [
+      "kp-nasal-account",
+      "kp-troche-account",
+      "kp-pct-account"
+    ],
+    "queries": [
+      "Kisspeptin-10 nasal spray reddit amount per spray",
+      "kisspeptin oral troche reddit frequency",
+      "kisspeptin-10 subcutaneous post-cycle actual dose original log"
+    ],
+    "result": "Independent dated reports for retail nasal KP-10, oral troche without strength, and subcutaneous KP-10 after anabolic steroids. No patient dose derived from posts. Clinical protocol, charts, calculator and FAQ exclude anecdotal amounts. Each of the three captioned table rows identifies the account as a community self-report."
+  }
 }
