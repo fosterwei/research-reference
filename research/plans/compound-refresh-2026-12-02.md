@@ -44,6 +44,15 @@ Combined preview verified at 23:03 Shanghai time on December 2. All ten guides m
 
 The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The batch confirmation date is December 4. Each guide credits Adam with the public review date December 2026. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
 
+## December 10 editorial handoff
+
+| Compound | Current state | Review record |
+| --- | --- | --- |
+| Epitalon | Awaiting human editorial confirmation for its audited revision. | [Draft PR #156](https://github.com/fosterwei/research-reference/pull/156) |
+| Kisspeptin | Independent audit complete for `2026-12-10.2`. Human editorial confirmation and production release are pending. | [Audit and checks](../audits/kisspeptin-2026-12-10.md) · [Content 5a811cb4dc](https://github.com/fosterwei/research-reference/commit/5a811cb4dcb09ea4a39f241914a9ab79b94071c9) |
+
+Kisspeptin was selected next in the unapproved US group after checking Drugs@FDA for the native compounds. The September queue records 9,056 US head-term clickstream searches and a priority score of 7,257. Tesofensine is the next queued candidate after any outstanding confirmed reviews. Recheck its current US status before selection.
+
 ## After the evening batch
 
 Within each group, reuse the measured order. Reclassify any product with a new approval before selecting it. The original queue's “done” refers to the earlier content pass.
