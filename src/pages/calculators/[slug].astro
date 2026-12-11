@@ -21,6 +21,7 @@ import {
 } from '../../lib/calculators';
 import { isIndexable } from '../../lib/site';
 import SourceIds from '../../components/SourceIds.astro';
+import { citer } from '../../lib/cite';
 import { splitProtocol, whenLabel, type PClaim } from '../../lib/protocol';
 
 export async function getStaticPaths() {
@@ -44,6 +45,11 @@ const sources = new Map<string, any>((d.sources ?? []).map((s: any) => [s.id, s]
 const doses = chartDoses(entry);
 // Migrated guides retain the source's route when no injectable mass is attributed.
 const neutralExample = d.guide_version === 2 && doses.length === 0;
+// A guide without a calculator may cover a different route from the general tool.
+const routeContext = neutralExample && !d.guide?.some((section: { id: string }) => section.id === 'calculator')
+  ? routes[0]
+  : undefined;
+const citations = citer(d.sources ?? []);
 const pageHeading = neutralExample ? `${name} unit calculator` : `${name} dosage calculator`;
 const hasFormats = Array.isArray(d.guide) && d.guide.some((section: { id: string }) => section.id === 'reconstitution');
 const formatsPath = `/compounds/${d.slug}` + (hasFormats ? '#reconstitution' : '');
@@ -125,7 +131,15 @@ const description = neutralExample
   <article class="prose-page compound-calculator">
     <p class="eyebrow"><a href="/calculators">Calculators</a></p>
     <h1>{pageHeading}</h1>
-    {neutralExample ? (
+    {routeContext ? (
+      <p class="dek">
+        {routeContext.display ?? routeContext.value}{routeContext.sourceIds.map((id) => (
+          <sup class="cite">[<a href={`/compounds/${d.slug}#${id}`} aria-label={`Source ${citations.number(id)}`}>{citations.number(id)}</a>]</sup>
+        ))}
+        {' '}See the <a href="#studied">study doses</a> and <a href={formatsPath}>product formats</a>.
+        The calculator opens blank. Its worked example uses a fictional vial.
+      </p>
+    ) : neutralExample ? (
       <p class="dek">Enter known amounts to calculate a concentration and volume. The worked example uses a fictional vial. The <a href="#studied">{name} study table</a> keeps each amount in its original context. Check the <a href={formatsPath}>product formats</a> for preparation details.</p>
     ) : (<p class="dek">
       Enter a vial and a dose and this returns the concentration, the volume and the syringe units.
