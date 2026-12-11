@@ -1,5 +1,11 @@
 # Compound refresh queue
 
+## December 11 editorial handoff
+
+Tesofensine is ready for a human editor. The independent auditor verified revision `2026-12-11.2` after corrections. Current-review confirmation, merge and live verification are pending. [Content revision](https://github.com/fosterwei/research-reference/commit/5dfe501606d11feb7b61808a0c04a79f9092f230) · [Audit and preview links](../audits/tesofensine-2026-12-11.md)
+
+Epitalon and Kisspeptin have separate draft handoffs awaiting editorial feedback. Resume confirmed reviews first. Cartalax is the next unstarted entry by the recorded order, subject to a fresh U.S. formulation and approval check. [Epitalon #156](https://github.com/fosterwei/research-reference/pull/156) · [Kisspeptin #157](https://github.com/fosterwei/research-reference/pull/157)
+
 ## December 2 evening batch · Asia/Shanghai
 
 Ten distinct existing compound pages are due for an audited editorial preview. The ranking uses the U.S. demand and difficulty already measured on September 24 in [the original queue](../queue.json). The score is a prioritization input, not a current search-volume estimate. Cagrilintide is the reviewed reference and is excluded from the batch. Confirm the U.S. product and route in current regulator records before writing. Consult foreign product information separately when relevant.
