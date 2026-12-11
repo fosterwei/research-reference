@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Peptide Research, Cited and Tiered | Dashnaiv Peptides",
+    "description": "Peptide research reference: the doses studies used, side effects reported, evidence tiers on every claim, and calculators that show their working. Nothing sold."
+  },
+  "heading": "Peptide research, cited to its source.",
+  "faq": [
+    {
+      "question": "What is this site?",
+      "answer": "A research reference for peptides. Every page is built from a record of indexed studies, restated statement by statement in plain English, each cited to its paper and labelled by the kind of evidence it is: approved label, clinical trial, observational, animal, laboratory. Where nothing has been studied, the page says so. The site sells nothing."
+    },
+    {
+      "question": "Does it give dosing information?",
+      "answer": "Yes. The protocol section cites the doses reported in human studies or stated on an approved product label, where available. A practical schedule cites the label that supports it. The calculators convert known masses and volumes into syringe units."
+    },
+    {
+      "question": "Where do the numbers come from?",
+      "answer": "Europe PMC, which indexes the biomedical literature, and ChEMBL for compound identity and approval status. Each statement ends with a numbered mark that links to the paper it came from, so any claim can be checked against its source in one click."
+    },
+    {
+      "question": "How do I work out syringe units for a dose?",
+      "answer": "Divide the mass in the vial by the diluent volume to get the concentration, then divide the mass you want by that concentration to get the volume. Units on a U-100 syringe are that volume in millilitres times 100. A 5 mg vial in 2 mL is 2,500 mcg/mL, so 250 mcg is 0.1 mL, which is 10 units. The reconstitution calculator does this and shows its working."
+    },
+    {
+      "question": "What does the evidence tier mean?",
+      "answer": "The strongest kind of study that exists for that compound, not a judgment of the compound. \"Human clinical trial\" means at least one indexed trial in people exists; it says nothing about the trial's size or whether it found an effect. The evidence table on each page shows that."
+    },
+    {
+      "question": "Who checks the pages?",
+      "answer": "Look for the reviewer’s name, credential and review date under a compound guide’s title. A pending review means the editor has yet to confirm that revision."
+    }
+  ],
+  "notice": "General information from published studies and labels, not individual medical advice. A dose on these pages is one a study, a label or our protocol section reports, with its source beside it.",
+  "preferredSourceHeading": "Find Dashnaiv on Google",
+  "preferredSourceIntro": "Add Dashnaiv as a preferred source to see more of our coverage when it’s relevant to your search.",
+  "referenceHeading": "Evidence at a glance",
+  "referenceIntro": "Every written compound, with the strongest evidence that exists for it and how much of its ledger is human. No dose ranges: a dose belongs beside the study that used it, which is where each page keeps them.",
+  "mostSearchedHeading": "Most searched compounds",
+  "mostSearchedIntro": "Ranked by measured monthly searches, from the demand research behind each page. What people look for, not what we chose to promote.",
+  "reconstitutionHeading": "Reconstitution quick reference",
+  "reconstitutionIntro": "Two divisions, and the one error that causes most of the rest.",
+  "stacksHeading": "Stacks and comparisons",
+  "stacksIntro": "A stack page states whether any study gave the components together, which is usually the finding. A comparison page states whether a head-to-head trial exists before it compares anything.",
+  "calculatorsHeading": "Calculators that show their working",
+  "calculatorsIntro": "Each prints its formula above the inputs so any result can be checked by hand, runs entirely in your browser, and refuses one input: a body weight, because that would turn arithmetic into individual advice.",
+  "methodHeading": "How these pages are made",
+  "containsHeading": "What every compound record contains",
+  "containsIntro": "The same sections in the same order on every page, so a reader who has used one has used them all. A section with no evidence is not rendered; a zero is reported as a zero.",
+  "methodIntro": "For each compound, every publication in Europe PMC naming it or a listed alias is retrieved with its indexing. Each is labelled by study design and species. Sentences that state a dose, an outcome, an adverse event or a duration become plain-English claims, tiered by the evidence they came from, and linked to their paper with a numbered mark. Reviews are kept as background and never become claims. The guide shows who reviewed the current revision once the editor confirms it. Corrections are dated in the record."
+}

@@ -46,6 +46,18 @@ Compatible with SiteGround and Hostinger WordPress staging; no provider-specific
 
 ## Content workflow
 
+### Browser editor
+
+Open `/admin/` on the deployment and choose **Sign In Using Access Token**. Each editor uses their own GitHub account with write access to this repository. Scope their fine-grained token to this repository with Contents and Pull requests set to read/write. Enter it in the editor’s sign-in dialog. For a local preview, run `npm run dev`, open `/admin/` in desktop Chrome or Edge, choose **Work with Local Repository**, and select the repository root. Local mode saves to that checkout. [Sveltia GitHub authentication](https://sveltiacms.app/docs/backends/github#access-token-quick-start)
+
+The editor covers existing blog articles, homepage and About copy, and compound records using the refreshed guide layout. Open an entry, edit its fields, and append a dated revision history entry for an article or compound. Keep existing section anchors and source IDs. Use the HTML source view for sections with custom table markup or styling. The rich text view can normalize markup when you edit that section. Blog citations use numbered markers such as `[[1]]`. Compound citations use `{{cite:source-id}}`. Append new sources at the end. Each CMS save of a compound guide creates a new revision for the existing editorial sign-off process.
+
+In GitHub mode, save a draft and submit it for review. Open the pull request’s Vercel preview to check the actual page, including tables, citation links and the byline. The reviewer merges in GitHub after approval and successful content and build checks. A merged change deploys through the existing Vercel integration.
+
+If the Astro build requests a refreshed sitemap manifest, open the **Content quality gate** run for that draft. Download and unzip **cms-sitemap-manifest**. On the pull request’s source branch, open the `research` directory in GitHub, choose **Add file → Upload files**, and commit the supplied `lastmod.json` to the same branch. Wait for the checks and preview to rerun. If the artifact is absent, the build log identifies the changelog or validation issue to correct before retrying.
+
+### File-based editing
+
 1. Open an Issue with the **New or update content record** form.
 2. Add a JSON record in the folder for its type under `data/`, starting from the matching file in `data/examples/`.
 3. Fill the source ledger: each source needs `id`, `title`, `url`, and `published` date. Every claim in `attributes` cites source ids and carries an evidence label.
@@ -75,7 +87,7 @@ Requires PHP 8.2+ and WordPress 6.4+.
 
 ## Branch protection
 
-This repository is private on a free GitHub plan, so branch protection rules are not available. Until it is made public or upgraded to GitHub Pro, the PR gate relies on CI results and on the deploy process only shipping merged `main`. `.github/CODEOWNERS` documents who must review each area and becomes enforceable the moment protection is enabled.
+The protection settings verified on December 12, 2026 require **Validate content records** and **Lint WordPress plugin and theme** on `main`. The reviewer listed in `.github/CODEOWNERS` also checks the Astro build and approves the preview before merging. Those last two steps rely on the reviewer’s action under the current settings.
 
 ## Safety and agent boundaries
 

@@ -1,0 +1,40 @@
+{
+  "seo": {
+    "title": "How these pages are made",
+    "description": "How this research reference retrieves, summarises, tiers and reviews evidence about peptides, and what it deliberately does not do."
+  },
+  "heading": "How these pages are made",
+  "introduction": "Compound guides identify who or what researchers studied and link each finding to its source. The review date under a guide’s title tells you when an editor checked that revision.",
+  "methodHeading": "The method, in order",
+  "tiersHeading": "Evidence tiers",
+  "reviewHeading": "Publication and review",
+  "notHeading": "What this site does not do",
+  "readingHeading": "How to read a page",
+  "correctionsHeading": "Corrections",
+  "tiersText": "Every claim carries one of six labels. They describe the kind of evidence, not its conclusion: a compound with one human trial and forty animal studies is described by both facts, not the better one.",
+  "readingText": "Start with the evidence table: one row per primary study, with design, sample size, species, dose, route, duration and reported outcome. Then read the cited claims under each heading, checking the tier dot beside each. Open a source from the numbered list to read the passage in context. The reference card at the end summarises the record with its generation date, so a saved copy can be checked against a later version.",
+  "correctionsText": "A record's changelog is the record of what changed and when. Anything found to be wrong is corrected in the record, the correction is dated in the changelog, and the page rebuilds from the corrected record.",
+  "methodSteps": [
+    "<strong>Retrieve.</strong> For each compound, every publication in <a href=\"https://europepmc.org\" rel=\"nofollow noopener\" target=\"_blank\">Europe PMC</a> whose title or abstract names it or a listed alias is fetched, with its MEDLINE publication type and subject headings. Compound identity, clinical phase and approval status come from <a href=\"https://www.ebi.ac.uk/chembl/\" rel=\"nofollow noopener\" target=\"_blank\">ChEMBL</a>. Counts on a page are counts from this retrieval, dated.",
+    "<strong>Classify.</strong> Each paper is labelled by study design and species from its own indexing, with a text fallback for papers not yet indexed. Reviews are kept as background reading and never become claims.",
+    "<strong>Restate, then cite.</strong> A claim on this site is one study's finding restated in plain English: who was studied, how many, what was found with the paper's own numbers, and whether it was in people, animals or cells. A numbered mark after it links to the paper. Each restatement is checked against the abstract sentence it came from, which stays on file for review. Nothing is combined across papers, and a dose is attributed to the compound only when the study gave it that compound.",
+    "<strong>Suppress, do not fill.</strong> A section with no evidence is not rendered. A compound with no indexed studies gets a short page that says so. A zero is reported as a zero.",
+    "<strong>Fill the gaps, labelled.</strong> Where the literature is silent on something a reader needs, mechanism, development history, regulatory status, or what is commonly reported outside the studies, the page says it from general knowledge and marks the passage <em>editorial synthesis</em>, so a cited finding and an editorial passage are never confused.",
+    "<strong>Review, when it happens, is shown.</strong> When a named person with a stated credential has checked a record, their name, credential and date appear at the top of the page. Pages are published as compiled and improved in place; every change is dated in the changelog."
+  ],
+  "boundaries": [
+    "Dosing tables report published human study regimens or instructions from an approved product label. Practical schedules cite the applicable label and receive a separate review. This is general information, not individual medical advice.",
+    "It does not sell, rate, link to or name suppliers, and it carries no affiliate placement.",
+    "It does not translate a study finding into advice for any person. Study populations, species and conditions are stated so a reader can see how far a finding is from their situation.",
+    "It does not present a statement written from general knowledge as a cited finding. Editorial passages are marked as such, and a primary document is added when one exists."
+  ],
+  "tierDefinitions": {
+    "approved-label": "A regulator has reviewed the evidence and approved a label. The strongest tier, and still specific to the approved use and population.",
+    "human-clinical-trial": "At least one indexed clinical trial in people. The trial's size, design and outcome are what matter, and the evidence table shows them.",
+    "observational-human": "Human data without randomisation: cohorts, case series, registries. Association, not cause.",
+    "animal-preclinical": "Studies in animals only. Findings do not transfer to people, and weight-normalised doses do not scale between species.",
+    "mechanistic-in-vitro": "Cell or tissue work. Shows what a molecule can do to a receptor or pathway, not what it does in a body.",
+    "community-reported": "No indexed study. What circulates is reported as circulating, sourced to where it appears, and never restated as fact.",
+    "editorial": "Written from general knowledge rather than a ledger source: mechanism, history, class context, regulatory status, common reports. Marked as editorial synthesis wherever it appears."
+  }
+}
