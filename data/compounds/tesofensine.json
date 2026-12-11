@@ -12,286 +12,143 @@
   "slug": "tesofensine",
   "status": "draft",
   "evidence_tier": "human-clinical-trial",
-  "summary": "Tesofensine is a small molecule in the metabolic other class (triple monoamine reuptake inhibitor). Europe PMC indexes 63 publications naming it or a listed alias in a title or abstract, including 12 randomized controlled trials and 7 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "Tesofensine is an oral small molecule studied for weight loss. The main obesity trial tested three daily tablet doses with a reduced-calorie diet. It reported greater weight loss with tesofensine and a faster pulse at the middle dose. A journal notice flags concerns about the reporting of side effects.",
   "seo": {
-    "title": "Tesofensine: Trials, 0.5 mg Dose, Side Effects, Status",
-    "description": "Tesofensine: the 2008 obesity trial, the failed Parkinson's trials, every dose, heart-rate and side-effect data, and where the Mexican approval stands."
+    "title": "Tesofensine for Weight Loss: Trial Doses and Side Effects",
+    "description": "See weight loss in kilograms at each tesofensine trial dose, heart-rate and sleep findings, U.S. approval, the Mexico update and why Obexol is a different drug."
   },
   "attributes": {
     "routes_studied": [
       {
-        "value": "Randomized controlled trial, humans, 2009: administration by intravenous route reported. The aim of this analysis was to accomplish a model that is able to describe typical plasma concentration-time profiles of compounds undergoing EHC using data from intravenous studies of tesofensine and meloxicam.",
+        "value": "Danish oral obesity trial: tesofensine 0.25 mg (n=52), 0.5 mg (n=50), or 1.0 mg (n=49), or placebo (n=52) once daily for 24 weeks.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-18950853",
+          "tipo1-registry"
+        ],
+        "plain": "Adults with obesity took an oral tablet daily for 24 weeks. TIPO-1 assigned separate groups to 0.25 mg, 0.5 mg, 1.0 mg or placebo, alongside a reduced-calorie diet.",
+        "drafting": "extractive",
+        "source_excerpt": "tesofensine 0.25 mg (n=52), 0.5 mg (n=50), or 1.0 mg (n=49), or placebo (n=52) once daily for 24 weeks."
+      },
+      {
+        "value": "A separate pharmacokinetic study used a single six-hour intravenous infusion in healthy volunteers. The experiment did not test self-injection or obesity treatment.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-19705923"
         ],
-        "source_excerpt": "The aim of this analysis was to accomplish a model that is able to describe typical plasma concentration-time profiles of compounds undergoing EHC using data from intravenous studies of tesofensine and meloxicam.",
-        "drafting": "extractive",
-        "plain": "A 2009 modelling analysis used data from studies in which tesofensine and meloxicam were given into a vein, to describe how blood levels change over time as the drug recirculates through the bile."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=320, 2007: administration by oral route reported. Plasma data from 320 subjects undergoing multiple oral dosing, and consisting of 1969 NS2330 and 1714 metabolite concentrations were fitted simultaneously using NONMEM.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17324246"
-        ],
-        "source_excerpt": "Plasma data from 320 subjects undergoing multiple oral dosing, and consisting of 1969 NS2330 and 1714 metabolite concentrations were fitted simultaneously using NONMEM.",
-        "drafting": "extractive",
-        "plain": "A 2007 modelling study in Alzheimer's disease used 1969 tesofensine and 1714 metabolite blood measurements from 320 people taking repeated doses by mouth."
-      },
-      {
-        "value": "Human study, humans, n=28, 2010: administration by oral route reported. Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-20000889"
-        ],
-        "source_excerpt": "Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "drafting": "extractive",
-        "plain": "In a 2010 drug-interaction study, 28 volunteers took a single 2 mg dose of tesofensine by mouth; 14 of them also took itraconazole by mouth."
-      },
-      {
-        "value": "Animal study, rats, 2010: administration by subcutaneous route reported. DIO rats treated with tesofensine (2.0 mg/kg, s.c.) for 16 days showed significantly lower body weights than vehicle-treated DIO rats, being reflected by a marked hypophagic response.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-20200509"
-        ],
-        "source_excerpt": "DIO rats treated with tesofensine (2.0 mg/kg, s.c.) for 16 days showed significantly lower body weights than vehicle-treated DIO rats, being reflected by a marked hypophagic response.",
-        "drafting": "extractive",
-        "plain": "In diet-induced obese rats, tesofensine 2.0 mg/kg injected under the skin for 16 days gave significantly lower body weight than inactive injections, through reduced eating."
+        "plain": "A separate pharmacokinetic study used a single six-hour intravenous infusion in healthy volunteers. The experiment did not test self-injection or obesity treatment.",
+        "drafting": "synthesis"
       }
     ],
     "study_doses": [
       {
-        "value": "Obese adults took 0.25, 0.5 or 1.0 mg once daily with diet for 24 weeks, losing 4.5%, 9.2% and 10.6% of body weight against 2.0% on diet and placebo.",
+        "value": "Danish oral obesity trial: tesofensine 0.25 mg (n=52), 0.5 mg (n=50), or 1.0 mg (n=49), or placebo (n=52) once daily for 24 weeks.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-18950853"
+          "pmid-18950853",
+          "tipo1-registry"
         ],
-        "source_excerpt": "After 24 weeks, the mean weight loss produced by diet and placebo was 2.0% (SE 0.60). Tesofensine 0.25 mg, 0.5 mg, and 1.0 mg and diet induced a mean weight loss of 4.5% (0.87), 9.2% (0.91), and 10.6% (0.84), respectively",
+        "plain": "Adults with obesity took an oral tablet daily for 24 weeks. TIPO-1 assigned separate groups to 0.25 mg, 0.5 mg, 1.0 mg or placebo, alongside a reduced-calorie diet.",
         "drafting": "extractive",
-        "plain": "In a 2008 randomized placebo-controlled obesity trial, tesofensine 0.25, 0.5 and 1.0 mg with diet gave mean weight loss of 4.5%, 9.2% and 10.6% at 24 weeks, against 2.0% on diet and placebo."
+        "source_excerpt": "tesofensine 0.25 mg (n=52), 0.5 mg (n=50), or 1.0 mg (n=49), or placebo (n=52) once daily for 24 weeks."
       },
       {
-        "value": "The combination Tesomet paired 0.5 mg tesofensine with 50 mg metoprolol once daily for 24 weeks in hypothalamic obesity.",
+        "value": "In a Mexican trial, 372 adults with obesity were randomized to 0.25 mg or 0.50 mg tesofensine, or placebo, for 24 weeks. The investigators posted the results to a trial registry.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-35294397"
+          "mex-reg",
+          "mex-phase3-report"
         ],
-        "source_excerpt": "Twenty-one adults with hypothalamic obesity (16 females) were randomized to Tesomet (0.5 mg/50 mg) or placebo for 24 weeks.",
-        "drafting": "extractive",
-        "plain": "A 2022 randomized trial in twenty-one adults with hypothalamic obesity gave Tesomet (tesofensine 0.5 mg with metoprolol 50 mg, a different combination product) or placebo for 24 weeks."
-      },
-      {
-        "value": "Early Parkinson's patients took 0.25, 0.5 or 1.0 mg daily for 14 weeks.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17149725"
-        ],
-        "source_excerpt": "Two hundred sixty-one subjects with PD < 5 years and not receiving dopaminergic treatment were randomly assigned to daily treatment with NS 2330 at 0.25 mg, 0.5 mg, 1.0 mg, or placebo.",
-        "drafting": "extractive",
-        "plain": "In a 2007 randomized trial, two hundred sixty-one people with early Parkinson's disease not on dopamine drugs took tesofensine 0.25 mg, 0.5 mg, 1.0 mg or placebo daily."
-      },
-      {
-        "value": "Advanced Parkinson's patients took 0.125, 0.25, 0.5 or 1 mg once daily for 14 weeks.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-18474731"
-        ],
-        "source_excerpt": "Tesofensine (0.125, 0.25, 0.5, or 1 mg) or placebo tablets were administered once daily for 14 weeks.",
-        "drafting": "extractive",
-        "plain": "In the 2008 ADVANS trial in advanced Parkinson's disease, tesofensine tablets of 0.125, 0.25, 0.5 or 1 mg, or placebo, were given once daily for 14 weeks."
-      },
-      {
-        "value": "Healthy volunteers received single six-hour infusions of 0.3 to 1.2 mg in a rising-dose pharmacokinetic study.",
-        "calculator_doses": [
-          {
-            "mcg": 300,
-            "arm": "Single-dose intravenous study, tesofensine arms"
-          },
-          {
-            "mcg": 600,
-            "arm": "Single-dose intravenous study, tesofensine arms"
-          },
-          {
-            "mcg": 900,
-            "arm": "Single-dose intravenous study, tesofensine arms"
-          },
-          {
-            "mcg": 1200,
-            "arm": "Single-dose intravenous study, tesofensine arms"
-          }
-        ],
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-19705923"
-        ],
-        "source_excerpt": "Twenty-one healthy subjects received a single 6-hour infusion of tesofensine (0.3, 0.6, 0.9, 1.2 mg) in a double-blind, randomized, placebo-controlled, single rising-dose study.",
-        "drafting": "extractive",
-        "plain": "In a 2009 randomized placebo-controlled study, twenty-one healthy volunteers each received one 6-hour infusion into a vein of tesofensine at 0.3, 0.6, 0.9 or 1.2 mg."
-      },
-      {
-        "value": "Twenty-eight volunteers took a single 2 mg oral dose, half of them with itraconazole.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-20000889"
-        ],
-        "source_excerpt": "Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "drafting": "extractive",
-        "plain": "In a 2010 drug-interaction study, 28 volunteers took a single 2 mg dose of tesofensine by mouth; 14 also took itraconazole (400 mg loading dose, then 200 mg)."
+        "plain": "In a Mexican trial, 372 adults with obesity were randomized to 0.25 mg or 0.50 mg tesofensine, or placebo, for 24 weeks. The investigators posted the results to a trial registry.",
+        "drafting": "synthesis",
+        "source_excerpt": "6-months treatment with 0.25 mg or 0.5 mg tesofensine compared to placebo"
       }
     ],
     "protocol": [
       {
-        "value": "Phase 2 obesity trial, 24 weeks, 2008: obese adults took tesofensine 0.25 mg, 0.5 mg or 1.0 mg once daily with diet for 24 weeks, losing 4.5%, 9.2% and 10.6% of body weight against 2.0% on diet and placebo.",
+        "value": "Adults with obesity took an oral tablet daily for 24 weeks. TIPO-1 assigned separate groups to 0.25 mg, 0.5 mg, 1.0 mg or placebo, alongside a reduced-calorie diet.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-18950853"
+          "pmid-18950853",
+          "tipo1-registry"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "After 24 weeks, the mean weight loss produced by diet and placebo was 2.0% (SE 0.60). Tesofensine 0.25 mg, 0.5 mg, and 1.0 mg and diet induced a mean weight loss of 4.5% (0.87), 9.2% (0.91), and 10.6% (0.84), respectively",
+        "plain": "Adults with obesity took an oral tablet daily for 24 weeks. TIPO-1 assigned separate groups to 0.25 mg, 0.5 mg, 1.0 mg or placebo, alongside a reduced-calorie diet.",
+        "drafting": "synthesis",
+        "source_excerpt": "tesofensine 0.25 mg (n=52), 0.5 mg (n=50), or 1.0 mg (n=49), or placebo (n=52) once daily for 24 weeks.",
         "fields": {
           "phase": "maintenance",
           "dose": "0.25 mg, 0.5 mg or 1.0 mg",
           "frequency": "once daily",
-          "route": "not stated in abstract",
+          "route": "oral tablet",
           "duration": "24 weeks",
-          "population": "Obese adults on a diet programme"
+          "population": "Danish TIPO-1 trial in adults with obesity on a reduced-calorie diet"
         }
       },
       {
-        "value": "Randomised Tesomet trial in hypothalamic obesity, n=21, 24 weeks, 2022: adults were randomized to Tesomet, 0.5 mg tesofensine with 50 mg metoprolol, once daily, or placebo for 24 weeks.",
+        "value": "Researchers assigned adults to oral tesofensine at 0.25 mg or 0.50 mg once daily or placebo for 24 weeks.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-35294397"
+          "mex-reg",
+          "mex-phase3-report"
         ],
-        "drafting": "extractive",
-        "source_excerpt": "Twenty-one adults with hypothalamic obesity (16 females) were randomized to Tesomet (0.5 mg/50 mg) or placebo for 24 weeks.",
+        "plain": "Researchers assigned adults to oral tesofensine at 0.25 mg or 0.50 mg once daily or placebo for 24 weeks.",
+        "drafting": "synthesis",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.25 mg or 0.50 mg",
+          "frequency": "once daily",
+          "route": "oral",
+          "duration": "24 weeks",
+          "population": "Mexican phase 3 trial in adults with obesity"
+        }
+      },
+      {
+        "value": "The sponsor’s protocol summary reports a 48-week open-label extension. The substudy described an optional increase after four weeks of reintroduction. Its dose changes were not fixed assignments.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "tm004-protocol",
+          "gilbert-extension"
+        ],
+        "plain": "The sponsor’s protocol summary reports a 48-week open-label extension. The substudy described an optional increase after four weeks of reintroduction. Its dose changes were not fixed assignments.",
+        "drafting": "synthesis",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.5 mg in the last 24 weeks",
+          "frequency": "once daily",
+          "route": "oral tablet",
+          "duration": "48 weeks",
+          "population": "Adults with obesity who continued into the open-label TIPO-4 extension"
+        }
+      },
+      {
+        "value": "Researchers studied 0.5 mg tesofensine with 50 mg metoprolol once daily or matching placebo. The two active medicines were dispensed as separate tablets.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-35294397",
+          "tm005-protocol"
+        ],
+        "plain": "Researchers studied 0.5 mg tesofensine with 50 mg metoprolol once daily or matching placebo. The two active medicines were dispensed as separate tablets.",
+        "drafting": "synthesis",
         "fields": {
           "phase": "maintenance",
           "dose": "0.5 mg tesofensine with 50 mg metoprolol",
           "frequency": "once daily",
-          "route": "not stated in abstract",
+          "route": "oral tablet",
           "duration": "24 weeks",
-          "population": "Adults with hypothalamic obesity (n=21, 16 female)"
-        }
-      },
-      {
-        "value": "Randomised early Parkinson's disease trial, n=261, 14 weeks, 2007: subjects with Parkinson's disease of under 5 years not receiving dopaminergic treatment were assigned to daily NS 2330 (tesofensine) at 0.25 mg, 0.5 mg or 1.0 mg, or placebo, for 14 weeks.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17149725"
-        ],
-        "drafting": "extractive",
-        "source_excerpt": "Two hundred sixty-one subjects with PD < 5 years and not receiving dopaminergic treatment were randomly assigned to daily treatment with NS 2330 at 0.25 mg, 0.5 mg, 1.0 mg, or placebo.",
-        "fields": {
-          "phase": "maintenance",
-          "dose": "0.25 mg, 0.5 mg or 1.0 mg",
-          "frequency": "daily",
-          "route": "not stated in abstract",
-          "duration": "14 weeks",
-          "population": "Adults with early Parkinson's disease (under 5 years) not on dopaminergic treatment"
-        }
-      },
-      {
-        "value": "Randomised advanced Parkinson's disease trial, 14 weeks, 2008: tesofensine 0.125, 0.25, 0.5 or 1 mg, or placebo, tablets were administered once daily for 14 weeks.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-18474731"
-        ],
-        "drafting": "extractive",
-        "source_excerpt": "Tesofensine (0.125, 0.25, 0.5, or 1 mg) or placebo tablets were administered once daily for 14 weeks.",
-        "fields": {
-          "phase": "maintenance",
-          "dose": "0.125 mg, 0.25 mg, 0.5 mg or 1 mg",
-          "frequency": "once daily",
-          "route": "oral, tablets",
-          "duration": "14 weeks",
-          "population": "Patients with advanced Parkinson's disease"
-        }
-      },
-      {
-        "value": "Single rising-dose pharmacokinetic study, n=21, 2009: healthy subjects received a single 6-hour infusion of tesofensine 0.3, 0.6, 0.9 or 1.2 mg.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-19705923"
-        ],
-        "drafting": "extractive",
-        "source_excerpt": "Twenty-one healthy subjects received a single 6-hour infusion of tesofensine (0.3, 0.6, 0.9, 1.2 mg) in a double-blind, randomized, placebo-controlled, single rising-dose study.",
-        "fields": {
-          "phase": "single",
-          "dose": "0.3, 0.6, 0.9 or 1.2 mg",
-          "frequency": "single dose",
-          "route": "6-hour infusion",
-          "duration": "single 6-hour infusion",
-          "population": "Healthy adults (n=21)"
-        }
-      },
-      {
-        "value": "Drug-interaction pharmacokinetic study, n=28, 2010: subjects received a single oral dose of tesofensine 2 mg; 14 of them were co-administered itraconazole (400 mg loading, 200 mg maintenance) for 6 days before and 5 days after.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-20000889"
-        ],
-        "drafting": "extractive",
-        "source_excerpt": "Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "fields": {
-          "phase": "single",
-          "dose": "2 mg",
-          "frequency": "single dose",
-          "route": "oral",
-          "duration": "single dose",
-          "population": "Healthy volunteers (n=28), half with itraconazole"
-        }
-      },
-      {
-        "value": "Tesomet trial, full text, 2022: Both groups were instructed to follow a hypocaloric diet (energy deficit of 300 kcal daily) and given monthly lifestyle counselling from a trained dietician.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-35294397"
-        ],
-        "drafting": "extractive",
-        "source_excerpt": "Both groups were instructed to follow a hypocaloric diet (energy deficit of 300 kcal daily) and given monthly lifestyle counselling from a trained dietician.",
-        "fields": {
-          "phase": "maintenance",
-          "dose": "with 0.5 mg tesofensine and 50 mg metoprolol, or placebo",
-          "frequency": "daily",
-          "route": "not stated in the passage",
-          "duration": "24 weeks",
-          "population": "Adults with hypothalamic obesity"
+          "population": "Adults with hypothalamic obesity in the randomized portion of TM005"
         }
       }
     ],
     "escalation_schedules": [],
     "interactions": [
       {
-        "value": "Randomized controlled trial, humans, 2004: Moreover, NS 2330 coadministration did not appear to alter dyskinesia severity or the duration of the antiparkinsonian response to levodopa.",
+        "value": "Itraconazole reduced tesofensine clearance in a single-dose human interaction study. The result does not establish the safety of other drug combinations.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-15390018"
-        ],
-        "source_excerpt": "Moreover, NS 2330 coadministration did not appear to alter dyskinesia severity or the duration of the antiparkinsonian response to levodopa.",
-        "drafting": "extractive",
-        "plain": "In a 2004 randomized trial in advanced Parkinson's disease, adding tesofensine (NS 2330) did not appear to change involuntary movements (dyskinesia) or how long levodopa's effect lasted."
-      },
-      {
-        "value": "Human study, humans, n=28, 2010: Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "evidence_label": "observational-human",
-        "source_ids": [
           "pmid-20000889"
         ],
-        "source_excerpt": "Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "drafting": "extractive",
-        "plain": "In a 2010 study of 28 volunteers given one 2 mg tesofensine dose, 14 also took itraconazole for 6 days before and 5 days after it, to test for a drug interaction."
-      },
-      {
-        "value": "Itraconazole, a CYP3A4 inhibitor, raised tesofensine exposure by about 9% during co-administration, a modest interaction for a drug with such a long half-life.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-20000889"
-        ],
-        "source_excerpt": "using NCA, the actual study revealed an approximately 9% increase in exposure for the timeframe of the coadministration with",
-        "drafting": "extractive",
-        "plain": "In a 2010 drug-interaction study, itraconazole raised tesofensine exposure by about 9% during the period the two drugs were taken together."
+        "plain": "Itraconazole reduced tesofensine clearance in a single-dose human interaction study. The result does not establish the safety of other drug combinations.",
+        "drafting": "synthesis"
       }
     ],
     "exclusion_criteria": [
@@ -304,137 +161,50 @@
         "source_excerpt": "Pregnant or lactating women Failure to comply with adequate contraceptive methods NYHA a class ≥2 Myocardial arrhythmias",
         "drafting": "extractive",
         "plain": "The 2022 trial of Tesomet (tesofensine with metoprolol) in hypothalamic obesity excluded pregnant or breastfeeding women, people not using contraception, and people with heart failure (NYHA class 2 or higher) or heart rhythm disorders."
-      },
-      {
-        "value": "Randomised Tesomet trial in hypothalamic obesity, n=21, 24 weeks, 2022: Untreated hypo- or hyperthyroidism suicidal indentation or behaviour Clinically significant liver or kidney impairment",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-35294397"
-        ],
-        "source_excerpt": "Untreated hypo- or hyperthyroidism suicidal indentation or behaviour Clinically significant liver or kidney impairment",
-        "drafting": "extractive",
-        "plain": "The same trial excluded people with untreated thyroid disease, suicidal thoughts or behaviour, or significant liver or kidney impairment."
       }
     ],
     "adverse_events": [
       {
-        "value": "In the Tesomet trial, sleep disturbance affected 50% on treatment against 13% on placebo, dry mouth 43% against 0%, and headache 36% against 0%; one participant stopped after worsened pre-existing anxiety.",
+        "value": "Tesomet trial, safety analysis. One patient experienced a Tesomet-related SAE of exacerbated pre-existing anxiety leading to treatment discontinuation. Tesomet-related adverse events were otherwise mostly mild and included sleep disturbances (Tesomet 50%, placebo 13%), dry mouth (Tesomet 43%, placebo 0%), and headache (Tesomet 36%, placebo 0%).",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-35294397"
         ],
         "source_excerpt": "One patient experienced a Tesomet-related SAE of exacerbated pre-existing anxiety leading to treatment discontinuation. Tesomet-related adverse events were otherwise mostly mild and included sleep disturbances (Tesomet 50%, placebo 13%), dry mouth (Tesomet 43%, placebo 0%), and headache (Tesomet 36%, placebo 0%).",
         "drafting": "extractive",
-        "plain": "In a 2022 randomized trial of Tesomet (tesofensine with metoprolol) in hypothalamic obesity, sleep problems affected 50% vs 13% on placebo, dry mouth 43% vs 0% and headache 36% vs 0%; one person stopped over worsened anxiety."
+        "plain": "In the 24-week Tesomet study, sleep disturbance occurred in 50% of active vs 13% of placebo exposures. One participant stopped study medication following a serious worsening of anxiety and remained in follow-up. Safety data covered 14 active and 8 placebo exposures among 21 adults."
       },
       {
-        "value": "With metoprolol in the combination, heart rate and blood pressure did not change.",
+        "value": "The average pulse increase at 24 weeks was 7.8 beats/min in the Danish 0.5 mg group versus 0.4 on placebo. The Lancet subsequently expressed concern about under-reporting of adverse events.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-35294397"
+          "pmid-18950853",
+          "lancet-concern",
+          "tipo1-letter"
         ],
-        "source_excerpt": "Tesomet was welltolerated, did not affect heart rate or blood pressure, and resulted in significant reductions in body weight compared to placebo in adults with hypothalamic obesity.",
-        "drafting": "extractive",
-        "plain": "In a 2022 randomized trial in adults with hypothalamic obesity, Tesomet (tesofensine with metoprolol) did not change heart rate or blood pressure and gave significantly more weight loss than placebo."
+        "plain": "The average pulse increase at 24 weeks was 7.8 beats/min in the Danish 0.5 mg group versus 0.4 on placebo. The Lancet subsequently expressed concern about under-reporting of adverse events.",
+        "drafting": "synthesis"
       },
       {
-        "value": "In advanced Parkinson's disease, gastrointestinal and neuropsychiatric adverse events were more frequent at higher doses, without a dose-response for benefit.",
+        "value": "Across the Mexican trial’s two tesofensine groups and placebo, 242 of 372 people experienced at least one adverse event.",
+        "plain": "In the Mexican obesity trial 242 of 372 participants reported at least one adverse event across all arms, including placebo. The registry does not break this count down by treatment.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-18474731"
+          "mex-reg"
         ],
-        "source_excerpt": "Gastrointestinal tract and neuropsychiatric adverse events were more frequent with tesofensine",
-        "drafting": "extractive",
-        "plain": "In the 2008 ADVANS randomized trial in advanced Parkinson's disease, stomach, gut and psychiatric side effects were more frequent with tesofensine than placebo."
-      },
-      {
-        "value": "The 2008 obesity trial's authors called for phase 3 confirmation of both efficacy and safety.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-18950853"
-        ],
-        "source_excerpt": "However, these findings of efficacy and safety need confirmation in phase III trials.",
-        "drafting": "extractive",
-        "plain": "The authors of a 2008 randomized obesity trial stated that their efficacy and safety findings for tesofensine still need confirmation in phase 3 trials."
-      },
-      {
-        "value": "The finding that decided the drug's fate is in the Lancet full text rather than its abstract: at the two lower doses heart rate rose by up to about 8 beats per minute and blood pressure by 1 to 3 mmHg, and the 1.0 mg dose raised blood pressure further with more dropouts, which is why the Mexican phase 3 tested only 0.25 and 0.5 mg and why the metoprolol combination exists. The class history matters: sibutramine, another noradrenaline-serotonin reuptake inhibitor for obesity, was withdrawn in 2010 after a cardiovascular outcomes trial; no outcomes trial of tesofensine exists.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
-      },
-      {
-        "value": "A 2026 anti-doping study notes tesofensine is still under regulatory review yet marketed online as a dietary supplement, and is prohibited in competition as an S6 stimulant.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-42320973"
-        ],
-        "source_excerpt": "Although still under regulatory review, it has been marketed online as a dietary supplement promoted for weight management and metabolic enhancement. Due to its impact on body weight, tesofensine could be relevant in competitive sports, particularly in weight-class disciplines and sports where power-to-weight ratio is decisive. It is classified under \"S6 stimulants\" on the World Anti-Doping Agency's Prohibited List and is prohibited in-competition only",
-        "drafting": "extractive",
-        "plain": "Background: a 2026 anti-doping urine study notes tesofensine is still under regulatory review, is sold online as a supplement, and is banned in competition as an S6 stimulant by the World Anti-Doping Agency."
+        "source_excerpt": "Out of all subjects, a total of 242 (65.1%) experienced at least one adverse event (AE).",
+        "drafting": "synthesis"
       }
     ],
     "biomarkers_monitored": [
       {
-        "value": "Clinical trial, humans, 2011: This paper reviews the efficacy and safety of pharmacotherapies for obesity focusing on drugs approved for long-term therapy (orlistat), drugs approved for short-term use (amfepramone [diethylpropion], phentermine), recently withdrawn therapies (rimonabant, sibutamine) and drugs evaluated in Phase III studies (taranabant, pramlintide, lorcaserin and tesofensine and combination therapies of topiramate plus phentermine, bupropion plus naltrexone, and bupropion plus zonisamide).",
+        "value": "Investigators measured body weight, heart rate and blood pressure in the Danish randomized obesity trial.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-21197148"
+          "pmid-18950853"
         ],
-        "source_excerpt": "This paper reviews the efficacy and safety of pharmacotherapies for obesity focusing on drugs approved for long-term therapy (orlistat), drugs approved for short-term use (amfepramone [diethylpropion], phentermine), recently withdrawn therapies (rimonabant, sibutamine) and drugs evaluated in Phase III studies (taranabant, pramlintide, lorcaserin and tesofensine and combination therapies of topiramate plus phentermine, bupropion plus naltrexone, and bupropion plus zonisamide).",
-        "drafting": "extractive",
-        "plain": "Background: a 2011 review covers the efficacy and safety of obesity drugs, listing tesofensine among drugs evaluated in phase 3 studies; the excerpt reports no tesofensine measurements."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2009: The aim of this analysis was to accomplish a model that is able to describe typical plasma concentration-time profiles of compounds undergoing EHC using data from intravenous studies of tesofensine and meloxicam.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-19705923"
-        ],
-        "source_excerpt": "The aim of this analysis was to accomplish a model that is able to describe typical plasma concentration-time profiles of compounds undergoing EHC using data from intravenous studies of tesofensine and meloxicam.",
-        "drafting": "extractive",
-        "plain": "A 2009 modelling analysis tracked tesofensine and meloxicam blood levels over time, using data from studies where the drugs were given into a vein."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2008: Gastrointestinal tract and neuropsychiatric adverse events were more frequent with tesofensine than with placebo, especially at the higher dosages.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-18474731"
-        ],
-        "source_excerpt": "Gastrointestinal tract and neuropsychiatric adverse events were more frequent with tesofensine than with placebo, especially at the higher dosages.",
-        "drafting": "extractive",
-        "plain": "The 2008 ADVANS trial in advanced Parkinson's disease tracked side effects; stomach, gut and psychiatric events were more frequent on tesofensine than placebo, especially at higher doses."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=320, 2007: Plasma concentration-time profiles of NS2330 and M1 were best described by one-compartment models with first-order elimination for both compounds.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17324246"
-        ],
-        "source_excerpt": "Plasma concentration-time profiles of NS2330 and M1 were best described by one-compartment models with first-order elimination for both compounds.",
-        "drafting": "extractive",
-        "plain": "A 2007 modelling study in Alzheimer's disease measured blood levels of tesofensine and its metabolite M1; each fit a simple one-compartment model with steady elimination."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2004: Moreover, NS 2330 coadministration did not appear to alter dyskinesia severity or the duration of the antiparkinsonian response to levodopa.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-15390018"
-        ],
-        "source_excerpt": "Moreover, NS 2330 coadministration did not appear to alter dyskinesia severity or the duration of the antiparkinsonian response to levodopa.",
-        "drafting": "extractive",
-        "plain": "A 2004 randomized trial in advanced Parkinson's disease assessed involuntary movements and levodopa response; adding tesofensine did not appear to change either."
-      },
-      {
-        "value": "Human study, humans, 2026: Due to its impact on body weight, tesofensine could be relevant in competitive sports, particularly in weight-class disciplines and sports where power-to-weight ratio is decisive.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-42320973"
-        ],
-        "source_excerpt": "Due to its impact on body weight, tesofensine could be relevant in competitive sports, particularly in weight-class disciplines and sports where power-to-weight ratio is decisive.",
-        "drafting": "extractive",
-        "plain": "Background: a 2026 anti-doping urine study notes that, because it affects body weight, tesofensine could matter in weight-class sports."
+        "plain": "Investigators measured body weight, heart rate and blood pressure in the Danish randomized obesity trial.",
+        "drafting": "synthesis"
       }
     ],
     "reported_timelines": [
@@ -447,542 +217,260 @@
         "source_excerpt": "Low apparent clearances together with large apparent volumes of distribution resulted in long half-lives of 234 h (NS2330) and 374 h (M1).",
         "drafting": "extractive",
         "plain": "A 2007 modelling study in Alzheimer's disease found long half-lives (time for blood levels to halve) of 234 hours for tesofensine and 374 hours for its metabolite M1."
-      },
-      {
-        "value": "Plasma levels show multiple peaks because the drug recirculates through the bile.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-19705923"
-        ],
-        "source_excerpt": "Plasma concentration-time profiles of tesofensine were best described by a three-compartment model (absorption, central and gallbladder) with first-order elimination.",
-        "drafting": "extractive",
-        "plain": "A 2009 modelling study found tesofensine blood levels were best described by a three-part model including the gallbladder, reflecting drug recirculating through the bile."
-      },
-      {
-        "value": "Weight loss in the obesity trial was measured at 24 weeks; the Parkinson's trials measured at 14 weeks.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-18950853"
-        ],
-        "source_excerpt": "After 24 weeks, the mean weight loss produced by diet and placebo was 2.0% (SE 0.60).",
-        "drafting": "extractive",
-        "plain": "In a 2008 randomized obesity trial, weight loss was measured after 24 weeks, when diet and placebo had produced a mean loss of 2.0%."
       }
     ],
     "storage": [
       {
-        "value": "In vitro study, humans, 2025: Tesofensine and dasotraline stabilize DAT in an outward-facing conformation, while centanafadine, ansofaxine, and nefazodone capture the inward-facing conformation.",
-        "evidence_label": "mechanistic-in-vitro",
+        "value": "The TM005 protocol specifies 15–25 °C and protection from light for the trial-supplied 0.50 mg film-coated tesofensine tablets, including tablets dispensed to participants. It supplies no calendar shelf life.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-41392177"
+          "tm005-protocol"
         ],
-        "source_excerpt": "Tesofensine and dasotraline stabilize DAT in an outward-facing conformation, while centanafadine, ansofaxine, and nefazodone capture the inward-facing conformation.",
-        "drafting": "extractive",
-        "plain": "Background, not about storage: a 2025 protein-structure study reported that tesofensine holds the dopamine transporter (DAT) in an outward-facing shape."
+        "plain": "The TM005 protocol specifies 15–25 °C and protection from light for the trial-supplied 0.50 mg film-coated tesofensine tablets, including tablets dispensed to participants. It supplies no calendar shelf life.",
+        "drafting": "synthesis"
       }
     ],
     "study_durations": [
       {
-        "value": "Randomized controlled trial, humans, 2009: durations stated: 24 weeks. In total 203 obese persons were randomised to treatment with Tesofensine 0.25, 0.5, or 1.0 mg, or placebo daily for 24 weeks.",
+        "value": "The 48-week open-label TIPO-4 extension followed some participants from the original obesity study. A 24-week reintroduction substudy described an optional dose increase after four weeks.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-19824222"
+          "tm004-protocol",
+          "gilbert-extension"
         ],
-        "source_excerpt": "In total 203 obese persons were randomised to treatment with Tesofensine 0.25, 0.5, or 1.0 mg, or placebo daily for 24 weeks.",
-        "drafting": "extractive",
-        "plain": "A 2009 obesity trial randomly assigned 203 people to tesofensine 0.25, 0.5 or 1.0 mg, or placebo, daily for 24 weeks."
+        "plain": "The 48-week open-label TIPO-4 extension followed some participants from the original obesity study. A 24-week reintroduction substudy described an optional dose increase after four weeks.",
+        "drafting": "synthesis"
       },
       {
-        "value": "Randomized controlled trial, humans, 2008: durations stated: 6 months. Weight-loss drugs produce an additional mean weight loss of only 3-5 kg above that of diet and placebo over 6 months, and more effective pharmacotherapy of obesity is needed.",
+        "value": "In TIPO-1, 24 weeks of oral treatment preceded eight weeks of follow-up without study treatment.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-18950853"
         ],
-        "source_excerpt": "Weight-loss drugs produce an additional mean weight loss of only 3-5 kg above that of diet and placebo over 6 months, and more effective pharmacotherapy of obesity is needed.",
-        "drafting": "extractive",
-        "plain": "Background: a 2008 obesity trial report notes that existing weight-loss drugs add only 3-5 kg of loss over diet and placebo across 6 months."
+        "plain": "In TIPO-1, 24 weeks of oral treatment preceded eight weeks of follow-up without study treatment.",
+        "drafting": "synthesis"
       },
       {
-        "value": "Randomized controlled trial, humans, 2008: durations stated: 14 weeks. Tesofensine (0.125, 0.25, 0.5, or 1 mg) or placebo tablets were administered once daily for 14 weeks.",
+        "value": "Mexican researchers compared two tesofensine doses against placebo over 24 weeks in adults with obesity.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-18474731"
+          "mex-reg"
         ],
-        "source_excerpt": "Tesofensine (0.125, 0.25, 0.5, or 1 mg) or placebo tablets were administered once daily for 14 weeks.",
-        "drafting": "extractive",
-        "plain": "The 2008 ADVANS trial gave tesofensine or placebo tablets once daily for 14 weeks."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2007: durations stated: 5 years. Two hundred sixty-one subjects with PD < 5 years and not receiving dopaminergic treatment were randomly assigned to daily treatment with NS 2330 at 0.25 mg, 0.5 mg, 1.0 mg, or placebo.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17149725"
-        ],
-        "source_excerpt": "Two hundred sixty-one subjects with PD < 5 years and not receiving dopaminergic treatment were randomly assigned to daily treatment with NS 2330 at 0.25 mg, 0.5 mg, 1.0 mg, or placebo.",
-        "drafting": "extractive",
-        "plain": "A 2007 trial enrolled two hundred sixty-one people who had had Parkinson's disease for under 5 years; the excerpt does not give the treatment length."
-      },
-      {
-        "value": "Human study, humans, n=28, 2010: durations stated: 6 days; 5 days. Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-20000889"
-        ],
-        "source_excerpt": "Overall, 28 subjects received a single oral dose of tesofensine 2 mg; 14 of these subjects were coadministered an oral itraconazole 400 mg loading dose and a 200 mg maintenance dose for 6 days before and 5 days after administration of tesofensine.",
-        "drafting": "extractive",
-        "plain": "In a 2010 interaction study, 14 of 28 volunteers took itraconazole for 6 days before and 5 days after a single 2 mg tesofensine dose."
+        "plain": "Mexican researchers compared two tesofensine doses against placebo over 24 weeks in adults with obesity.",
+        "drafting": "synthesis"
       }
     ],
-    "weight_normalized_doses": [
-      {
-        "value": "Animal study, rats, 2010: weight-normalized doses as published: 2.0 mg/kg; 0.5-3.0 mg/kg; 1.5 mg/kg; 0.3 mg/kg. DIO rats treated with tesofensine (2.0 mg/kg, s.c.) for 16 days showed significantly lower body weights than vehicle-treated DIO rats, being reflected by a marked hypophagic response.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-20200509"
-        ],
-        "source_excerpt": "DIO rats treated with tesofensine (2.0 mg/kg, s.c.) for 16 days showed significantly lower body weights than vehicle-treated DIO rats, being reflected by a marked hypophagic response.",
-        "drafting": "extractive",
-        "plain": "In diet-induced obese rats, tesofensine was injected under the skin at 2.0 mg/kg for 16 days, giving significantly lower body weight than inactive injections."
-      }
-    ],
+    "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere as of the sources available on 2026-09-24. NeuroSearch stopped development after the 2008 phase 2; Saniona later licensed it to Medix, which ran a phase 3 in Mexico (372 patients, 0.25 and 0.5 mg, about 10% weight loss at 24 weeks, by the developer's report) and applied to COFEPRIS. The agency's technical committee gave a favourable non-binding opinion in February 2023, withheld approval in November 2024, and Medix resubmitted the dossier in 2025. A ranking page states it was approved in Mexico in 2023; the developer's own filings say otherwise. Not approved by FDA or EMA and not in development there. The WADA Prohibited List classes it under S6 stimulants, prohibited in competition. Sold online as a supplement, which a 2026 anti-doping paper notes it is not.",
+        "value": "No U.S. tesofensine approval was found in Drugs@FDA. In November 2026 Saniona reported that Medix ended the Mexican and Argentine development programs after Mexico requested another phase 3 study.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "fda-drugs",
+          "cofepris-committee",
+          "saniona-nov2026"
+        ],
+        "plain": "No U.S. tesofensine approval was found in Drugs@FDA. In November 2026 Saniona reported that Medix ended the Mexican and Argentine development programs after Mexico requested another phase 3 study.",
+        "drafting": "synthesis"
       }
     ],
     "evidence_table": [
       {
-        "value": "Randomized controlled trial, humans, 2022: No significant differences in heart rate or blood pressure were observed between groups.",
+        "value": "At 0.5 mg, average loss was 11.3 kg from baseline compared with 2.2 kg on placebo. The Lancet subsequently flagged adverse-event reporting.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-18950853",
+          "lancet-concern"
+        ],
+        "plain": "At 0.5 mg, average loss was 11.3 kg from baseline compared with 2.2 kg on placebo. The Lancet subsequently flagged adverse-event reporting.",
+        "drafting": "synthesis",
+        "fields": {
+          "study": "TIPO-1",
+          "year": "2008",
+          "design": "Randomized controlled trial",
+          "n": 203,
+          "species": "Humans",
+          "dose": "0.25 mg, 0.5 mg or 1.0 mg",
+          "route": "Oral",
+          "duration": "24 weeks",
+          "outcome": "At 0.5 mg, average loss was 11.3 kg from baseline compared with 2.2 kg on placebo. The Lancet subsequently flagged adverse-event reporting."
+        }
+      },
+      {
+        "value": "Investigators reported mean losses of 5.3 kg at 0.25 mg, 8.6 kg at 0.50 mg and 1.9 kg on placebo.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "mex-reg",
+          "mex-phase3-report"
+        ],
+        "plain": "Investigators reported mean losses of 5.3 kg at 0.25 mg, 8.6 kg at 0.50 mg and 1.9 kg on placebo.",
+        "drafting": "synthesis",
+        "fields": {
+          "study": "MEX-TESObesity",
+          "year": "2024",
+          "design": "Randomized controlled trial",
+          "n": 372,
+          "species": "Humans",
+          "dose": "0.25 mg or 0.50 mg",
+          "route": "Oral",
+          "duration": "24 weeks",
+          "outcome": "Investigators reported mean losses of 5.3 kg at 0.25 mg, 8.6 kg at 0.50 mg and 1.9 kg on placebo."
+        }
+      },
+      {
+        "value": "In hypothalamic obesity, the combination produced 6.3 percentage points more mean weight loss than placebo.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-35294397"
         ],
-        "source_excerpt": "No significant differences in heart rate or blood pressure were observed between groups.",
-        "drafting": "extractive",
+        "plain": "In hypothalamic obesity, the combination produced 6.3 percentage points more mean weight loss than placebo.",
+        "drafting": "synthesis",
         "fields": {
-          "study": "Huynh 2022",
+          "study": "Huynh et al.",
           "year": "2022",
           "design": "Randomized controlled trial",
-          "n": null,
+          "n": 21,
           "species": "Humans",
-          "dose": "0.5 mg",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "No significant differences in heart rate or blood pressure were observed between groups."
-        },
-        "plain": "In a 2022 randomized trial in hypothalamic obesity (Huynh), Tesomet (tesofensine with metoprolol) showed no significant differences in heart rate or blood pressure against placebo."
-      },
-      {
-        "value": "Clinical trial, humans, 2011: Meta-analyses support a significant though modest loss in bodyweight with a mean weight difference of 4.7 kg (95% CI 4.1 to 5.3 kg) for rimonabant, 4.2 kg (95% CI 3.6 to 4.8 kg) for sibutramine and 2.9 kg (95% CI 2.5 to 3.2 kg) for orlistat compared to placebo at ≥12 months.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-21197148"
-        ],
-        "source_excerpt": "Meta-analyses support a significant though modest loss in bodyweight with a mean weight difference of 4.7 kg (95% CI 4.1 to 5.3 kg) for rimonabant, 4.2 kg (95% CI 3.6 to 4.8 kg) for sibutramine and 2.9 kg (95% CI 2.5 to 3.2 kg) for orlistat compared to placebo at ≥12 months.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Ioannides-Demos 2011",
-          "year": "2011",
-          "design": "Clinical trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "12 months",
-          "outcome": "Meta-analyses support a significant though modest loss in bodyweight with a mean weight difference of 4.7 kg (95% CI 4.1 to 5.3 kg) for rimonabant, 4.2 kg (95% CI 3.6 to 4.8 kg) for sibutramine and 2.9 kg (95% CI 2.5 to 3.2 kg) for orlistat compared to placebo at ≥12 months."
-        },
-        "plain": "Background: a 2011 review (Ioannides-Demos) reports pooled weight loss vs placebo at 12 months or more of 4.7 kg for rimonabant, 4.2 kg for sibutramine and 2.9 kg for orlistat; no tesofensine figure."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2010: The aim of this analysis was to exemplify the QP-A by eventually predicting the clinical outcome of a proof-of-concept (PoC) trial of tesofensine in AD patients from two small phase IIa trials.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-20077053"
-        ],
-        "source_excerpt": "The aim of this analysis was to exemplify the QP-A by eventually predicting the clinical outcome of a proof-of-concept (PoC) trial of tesofensine in AD patients from two small phase IIa trials.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Lehr 2010",
-          "year": "2010",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "Background: a 2010 modelling paper (Lehr) aimed to predict the outcome of a tesofensine trial in Alzheimer's disease from two small phase 2a trials; the excerpt reports no result."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2009: Treatment with Tesofensine resulted in a mean weight reduction of 4.5, 9.2 and 10.6% higher than that of placebo for 0.25, 0.5 and 1.0 mg, respectively.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-19824222"
-        ],
-        "source_excerpt": "Treatment with Tesofensine resulted in a mean weight reduction of 4.5, 9.2 and 10.6% higher than that of placebo for 0.25, 0.5 and 1.0 mg, respectively.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Nielsen 2009",
-          "year": "2009",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "0.5 mg",
-          "route": "not stated in abstract",
+          "dose": "0.5 mg tesofensine with 50 mg metoprolol",
+          "route": "Oral",
           "duration": "24 weeks",
-          "outcome": "Treatment with Tesofensine resulted in a mean weight reduction of 4.5, 9.2 and 10.6% higher than that of placebo for 0.25, 0.5 and 1.0 mg, respectively."
-        },
-        "plain": "In a 2009 report of a 24-week randomized obesity trial (Nielsen), tesofensine 0.25, 0.5 and 1.0 mg gave mean weight loss 4.5, 9.2 and 10.6% greater than placebo."
+          "outcome": "In hypothalamic obesity, the combination produced 6.3 percentage points more mean weight loss than placebo."
+        }
       },
       {
-        "value": "Randomized controlled trial, humans, 2009: Coadministration of cholestyramine resulted in a predicted 56% withdrawal of meloxicam from the EHC process causing a reduction in the t((1/2)) from approximately 19 hours to approximately 12 hours.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-19705923"
-        ],
-        "source_excerpt": "Coadministration of cholestyramine resulted in a predicted 56% withdrawal of meloxicam from the EHC process causing a reduction in the t((1/2)) from approximately 19 hours to approximately 12 hours.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Lehr 2009",
-          "year": "2009",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "1.2 mg",
-          "route": "intravenous",
-          "duration": "not stated in abstract",
-          "outcome": "Coadministration of cholestyramine resulted in a predicted 56% withdrawal of meloxicam from the EHC process causing a reduction in the t((1/2)) from approximately 19 hours to approximately 12 hours."
-        },
-        "plain": "Background: a 2009 modelling study (Lehr) predicted that cholestyramine would remove 56% of meloxicam, a different drug, from bile recirculation, cutting its half-life from about 19 to about 12 hours."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2008: Tesofensine 0.25 mg, 0.5 mg, and 1.0 mg and diet induced a mean weight loss of 4.5% (0.87), 9.2% (0.91), and 10.6% (0.84), respectively, greater than diet and placebo (p Interpretation Our results suggest that tesofensine 0.5 mg might have the potential to produce a weight loss twice that of currently approved drugs.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-18950853"
-        ],
-        "source_excerpt": "Tesofensine 0.25 mg, 0.5 mg, and 1.0 mg and diet induced a mean weight loss of 4.5% (0.87), 9.2% (0.91), and 10.6% (0.84), respectively, greater than diet and placebo (p Interpretation Our results suggest that tesofensine 0.5 mg might have the potential to produce a weight loss twice that of currently approved drugs.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Astrup 2008",
-          "year": "2008",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "0.25 mg; 0.5 mg",
-          "route": "not stated in abstract",
-          "duration": "6 months",
-          "outcome": "Tesofensine 0.25 mg, 0.5 mg, and 1.0 mg and diet induced a mean weight loss of 4.5% (0.87), 9.2% (0.91), and 10.6% (0.84), respectively, greater than diet and placebo (p Interpretation Our results suggest that tesofensine 0.5 mg might have the potential to produce a weight loss twice that of currently approved drugs."
-        },
-        "plain": "In a 2008 randomized placebo-controlled obesity trial (Astrup), tesofensine 0.25, 0.5 and 1.0 mg with diet gave mean weight loss of 4.5%, 9.2% and 10.6%, greater than diet and placebo."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2008: Gastrointestinal tract and neuropsychiatric adverse events were more frequent with tesofensine than with placebo, especially at the higher dosages.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-18474731"
-        ],
-        "source_excerpt": "Gastrointestinal tract and neuropsychiatric adverse events were more frequent with tesofensine than with placebo, especially at the higher dosages.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Rascol 2008",
-          "year": "2008",
-          "design": "Randomized controlled trial",
-          "n": null,
-          "species": "Humans",
-          "dose": "0.5 mg; 0.25 mg",
-          "route": "not stated in abstract",
-          "duration": "14 weeks",
-          "outcome": "Gastrointestinal tract and neuropsychiatric adverse events were more frequent with tesofensine than with placebo, especially at the higher dosages."
-        },
-        "plain": "In the 2008 ADVANS randomized trial in advanced Parkinson's disease (Rascol), stomach, gut and psychiatric side effects were more frequent with tesofensine than placebo, especially at higher doses."
-      },
-      {
-        "value": "Randomized controlled trial, humans, n=320, 2007: However, simulations performed revealed that only CL(CR) and sex had a significant effect on the steady-state plasma concentration-time profiles.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-17324246"
-        ],
-        "source_excerpt": "However, simulations performed revealed that only CL(CR) and sex had a significant effect on the steady-state plasma concentration-time profiles.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Lehr 2007",
-          "year": "2007",
-          "design": "Randomized controlled trial",
-          "n": 320,
-          "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "oral",
-          "duration": "not stated in abstract",
-          "outcome": "However, simulations performed revealed that only CL(CR) and sex had a significant effect on the steady-state plasma concentration-time profiles."
-        },
-        "plain": "In a 2007 modelling study of 320 people with Alzheimer's disease (Lehr), simulations found only kidney function (creatinine clearance) and sex significantly affected steady tesofensine blood levels."
-      },
-      {
-        "value": "Randomized controlled trial, humans, 2007: At the dosages tested, NS 2330 did not provide significantly greater benefit than placebo.",
+        "value": "Tesofensine did not significantly improve the main symptom score against placebo in early Parkinson’s disease at week 14.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-17149725"
         ],
-        "source_excerpt": "At the dosages tested, NS 2330 did not provide significantly greater benefit than placebo.",
-        "drafting": "extractive",
+        "plain": "Tesofensine did not significantly improve the main symptom score against placebo in early Parkinson’s disease at week 14.",
+        "drafting": "synthesis",
         "fields": {
-          "study": "Hauser 2007",
+          "study": "Hauser et al.",
           "year": "2007",
           "design": "Randomized controlled trial",
-          "n": null,
+          "n": 261,
           "species": "Humans",
-          "dose": "0.25 mg; 0.5 mg",
-          "route": "not stated in abstract",
-          "duration": "5 years",
-          "outcome": "At the dosages tested, NS 2330 did not provide significantly greater benefit than placebo."
-        },
-        "plain": "In a 2007 randomized trial in early Parkinson's disease (Hauser), tesofensine at the doses tested gave no significantly greater benefit than placebo."
+          "dose": "0.25 mg, 0.5 mg or 1.0 mg",
+          "route": "Oral",
+          "duration": "14 weeks",
+          "outcome": "Tesofensine did not significantly improve the main symptom score against placebo in early Parkinson’s disease at week 14."
+        }
       },
       {
-        "value": "Randomized controlled trial, humans, 2004: Moreover, NS 2330 coadministration did not appear to alter dyskinesia severity or the duration of the antiparkinsonian response to levodopa.",
+        "value": "Changes in some Parkinson’s disease scores in advanced disease were modest. The investigators found no consistent dose response.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-15390018"
+          "pmid-18474731"
         ],
-        "source_excerpt": "Moreover, NS 2330 coadministration did not appear to alter dyskinesia severity or the duration of the antiparkinsonian response to levodopa.",
-        "drafting": "extractive",
+        "plain": "Changes in some Parkinson’s disease scores in advanced disease were modest. The investigators found no consistent dose response.",
+        "drafting": "synthesis",
         "fields": {
-          "study": "Bara-Jimenez 2004",
-          "year": "2004",
+          "study": "ADVANS",
+          "year": "2008",
           "design": "Randomized controlled trial",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Moreover, NS 2330 coadministration did not appear to alter dyskinesia severity or the duration of the antiparkinsonian response to levodopa."
-        },
-        "plain": "In a 2004 randomized trial in advanced Parkinson's disease (Bara-Jimenez), adding tesofensine did not appear to change involuntary movements or how long levodopa's effect lasted."
+          "dose": "See study",
+          "route": "Oral",
+          "duration": "14 weeks",
+          "outcome": "Changes in some Parkinson’s disease scores in advanced disease were modest. The investigators found no consistent dose response."
+        }
       },
       {
-        "value": "Human study, humans, 2026: Tesofensine (NS-2330) is a pharmacologically active compound with weight-reducing effects in obese patients.",
-        "evidence_label": "observational-human",
+        "value": "The model estimated half-lives of 234 hours for tesofensine and 374 hours for metabolite M1.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-42320973"
+          "pmid-17324246"
         ],
-        "source_excerpt": "Tesofensine (NS-2330) is a pharmacologically active compound with weight-reducing effects in obese patients.",
-        "drafting": "extractive",
+        "plain": "The model estimated half-lives of 234 hours for tesofensine and 374 hours for metabolite M1.",
+        "drafting": "synthesis",
         "fields": {
-          "study": "Krug 2026",
-          "year": "2026",
-          "design": "Analytical method",
-          "n": null,
+          "study": "Lehr et al.",
+          "year": "2007",
+          "design": "Pharmacokinetic modeling study",
+          "n": 320,
           "species": "Humans",
-          "dose": "483 μg",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Tesofensine (NS-2330) is a pharmacologically active compound with weight-reducing effects in obese patients."
-        },
-        "plain": "Background: a 2026 anti-doping urine study (Krug) describes tesofensine as an active compound with weight-reducing effects in obese patients."
+          "dose": "Multiple doses",
+          "route": "Oral",
+          "duration": "See study",
+          "outcome": "The model estimated half-lives of 234 hours for tesofensine and 374 hours for metabolite M1."
+        }
       },
       {
-        "value": "Human study, humans, 2013: Sibutramine was associated with an increase in major adverse cardiovascular events in the Sibutramine Cardiovascular Outcomes (SCOUT) trial and it was withdrawn from the market in 2010.",
-        "evidence_label": "observational-human",
+        "value": "An intravenous study supplied concentration data for a model of drug movement. It did not evaluate an injection regimen for obesity.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-25114779"
+          "pmid-19705923"
         ],
-        "source_excerpt": "Sibutramine was associated with an increase in major adverse cardiovascular events in the Sibutramine Cardiovascular Outcomes (SCOUT) trial and it was withdrawn from the market in 2010.",
-        "drafting": "extractive",
+        "plain": "An intravenous study supplied concentration data for a model of drug movement. It did not evaluate an injection regimen for obesity.",
+        "drafting": "synthesis",
         "fields": {
-          "study": "Cheung 2013",
-          "year": "2013",
-          "design": "Human study",
-          "n": null,
+          "study": "Lehr et al.",
+          "year": "2009",
+          "design": "Pharmacokinetic study",
+          "n": 21,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "Sibutramine was associated with an increase in major adverse cardiovascular events in the Sibutramine Cardiovascular Outcomes (SCOUT) trial and it was withdrawn from the market in 2010."
-        },
-        "plain": "Background: a 2013 review (Cheung) reports that sibutramine, a different drug, raised major heart events in the SCOUT trial and was withdrawn in 2010; no tesofensine finding."
+          "dose": "One supervised infusion",
+          "route": "Intravenous",
+          "duration": "6 hours",
+          "outcome": "An intravenous study supplied concentration data for a model of drug movement. It did not evaluate an injection regimen for obesity."
+        }
       },
       {
-        "value": "Human study, humans, n=28, 2010: Inhibition resulted in reduced clearances and prolonged elimination half-lives for tesofensine and itraconazole: using NCA, the actual study revealed an approximately 9% increase in exposure for the timeframe of the coadministration with itraconazole (the area under the plasma concentration-time curve (AUC) from 0 to 144 hours [AUC(144h)]), and the impact on exposure estimated to infinity (AUC(infinity)) was approximately 26%.",
-        "evidence_label": "observational-human",
+        "value": "Itraconazole slowed clearance of tesofensine. The study did not test other combinations.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-20000889"
         ],
-        "source_excerpt": "Inhibition resulted in reduced clearances and prolonged elimination half-lives for tesofensine and itraconazole: using NCA, the actual study revealed an approximately 9% increase in exposure for the timeframe of the coadministration with itraconazole (the area under the plasma concentration-time curve (AUC) from 0 to 144 hours [AUC(144h)]), and the impact on exposure estimated to infinity (AUC(infinity)) was approximately 26%.",
-        "drafting": "extractive",
+        "plain": "Itraconazole slowed clearance of tesofensine. The study did not test other combinations.",
+        "drafting": "synthesis",
         "fields": {
-          "study": "Lehr 2010",
+          "study": "Lehr et al.",
           "year": "2010",
-          "design": "Human study",
+          "design": "Drug interaction study",
           "n": 28,
           "species": "Humans",
-          "dose": "2 mg",
-          "route": "oral",
-          "duration": "6 days; 5 days",
-          "outcome": "Inhibition resulted in reduced clearances and prolonged elimination half-lives for tesofensine and itraconazole: using NCA, the actual study revealed an approximately 9% increase in exposure for the timeframe of the coadministration with itraconazole (the area under the plasma concentration-time curve (AUC) from 0 to 144 hours [AUC(144h)]), and the impact on exposure estimated to infinity (AUC(infinity)) was approximately 26%."
-        },
-        "plain": "In a 2010 study of 28 volunteers (Lehr), itraconazole slowed tesofensine clearance, raising exposure by about 9% over 144 hours and an estimated 26% overall."
+          "dose": "Single tesofensine dose",
+          "route": "Oral",
+          "duration": "Single dose",
+          "outcome": "Itraconazole slowed clearance of tesofensine. The study did not test other combinations."
+        }
       },
       {
-        "value": "Animal study, rats, 2025: However, in contrast, female rats demonstrated greater and more homogenous weight loss than males following the administration of diethylpropion and tesofensine.",
-        "evidence_label": "animal-preclinical",
+        "value": "The researchers used one measured capsule dose to identify urine metabolites. The experiment did not test repeat dosing.",
+        "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-40554466"
+          "pmid-42320973"
         ],
-        "source_excerpt": "However, in contrast, female rats demonstrated greater and more homogenous weight loss than males following the administration of diethylpropion and tesofensine.",
-        "drafting": "extractive",
+        "plain": "The researchers used one measured capsule dose to identify urine metabolites. The experiment did not test repeat dosing.",
+        "drafting": "synthesis",
         "fields": {
-          "study": "Lopez 2025",
-          "year": "2025",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "However, in contrast, female rats demonstrated greater and more homogenous weight loss than males following the administration of diethylpropion and tesofensine."
-        },
-        "plain": "In rats (Lopez, 2025), females lost more weight, and more evenly, than males after diethylpropion and tesofensine."
-      },
-      {
-        "value": "Animal study, rats, mice, 2024: We found that tesofensine induces a greater weight loss in obese rats than lean rats, while differentially modulating the neuronal ensembles and population activity in LH.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-38656972"
-        ],
-        "source_excerpt": "We found that tesofensine induces a greater weight loss in obese rats than lean rats, while differentially modulating the neuronal ensembles and population activity in LH.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Perez 2024",
-          "year": "2024",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats, Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "We found that tesofensine induces a greater weight loss in obese rats than lean rats, while differentially modulating the neuronal ensembles and population activity in LH."
-        },
-        "plain": "In rats (Perez, 2024), tesofensine caused more weight loss in obese than lean rats and changed activity of nerve cells in the lateral hypothalamus, a brain appetite area."
-      },
-      {
-        "value": "Animal study, rats, 2010: DIO rats treated with tesofensine (2.0 mg/kg, s.c.) for 16 days showed significantly lower body weights than vehicle-treated DIO rats, being reflected by a marked hypophagic response.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-20200509"
-        ],
-        "source_excerpt": "DIO rats treated with tesofensine (2.0 mg/kg, s.c.) for 16 days showed significantly lower body weights than vehicle-treated DIO rats, being reflected by a marked hypophagic response.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Axel 2010",
-          "year": "2010",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "2.0 mg/kg; 0.5-3.0 mg/kg",
-          "route": "subcutaneous",
-          "duration": "16 days",
-          "outcome": "DIO rats treated with tesofensine (2.0 mg/kg, s.c.) for 16 days showed significantly lower body weights than vehicle-treated DIO rats, being reflected by a marked hypophagic response."
-        },
-        "plain": "In diet-induced obese rats (Axel, 2010), tesofensine 2.0 mg/kg under the skin for 16 days gave significantly lower body weight than inactive injections, through markedly reduced eating."
-      },
-      {
-        "value": "Animal study, mice, n=228, 2008: EC(50) values of M1, as an inhibitor of the dopamine transporter, were 4-5-fold higher than those for tesofensine in mice.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-17982477"
-        ],
-        "source_excerpt": "EC(50) values of M1, as an inhibitor of the dopamine transporter, were 4-5-fold higher than those for tesofensine in mice.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Lehr 2008",
-          "year": "2008",
-          "design": "Animal study",
-          "n": 228,
-          "species": "Mice",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "EC(50) values of M1, as an inhibitor of the dopamine transporter, were 4-5-fold higher than those for tesofensine in mice."
-        },
-        "plain": "In mice (Lehr), the metabolite M1 needed 4-5-fold higher concentrations than tesofensine to block the dopamine transporter."
-      },
-      {
-        "value": "Animal study, rats, 2007: We find that chronic, but not sub-chronic treatment with Tesofensine increases BDNF mRNA in the CA3 region of the hippocampus (35%), and Arc mRNA in the CA1 of the hippocampus (65%).",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-17112503"
-        ],
-        "source_excerpt": "We find that chronic, but not sub-chronic treatment with Tesofensine increases BDNF mRNA in the CA3 region of the hippocampus (35%), and Arc mRNA in the CA1 of the hippocampus (65%).",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Larsen 2007",
-          "year": "2007",
-          "design": "Animal study",
-          "n": null,
-          "species": "Rats",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "5 days; 14 days",
-          "outcome": "We find that chronic, but not sub-chronic treatment with Tesofensine increases BDNF mRNA in the CA3 region of the hippocampus (35%), and Arc mRNA in the CA1 of the hippocampus (65%)."
-        },
-        "plain": "In rats (Larsen, 2007), long-term but not shorter tesofensine treatment raised BDNF mRNA (a nerve growth signal) by 35% and Arc mRNA by 65% in hippocampus regions."
-      },
-      {
-        "value": "In vitro study, humans, 2025: Tesofensine and dasotraline stabilize DAT in an outward-facing conformation, while centanafadine, ansofaxine, and nefazodone capture the inward-facing conformation.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-41392177"
-        ],
-        "source_excerpt": "Tesofensine and dasotraline stabilize DAT in an outward-facing conformation, while centanafadine, ansofaxine, and nefazodone capture the inward-facing conformation.",
-        "drafting": "extractive",
-        "fields": {
-          "study": "Li 2025",
-          "year": "2025",
-          "design": "In vitro study",
-          "n": null,
+          "study": "Retail-capsule metabolism study",
+          "year": "2026",
+          "design": "Pharmacokinetic study",
+          "n": 6,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "see source"
-        },
-        "plain": "In a 2025 lab protein-structure study (Li), tesofensine and dasotraline held the dopamine transporter in an outward-facing shape, unlike centanafadine, ansofaxine and nefazodone."
+          "dose": "483 μg in tested capsule",
+          "route": "Oral",
+          "duration": "Single dose",
+          "outcome": "The researchers used one measured capsule dose to identify urine metabolites. The experiment did not test repeat dosing."
+        }
       }
     ],
     "mechanism": [
       {
-        "value": "Tesofensine is a small synthetic molecule from the phenyltropane family, not a peptide: it has no amino acids, is taken as a tablet, is absorbed through the gut and lasts about ten days in the body, none of which is true of the injectable peptides it is sold beside. The 'tesofensine peptide' label on vendor pages is a category error that tells the buyer nothing about what is in the capsule.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "It blocks the transporters that recycle serotonin, noradrenaline and dopamine back into neurons, so all three stay longer in the synapse; that is the triple reuptake inhibition in its class name, shared in part with sibutramine (noradrenaline and serotonin) and bupropion (noradrenaline and dopamine). Its active metabolite M1 does the same and lasts longer. In rats, the appetite effect runs through dopamine D1 and noradrenaline alpha-1 receptors and, in a 2024 study, through silencing of GABA-releasing neurons in the lateral hypothalamus, the circuit that drives feeding.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "The consequence of the same pharmacology is the safety profile: more noradrenaline means a faster heart and, at higher doses, higher blood pressure, plus dry mouth and insomnia; more dopamine and serotonin in the wrong people means agitation and mood effects, which is why psychiatric history was an exclusion. Its ten-day half-life means every effect, wanted or not, builds over four to six weeks and takes as long to leave.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "value": "Tesofensine is a small molecule that inhibits the reuptake of dopamine, norepinephrine and serotonin.",
+        "evidence_label": "mechanistic-in-vitro",
+        "source_ids": [
+          "pmid-41392177",
+          "pmid-17149725"
+        ],
+        "plain": "Tesofensine is a small molecule that inhibits the reuptake of dopamine, norepinephrine and serotonin.",
+        "drafting": "synthesis"
       }
     ],
-    "reported_use": [
-      {
-        "value": "Tesofensine circulates as an oral weight-loss aid, sold as capsules or tablets at 0.25 to 0.5 mg on Amazon and vendor sites under 'peptide' and 'supplement' labels, and discussed on a dedicated subreddit. Reports describe strong appetite suppression within days, insomnia, dry mouth, a racing heart in some, and irritability; several describe a plateau after two or three months and a slow return of appetite after stopping, which fits a ten-day half-life. None of this comes from a study of those products, whose content is unverified; the trial doses are in the table above and are the same numbers the vendors print.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      }
-    ]
+    "reported_use": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-14",
@@ -1031,9 +519,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "The 372-patient Mexican phase 3 is unpublished; its safety data, including heart rate and blood pressure at 0.25 and 0.5 mg, exist only in the developer's summary.",
-    "No cardiovascular outcomes trial of tesofensine exists, and no trial has followed anyone beyond 24 weeks.",
-    "The COFEPRIS decision documents are not in the ledger; the regulatory timeline is from the developer's releases."
+    "How would tesofensine affect cardiovascular outcomes over several years?",
+    "How accurately were adverse events captured in the Danish obesity trial?",
+    "Is there independently verified in-use stability for a specific finished retail capsule?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -1041,215 +529,265 @@
   },
   "faq": [
     {
-      "question": "Is tesofensine a peptide?",
-      "answer": "No. It is a small synthetic molecule of the phenyltropane family, taken as a tablet, with no amino acids in it. Vendors list it beside peptides and label it one; the label describes the shop, not the drug."
+      "question": "Is tesofensine FDA-approved?",
+      "answer": "No. The FDA lists no approved tesofensine product. It granted orphan designation to Tesomet for hypothalamic obesity. Its record says the combination lacks approval for that indication. {{cite:fda-drugs}} {{cite:tesomet-orphan}}"
     },
     {
-      "question": "How much weight do people lose on tesofensine?",
-      "answer": "In the one published obesity trial, 203 adults on diet lost 4.5%, 9.2% and 10.6% of body weight at 0.25, 0.5 and 1.0 mg daily over 24 weeks, against 2.0% on placebo. The developer reports about 10% at 24 weeks in its unpublished 372-patient Mexican phase 3 at 0.25 and 0.5 mg."
+      "question": "What does a 0.5 mg tesofensine result mean?",
+      "answer": "It identifies a group in a study. Average weight loss from baseline at 24 weeks was 11.3 kg vs 2.2 kg with placebo in Denmark, and 8.6 kg vs 1.9 kg with placebo in Mexico. {{cite:pmid-18950853}} {{cite:mex-reg}}"
     },
     {
-      "question": "Is tesofensine approved anywhere?",
-      "answer": "Not as of the sources available on 2026-09-24. Mexico's COFEPRIS gave a favourable non-binding opinion in February 2023, withheld approval in November 2024, and received a resubmitted dossier in 2025. It is not approved by FDA or EMA. A ranking page's claim of a 2023 Mexican approval is contradicted by the developer's own filings."
+      "question": "Does tesofensine cause insomnia?",
+      "answer": "Insomnia was among the more frequent symptoms in the Danish tablet trial. Under-reporting of its adverse events limits estimates of how often symptoms occurred. {{cite:pmid-18950853}} {{cite:tipo1-letter}}"
     },
     {
-      "question": "What are the side effects of tesofensine?",
-      "answer": "In the Tesomet trial: sleep disturbance in 50% versus 13% on placebo, dry mouth 43% versus 0%, headache 36% versus 0%, and one serious worsening of anxiety. In the phase 2, heart rate rose by up to about 8 beats a minute and blood pressure by 1 to 3 mmHg at the lower doses and more at 1.0 mg. Parkinson's trials saw more gastrointestinal and psychiatric events at higher doses."
+      "question": "Is Obexol another name for tesofensine?",
+      "answer": "Chile’s regulator identifies Obexol 37.5 mg as phentermine hydrochloride. Check the active ingredient and jurisdiction printed on the exact product. {{cite:isp-obexol}}"
     },
     {
-      "question": "Does tesofensine raise heart rate?",
-      "answer": "Yes, in the phase 2 obesity trial, by up to about 8 beats a minute at the doses carried into phase 3, and blood pressure rose at 1.0 mg. The Tesomet combination adds the beta-blocker metoprolol specifically to cancel this, and in its trial heart rate and blood pressure did not change."
+      "question": "How long does it take to feel tesofensine?",
+      "answer": "A Danish substudy measured greater fullness and related appetite changes at week 12. That measurement cannot tell you the day a particular person first notices a change. {{cite:gilbert-extension}}"
     },
     {
-      "question": "What is the half-life of tesofensine?",
-      "answer": "About ten days: 234 hours for the drug and 374 hours for its active metabolite M1 in population modelling, with recirculation through the bile. Levels take four to six weeks to plateau and as long to clear."
+      "question": "Can I buy prescribed tesofensine for weight loss in the U.S., and what does it cost?",
+      "answer": "There is no FDA-approved tesofensine product with a U.S. prescription price or labeled weight-loss regimen. Research seller prices cannot establish an equivalent monthly treatment cost. {{cite:fda-drugs}}"
     },
     {
-      "question": "Why did tesofensine fail in Parkinson's disease?",
-      "answer": "In 261 early patients, none of three doses improved the Parkinson's rating scale over 14 weeks. In advanced patients with fluctuations, 0.5 and 0.25 mg gave modest gains without a dose-response while adverse events rose with dose. Development in Parkinson's and Alzheimer's stopped; the weight loss seen in those patients became the new target."
-    },
-    {
-      "question": "How does tesofensine compare with semaglutide?",
-      "answer": "On weight, tesofensine's 24-week phase 2 result (about 9 to 10% placebo-adjusted) approaches what GLP-1 drugs achieve over a similar period, which is why it attracts interest as an oral option. On evidence, they are not comparable: semaglutide has cardiovascular outcome trials showing benefit; tesofensine has a heart-rate signal and no outcomes trial. No study has compared them directly."
-    },
-    {
-      "question": "Is tesofensine similar to sibutramine?",
-      "answer": "Closely. Both block noradrenaline and serotonin reuptake (tesofensine adds dopamine), both suppress appetite, both raise heart rate. Sibutramine was withdrawn in 2010 after the SCOUT trial found more cardiovascular events; tesofensine has never been tested in such a trial."
-    },
-    {
-      "question": "Is tesofensine banned in sport?",
-      "answer": "Yes, in competition: WADA classes it under S6 stimulants. Its ten-day half-life means a dose taken weeks before an event can still test positive."
-    },
-    {
-      "question": "Can tesofensine be injected?",
-      "answer": "It was infused intravenously only in pharmacokinetic studies of healthy volunteers. Every efficacy trial used tablets, and it is a tablet drug; 'injectable tesofensine' has no study behind it and no reason to exist."
-    },
-    {
-      "question": "What is Obexol?",
-      "answer": "A brand name that appears in searches alongside tesofensine and in connection with the Mexican application. The developer's public pipeline page names Tesomet (the metoprolol combination) and describes the monotherapy without a brand; no approved product under any name is documented in the sources available."
+      "question": "Is tesofensine similar to phentermine?",
+      "answer": "Both are discussed as appetite suppressants. They contain different active molecules, and phentermine product instructions cannot be transferred to tesofensine. {{cite:pmid-17149725}} {{cite:isp-obexol}}"
     }
   ],
   "sources": [
     {
-      "id": "pmid-42320973",
-      "title": "Investigations Into the Metabolism and Elimination of Tesofensine in Human Urine.",
-      "url": "https://europepmc.org/article/MED/42320973",
-      "published": "2026-06-19",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-41392177",
-      "title": "Structural basis for pharmacotherapeutic action of triple reuptake inhibitors.",
-      "url": "https://europepmc.org/article/MED/41392177",
-      "published": "2025-12-14",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-40554466",
-      "title": "Sex-specific effects of appetite suppressants on stereotypy in rats.",
-      "url": "https://europepmc.org/article/MED/40554466",
-      "published": "2025-06-24",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-38656972",
-      "title": "Tesofensine, a novel antiobesity drug, silences GABAergic hypothalamic neurons.",
-      "url": "https://europepmc.org/article/MED/38656972",
-      "published": "2024-04-24",
+      "id": "pmid-18950853",
+      "title": "Effect of tesofensine on bodyweight loss, body composition, and quality of life in obese patients: a randomised, double-blind, placebo-controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18950853/",
+      "published": "2008-10-22",
       "kind": "peer-reviewed"
     },
     {
       "id": "pmid-35294397",
       "title": "Randomized controlled trial of Tesomet for weight loss in hypothalamic obesity.",
-      "url": "https://europepmc.org/article/MED/35294397",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9175551/",
       "published": "2022-05-09",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-30014268",
-      "title": "Centrally Acting Agents for Obesity: Past, Present, and Future.",
-      "url": "https://europepmc.org/article/MED/30014268",
-      "published": "2018-07-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-29504049",
-      "title": "Future Pharmacotherapy for Obesity: New Anti-obesity Drugs on the Horizon.",
-      "url": "https://europepmc.org/article/MED/29504049",
-      "published": "2018-06-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-25114779",
-      "title": "Safety of antiobesity drugs.",
-      "url": "https://europepmc.org/article/MED/25114779",
-      "published": "2013-08-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-22439841",
-      "title": "Anti-obesity drugs: a review about their effects and their safety.",
-      "url": "https://europepmc.org/article/MED/22439841",
-      "published": "2012-03-23",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-21197148",
-      "title": "Pharmacotherapies for obesity: past, current, and future therapies.",
-      "url": "https://europepmc.org/article/MED/21197148",
-      "published": "2010-12-12",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-20234354",
-      "title": "Pharmacological management of appetite expression in obesity.",
-      "url": "https://europepmc.org/article/MED/20234354",
-      "published": "2010-03-16",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-20200509",
-      "title": "Tesofensine, a novel triple monoamine reuptake inhibitor, induces appetite suppression by indirect stimulation of alpha1 adrenoceptor and dopamine D1 receptor pathways in the diet-induced obese rat.",
-      "url": "https://europepmc.org/article/MED/20200509",
-      "published": "2010-03-03",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-20077053",
-      "title": "Quantitative pharmacology approach in Alzheimer's disease: efficacy modeling of early clinical data to predict clinical outcome of tesofensine.",
-      "url": "https://europepmc.org/article/MED/20077053",
-      "published": "2010-01-15",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-20000889",
-      "title": "Semi-mechanistic population pharmacokinetic drug-drug interaction modelling of a long half-life substrate and itraconazole.",
-      "url": "https://europepmc.org/article/MED/20000889",
-      "published": "2010-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-19824222",
-      "title": "[The effect of tesofensine on body weight and body composition in obese subjects--secondary publication].",
-      "url": "https://europepmc.org/article/MED/19824222",
-      "published": "2009-10-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-19705923",
-      "title": "A quantitative enterohepatic circulation model: development and evaluation with tesofensine and meloxicam.",
-      "url": "https://europepmc.org/article/MED/19705923",
-      "published": "2009-01-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-18950853",
-      "title": "Effect of tesofensine on bodyweight loss, body composition, and quality of life in obese patients: a randomised, double-blind, placebo-controlled trial.",
-      "url": "https://europepmc.org/article/MED/18950853",
-      "published": "2008-10-22",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-18474731",
-      "title": "Tesofensine (NS 2330), a monoamine reuptake inhibitor, in patients with advanced Parkinson disease and motor fluctuations: the ADVANS Study.",
-      "url": "https://europepmc.org/article/MED/18474731",
-      "published": "2008-05-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-17982477",
-      "title": "Contribution of the active metabolite M1 to the pharmacological activity of tesofensine in vivo: a pharmacokinetic-pharmacodynamic modelling approach.",
-      "url": "https://europepmc.org/article/MED/17982477",
-      "published": "2007-11-05",
       "kind": "peer-reviewed"
     },
     {
       "id": "pmid-17324246",
       "title": "Population pharmacokinetic modelling of NS2330 (tesofensine) and its major metabolite in patients with Alzheimer's disease.",
-      "url": "https://europepmc.org/article/MED/17324246",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17324246/",
       "published": "2007-02-23",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-20000889",
+      "title": "Semi-mechanistic population pharmacokinetic drug-drug interaction modelling of a long half-life substrate and itraconazole.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20000889/",
+      "published": "2010-01-01",
       "kind": "peer-reviewed"
     },
     {
       "id": "pmid-17149725",
       "title": "Randomized trial of the triple monoamine reuptake inhibitor NS 2330 (tesofensine) in early Parkinson's disease.",
-      "url": "https://europepmc.org/article/MED/17149725",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17149725/",
       "published": "2007-02-01",
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-17112503",
-      "title": "Expression of brain derived neurotrophic factor, activity-regulated cytoskeleton protein mRNA, and enhancement of adult hippocampal neurogenesis in rats after sub-chronic and chronic treatment with the triple monoamine re-uptake inhibitor tesofensine.",
-      "url": "https://europepmc.org/article/MED/17112503",
-      "published": "2006-10-19",
+      "id": "pmid-18474731",
+      "title": "Tesofensine (NS 2330), a monoamine reuptake inhibitor, in patients with advanced Parkinson disease and motor fluctuations: the ADVANS Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18474731/",
+      "published": "2008-05-01",
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-15390018",
-      "title": "Effect of monoamine reuptake inhibitor NS 2330 in advanced Parkinson's disease.",
-      "url": "https://europepmc.org/article/MED/15390018",
-      "published": "2004-10-01",
+      "id": "pmid-19705923",
+      "title": "A quantitative enterohepatic circulation model: development and evaluation with tesofensine and meloxicam.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19705923/",
+      "published": "2009-01-01",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-41392177",
+      "title": "Structural basis for pharmacotherapeutic action of triple reuptake inhibitors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41392177/",
+      "published": "2025-12-14",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "tipo1-registry",
+      "title": "ClinicalTrials.gov · TIPO-1 obesity trial (NCT00394667)",
+      "url": "https://clinicaltrials.gov/study/NCT00394667",
+      "published": "2006-11-01",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "lancet-concern",
+      "title": "The Lancet · Expression of concern about tesofensine obesity trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23561987/",
+      "published": "2013-04-06",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "tipo1-letter",
+      "title": "Astrup and colleagues · Under-reporting of adverse effects of tesofensine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23849924/",
+      "published": "2013-07-13",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "tipo1-inspection",
+      "title": "NeuroSearch · Findings from Danish inspection of the TIPO-1 study",
+      "url": "https://www.globenewswire.com/Attachment/DownloadAttachment?articleid=268316&fileId=2444&filename=Fonds.16-12+-+Tipo-1+study+inspection+-+uk.pdf&filetype=3&islogo=0",
+      "published": "2012-06-22",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "fda-drugs",
+      "title": "Drugs@FDA · Search for tesofensine and tesofensine citrate, accessed December 11, 2026",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "published": "2026-12-11",
+      "kind": "regulatory"
+    },
+    {
+      "id": "cofepris-committee",
+      "title": "COFEPRIS · 2023 New Molecules Committee meeting results, February 23 entry",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/879997/Resultados_Sesiones_CMN_2023.pdf#page=1",
+      "published": "2023-02-23",
+      "kind": "regulatory"
+    },
+    {
+      "id": "saniona-nov2026",
+      "title": "Saniona · Update on tesofensine collaboration and pipeline",
+      "url": "https://storage.mfn.se/a3f434be-09a1-419e-af73-1197936d86d6/saniona-provides-update-on-tesofensine-collaboration-and-its-pipeline.pdf",
+      "published": "2026-11-23",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "isp-obexol",
+      "title": "Instituto de Salud Pública de Chile · Obexol registration F-22022/25 (consulted December 11, 2026)",
+      "url": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-22022%2F25",
+      "published": "2026-12-11",
+      "kind": "regulatory"
+    },
+    {
+      "id": "wada-2026",
+      "title": "World Anti-Doping Agency · 2026 Prohibited List, S6.B stimulants, p. 16",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=16",
+      "published": "2026-01-01",
+      "kind": "regulatory"
+    },
+    {
+      "id": "tm005-protocol",
+      "title": "Saniona TM005 protocol · Investigational tablets, packaging and storage, §§4.2 and 4.7–4.9",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/75/NCT03845075/Prot_000.pdf#page=45",
+      "published": "2019-12-10",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "tm004-protocol",
+      "title": "Saniona TM004 protocol · Summary of the TIPO-4 extension, §1.2.1",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/19/NCT03488719/Prot_000.pdf#page=33",
+      "published": "2018-06-14",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "tablet-stability-patent",
+      "title": "Saniona · Tesofensine compositions, U.S. patent 9949964B2, stability results and Tables 5–9",
+      "url": "https://patents.google.com/patent/US9949964B2/en",
+      "published": "2018-04-24",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "gilbert-extension",
+      "title": "Gilbert et al. · The effect of tesofensine on appetite sensations",
+      "url": "https://doi.org/10.1038/oby.2011.197",
+      "published": "2011-06-30",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "wegovy-fda",
+      "title": "FDA · Wegovy injection, application 215256 (consulted December 11, 2026)",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215256",
+      "published": "2026-12-11",
+      "kind": "regulatory"
+    },
+    {
+      "id": "zepbound-fda",
+      "title": "FDA · Zepbound injection, application 217806 (consulted December 11, 2026)",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217806",
+      "published": "2026-12-11",
+      "kind": "regulatory"
+    },
+    {
+      "id": "poison-help",
+      "title": "U.S. Health Resources and Services Administration · Poison Help first steps (consulted December 11, 2026)",
+      "url": "https://poisonhelp.hrsa.gov/what-you-can-do",
+      "published": "2026-12-11",
+      "kind": "other"
+    },
+    {
+      "id": "fda-cgmp",
+      "title": "Electronic Code of Federal Regulations · 21 CFR 211.165 and 211.167, testing and special testing requirements (consulted December 11, 2026)",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/subpart-I",
+      "published": "2026-12-11",
+      "kind": "regulatory"
+    },
+    {
+      "id": "mex-reg",
+      "title": "MEX-TESObesity · Investigator-posted phase 3 results, UMIN000054277",
+      "url": "https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000061771",
+      "published": "2024-05-01",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "tesomet-orphan",
+      "title": "FDA · Tesofensine/metoprolol orphan designation for hypothalamic obesity",
+      "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=804220",
+      "published": "2021-07-21",
+      "kind": "regulatory"
+    },
+    {
+      "id": "cayman-item",
+      "title": "Cayman Chemical · Product information for research material 35224",
+      "url": "https://cdn.caymanchem.com/cdn/insert/35224.pdf",
+      "published": "2022-12-12",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "retail-pill-2025",
+      "title": "u/nicoledjs · Firsthand account about oral pills in r/ADPKD",
+      "url": "https://www.reddit.com/r/ADPKD/comments/1j4p5d8/comment/mmk3i3p/",
+      "published": "2025-04-11",
+      "kind": "community"
+    },
+    {
+      "id": "pmid-42320973",
+      "title": "Investigations Into the Metabolism and Elimination of Tesofensine in Human Urine.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13532915/",
+      "published": "2026-06-19",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "mex-protocol",
+      "title": "COFEPRIS · Mexican clinical-trial registration and outcomes for 1637/E/MDX (consulted December 11, 2026)",
+      "url": "https://siipris03.cofepris.gob.mx/Resoluciones/Consultas/ConWebRegEnsayosClinicosDetalle.asp?idsolicitud=3449",
+      "published": "2026-12-11",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "mex-phase3-report",
+      "title": "Saniona · Oral once-daily arms in the Phase 3 obesity registration trial, p. 1",
+      "published": "2018-12-17",
+      "url": "https://attachment.news.eu.nasdaq.com/ab13f7e92847bc7b83dbc0c4f82983e62",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "fda-compounding",
+      "title": "FDA · Compounding and the FDA: Questions and Answers (consulted December 11, 2026)",
+      "published": "2026-12-11",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
+      "kind": "regulatory"
     }
   ],
   "related": [],
@@ -1345,51 +883,165 @@
     {
       "date": "2026-11-30",
       "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available."
+    },
+    {
+      "date": "2026-12-11",
+      "change": "Refreshed the oral obesity trials, approval, safety, study doses and product-specific stability. Corrected the safety denominators, patent attribution, source dates and community reporting context after audit. Current revision awaits editorial review."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "Tesofensine in two minutes",
-      "html": "<p><strong>What it is.</strong> A small-molecule tablet drug from Denmark that blocks the reuptake of serotonin, noradrenaline and dopamine. Not a peptide, whatever the capsule label says. Developed for Alzheimer's and Parkinson's disease, where it failed; repurposed for obesity when trial patients lost weight.{{cite:pmid-17149725}}{{cite:pmid-20077053}}</p><p><strong>What the research actually shows.</strong> 63 indexed publications. One 24-week phase 2 trial in 203 obese adults: 9.2% weight loss at 0.5 mg and 10.6% at 1.0 mg against 2.0% on placebo, the largest oral result of its era.{{cite:pmid-18950853}} Three Parkinson's trials with no useful benefit.{{cite:pmid-17149725}}{{cite:pmid-18474731}}{{cite:pmid-15390018}} One 24-week trial of the metoprolol combination in 21 people with hypothalamic obesity.{{cite:pmid-35294397}} A 372-patient phase 3 in Mexico reported by the developer at about 10% and not yet published.</p><p><strong>The catch.</strong> Heart rate up to about 8 beats a minute, blood pressure up at 1.0 mg, insomnia in half of those treated, dry mouth in four in ten.{{cite:pmid-18950853}}{{cite:pmid-35294397}} Its class-mate sibutramine was withdrawn for cardiovascular harm{{cite:pmid-25114779}}; no outcomes trial of tesofensine exists.</p><p><strong>Status.</strong> Approved nowhere. A Mexican application received a favourable opinion in 2023, was withheld in November 2024 and was resubmitted in 2025. Prohibited in competition by WADA as a stimulant.{{cite:pmid-42320973}}</p><p><strong>Where the evidence is thinnest.</strong> Anything beyond 24 weeks, cardiovascular outcomes, and the capsules people buy, whose content nobody has tested.</p>"
+      "heading": "Tesofensine at a glance",
+      "lede": "Tesofensine is a small molecule studied as a once-daily weight-loss tablet. In a 24-week Mexican trial, adults on 0.50 mg lost an average of 8.6 kg, compared with 1.9 kg on placebo. The United States has no FDA-approved tesofensine product. {{cite:mex-reg}} {{cite:fda-drugs}}",
+      "html": "<ul><li><strong>Heart rate and sleep.</strong> A Danish trial found a faster pulse at 0.5 mg. Its side-effect reporting later drew a journal warning. {{cite:pmid-18950853}} {{cite:lancet-concern}}</li><li><strong>Dose.</strong> Three groups in the Danish trial started at different doses. The chart shows each group’s assignment. {{cite:tipo1-registry}}</li><li><strong>Mexico.</strong> In November 2026 the developer reported that the regulator requested another trial and its partner ended development. {{cite:saniona-nov2026}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "trials",
-      "heading": "Trial by trial: what tesofensine did, and where it failed",
-      "lede": "Every human study in the ledger. The Parkinson's rows are where the drug came from; the obesity row is why anyone still talks about it.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Human studies of tesofensine in the ledger.</caption><thead><tr><th scope=\"col\">Trial</th><th scope=\"col\">Participants</th><th scope=\"col\">Dose and duration</th><th scope=\"col\">Primary endpoint</th><th scope=\"col\">Result</th></tr></thead><tbody><tr><td>Astrup 2008 (Lancet phase 2)</td><td>203 obese adults, five Danish centres</td><td>0.25, 0.5 or 1.0 mg oral daily with diet, 24 weeks</td><td>Body weight</td><td><strong>4.5%, 9.2%, 10.6%</strong> loss vs 2.0% placebo; 79% completed; heart rate and blood pressure rose (full text){{cite:pmid-18950853}}</td></tr><tr><td>Nielsen 2009</td><td>Same trial, Danish secondary publication</td><td>As above</td><td>Body weight and composition</td><td>Same figures; authors call for phase 3 confirmation of safety{{cite:pmid-19824222}}</td></tr><tr><td>Huynh 2022 (Tesomet)</td><td>21 adults with hypothalamic obesity</td><td>0.5 mg + metoprolol 50 mg daily, 24 weeks</td><td>Safety</td><td>Weight reduced vs placebo; no heart-rate or blood-pressure change; sleep disturbance 50%, dry mouth 43%, headache 36%; one anxiety SAE{{cite:pmid-35294397}}</td></tr><tr><td>Hauser 2007</td><td>261 early Parkinson's patients</td><td>0.25, 0.5 or 1.0 mg daily, 14 weeks</td><td>UPDRS score</td><td><strong>No significant benefit</strong> at any dose{{cite:pmid-17149725}}</td></tr><tr><td>Rascol 2008 (ADVANS)</td><td>Advanced Parkinson's with motor fluctuations</td><td>0.125 to 1 mg daily, 14 weeks</td><td>UPDRS and off time</td><td>Modest gains at 0.5 and 0.25 mg without dose-response; GI and psychiatric events more frequent at higher doses{{cite:pmid-18474731}}</td></tr><tr><td>Bara-Jimenez 2004</td><td>9 advanced Parkinson's patients</td><td>Single dose, with and without levodopa</td><td>Parkinsonian scores</td><td>No change; well tolerated{{cite:pmid-15390018}}</td></tr><tr><td>Lehr 2010 (Alzheimer's modelling)</td><td>62 mild Alzheimer's patients in two 4-week trials</td><td>Not stated in the abstract</td><td>Cognition (modelled)</td><td>Model predicted the proof-of-concept outcome; development in Alzheimer's ended{{cite:pmid-20077053}}</td></tr><tr><td>Lehr 2007 (population PK)</td><td>320 Alzheimer's patients</td><td>Multiple oral doses</td><td>Pharmacokinetics</td><td><strong>Half-lives 234 h and 374 h</strong> (drug and metabolite); weight, sex, kidney function, BMI and age influence exposure{{cite:pmid-17324246}}</td></tr><tr><td>Lehr 2009 (enterohepatic model)</td><td>21 healthy volunteers</td><td>Single 6-hour infusion, 0.3 to 1.2 mg</td><td>Pharmacokinetics</td><td>Multiple plasma peaks explained by bile recirculation{{cite:pmid-19705923}}</td></tr><tr><td>Lehr 2010 (itraconazole)</td><td>28 healthy volunteers</td><td>Single 2 mg oral dose, half with itraconazole</td><td>Drug interaction</td><td>About 9% higher exposure with the CYP3A4 inhibitor{{cite:pmid-20000889}}</td></tr><tr><td>Krug 2026</td><td>Anti-doping urine study</td><td>483 mcg single dose (from the record)</td><td>Metabolite identification</td><td>Metabolites characterised for doping control; S6 stimulant, in-competition{{cite:pmid-42320973}}</td></tr><tr><td>Medix phase 3 (developer's report; not in ledger)</td><td>372 adults with obesity, Mexico</td><td>0.25 and 0.5 mg daily, 24 weeks</td><td>Body weight</td><td>About 10% loss; more than half lost over 10%; unpublished</td></tr></tbody></table></div></div>"
+      "id": "safety",
+      "heading": "Side effects, heart rate and interactions",
+      "lede": "Dry mouth, nausea, constipation and insomnia were among the most frequent side effects in the Danish obesity trial. At 0.5 mg, average pulse rose by 7.8 beats per minute, compared with 0.4 on placebo. The Lancet later flagged incomplete reporting of adverse events. {{cite:pmid-18950853}} {{cite:lancet-concern}} {{cite:tipo1-letter}}",
+      "html": "<h3>Which group had which side effects?</h3><table class=\"case-table\"><caption>Safety findings by trial, drug and comparator</caption><thead><tr><th scope=\"col\">Study and treatment</th><th scope=\"col\">Finding</th><th scope=\"col\">Comparison and limit</th></tr></thead><tbody><tr><th scope=\"row\">Tesofensine alone · 24 weeks</th><td>Average pulse change at 0.5 mg daily</td><td>+7.8 beats/min on tesofensine and +0.4 on placebo. This trial measured pulse. It cannot tell us the long-term chance of a heart attack. {{cite:pmid-18950853}}</td></tr><tr><th scope=\"row\">Mexican phase 3 trial · 24 weeks</th><td>242 of 372 participants (65.1%) had at least one adverse event.</td><td>This count combines both tesofensine arms and placebo. It cannot give an event rate for tesofensine alone. {{cite:mex-reg}}</td></tr><tr><th scope=\"row\">Tesomet · 24 weeks</th><td>Sleep disturbance, dry mouth and headache</td><td>Sleep disturbance occurred in 50% vs 13%, dry mouth in 43% vs 0%, and headache in 36% vs 0% on Tesomet vs placebo. Safety counts included 14 active and 8 placebo exposures among 21 adults. One person was randomized twice. {{cite:pmid-35294397}}</td></tr><tr><th scope=\"row\">Tesomet · serious event</th><td>Worsening of existing anxiety</td><td>One participant stopped taking the study medication after a serious anxiety event judged related to treatment and remained in follow-up. {{cite:pmid-35294397}}</td></tr></tbody></table><p><b>Blood pressure.</b> Systolic and diastolic readings were significantly higher than placebo in the 1 mg group. The 0.25 mg and 0.5 mg comparisons did not show a significant increase. A Danish inspection identified gaps in adverse-event collection. {{cite:pmid-18950853}} {{cite:tipo1-inspection}}</p><h3 id=\"interactions-stacking\">Interactions and stacking</h3><p><b>Itraconazole</b>, an antifungal medicine, slowed the clearance of tesofensine in a human interaction study. Tell a pharmacist what you took, including other medicines, before drawing conclusions about symptoms or interactions. {{cite:pmid-20000889}}</p><p><b>Tesomet</b> combined tesofensine with metoprolol, a beta blocker, in a supervised study. That small trial cannot establish the safety of adding a beta blocker yourself or combining tesofensine with a GLP-1 medicine, phentermine or other stimulants. {{cite:pmid-35294397}}</p><h3>If someone has taken an unknown amount</h3><p>In the U.S., call Poison Help at <a href=\"tel:18002221222\">1-800-222-1222</a> with the packaging and time taken. Call 911 if the person is not breathing. {{cite:poison-help}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Every tesofensine dose in the trials, in one table",
-      "lede": "Every figure here was given in a trial. The vendor capsules print the same numbers; that does not make them the trial drug.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Doses of tesofensine administered in studies.</caption><thead><tr><th scope=\"col\">Setting</th><th scope=\"col\">Route</th><th scope=\"col\">Dose</th><th scope=\"col\">Schedule</th><th scope=\"col\">Note</th></tr></thead><tbody><tr><td>Obesity phase 2</td><td>Oral tablet</td><td>0.25, 0.5, 1.0 mg</td><td>Once daily, 24 weeks</td><td>1.0 mg raised blood pressure and dropouts; dropped from phase 3{{cite:pmid-18950853}}</td></tr><tr><td>Obesity phase 3 (Mexico, unpublished)</td><td>Oral tablet</td><td>0.25, 0.5 mg</td><td>Once daily, 24 weeks</td><td>Developer's report</td></tr><tr><td>Hypothalamic obesity (Tesomet)</td><td>Oral tablet</td><td>0.5 mg with metoprolol 50 mg</td><td>Once daily, 24 weeks</td><td>Beta-blocker added to blunt heart rate{{cite:pmid-35294397}}</td></tr><tr><td>Parkinson's disease</td><td>Oral tablet</td><td>0.125 to 1.0 mg</td><td>Once daily, 14 weeks</td><td>No useful benefit; more adverse events at higher doses{{cite:pmid-17149725}}{{cite:pmid-18474731}}</td></tr><tr><td>Pharmacokinetics</td><td>Intravenous infusion</td><td>0.3 to 1.2 mg over 6 hours</td><td>Single</td><td>Healthy volunteers{{cite:pmid-19705923}}</td></tr><tr><td>Drug interaction</td><td>Oral</td><td>2 mg</td><td>Single</td><td>Healthy volunteers, with itraconazole{{cite:pmid-20000889}}</td></tr><tr><td>Rats (diet-induced obesity)</td><td>Subcutaneous</td><td>2.0 mg/kg; 0.5 to 3.0 mg/kg</td><td>16 days</td><td>Appetite suppression via dopamine D1 and alpha-1 receptors{{cite:pmid-20200509}}</td></tr></tbody></table></div></div><p>Nothing on this page is an instruction to take anything. The trial doses are a matter of record; the products sold at those doses are unregulated, and the drug they contain has no approval because of what it does to heart rate and blood pressure at exactly these amounts.</p>"
+      "id": "approval",
+      "heading": "U.S. approval, Mexico and product quality",
+      "lede": "A December 11, 2026 check of Drugs@FDA found no approved tesofensine medicine. The FDA granted orphan designation to the tesofensine–metoprolol combination for hypothalamic obesity. Its record explicitly says the combination lacks approval for that indication. {{cite:fda-drugs}} {{cite:tesomet-orphan}}",
+      "html": "<h3>Was tesofensine approved in Mexico?</h3><p>Mexico’s New Molecules Committee issued a favorable opinion in February 2023. On November 23, 2026, Saniona reported that COFEPRIS had requested another phase 3 trial. Medix ended development in Mexico and Argentina, and Saniona removed tesofensine and Tesomet from its pipeline. The committee opinion did not authorize sales. {{cite:cofepris-committee}} {{cite:saniona-nov2026}}</p><p><b>Obexol in Chile</b> has a separate drug registration. The Chilean regulator lists phentermine hydrochloride as the active ingredient in Obexol 37.5 mg. Its label cannot supply instructions for tesofensine. {{cite:isp-obexol}}</p><h3>Does “compounded” mean FDA-approved?</h3><p>No. The FDA explains that it does not verify a compounded product’s safety, effectiveness or quality before sale. A pharmacy listing alone cannot establish approval for a tesofensine product. {{cite:fda-compounding}} {{cite:fda-drugs}}</p><h3 id=\"purity-coa\">What can a certificate of analysis tell me?</h3><ul><li>Match the product, lot number, laboratory and date on the <abbr title=\"certificate of analysis\">COA</abbr> to the package. A generic certificate cannot identify the material in an individual package.</li><li>Read the test names. An identity test asks what was in the sample. An assay measures how much. A purity result describes only the impurities covered by that method.</li><li>Sterility and pyrogen testing address different hazards and require specific tests where applicable. An oral tablet assay does not establish that any product can be injected. Check U.S. approval separately in Drugs@FDA. {{cite:fda-cgmp}} {{cite:fda-drugs}}</li></ul><p>A 2026 laboratory study illustrates the distinction. Researchers measured 483 micrograms in a retail capsule sold as 500 micrograms. That finding applies to the sample tested. {{cite:pmid-42320973}}</p><h3>Is tesofensine prohibited in tested sport?</h3><p>Yes. The <abbr title=\"World Anti-Doping Agency\">WADA</abbr> 2026 List names tesofensine under S6.B, specified stimulants prohibited in competition. {{cite:wada-2026}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who tesofensine is discussed for, and the cautions that recur",
-      "html": "<p><strong>Studied:</strong> obese adults without major illness, people with hypothalamic obesity, and people with Parkinson's or Alzheimer's disease. <strong>Excluded or unstudied:</strong> anyone with cardiovascular disease, uncontrolled blood pressure, psychiatric illness, or on other monoamine drugs; anyone under 18; pregnancy; anyone beyond 24 weeks. <strong>Community:</strong> people wanting an oral alternative to GLP-1 injections.</p><p>The cautions follow from the pharmacology and the trials:</p><ul class=\"list\"><li><strong>Heart rate and blood pressure.</strong> Both rose in the phase 2{{cite:pmid-18950853}}; the 1.0 mg dose was abandoned for it; the combination with a beta-blocker exists because of it. Sibutramine, the nearest approved relative, was withdrawn after a cardiovascular outcomes trial. No such trial exists for tesofensine.{{cite:pmid-25114779}}</li><li><strong>Sleep and mood.</strong> Insomnia in half of those treated in the Tesomet trial; one serious worsening of anxiety{{cite:pmid-35294397}}; more neuropsychiatric events at higher doses in Parkinson's patients.{{cite:pmid-18474731}}</li><li><strong>Other serotonergic or dopaminergic drugs.</strong> Antidepressants, stimulants, MAO inhibitors and triptans act on the same transmitters; no interaction study exists beyond itraconazole and levodopa.{{cite:pmid-20000889}}{{cite:pmid-15390018}}</li><li><strong>The ten-day half-life.</strong> A dose taken today is still acting in a month. Side effects that appear in week four cannot be stopped quickly.</li><li><strong>Tested athletes.</strong> Prohibited in competition as an S6 stimulant{{cite:pmid-42320973}}; with a ten-day half-life, an out-of-competition dose can produce an in-competition positive.</li><li><strong>The product.</strong> Capsules sold as 'tesofensine peptide' or 'supplement' are neither; nobody has verified what they contain.</li></ul>"
+      "id": "clinical-evidence",
+      "heading": "How much weight did people lose?",
+      "lede": "Two randomized trials compared oral tesofensine with placebo over 24 weeks. In both, participants assigned to active treatment lost more weight on average. The table gives kilograms lost from each group’s own starting weight. {{cite:pmid-18950853}} {{cite:mex-reg}} {{cite:mex-phase3-report}}",
+      "html": "<table class=\"case-table\"><caption>Average weight loss from baseline at 24 weeks</caption><thead><tr><th scope=\"col\">Assigned daily dose</th><th scope=\"col\">Danish TIPO-1 trial · 203 adults</th><th scope=\"col\">Mexican phase 3 trial · 372 adults</th></tr></thead><tbody><tr><th scope=\"row\">Placebo</th><td>2.2 kg {{cite:pmid-18950853}}</td><td>1.9 kg {{cite:mex-reg}}</td></tr><tr><th scope=\"row\">0.25 mg</th><td>6.7 kg {{cite:pmid-18950853}}</td><td>5.3 kg {{cite:mex-reg}}</td></tr><tr><th scope=\"row\">0.5 mg</th><td>11.3 kg {{cite:pmid-18950853}}</td><td>8.6 kg {{cite:mex-reg}}</td></tr><tr><th scope=\"row\">1 mg</th><td>12.8 kg {{cite:pmid-18950853}}</td><td>No 1 mg group. {{cite:mex-reg}}</td></tr></tbody></table><p>In the Danish trial all groups also followed a reduced-calorie diet. Its 9.2 percentage-point result at 0.5 mg is the additional loss over placebo. The Mexican results were posted by investigators to a trial registry. The trial ended in 2018. Of 372 randomized participants, 288 completed the study. Investigators disclosed the registry record in 2024. {{cite:mex-protocol}} {{cite:pmid-18950853}} {{cite:mex-reg}}</p><h3>What about Tesomet?</h3><p>In a separate 24-week trial of 21 adults with weight gain caused by damage to the hypothalamus, the tesofensine–metoprolol combination produced 6.3 percentage points more weight loss than placebo. People with this condition can have a different response from people with common obesity. {{cite:pmid-35294397}}</p><h3 id=\"research-gaps\">What remains uncertain?</h3><ul><li>These studies cannot establish whether tesofensine reduces heart attacks, strokes or deaths over years. {{cite:pmid-18950853}} {{cite:mex-reg}}</li><li>The Lancet issued an expression of concern about the Danish trial. Under-reporting makes the frequency of side effects harder to interpret. {{cite:lancet-concern}} {{cite:tipo1-letter}}</li><li>Group averages cannot predict an individual’s before-and-after result or establish when appetite changes begin. {{cite:pmid-18950853}} {{cite:mex-reg}}</li></ul>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "human-trials",
+        "trials",
+        "evidence",
+        "open"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Tesofensine dosage chart and study schedule",
+      "lede": "There is no U.S. labeled starting dose. Researchers assigned Danish trial participants to one daily tablet strength for 24 weeks after a two-week dietary run-in. Each bar represents a separate treatment group. {{cite:fda-drugs}} {{cite:pmid-18950853}} {{cite:tipo1-registry}}",
+      "html": "<table class=\"case-table\"><caption>Assigned oral doses in the Danish TIPO-1 study</caption><thead><tr><th scope=\"col\">Assigned tablet</th><th scope=\"col\">People randomized</th><th scope=\"col\">Treatment schedule</th></tr></thead><tbody><tr><th scope=\"row\">Placebo</th><td>52</td><td>Daily for 24 weeks {{cite:pmid-18950853}}</td></tr><tr><th scope=\"row\">0.25 mg</th><td>52</td><td>Daily for 24 weeks {{cite:pmid-18950853}}</td></tr><tr><th scope=\"row\">0.5 mg</th><td>50</td><td>Daily for 24 weeks {{cite:pmid-18950853}}</td></tr><tr><th scope=\"row\">1 mg</th><td>49</td><td>Daily for 24 weeks {{cite:pmid-18950853}}</td></tr></tbody></table><p><b>Did the dose change?</b> The original trial assigned fixed doses. In a separate open-label extension, participants restarted at 0.5 mg daily after an average of 12 weeks off treatment. They could increase to 1 mg after four weeks. That increase was optional. {{cite:pmid-18950853}} {{cite:gilbert-extension}}</p><p><b>Mexico’s phase 3 trial</b> tested daily oral doses of 0.25 mg and 0.50 mg against placebo for 24 weeks. Its results have their own column in the <a href=\"#clinical-evidence\">weight-loss table</a>. {{cite:mex-reg}} {{cite:mex-phase3-report}}</p><aside aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported retail pill doses</h3><p class=\"next-step\"><strong>Unverified personal account.</strong> The pill contents were never independently measured. These amounts cannot establish a safe dose.</p><table class=\"case-table\"><caption>Firsthand report about a retail product</caption><thead><tr><th scope=\"col\">Source and product</th><th scope=\"col\">What the person reported</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · oral pills<br>April 11, 2025</th><td>The author initially reported taking 250 mcg and later two pills totaling 500 mcg daily. The author described changes over three weeks and did not say how long they spent at either amount. They also reported taking ipamorelin, a faster heart rate and trouble sleeping. <a href=\"https://www.reddit.com/r/ADPKD/comments/1j4p5d8/comment/mmk3i3p/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Read the original comment</a>. {{cite:retail-pill-2025}}</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "doses",
+        "dosage-chart",
+        "protocol",
+        "escalation",
+        "reported-use",
+        "reported_use"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Oral tablets, capsules and research powder",
+      "lede": "The Danish obesity trial used oral tablets. A tablet needs no diluent or syringe. A separate human study used an intravenous infusion to investigate drug movement through the body. It supplied no home injection regimen. {{cite:tipo1-registry}} {{cite:tm005-protocol}} {{cite:pmid-19705923}}",
+      "html": "<table class=\"case-table\"><caption>Which product do you have?</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">What the source establishes</th></tr></thead><tbody><tr><th scope=\"row\">TM005 oral study tablets</th><td>Follow the trial team’s dispensing instructions. The TM005 protocol directed participants to swallow the tablet whole. {{cite:tm005-protocol}}</td></tr><tr><th scope=\"row\">Retail oral capsule</th><td>In a 2026 study, volunteers swallowed one capsule to study urine metabolites. It cannot establish a daily regimen or shelf life for another product. {{cite:pmid-42320973}}</td></tr><tr><th scope=\"row\">Research powder or an online vial</th><td>Item 35224 is laboratory material. No human preparation instructions or diluent volume were verified for an online vial. Save the package for identification after a possible exposure. {{cite:cayman-item}} {{cite:poison-help}}</td></tr></tbody></table><p>See the <a href=\"/calculators/tesofensine\">separate arithmetic calculator and study references</a> or check the <a href=\"#storage\">storage instructions for a specific format</a>. The oral trials provide no syringe settings.</p>",
+      "legacy_anchors": [
+        "routes",
+        "method",
+        "method-recon",
+        "method-equipment",
+        "calculator",
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage temperature and shelf life by product",
+      "lede": "For the 0.50 mg film-coated tablets in the TM005 trial, the protocol specifies 15–25 °C and protection from light. Even products containing the same active ingredient can have different storage conditions. {{cite:tm005-protocol}}",
+      "html": "<table class=\"case-table\"><caption>Storage by formulation, package and state</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and time</th><th scope=\"col\">How to use this information</th></tr></thead><tbody><tr><th scope=\"row\">TM005 study tablets, study-supplied plastic bottle</th><td>15–25 °C, protected from light, including after dispensing. No calendar shelf life or after-opening limit specified.</td><td>Use the dispensing label and ask the study team about a temperature excursion or missing expiry. {{cite:tm005-protocol}}</td></tr><tr><th scope=\"row\">Tested film-coated tablets, sealed PVC/PVDC blister</th><td>Below 30 °C for up to 36 months in the stability study.</td><td>The Saniona patent covers three example formulations in the tested package. Time runs from the start of storage. {{cite:tablet-stability-patent}}</td></tr><tr><th scope=\"row\">Same tested tablets, sealed HDPE bottle</th><td>Below 30 °C for up to 24 months under the stated conditions.</td><td>The study provides no clock starting when the bottle is opened. {{cite:tablet-stability-patent}}</td></tr><tr><th scope=\"row\">Cayman research item 35224, solid</th><td>−20 °C. The manufacturer lists stability of at least four years.</td><td>Laboratory material only. These conditions cannot establish the shelf life of an injectable or oral product. {{cite:cayman-item}}</td></tr><tr><th scope=\"row\">Same laboratory item in aqueous solution</th><td>The manufacturer advises against storing this solution longer than one day. No solution temperature is specified.</td><td>The time applies only to this item prepared for laboratory work. {{cite:cayman-item}}</td></tr><tr><th scope=\"row\">Retail capsule or unknown powder</th><td>No verified temperature, expiry or after-opening limit for the particular product.</td><td>Ask for stability data for the exact finished product, lot and container. The capsule assay studied urinary metabolism and supplied no capsule stability test. {{cite:pmid-42320973}} {{cite:tablet-stability-patent}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who was excluded?",
+      "lede": "The Danish obesity trial enrolled adults with a body mass index (BMI) of 30–40. The Tesomet trial studied adults whose hypothalamus had been damaged. Neither study established a U.S. prescribing indication. {{cite:pmid-18950853}} {{cite:pmid-35294397}} {{cite:fda-drugs}}",
+      "html": "<p><b>Pregnancy and heart conditions.</b> The Tesomet team excluded people who were pregnant or breastfeeding and those with specified heart failure or rhythm disorders. Its findings leave open questions about those groups. {{cite:pmid-35294397}}</p><p><b>Parkinson’s disease.</b> A 14-week study in early Parkinson’s disease found no significant improvement at its main endpoint. In advanced disease a separate study found modest changes in some measures without a clear dose–response relationship. {{cite:pmid-17149725}} {{cite:pmid-18474731}}</p>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What is tesofensine and how does it work?",
+      "lede": "Tesofensine is a small synthetic drug, also called NS 2330. It blocks the reuptake of dopamine, serotonin and norepinephrine. These chemical messengers help brain cells communicate, including in pathways involved in appetite. {{cite:pmid-17149725}} {{cite:pmid-41392177}}",
+      "html": "<p><b>Is tesofensine a peptide or steroid?</b> Its chemical structure places it outside both classes. Semaglutide and tirzepatide act at hormone receptors. Tesofensine acts on proteins that transport brain messengers. {{cite:pmid-41392177}} {{cite:wegovy-fda}} {{cite:zepbound-fda}}</p><dl><dt>Reuptake</dt><dd>The process by which a cell takes a released chemical messenger back up.</dd><dt>Placebo</dt><dd>An inactive treatment used for comparison in a study.</dd><dt>Half-life</dt><dd>The time it takes the concentration of a substance in the body to fall by half.</dd></dl>",
+      "legacy_anchors": [
+        "what"
+      ]
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>The pharmacokinetics set the clock. With half-lives of <strong>234 hours</strong> for the drug and <strong>374 hours</strong> for its metabolite, blood levels climb for four to six weeks before they plateau, so appetite suppression, insomnia and heart-rate effects all build rather than arriving on day one, and all persist for weeks after the last tablet.{{cite:pmid-17324246}} Weight was measured at <strong>24 weeks</strong> in both obesity trials and at <strong>14 weeks</strong> in Parkinson's disease.{{cite:pmid-18950853}}{{cite:pmid-35294397}}{{cite:pmid-18474731}} Nothing was measured beyond 24 weeks: not weight regain after stopping, not blood pressure over a year, not cardiovascular events. 'How long does it take to feel it' has an answer of days for appetite and weeks for full effect; 'what happens after six months' has none.</p>"
+      "heading": "When were results measured and what was monitored?",
+      "lede": "The main obesity trials measured weight at 24 weeks. They do not identify the day an individual should expect to feel less hungry. The extension studies followed people longer and had different designs. {{cite:pmid-18950853}} {{cite:mex-reg}} {{cite:gilbert-extension}} {{cite:tm004-protocol}}",
+      "html": "<table class=\"case-table\"><caption>What the dates mean in the Danish obesity research</caption><thead><tr><th scope=\"col\">Time point</th><th scope=\"col\">What investigators did</th><th scope=\"col\">What it tells us</th></tr></thead><tbody><tr><th scope=\"row\">Two weeks before treatment</th><td>Reduced-calorie diet run-in.</td><td>Drug treatment had not started. {{cite:pmid-18950853}}</td></tr><tr><th scope=\"row\">Treatment weeks 0–24</th><td>Assigned tablets, measured weight and monitored pulse, blood pressure and side effects.</td><td>The reported weight change was an average at week 24. The journal later questioned side-effect reporting. {{cite:pmid-18950853}} {{cite:lancet-concern}}</td></tr><tr><th scope=\"row\">Weeks 24–32</th><td>Follow-up at four and eight weeks after treatment.</td><td>By week 32, average weight regain since stopping was 2.26% in the 0.5 mg group and 0.50% in the placebo group. {{cite:pmid-18950853}}</td></tr><tr><th scope=\"row\">Separate extension</th><td>An open-label substudy reported 24 weeks after restarting. The sponsor summarizes 48 weeks in the broader TIPO-4 extension, with all participants on 0.5 mg daily for the final 24 weeks.</td><td>Participants and researchers knew treatment was active. Later follow-up does not resolve long-term cardiovascular safety. {{cite:gilbert-extension}} {{cite:tm004-protocol}}</td></tr></tbody></table><p><b>When did people report feeling fuller?</b> In a Danish substudy of 158 participants, fullness and related appetite scores improved with increasing dose at week 12. The effect was smaller by week 24. The measurements do not establish an individual start date for appetite suppression. {{cite:gilbert-extension}}</p><p><b>How long does tesofensine last?</b> A model using data from 320 people with Alzheimer’s disease estimated a half-life of 234 hours for tesofensine and 374 hours for its active breakdown product M1. A half-life cannot predict when appetite will change or a safe restart date. {{cite:pmid-17324246}}</p><p>The <a href=\"/cycles\">study duration index</a> lists durations by compound.</p>",
+      "legacy_anchors": [
+        "timelines",
+        "durations",
+        "biomarkers",
+        "monitoring"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>Tesofensine is a stable small molecule supplied as tablets in every trial; it needs no reconstitution and no refrigeration, and pages offering a 'reconstitution guide' for it have confused it with the peptides they sell alongside. Products sold online carry no verified storage or content data.</p>"
+      "id": "troubleshooting",
+      "heading": "Missed doses, uncertain pills and possible exposure",
+      "lede": "If the product came from a clinical trial, start with the study team. It can identify the material and protocol that apply. {{cite:tm005-protocol}}",
+      "html": "<ol><li><b>Missed a trial dose?</b> Check your participant instructions and contact the study team with the tablet name and time of the last dose. {{cite:tm005-protocol}}</li><li><b>Unclear identity or storage?</b> Keep the original container, lot number, expiry and temperature history. Ask the dispensing team to check the exact product. {{cite:tm005-protocol}}</li><li><b>Wrong amount or unidentified pill swallowed?</b> In the U.S., call Poison Help at 1-800-222-1222. Have the package available and report what was taken, when and any symptoms. {{cite:poison-help}}</li></ol>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how tesofensine is discussed",
-      "html": "<ol class=\"list\"><li><strong>Calling it a peptide.</strong> It is a phenyltropane small molecule taken as a tablet. The label is a sales category, not chemistry.</li><li><strong>Saying it is approved in Mexico.</strong> The developer's filings show a favourable opinion in 2023, approval withheld in November 2024 and a resubmission in 2025. No approval is documented as of this page's date.</li><li><strong>Quoting the 1.0 mg result without its cost.</strong> The highest dose produced 10.6% loss and raised blood pressure enough to be dropped from phase 3.{{cite:pmid-18950853}}</li><li><strong>Reading 24 weeks as long-term.</strong> No trial has followed anyone longer, and the drug's class was withdrawn once on cardiovascular outcomes data that took years to gather.</li><li><strong>Comparing it with semaglutide on weight alone.</strong> The GLP-1 drugs have cardiovascular outcome trials showing benefit; tesofensine has a heart-rate signal and no outcomes trial.</li><li><strong>Treating the ten-day half-life as convenience.</strong> It means slow onset, slow offset, and a positive doping test long after the last dose.</li></ol>"
+      "id": "comparisons",
+      "heading": "Tesofensine vs semaglutide, tirzepatide and phentermine",
+      "lede": "The practical differences are the active ingredient, how it works and which product a regulator authorized. Separate trials with different populations cannot rank the drugs head to head. {{cite:pmid-18950853}} {{cite:isp-obexol}} {{cite:wegovy-fda}} {{cite:zepbound-fda}}",
+      "html": "<table class=\"case-table\"><caption>Weight-loss drugs and similarly named products</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">How it differs</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">Tesofensine</th><td>A small molecule studied as an oral tablet.</td><td>No U.S. approval in Drugs@FDA. {{cite:fda-drugs}} {{cite:tipo1-registry}}</td></tr><tr><th scope=\"row\">Tesomet</th><td>Tesofensine plus the beta blocker metoprolol.</td><td>The hypothalamic-obesity study tested both medicines as separate tablets. The U.S. orphan designation is specific to that condition. {{cite:pmid-35294397}} {{cite:tm005-protocol}} {{cite:tesomet-orphan}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/semaglutide\">Semaglutide</a> · Wegovy injection</th><td>Activates the GLP-1 receptor.</td><td>This U.S. product has FDA-approved weight-management labeling. {{cite:wegovy-fda}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/tirzepatide\">Tirzepatide</a> · Zepbound injection</th><td>Activates GIP and GLP-1 receptors.</td><td>This U.S. product has FDA-approved weight-management labeling. {{cite:zepbound-fda}}</td></tr><tr><th scope=\"row\">Phentermine · Chilean Obexol 37.5 mg</th><td>A different oral appetite suppressant.</td><td>Chile’s regulator identifies phentermine hydrochloride as the active ingredient. {{cite:isp-obexol}}</td></tr></tbody></table><p>Read the comparison of <a href=\"/compare/semaglutide-vs-tirzepatide\">semaglutide and tirzepatide</a> or see <a href=\"#interactions-stacking\">interactions and stacking</a>.</p>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "combination",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "Tesofensine vs semaglutide, tirzepatide, phentermine and sibutramine",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Tesofensine beside the weight-loss drugs it is compared with, from their own records where one exists.</caption><thead><tr><th scope=\"col\">Drug</th><th scope=\"col\">Class and route</th><th scope=\"col\">Weight loss in trials</th><th scope=\"col\">Cardiovascular record</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>Tesofensine</strong></td><td>Triple monoamine reuptake inhibitor; oral</td><td>9.2% at 0.5 mg, 10.6% at 1.0 mg vs 2.0% placebo, 24 weeks (phase 2){{cite:pmid-18950853}}</td><td>Heart rate and blood pressure up; no outcomes trial{{cite:pmid-18950853}}</td><td>Not approved; Mexican application pending</td></tr><tr><td><a href=\"/compounds/semaglutide\">Semaglutide</a></td><td>GLP-1 receptor agonist; weekly injection; 6039 indexed publications, 305 randomized trials</td><td>About 15% at 68 weeks in its pivotal trial</td><td>Outcomes trial showed fewer cardiovascular events</td><td>Approved 2017</td></tr><tr><td><a href=\"/compounds/tirzepatide\">Tirzepatide</a></td><td>GIP/GLP-1 agonist; weekly injection; 2756 indexed publications, 131 randomized trials</td><td>About 15 to 21% at 72 weeks</td><td>Outcomes trial completed</td><td>Approved 2022</td></tr><tr><td>Phentermine</td><td>Noradrenaline-releasing stimulant; oral</td><td>About 5% over placebo in short trials</td><td>Heart rate up; approved for short-term use only</td><td>Approved (US) for up to 12 weeks; no record on this site</td></tr><tr><td>Sibutramine</td><td>Noradrenaline-serotonin reuptake inhibitor; oral</td><td>About 4 to 5% over placebo</td><td><strong>Withdrawn 2010</strong> after more cardiovascular events in the SCOUT trial{{cite:pmid-25114779}}</td><td>Withdrawn; no record on this site</td></tr><tr><td><a href=\"/compounds/aod-9604\">AOD-9604</a> and <a href=\"/compounds/slu-pp-332\">SLU-PP-332</a></td><td>This site's other 'metabolic, other' compounds; 25 and 12 indexed publications</td><td>AOD-9604: no effect in its phase 2; SLU-PP-332: mice only</td><td>None</td><td>Not approved</td></tr></tbody></table></div></div><p>The honest comparison is with sibutramine, not semaglutide: same class, same heart-rate signal, and a withdrawal that came only after a long outcomes trial. The GLP-1 drugs sit in a different evidential world. No trial has compared tesofensine with any of them.</p>"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and evidence updates",
+      "lede": "Evidence and product status checked December 11, 2026. The journal notice accompanies TIPO-1. Mexico’s trial results were posted by investigators. {{cite:lancet-concern}} {{cite:mex-reg}}",
+      "html": "<p>Read <a href=\"/about#tiers\">how Dashnaiv grades evidence</a> and <a href=\"/about#review\">how editorial review works</a>.</p>",
+      "legacy_anchors": [
+        "changelog"
+      ]
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_revision": "2026-12-11.2",
+  "guide_version": 2
 }
