@@ -9,34 +9,56 @@
   ],
   "slug": "cartalax",
   "status": "draft",
-  "evidence_tier": "animal-preclinical",
-  "summary": "Cartalax is the synthetic tripeptide Ala-Glu-Asp (AED, T-31), a Khavinson bioregulator designed from the cartilage-and-bone extract Sigumir and sold as an oral supplement in Russia and as an injectable research chemical elsewhere. Its indexed literature, found under four names and curated by hand, is twelve papers: one rat study of bone density, six cell-culture studies, a docking model and four reviews, all from the developer's group, plus a 2012 human study of the extract Sigumir and a 2023 Russian review stating the oral peptide helped older patients with osteoarthritis in studies that are not indexed. No controlled human study of Cartalax exists under any name, and no study has injected it into any animal or person. This page reports what those papers state, sentence by sentence, labelled by the kind of evidence each is, and does not recommend use.",
+  "evidence_tier": "observational-human",
+  "summary": "Cartalax (Ala-Glu-Asp, or AED) has been studied for joint symptoms and jawbone healing. Small human reports describe changes in pain and movement, but they do not establish that it rebuilds knee cartilage. Russian oral supplement instructions and an experimental injection described in a patent apply to different products.",
   "seo": {
-    "title": "Cartalax (AED Peptide): Studies, Dose, Sigumir, Status",
-    "description": "Cartalax (AED, Ala-Glu-Asp) explained: the cell and rat studies under its four names, the Sigumir extract it was modelled on, why no dose exists, and status."
+    "title": "Cartalax Peptide for Joint Pain: Dosage, Evidence & Safety",
+    "description": "See what human studies found for Cartalax, how Russian capsule and drop instructions differ, and which storage rules apply to each product."
   },
   "attributes": {
     "routes_studied": [
       {
-        "value": "The 2023 review states the AED tripeptide was given orally to older patients with osteoarthritis; the underlying studies are not indexed.",
+        "value": "An institute compared oral Cartalax plus usual care with usual care alone. The inventors separately described intramuscular injection in their knee study.",
         "evidence_label": "observational-human",
         "source_ids": [
-          "pmid-37782637"
+          "oral-clinic",
+          "knee-patent"
         ],
-        "source_excerpt": "Sigumir, a polypeptide complex of cartilage and bone tissues of young animals, and the AED tripeptide (Kartalax) have shown high efficacy in animal models of OA and oral administration in patients with OA of older age groups.",
-        "drafting": "extractive",
-        "plain": "A 2023 narrative review states that the AED tripeptide (Cartalax) was taken by mouth by older patients with osteoarthritis; the underlying human studies are not identified."
+        "drafting": "editorial"
       }
     ],
     "study_doses": [],
     "escalation_schedules": [],
-    "interactions": [],
-    "exclusion_criteria": [],
+    "interactions": [
+      {
+        "value": "The oral report describes Cartalax added to ordinary treatment. It did not test drug interactions or separately assign people to specific peptide combinations.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "oral-clinic"
+        ],
+        "drafting": "editorial"
+      }
+    ],
+    "exclusion_criteria": [
+      {
+        "value": "The Russian oral supplement records list pregnancy, breastfeeding and individual intolerance. The solid registration adds a tendency to bowel disturbances for tablets specifically.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "solid-registration",
+          "lingval-registration"
+        ],
+        "drafting": "editorial"
+      }
+    ],
     "adverse_events": [
       {
-        "value": "No study of Cartalax in any species recorded adverse events, because no study has given it to a living animal or person by injection and the one rat study measured bone. The 2012 Sigumir study and the 2023 review speak of the extract's tolerability in passing. Forum complaints are limited to injection-site reactions. A tripeptide of three common amino acids is unlikely to be toxic in itself; what a research-chemical vial contains is a separate matter no study addresses.",
+        "value": "The oral clinic report recorded no side effects but gives limited information on how it looked for them. The human sources do not establish long-term safety or injection complication rates.",
         "evidence_label": "editorial",
-        "source_ids": [],
+        "source_ids": [
+          "oral-clinic",
+          "knee-patent",
+          "jaw-clinical"
+        ],
         "drafting": "editorial"
       }
     ],
@@ -82,61 +104,112 @@
         "plain": "In rats with ovaries removed (a model of post-menopausal bone loss; 2007), the peptide T-31 (AED) and a cartilage extract both prevented and partly reversed the drop in bone mineral density."
       }
     ],
-    "reported_timelines": [],
-    "storage": [],
-    "study_durations": [],
+    "reported_timelines": [
+      {
+        "value": "The knee patent reports after a 20-day course. It provides no individual time to relief. The oral clinic report describes 30–45 days alongside usual care.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "knee-patent",
+          "oral-clinic"
+        ],
+        "drafting": "editorial"
+      }
+    ],
+    "storage": [
+      {
+        "value": "The registered Russian solids and unopened oral liquid have a three-year shelf life at 2–25°C in dry conditions away from direct sunlight. Refrigerate the opened dropper bottle for no more than ten days.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "solid-registration",
+          "lingval-registration"
+        ],
+        "drafting": "editorial"
+      }
+    ],
+    "study_durations": [
+      {
+        "value": "The knee patent reports after a 20-day course. It provides no individual time to relief. The oral clinic report describes 30–45 days alongside usual care.",
+        "evidence_label": "editorial",
+        "source_ids": [
+          "knee-patent",
+          "oral-clinic"
+        ],
+        "drafting": "editorial"
+      }
+    ],
     "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "Not approved as a medicine anywhere. In Russia the oral form is sold as a dietary supplement within the Khavinson bioregulator range; the parent extract Sigumir is marketed there in the same category. Outside Russia it is sold as a research chemical for injection. Not named on the WADA Prohibited List, but as an unapproved substance it falls under S0 at all times. Its position on FDA's 503A compounding lists should be checked against the live lists; it is not known to have been nominated.",
+        "value": "A December 12, 2026 Drugs@FDA search found no approved Cartalax drug. Russian registrations cover oral forms of the food supplement Kartalaks, including a liquid.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial",
-        "pending_source": true
+        "source_ids": [
+          "fda-drugs-database",
+          "solid-registration",
+          "lingval-registration"
+        ],
+        "drafting": "editorial"
       }
     ],
     "evidence_table": [
       {
-        "value": "Human study (Sigumir, not Cartalax), humans, 2012: It is shown that application of a complex of treatment-and-prophylactic actions, including rational tooth prosthetics, functional and pharmacotherapy (including accompanying diseases), and also use a peptide bioregulator of cartilaginous and bone tissues \"Sigumir\" in complex therapy of patients with diseases of a temporomandibular joint of a various etiology, enables to stop in short-terms a painful syndrome in such patients, to increase amplitude of opening of a mouth, to improve chewing function, to reduce terms of treatment and to provide preventive maintenance of relapses of TMJ's pathology during all period of supervision.",
+        "value": "The inventors reported less pain and better movement in some people with knee osteoarthritis. They found no significant X-ray change and did not give comparable outcomes for the saline group.",
         "evidence_label": "observational-human",
         "source_ids": [
-          "pmid-22708467"
+          "knee-patent"
         ],
-        "source_excerpt": "It is shown that application of a complex of treatment-and-prophylactic actions, including rational tooth prosthetics, functional and pharmacotherapy (including accompanying diseases), and also use a peptide bioregulator of cartilaginous and bone tissues \"Sigumir\" in complex therapy of patients with diseases of a temporomandibular joint of a various etiology, enables to stop in short-terms a painful syndrome in such patients, to increase amplitude of opening of a mouth, to improve chewing function, to reduce terms of treatment and to provide preventive maintenance of relapses of TMJ's pathology during all period of supervision.",
-        "drafting": "extractive",
+        "drafting": "editorial",
+        "plain": "The inventors reported less pain and better movement in some people with knee osteoarthritis. They found no significant X-ray change and did not give comparable outcomes for the saline group.",
         "fields": {
-          "study": "Iordanishvili 2012",
-          "year": "2012",
-          "design": "Human study (Sigumir, not Cartalax)",
-          "n": 62,
+          "study": "Khavinson et al., Example 5",
+          "year": "2007",
+          "design": "Inventors’ patent example with saline comparison",
+          "n": 29,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "It is shown that application of a complex of treatment-and-prophylactic actions, including rational tooth prosthetics, functional and pharmacotherapy (including accompanying diseases), and also use a peptide bioregulator of cartilaginous and bone tissues \"Sigumir\" in complex therapy of patients with diseases of a temporomandibular joint of a various etiology, enables to stop in short-terms a painful syndrome in such patients, to increase amplitude of opening of a mouth, to improve chewing function, to reduce terms of treatment and to provide preventive maintenance of relapses of TMJ's pathology during all period of supervision."
-        },
-        "plain": "Background: This 2012 study of 62 patients concerns Sigumir, a cartilage and bone peptide complex, not Cartalax. Used within combined treatment for jaw joint disease, it was reported to ease pain quickly and improve mouth opening and chewing."
+          "dose": "Separate fixed subgroups defined by age and disease severity",
+          "route": "intramuscular",
+          "duration": "20 days",
+          "outcome": "Pain and movement reported; no significant X-ray change."
+        }
       },
       {
-        "value": "Narrative review (Russian), humans, 2023: Sigumir, a polypeptide complex of cartilage and bone tissues of young animals, and the AED tripeptide (Kartalax) have shown high efficacy in animal models of OA and oral administration in patients with OA of older age groups.",
+        "value": "The clinic compared 33 people taking oral Cartalax alongside usual care with 31 on usual care. Several diagnoses were pooled, and the knee subgroup included only ten treated people and nine controls.",
         "evidence_label": "observational-human",
         "source_ids": [
-          "pmid-37782637"
+          "oral-clinic"
         ],
-        "source_excerpt": "Sigumir, a polypeptide complex of cartilage and bone tissues of young animals, and the AED tripeptide (Kartalax) have shown high efficacy in animal models of OA and oral administration in patients with OA of older age groups.",
-        "drafting": "extractive",
+        "drafting": "editorial",
+        "plain": "The clinic compared 33 people taking oral Cartalax alongside usual care with 31 on usual care. Several diagnoses were pooled, and the knee subgroup included only ten treated people and nine controls.",
         "fields": {
-          "study": "Myakisheva 2023",
-          "year": "2023",
-          "design": "Narrative review (Russian)",
+          "study": "Institute clinical report",
+          "year": "2011",
+          "design": "Institute report with usual-care comparison",
+          "n": 64,
+          "species": "Humans",
+          "dose": "Two conflicting descriptions of tablet and capsule counts",
+          "route": "oral",
+          "duration": "30–45 days",
+          "outcome": "Symptom improvements reported; no considerable X-ray changes."
+        }
+      },
+      {
+        "value": "Slugina and colleagues reported better jawbone healing after dental surgery in older patients receiving Cartalax. The tissue and operation differ from knee osteoarthritis.",
+        "evidence_label": "observational-human",
+        "source_ids": [
+          "jaw-clinical"
+        ],
+        "drafting": "editorial",
+        "plain": "Slugina and colleagues reported better jawbone healing after dental surgery in older patients receiving Cartalax. The tissue and operation differ from knee osteoarthritis.",
+        "fields": {
+          "study": "Slugina et al.",
+          "year": "2015",
+          "design": "Clinical and radiographic dental surgery study",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "oral (as stated for patients)",
-          "duration": "not stated in abstract",
-          "outcome": "Sigumir, a polypeptide complex of cartilage and bone tissues of young animals, and the AED tripeptide (Kartalax) have shown high efficacy in animal models of OA and oral administration in patients with OA of older age groups."
-        },
-        "plain": "A 2023 narrative review (Myakisheva) states that Sigumir and the AED tripeptide (Cartalax) showed high efficacy in animal models of osteoarthritis and when taken by mouth by older patients; it does not detail the underlying studies."
+          "dose": "Not stated in indexed abstract",
+          "route": "Not stated in indexed abstract",
+          "duration": "Not stated in indexed abstract",
+          "outcome": "Postoperative jawbone healing on imaging."
+        }
       },
       {
         "value": "Animal study, rats, 2007: The study has revealed an osteoprotective effect of both studied substances, with significantly higher efficacy of the preparation based on cartilaginous tissue extract.",
@@ -288,36 +361,20 @@
     ],
     "mechanism": [
       {
-        "value": "Cartalax is the tripeptide alanine-glutamate-aspartate (Ala-Glu-Asp, AED; T-31 in the group's older papers). Vladimir Khavinson's institute in St Petersburg designed it in the 2000s from the amino-acid composition of Sigumir, a polypeptide extract of young animals' cartilage and bone, on the same principle that gave Epitalon from the pineal extract and Pinealon from a brain extract. The claim is tissue-specific gene regulation: the short peptide enters cells and the nucleus and binds DNA or histones in cartilage-relevant genes.",
+        "value": "AED is the three-amino-acid sequence alanine, glutamic acid and aspartic acid. The patent reports that cartilage tissue grown in the laboratory responded to AED. A skin-cell study found increased collagen I during aging in culture. These findings do not measure knee cartilage in people.",
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "What the papers show is broader and vaguer than cartilage. In culture, AED reduced apoptosis and MMP-9 and raised proliferation markers in skin fibroblasts, raised sirtuin-1, sirtuin-6 and collagen I, raised IGF1 expression in mesenchymal stem cells, and contributed to neuronal differentiation markers in dental-ligament stem cells; a docking model has it binding an 'acct' DNA motif. In kidney tissue cultures it stimulated renewal, less than the parent extract did. None of these is a cartilage cell, and the one whole-animal study measured bone, not cartilage, in ovariectomised rats, where again the extract outperformed the peptide.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "What is not known: whether AED reaches cartilage after oral or injected dosing, whether it survives digestion or plasma peptidases, what concentration reaches any tissue, and whether any of the cell effects occur in a joint. The developers' 2022 and 2023 transport reviews argue that di- and tripeptides can enter cells through PEPT and LAT carriers; that is a modelling argument, not a pharmacokinetic measurement.",
-        "evidence_label": "editorial",
-        "source_ids": [],
+        "source_ids": [
+          "knee-patent",
+          "pmid-33231794"
+        ],
         "drafting": "editorial"
       }
     ],
-    "reported_use": [
-      {
-        "value": "Cartalax circulates for joint pain, cartilage repair and recovery from joint injury, injected subcutaneously from 10 or 20 mg vials in courses of ten to twenty days, often stacked with BPC-157, TB-500 or GHK-Cu, and in Russia taken as oral capsules (Kartalaks). Reports describe less joint discomfort, no effect, and doubt about whether the vial contains the peptide; the bioregulator community treats it as one of a set to be cycled. None of this comes from a study. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every concentration and dose a study actually used.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      }
-    ]
+    "reported_use": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-24",
-    "source": "Europe PMC, curated by hand: the twelve indexed papers that name the tripeptide (AED, Ala-Glu-Asp, T-31) or the Cartalax product. A name search finds 2; the sequence aliases are ambiguous and were not machine-searched (see research/intents/cartalax.json stage0_note).",
+    "source": "Historical September 2026 Europe PMC search snapshot. The December guide also checks a Russian journal, a patent, institute reports and product registrations outside that search.",
     "publications": {
       "total": 12,
       "randomized_controlled_trials": 0,
@@ -326,20 +383,14 @@
       "human_indexed": 1,
       "animal_indexed": 1
     },
-    "candidate_papers_by_tier": {
-      "observational-human": 1,
-      "animal-preclinical": 1,
-      "mechanistic-in-vitro": 6,
-      "review": 4
-    },
     "chembl": null,
-    "drafting": "hand-curated 2026-09-24"
+    "drafting": "September search counts retained for that search only; December 12 sources are listed individually."
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study has injected Cartalax into any animal or person; the only route with any human report is oral, in unindexed Russian studies.",
-    "The Russian osteoarthritis studies cited by the 2023 review are not indexed and could not be located.",
-    "The one indexed human study in the ledger is of Sigumir, the extract, and is kept as the extract's evidence, not the peptide's."
+    "Does Cartalax improve pain and function more than usual care in a well-controlled knee osteoarthritis trial?",
+    "How much active AED reaches a joint after an oral dose?",
+    "What adverse events occur with longer follow-up, and how often?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -347,55 +398,104 @@
   },
   "faq": [
     {
-      "question": "Has Cartalax been tested in humans?",
-      "answer": "Not in any indexed study under any of its names. The one indexed human study in this record, 62 elderly patients with jaw-joint disease in 2012, used Sigumir, the cartilage extract Cartalax was modelled on. A 2023 Russian review states the oral peptide helped older patients with osteoarthritis, citing studies that are not indexed anywhere this record can reach."
+      "question": "Does Cartalax repair knee cartilage?",
+      "answer": "Human reports describe changes in pain and movement, but the short knee patent study found no significant X-ray change. The dental study measured jawbone after surgery. Neither establishes that AED regrows human knee cartilage. {{cite:knee-patent}} {{cite:jaw-clinical}}"
     },
     {
-      "question": "Is there a Cartalax dose?",
-      "answer": "No. No study states a dose of Cartalax given to a person or injected into any animal; the rat bone study's abstract omits the dose and the cell studies used culture concentrations they do not state. The 10 mg and 20 mg figures on vendor pages, and the ten-to-twenty-day courses, come from the Khavinson range's conventions, not from a study."
-    },
-    {
-      "question": "What does Cartalax do in cells?",
-      "answer": "In the developer's studies, AED reduced apoptosis and the matrix-degrading enzyme MMP-9 in ageing skin fibroblasts, raised the proliferation marker Ki-67 and the sirtuins 1 and 6 and collagen I, raised IGF1 expression 3.5- to 5.6-fold in mesenchymal stem cells, and contributed to neuronal-differentiation markers in dental-ligament stem cells. None of these cells is a chondrocyte."
-    },
-    {
-      "question": "Does Cartalax repair cartilage?",
-      "answer": "No study has measured cartilage in a living animal or a person. The one whole-animal study measured bone mineral density in ovariectomised rats, where T-31 (AED) was protective and the parent extract more so. The 2023 review's statement about efficacy in osteoarthritis models and patients rests on studies that are not indexed."
-    },
-    {
-      "question": "Is Cartalax the same as Sigumir?",
-      "answer": "No. Sigumir is a polypeptide extract of young animals' cartilage and bone, sold in Russia; Cartalax is the single tripeptide Ala-Glu-Asp designed from its amino-acid composition. In both direct comparisons in the literature, rats and kidney cultures, the extract worked better than the peptide."
-    },
-    {
-      "question": "What are the side effects of Cartalax?",
-      "answer": "Unrecorded. No study has given Cartalax to a living animal by injection or to a person under observation, so there is no adverse-event data at all. Forum complaints are limited to injection-site reactions. A tripeptide of three common amino acids is unlikely to be toxic in itself; what a research-chemical vial actually contains is another question."
-    },
-    {
-      "question": "Is Cartalax FDA approved?",
-      "answer": "No. It has no approval anywhere and no development programme. In Russia it is sold as a dietary supplement; elsewhere as a research chemical. Its position on FDA's compounding lists should be checked; it is not known to have been nominated."
-    },
-    {
-      "question": "Is Cartalax banned in sport?",
-      "answer": "It is not named on the WADA Prohibited List, but as a substance with no regulatory approval it falls under the list's S0 category, prohibited at all times."
+      "question": "Are Cartalax and Sigumir the same?",
+      "answer": "Cartalax is the synthetic tripeptide AED. Sigumir is a mixture from animal cartilage and bone. The 62-person jaw-joint paper used Sigumir alongside other care. {{cite:pmid-22708467}} {{cite:pmid-37782637}}"
     },
     {
       "question": "Can Cartalax be taken orally?",
-      "answer": "In Russia it is sold as oral capsules (Kartalaks), and the 2023 review speaks of oral administration to patients. Whether a tripeptide taken by mouth survives digestion and reaches a joint has not been measured; the developer's transport reviews argue it can enter cells through peptide carriers, which is a model, not a measurement."
+      "answer": "Russia has food supplement registrations for specific tablets, capsules and an oral liquid. The liquid includes a drinking ampoule. The registrations do not establish a treatment for knee arthritis or quantify how much peptide reaches human cartilage. {{cite:solid-registration}} {{cite:lingval-registration}} {{cite:oral-clinic}}"
     },
     {
-      "question": "Why does a search for Cartalax find almost nothing?",
-      "answer": "Because the developer's group publishes under the sequence, AED or Ala-Glu-Asp, and in older papers under the code T-31. A name search finds two reviews; the sequence names find the cell and rat papers. This record was assembled by hand from all four names because the short aliases are too ambiguous for automated search."
+      "question": "Is there an FDA-approved Cartalax injection dose?",
+      "answer": "A December 12, 2026 search found no U.S.-approved Cartalax drug. A patent records intramuscular use in a small experiment. It provides no approved dose for an injectable retail vial. {{cite:fda-drugs-database}} {{cite:knee-patent}}"
     },
     {
-      "question": "Who developed Cartalax?",
-      "answer": "Vladimir Khavinson's St Petersburg Institute of Bioregulation and Gerontology, as one of a family of short peptides each designed from the amino-acid composition of an organ extract: Epitalon from the pineal gland, Pinealon from the brain, Cartalax from cartilage and bone. Every paper in the ledger is from that group or its collaborators."
-    },
-    {
-      "question": "Which species has Cartalax been studied in?",
-      "answer": "Rats, once, for bone density; and cells: rat kidney tissue, human skin fibroblasts, human mesenchymal and dental-ligament stem cells. No cartilage cell, no joint, no living animal by injection, and no human under any name."
+      "question": "How long does an opened Kartalaks dropper last?",
+      "answer": "The Russian Kartalaks Lingval instructions give up to ten days refrigerated after opening the 10 mL bottle. They specify no numeric refrigerator temperature for the opened bottle. {{cite:lingval-registration}}"
     }
   ],
   "sources": [
+    {
+      "id": "knee-patent",
+      "title": "Khavinson et al. Russian patent RU2299741C1, Example 5. Intramuscular AED in people with knee osteoarthritis",
+      "url": "https://patents.google.com/patent/RU2299741C1/en",
+      "published": "2007-05-27",
+      "kind": "other"
+    },
+    {
+      "id": "oral-clinic",
+      "title": "St. Petersburg Institute of Bioregulation and Gerontology. Cartalax in people with musculoskeletal disorders, pp. 105–106 of the institute report",
+      "url": "https://peptidi-slo.si/wp-content/uploads/2023/12/brosura-3.pdf#page=105",
+      "published": "2011-01-01",
+      "kind": "other"
+    },
+    {
+      "id": "jaw-clinical",
+      "title": "Slugina et al. Peptide bioregulators and jawbone healing after dental surgery in older adults. Kuban Scientific Medical Bulletin 2015, pp. 114–118",
+      "url": "https://medj.rucml.ru/journal/4e432d4b534d412d41525449434c452d323031352d302d312d302d3131342d313138",
+      "published": "2015-01-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "solid-registration",
+      "title": "Rospotrebnadzor. Kartalaks tablet and capsule food supplement registration RU.77.99.88.003.R.002082.08.25, appendix",
+      "url": "https://peptides1.ru/upload/iblock/eb2/amtk00mcm2v3dyblho8o97wu1cwqaio2/SGR_Kartalaks_2025.pdf#page=2",
+      "published": "2025-08-12",
+      "kind": "regulatory"
+    },
+    {
+      "id": "lingval-registration",
+      "title": "Rospotrebnadzor. Kartalaks Lingval food supplement registration RU.77.99.11.003.R.002153.08.25, appendix",
+      "url": "https://peptides1.ru/upload/iblock/e5e/ihzxd7j5dhg38jrix4rx5hv6hw7uaqtr/SGR_Kartalaks-lingval_2025.pdf#page=2",
+      "published": "2025-08-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-drugs-database",
+      "title": "FDA. Drugs@FDA approved drug products. Cartalax, Kartalaks and the active ingredient searched December 12, 2026",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "published": "2026-12-12",
+      "kind": "regulatory"
+    },
+    {
+      "id": "wada-s0",
+      "title": "World Anti-Doping Agency. 2026 Prohibited List, S0 non-approved substances",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=4",
+      "published": "2026-01-01",
+      "kind": "regulatory"
+    },
+    {
+      "id": "quality-tests",
+      "title": "U.S. drug manufacturing regulations. 21 CFR Part 211, Subpart I, including batch release, sterility and pyrogen testing (accessed December 12, 2026)",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-211/subpart-I",
+      "published": "2026-12-12",
+      "kind": "regulatory"
+    },
+    {
+      "id": "lab-cartalax",
+      "title": "Moxi Peptide. Cartalax AED research-use material, product data sheet and laboratory storage (accessed December 12, 2026)",
+      "url": "https://moxipeptide.com/products/cartalax/",
+      "published": "2026-12-12",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "poison-help",
+      "title": "Poison Control. Contact Poison Control and when to call 911 (U.S., accessed December 12, 2026)",
+      "url": "https://www.poison.org/contact-us",
+      "published": "2026-12-12",
+      "kind": "other"
+    },
+    {
+      "id": "jaw-rat",
+      "title": "Experimental study of AED and jawbone repair in older rats (PMID 28423258)",
+      "url": "https://europepmc.org/article/MED/28423258",
+      "published": "2017-01-01",
+      "kind": "peer-reviewed"
+    },
     {
       "id": "pmid-37782637",
       "title": "[Chondrocytes secretory phenotype associated with aging: role in the pathogenesis of osteoarthritis and prospects for peptide bioregulation.]",
@@ -460,24 +560,10 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-31808038",
-      "title": "Peptide Regulation of Cell Differentiation.",
-      "url": "https://europepmc.org/article/MED/31808038",
-      "published": "2020-02-01",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-35887081",
       "title": "Transport of Biologically Active Ultrashort Peptides Using POT and LAT Carriers.",
       "url": "https://europepmc.org/article/MED/35887081",
       "published": "2022-07-13",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-34834147",
-      "title": "Peptide Regulation of Gene Expression: A Systematic Review.",
-      "url": "https://europepmc.org/article/MED/34834147",
-      "published": "2021-11-22",
       "kind": "peer-reviewed"
     },
     {
@@ -493,10 +579,73 @@
       "url": "https://peptides1.ru/upload/iblock/3ab/9en0okmu12t2in4xzub2qzzqx5j9fp06/SGR_Pinealon_2025.pdf#page=2",
       "published": "2025-08-12",
       "kind": "regulatory"
+    },
+    {
+      "id": "cartilage-cells",
+      "title": "Myakisheva et al. AED and rat cartilage cells grown in culture, 2023",
+      "url": "https://journals.rcsi.science/0236-3054/article/view/249528",
+      "published": "2023-01-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "cosmetic-formula",
+      "title": "Peptides distributor. Youth Gems four-peptide cosmetic complex including AED (accessed December 12, 2026)",
+      "url": "https://peptides1.ru/library/science-center/sports/cosmetics_youth_gems_peptides_and_vitamins_effective_restorative_skin_and_hair_care/",
+      "published": "2026-12-12",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "cosmetic-cream",
+      "title": "Youth Gems Day Face Cream, 50 mL. Finished product ingredients and application (accessed December 12, 2026)",
+      "url": "https://peptides1.ru/products/beautiful/youth_gems/yg_day_face_cream/",
+      "published": "2026-12-12",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "bpc-knee",
+      "title": "Lee and Padgett. Intra-articular injection of BPC 157 for multiple types of knee pain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34324435/",
+      "published": "2021-01-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "community-injection",
+      "title": "u/DazzlingArmadillo198. Firsthand account of injecting Cartalax, route depth unspecified, r/BiohackingU",
+      "url": "https://www.reddit.com/r/BiohackingU/comments/1pqoyas/comment/obtwdwh/",
+      "published": "2026-03-22",
+      "kind": "community"
+    },
+    {
+      "id": "community-suggestion",
+      "title": "u/Big_Investigator5343. Subcutaneous Cartalax suggested to another poster, r/BiohackingU",
+      "url": "https://www.reddit.com/r/BiohackingU/comments/1pqoyas/comment/okiotqd/",
+      "published": "2026-05-07",
+      "kind": "community"
+    },
+    {
+      "id": "sigumir-clinic",
+      "title": "St. Petersburg Institute of Bioregulation and Gerontology. Sigumir report, group characteristics and outcomes, pp. 53–54",
+      "url": "https://peptidi-slo.si/wp-content/uploads/2023/12/brosura-3.pdf#page=53",
+      "published": "2011-01-01",
+      "kind": "other"
+    },
+    {
+      "id": "ctgov-cartalax",
+      "title": "ClinicalTrials.gov. Cartalax intervention search, checked alongside its ingredient aliases December 12, 2026",
+      "url": "https://clinicaltrials.gov/search?intr=Cartalax",
+      "published": "2026-12-12",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "nhs-joint",
+      "title": "NHS. Septic arthritis, symptoms and when to seek urgent medical help (accessed December 12, 2026)",
+      "url": "https://www.nhs.uk/conditions/septic-arthritis/",
+      "published": "2026-12-12",
+      "kind": "other"
     }
   ],
   "related": [],
-  "uniqueness_pct": 84.5,
+  "uniqueness_pct": 100,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -552,52 +701,171 @@
     {
       "date": "2026-12-03",
       "change": "Corrected the Pinealon comparison with the original 74-person oral report and the food supplement registration. The revised comparison is awaiting editorial review."
+    },
+    {
+      "date": "2026-12-12",
+      "change": "Rebuilt the guide around the knee patent, oral clinic report, jaw surgery study and formulation-specific supplement registrations. Rechecked the U.S. record, community sources and storage by presentation; current revision awaits editorial review."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "Cartalax in two minutes",
-      "html": "<p><strong>What it is.</strong> A three-amino-acid peptide, Ala-Glu-Asp, designed in St Petersburg from the composition of a cartilage-and-bone extract called Sigumir. Sold in Russia as a joint supplement and elsewhere as an injectable research chemical.</p><p><strong>What the research actually shows.</strong> Twelve indexed papers under four names, all from the developer's group. Six are cell-culture studies of skin fibroblasts, stem cells and kidney tissue, where AED raised proliferation and collagen markers and lowered apoptosis.{{cite:pmid-26033601}}{{cite:pmid-27259496}}{{cite:pmid-33231794}} One is a rat study where it preserved bone density after ovariectomy, less well than the parent extract.{{cite:pmid-18306703}} None is a cartilage study in a living animal.</p><p><strong>The human evidence.</strong> One indexed human study, of 62 elderly patients with jaw-joint disease in 2012, used Sigumir, the extract, not Cartalax.{{cite:pmid-22708467}} A 2023 Russian review says oral Cartalax helped older patients with osteoarthritis;{{cite:pmid-37782637}} those studies are not indexed anywhere.</p><p><strong>Status.</strong> Not approved anywhere; supplement in Russia; caught by WADA's S0 rule.</p><p><strong>Where the evidence is thinnest.</strong> Injection. No study has injected Cartalax into any animal or person, which is the only way it is sold outside Russia.</p>"
+      "heading": "Cartalax at a glance",
+      "lede": "Cartalax is a three-amino-acid peptide called AED. Researchers have studied it in people with knee osteoarthritis and after jaw surgery. Some reported less pain or better healing. Neither finding establishes that it rebuilds knee cartilage. {{cite:knee-patent}} {{cite:jaw-clinical}}",
+      "html": "<ul><li><strong>Does it work?</strong> In a knee study described in a patent, 29 people received AED or saline. The authors reported symptom changes but no significant change on X-rays. <a href=\"#clinical-evidence\">See what was actually measured.</a> {{cite:knee-patent}}</li><li><strong>Is it approved?</strong> A U.S. drug approval search found no Cartalax medicine. Russian registrations cover specific oral food supplements. <a href=\"#approval\">Check the product and jurisdiction.</a> {{cite:fda-drugs-database}} {{cite:solid-registration}} {{cite:lingval-registration}}</li><li><strong>Which dose or storage rule applies?</strong> The guide separates the Russian tablets, capsules and oral liquid from an experimental intramuscular formulation and commercial research powders. <a href=\"#dosage\">Read the dosage chart</a> or <a href=\"#storage\">look up storage by format</a>.</li><li><strong>What are the risks?</strong> Small, short human reports leave the frequency of serious or long-term effects unknown. <a href=\"#safety\">See safety and interactions.</a> {{cite:oral-clinic}} {{cite:knee-patent}}</li></ul>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ]
     },
     {
-      "id": "names",
-      "heading": "Four names, one molecule: what the literature says under each",
-      "lede": "The evidence for Cartalax is scattered across the names the developer's group has used for it, and one of those names belongs to a different substance.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Every indexed paper in the ledger, by the name it uses.</caption><thead><tr><th scope=\"col\">Name used</th><th scope=\"col\">What it refers to</th><th scope=\"col\">Papers</th><th scope=\"col\">What they found</th></tr></thead><tbody><tr><td><strong>Cartalax</strong> / Kartalaks</td><td>The product name for the tripeptide</td><td>2023 Russian review; 2022 transport review; 2021 systematic review</td><td>Review statements: efficacy in OA animal models and oral use in older OA patients (unindexed studies);{{cite:pmid-37782637}} transport into cells by PEPT and LAT carriers (modelling){{cite:pmid-35887081}}</td></tr><tr><td><strong>AED</strong> / Ala-Glu-Asp</td><td>The sequence, in the group's cell papers</td><td>Skin fibroblasts 2016 and 2020; mesenchymal stem cells 2020; dental-ligament stem cells 2019; docking 2016; differentiation review 2020</td><td>Less apoptosis and MMP-9; more Ki-67, sirtuins, collagen I;{{cite:pmid-27259496}}{{cite:pmid-33231794}} IGF1 expression up;{{cite:pmid-32399807}} neuronal-differentiation markers;{{cite:pmid-30791821}} binds an 'acct' DNA motif in a model{{cite:pmid-27909961}}</td></tr><tr><td><strong>T-31</strong></td><td>The group's older code for the same tripeptide</td><td>Rat bone 2007; kidney tissue culture 2015</td><td>Bone density preserved and restored in ovariectomised rats, less than the extract;{{cite:pmid-18306703}} kidney-cell renewal stimulated, less than the extract{{cite:pmid-26033601}}</td></tr><tr><td><strong>Sigumir</strong></td><td><em>A different substance</em>: the cartilage-and-bone polypeptide extract the tripeptide was modelled on</td><td>62 elderly TMJ patients 2012; the 2007 rat study's comparator</td><td>Pain relief and jaw function within a combined treatment programme (uncontrolled);{{cite:pmid-22708467}} stronger bone effect than T-31 in rats{{cite:pmid-18306703}}</td></tr></tbody></table></div></div><p>Two things follow. Every human sentence in this record is about the extract or about unindexed studies, and in both direct comparisons, rat bone and kidney culture, the extract outperformed the peptide designed to replace it.{{cite:pmid-18306703}}{{cite:pmid-26033601}}</p>"
+      "id": "safety",
+      "heading": "Cartalax side effects, safety and stacking",
+      "lede": "The institute’s oral study reported no side effects during a 30–45-day course. The small knee-injection and jaw-surgery reports do not supply reliable rates for adverse effects. Safety during repeated or long-term use remains unknown. {{cite:oral-clinic}} {{cite:knee-patent}} {{cite:jaw-clinical}}",
+      "html": "<h3>What was monitored?</h3><table class=\"case-table\"><caption>Safety questions by product</caption><thead><tr><th scope=\"col\">Question</th><th scope=\"col\">What the sources establish</th></tr></thead><tbody><tr><th scope=\"row\">Which side effects are common?</th><td>The institute reports on 33 people taking Cartalax alongside usual care. Its group table and symptom results match those in its Sigumir chapter. {{cite:sigumir-clinic}} Its brief safety account cannot estimate uncommon effects or show how it affects the liver, kidneys or hormones over time. {{cite:oral-clinic}}</td></tr><tr><th scope=\"row\">Does an injection have the same safety record?</th><td>The patent describes an experimental injection into muscle. The authors do not give a comparative table of harms or test a commercial powder injected under the skin. {{cite:knee-patent}}</td></tr><tr><th scope=\"row\">When should someone get urgent help?</th><td>After a suspected exposure in the U.S., Poison Control can advise at 1-800-222-1222. Call 911 if someone collapses, has a seizure, has trouble breathing or cannot be awakened. {{cite:poison-help}}</td></tr></tbody></table><h3 id=\"interactions-stacking\">Interactions and stacking</h3><p>No verified human comparison tested Cartalax together with BPC-157, TB-500 or a hormone treatment against either product alone. The oral clinic report used conventional treatments alongside Cartalax, so a symptom change cannot identify which treatment was responsible. Bring the products and medication list to a pharmacist or clinician if you have used them together. {{cite:oral-clinic}}</p><h4>Is Cartalax an anabolic steroid?</h4><p>Cartalax is a peptide made of three amino acids. Its chemical identity does not establish whether a given preparation affects hormones in people. {{cite:knee-patent}}</p>",
+      "legacy_anchors": [
+        "adverse",
+        "biomarkers",
+        "combination"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Every Cartalax concentration and dose in the literature, in one table",
-      "lede": "No study states an injected dose in any species. The table holds what the studies actually used.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Concentrations and doses of AED (Cartalax) and Sigumir in the ledger.</caption><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Substance and system</th><th scope=\"col\">Amount</th><th scope=\"col\">Exposure</th><th scope=\"col\">What was measured</th></tr></thead><tbody><tr><td>Povorozniuk 2007</td><td>T-31 (AED) and cartilage extract; ovariectomised rats</td><td>Not stated in the abstract</td><td>Not stated</td><td>Bone mineral density; both protective, extract more so{{cite:pmid-18306703}}</td></tr><tr><td>Chalisova 2015</td><td>T-31 (AED) and T-35; rat kidney tissue cultures</td><td>Culture concentration, not stated in the abstract</td><td>Culture</td><td>Ki-67 up, p53 down; less than the kidney extract{{cite:pmid-26033601}}</td></tr><tr><td>Lin'kova 2016; Fridman 2020</td><td>AED; human skin fibroblasts</td><td>Culture concentration, not stated in the abstracts</td><td>Replicative ageing in culture</td><td>Apoptosis and MMP-9 down; Ki-67, CD98hc, sirtuins, collagen I up{{cite:pmid-27259496}}{{cite:pmid-33231794}}</td></tr><tr><td>Ashapkin 2020</td><td>AED, KED, KE; human mesenchymal stem cells</td><td>Culture concentration, not stated in the abstract</td><td>Ageing cultures</td><td>IGF1 expression up 3.5 to 5.6-fold{{cite:pmid-32399807}}</td></tr><tr><td>Caputi 2019</td><td>AED with KED, KE, AEDG; dental-ligament stem cells</td><td>Culture concentration, not stated in the abstract</td><td>Culture</td><td>Neuronal-differentiation markers{{cite:pmid-30791821}}</td></tr><tr><td>Iordanishvili 2012</td><td><em>Sigumir</em>; 62 elderly patients</td><td>Not stated in the abstract</td><td>Course within combined treatment</td><td>Jaw pain and function{{cite:pmid-22708467}}</td></tr><tr><td>Myakisheva 2023 (review)</td><td>AED, oral; older OA patients</td><td>Not stated</td><td>Not stated</td><td>Efficacy asserted; source studies unindexed{{cite:pmid-37782637}}</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table holds every concentration and dose a study actually used. A ranking dosing guide asks whether Cartalax is 'dosed at 10 mg for 20 days'; the literature contains no injected dose of any size for any duration.</p>"
+      "id": "approval",
+      "heading": "Is Cartalax approved? U.S. status, purity and testing",
+      "lede": "As of December 12, 2026, a Drugs@FDA search for Cartalax, Kartalaks and the peptide ingredient found no U.S.-approved Cartalax drug. Russia registered named oral supplements in 2025. These records describe different products and uses. {{cite:fda-drugs-database}} {{cite:solid-registration}} {{cite:lingval-registration}}",
+      "html": "<h3>What does the registration cover?</h3><p>Match the country, name, route and container. The Russian solid registration covers tablets and capsules. Kartalaks Lingval is a liquid for the mouth, including its 1 mL ampoule. Neither registration covers an injectable drug for knee pain. {{cite:solid-registration}} {{cite:lingval-registration}}</p><h3 id=\"purity-testing\">What can a certificate of analysis tell you?</h3><ol><li>Match the batch number and product name on the certificate of analysis (COA) to the pack. A generic certificate cannot establish what is in a particular vial.</li><li>Read the test name. A chemical identity or purity result alone does not establish the mass per vial, sterility or bacterial endotoxin level. Sterile drug products have separate testing requirements. {{cite:quality-tests}}</li><li>A “research use only” label identifies the supplier’s intended use. A COA cannot turn that material into a U.S.-approved injectable medicine. {{cite:lab-cartalax}} {{cite:fda-drugs-database}}</li></ol><h3>Competitive sport</h3><p>The 2026 World Anti-Doping Agency list prohibits pharmacological substances under S0 when they have no current human therapeutic approval from a government health authority and are outside the other listed categories. A supplement registration does not establish that approval. Athletes can ask their anti-doping organization for an ingredient-specific ruling. {{cite:wada-s0}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who Cartalax is discussed for, and the cautions that recur",
-      "html": "<p><strong>Studied:</strong> cultured cells, and ovariectomised rats for bone. <strong>Studied with the extract:</strong> elderly Russian patients with jaw-joint disease. <strong>Community:</strong> people with joint pain, athletes recovering from cartilage or tendon injury, and bioregulator enthusiasts cycling the Khavinson set.</p><p>No human study of the peptide exists, so the cautions come from what is missing rather than what was found:</p><ul class=\"list\"><li><strong>The injectable form is untested.</strong> Not one study, in any species, has injected Cartalax. Everything about absorption, distribution and effect by that route is assumption.</li><li><strong>Vial contents.</strong> A tripeptide of three ordinary amino acids is cheap to make and impossible for a buyer to verify; the peptide's own literature says nothing about product quality.</li><li><strong>Growth signalling.</strong> In culture it raised IGF1 expression and proliferation markers.{{cite:pmid-32399807}}{{cite:pmid-27259496}} That is the intended effect and also the reason to be cautious with any history of cancer, a caution no study has examined.</li><li><strong>Expecting cartilage repair.</strong> No study measured cartilage in a living animal or a person. The rat study measured bone, and the extract did better.{{cite:pmid-18306703}}</li><li><strong>Pregnancy, children, interactions.</strong> No data of any kind.</li><li><strong>Tested athletes.</strong> Unapproved substances are prohibited under WADA S0 at all times.</li></ul>"
+      "id": "clinical-evidence",
+      "heading": "Does Cartalax work for joint pain or cartilage repair?",
+      "lede": "The human reports address different questions. The knee sources describe pain and movement with no significant or substantial X-ray improvement. The dental paper studied bone healing after surgery. None shows that Cartalax regrows cartilage in a human knee. {{cite:knee-patent}} {{cite:oral-clinic}} {{cite:jaw-clinical}}",
+      "html": "<table class=\"case-table\"><caption>What each human source measured</caption><thead><tr><th scope=\"col\">Setting and comparison</th><th scope=\"col\">Finding</th><th scope=\"col\">How to interpret it</th></tr></thead><tbody><tr><th scope=\"row\">Knee osteoarthritis • patent, 2007</th><td>The inventors say they randomly assigned 29 adults ages 52–72 to AED or saline. Some reported less pain and better movement. X-rays showed no significant change. {{cite:knee-patent}}</td><td>Twelve people received saline. The patent gives no comparable outcome for them or participant counts for each active dose.</td></tr><tr><th scope=\"row\">Mixed musculoskeletal conditions • 2005–2006 clinic study</th><td>33 people took oral Cartalax plus usual care and 31 received usual care. The knee subgroup comprised ten treated people and nine controls. No substantial X-ray improvement was reported. {{cite:oral-clinic}}</td><td>The Cartalax and Sigumir chapters list identical group characteristics and symptom percentages. They cannot be counted as independent confirmations. The percentage reported for the knee group has no clear denominator. {{cite:sigumir-clinic}}</td></tr><tr><th scope=\"row\">Jawbone after dental surgery • 2015 journal article</th><td>In older adults treated for chronic dental infection around the tooth root, the authors reported favorable healing on clinical and X-ray assessment. {{cite:jaw-clinical}}</td><td>Postoperative jawbone is a different tissue and outcome from knee cartilage.</td></tr></tbody></table><h3>What remains unknown?</h3><p>No result above establishes a meaningful benefit over usual care for knee function, the amount of active peptide that reaches a joint after an oral dose, or safety with repeated courses. If you are evaluating a claim of “cartilage repair,” look for direct measurement of cartilage in people with the same condition. {{cite:knee-patent}} {{cite:oral-clinic}} {{cite:jaw-clinical}}</p><p>A December 2026 ClinicalTrials.gov intervention search under Cartalax, its transliterations and the peptide sequence found no matching registration. Older reports may be absent from that register. {{cite:ctgov-cartalax}}</p>",
+      "legacy_anchors": [
+        "evmix-note",
+        "assessment",
+        "assessment-title",
+        "human-trials",
+        "evidence",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Cartalax reconstitution calculator",
+      "lede": "This calculator illustrates the relationship between mass, liquid volume, concentration and U-100 syringe markings. It cannot determine a Cartalax dose, a compatible diluent or whether a product can be injected.",
+      "html": "<p>Use the <a href=\"#calculator-example\">fictional worked example</a> to see the same inputs and outputs together. If you have Kartalaks tablets, capsules, a dropper or a drinking ampoule, go to <a href=\"#reconstitution\">product formats</a>. These registered products are taken by mouth and require no syringe arithmetic. {{cite:solid-registration}} {{cite:lingval-registration}}</p>",
+      "legacy_anchors": [
+        "calculator-tool",
+        "method-equipment"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Cartalax dosage chart and schedules",
+      "lede": "Cartalax has no FDA-approved dose. The Russian supplement serving, the amounts used by researchers and a vial’s total contents answer three different questions. None gives a validated dose for a retail product injected under the skin. {{cite:fda-drugs-database}} {{cite:solid-registration}} {{cite:lingval-registration}} {{cite:knee-patent}}",
+      "html": "<h3>What do the registered oral products say?</h3><table class=\"case-table\"><caption>Russian supplement servings for adults</caption><thead><tr><th scope=\"col\">Registered product</th><th scope=\"col\">Amount and timing</th><th scope=\"col\">Duration</th></tr></thead><tbody><tr><th scope=\"row\">Kartalaks tablets or capsules</th><td>1–2 tablets or capsules, 1–2 times daily with meals. The listed whole-product weights include other ingredients. {{cite:solid-registration}}</td><td>One month. The registration mentions a possible repeat after 3–6 months.</td></tr><tr><th scope=\"row\">Kartalaks Lingval • 10 mL dropper</th><td>5–6 drops under the tongue, 3–4 times daily, 10–15 minutes before meals. {{cite:lingval-registration}}</td><td>One month.</td></tr><tr><th scope=\"row\">Kartalaks Lingval • 1 mL drinking ampoule</th><td>One 1 mL ampoule per day, 10–15 minutes before meals. This container is for oral use. {{cite:lingval-registration}}</td><td>One month.</td></tr></tbody></table><h3>How did the human studies use Cartalax?</h3><table class=\"case-table\"><caption>Historical study amounts and their limits</caption><thead><tr><th scope=\"col\">Source and route</th><th scope=\"col\">Amount in the source</th><th scope=\"col\">What the schedule means</th></tr></thead><tbody><tr><th scope=\"row\">Institute report • oral</th><td>The introduction says 1–3 tablets, while the clinical methods say 2–3 capsules. Both passages report 2–3 times daily before meals for 30–45 days. The introduction specifies 10–15 minutes before meals. {{cite:oral-clinic}}</td><td>The 2011 report gives 0.100 mg of active substance per tablet or capsule. It does not reconcile the pill counts. This historical unit strength cannot be assumed for a current product. {{cite:oral-clinic}}</td></tr><tr><th scope=\"row\">Knee patent • Ages 52–60 • early knee disease</th><td><strong>1 microgram</strong> injected into muscle once daily for 20 days. {{cite:knee-patent}}</td><td>The inventors grouped people by age and severity.</td></tr><tr><th scope=\"row\">Knee patent • Ages 60–65 • moderate joint deformity</th><td><strong>10 micrograms</strong> injected into muscle once daily for 20 days. {{cite:knee-patent}}</td><td>The patent gives no participant count for this subgroup.</td></tr><tr><th scope=\"row\">Knee patent • Over 65 • most pronounced deformity and restricted movement</th><td><strong>5 milligrams</strong> injected into muscle once daily for 20 days. {{cite:knee-patent}}</td><td>This subgroup’s amount is reported in milligrams. No group moved from a lower amount to this one.</td></tr><tr><th scope=\"row\">Dental surgery • older adults</th><td>The 2015 journal abstract identifies Kartalaks and the postoperative setting. It gives no weight of active peptide per dose. {{cite:jaw-clinical}}</td><td>A jaw-healing observation cannot set a dose for arthritis or a consumer injection.</td></tr></tbody></table><p>No verified source in this chart describes a week-by-week increase. Plotting the three patent amounts as a dose ladder would misstate what those participants received. {{cite:knee-patent}} {{cite:oral-clinic}}</p><aside class=\"notice\" aria-labelledby=\"community-doses\"><h3 id=\"community-doses\">Community-reported doses and suggestions</h3><p><strong>Unverified personal reports.</strong> These accounts do not establish a safe or effective dose. Neither post verifies the vial contents or documents a clinical assessment.</p><table class=\"case-table\"><caption>Original reports about injection</caption><thead><tr><th scope=\"col\">Source and route</th><th scope=\"col\">What the author actually said</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report • injection, depth unspecified</th><td>On <time datetime=\"2026-03-22\">March 22, 2026</time>, u/DazzlingArmadillo198 reported injecting <strong>1.5 mg per day</strong> from a vial marked 20 mg. The author had stopped BPC-157 and TB-500 before starting Cartalax, initially continued KPV, then stopped KPV. About two weeks in, the author reported less sacroiliac pain. The post gives no total course or injection depth. <a href=\"https://www.reddit.com/r/BiohackingU/comments/1pqoyas/comment/obtwdwh/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Read the original comment</a>. {{cite:community-injection}}</td></tr><tr><th scope=\"row\">Community suggestion • subcutaneous (under the skin)</th><td>On <time datetime=\"2026-05-07\">May 7, 2026</time>, u/Big_Investigator5343 suggested <strong>1 mg per day</strong> for a maximum of 20 days, at most twice a year. The commenter proposed this to another poster and did not present it as a dose they took. <a href=\"https://www.reddit.com/r/BiohackingU/comments/1pqoyas/comment/okiotqd/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Read the original suggestion</a>. {{cite:community-suggestion}}</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "doses",
+        "dosage-chart",
+        "escalation",
+        "weight",
+        "protocol",
+        "reported-use",
+        "reported_use"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Cartalax product formats and reconstitution",
+      "lede": "The registered tablets, capsules, oral drops and drinking ampoules need no mixing. A laboratory powder has different instructions. The patent does not supply human-use directions for a vial sold online. {{cite:solid-registration}} {{cite:lingval-registration}} {{cite:lab-cartalax}} {{cite:knee-patent}}",
+      "html": "<table class=\"case-table\"><caption>Identify the product before calculating</caption><thead><tr><th scope=\"col\">What is in front of you?</th><th scope=\"col\">How to read it</th></tr></thead><tbody><tr><th scope=\"row\">Tablet or capsule</th><td>Match the name and dosage form to the solid supplement certificate. The weight of the whole tablet or capsule cannot be entered as active AED. {{cite:solid-registration}}</td></tr><tr><th scope=\"row\">Dropper or snap-open ampoule</th><td>Check for the Lingval name and oral directions. The 1 mL ampoule contains a drinkable product. Its package shape does not make it injectable. {{cite:lingval-registration}}</td></tr><tr><th scope=\"row\">Research powder</th><td>A vial label may give the total mass of powder. To interpret an arithmetic example, distinguish total active mass, final volume and a hypothetical target mass. No research-vial certificate supplies an approved human-use diluent or route. {{cite:lab-cartalax}} {{cite:fda-drugs-database}}</td></tr><tr><th scope=\"row\">Cream or nasal spray</th><td>A finished cosmetic has its own ingredient list and instructions. The two oral supplement registrations supply no nasal preparation directions. {{cite:cosmetic-cream}} {{cite:solid-registration}} {{cite:lingval-registration}}</td></tr></tbody></table><h3>How to read the worked example</h3><p>Enter the first five rows in the <a href=\"#calculator\">calculator</a>, then compare your results with the last three rows.</p><dl><dt><strong>Concentration</strong></dt><dd>Amount of active substance per milliliter. Divide the example vial’s mass by its final liquid volume.</dd><dt><strong>Volume per draw</strong></dt><dd>Volume corresponding to the example’s target mass. Divide that mass by the concentration.</dd><dt><strong>Syringe units</strong></dt><dd>Markings specific to a syringe scale. A U-100 syringe has 100 units per mL. Changing the scale changes the markings for the same volume.</dd></dl>",
+      "legacy_anchors": [
+        "routes",
+        "method",
+        "method-recon"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Cartalax storage and shelf life by product",
+      "lede": "For the named Russian oral supplements, the unopened shelf life is three years at 2–25°C. Once the 10 mL dropper is opened, the registration gives a much shorter limit of ten days in the refrigerator. {{cite:solid-registration}} {{cite:lingval-registration}}",
+      "html": "<table class=\"case-table\"><caption>Find the row that matches your package</caption><thead><tr><th scope=\"col\">Product and condition</th><th scope=\"col\">Temperature and handling</th><th scope=\"col\">Shelf life or open-container limit</th></tr></thead><tbody><tr><th scope=\"row\">Kartalaks tablets or capsules • sealed</th><td>2–25°C, dry and protected from direct sun.</td><td>Three years. No separate after-opening period is stated. {{cite:solid-registration}}</td></tr><tr><th scope=\"row\">Lingval dropper or oral ampoule • unopened</th><td>2–25°C, dry and protected from direct sun.</td><td>Three years. {{cite:lingval-registration}}</td></tr><tr><th scope=\"row\">Lingval 10 mL dropper • opened</th><td>Refrigerate. The appendix gives no numerical refrigerator range.</td><td>Up to ten days after opening. Write the opening date on the bottle. {{cite:lingval-registration}}</td></tr><tr><th scope=\"row\">Lingval 1 mL drinking ampoule • opened</th><td>The supplement instructions describe a one-ampoule daily serving.</td><td>No separate opened-ampoule storage interval was verified. The ten-day clock is for the dropper. {{cite:lingval-registration}}</td></tr><tr><th scope=\"row\">Moxi AED laboratory powder or solution</th><td>For this supplier’s material only, sealed powder at −20°C, protected from light and moisture. After mixing, its laboratory sheet lists 2–8°C short term or ≤−20°C if the buffer permits.</td><td>No validated number of days or use in people is given. These temperatures cannot establish the lifetime of another supplier’s vial. {{cite:lab-cartalax}}</td></tr><tr><th scope=\"row\">Youth Gems Day Face Cream • topical</th><td>The product page identifies a 50 mL cream but gives no verified numeric storage temperature.</td><td>Check the finished pack’s expiry and open-jar symbol if present. No product-specific open period was verified in the cited listing. {{cite:cosmetic-cream}} {{cite:cosmetic-formula}}</td></tr><tr><th scope=\"row\">Nasal spray</th><td>No product-specific authorized nasal label was identified in the sources checked.</td><td>Temperature and shelf life remain unverified for that route. Oral instructions do not apply. {{cite:fda-drugs-database}} {{cite:solid-registration}} {{cite:lingval-registration}}</td></tr></tbody></table><p>If a bottle was left warm or its opening date is unknown, keep the package and ask the manufacturer or dispensing professional about that exact product and lot. The sealed shelf life cannot resolve an opened-container question.</p>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who should avoid the oral products?",
+      "lede": "The knee patent enrolled adults ages 52–72 with osteoarthritis. The oral clinic report studied adults ages 45–78 with several musculoskeletal diagnoses. These populations provide little guidance for children, pregnancy or people considering long-term injury prevention. {{cite:knee-patent}} {{cite:oral-clinic}}",
+      "html": "<h3>What do the product records exclude?</h3><ul><li>Both Russian registrations list pregnancy, breastfeeding and intolerance to an ingredient. {{cite:solid-registration}} {{cite:lingval-registration}}</li><li>The solid registration also lists a tendency to bowel disturbances specifically for the tablets. Check the excipients in the product you have. {{cite:solid-registration}}</li><li>Seek urgent medical assessment for sudden severe joint pain or a hot, swollen joint, especially if you feel unwell or have a fever. A joint infection needs prompt treatment. {{cite:nhs-joint}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What is Cartalax and how might it work?",
+      "lede": "Cartalax is alanine–glutamic acid–aspartic acid, abbreviated AED or Ala-Glu-Asp. Papers also use T-31 and the spelling Kartalaks. Sigumir is the related cartilage-and-bone extract, a mixture of peptides. {{cite:knee-patent}} {{cite:pmid-18306703}} {{cite:pmid-37782637}}",
+      "html": "<h3>What happened in cartilage cells and animals?</h3><ul><li>In a 2023 experiment, cartilage cells from young and old rats grew in culture. Cultures exposed to AED had more cells than untreated cultures. A dish cannot measure how much new cartilage a person develops after swallowing a capsule. {{cite:cartilage-cells}}</li><li>In rats after ovary removal, both T-31 and the cartilage extract helped preserve bone mineral density, with a larger effect from the extract. Another study followed injury repair in the jaws of older rats. Both measured bone. {{cite:pmid-18306703}} {{cite:jaw-rat}}</li><li>In human skin cells grown in the laboratory, AED increased production of collagen I and two proteins called sirtuins. That result cannot tell someone whether a face cream changes wrinkles or relieves joint pain. {{cite:pmid-33231794}}</li></ul><h4>Does oral AED reach the joint?</h4><p>Researchers have proposed ways that short peptides travel into cells. The human Cartalax sources report symptoms or imaging. {{cite:pmid-35887081}} They do not measure the fraction of an oral dose reaching the bloodstream or the amount of intact AED in knee cartilage. {{cite:oral-clinic}} {{cite:jaw-clinical}}</p>",
+      "legacy_anchors": [
+        "what",
+        "names"
+      ]
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>The literature has almost no time axis. Cell studies measured markers after culture periods the abstracts do not state; the rat study reports an outcome after ovariectomy without a stated duration; the Sigumir study speaks of pain relief 'in short terms' within a combined programme and relapse prevention 'during all period of supervision', unquantified.{{cite:pmid-22708467}} No study of Cartalax in a person exists, so nothing is known about onset, duration or what happens when a course stops. 'How long does it take to work' has no answer in the literature, and the ten-to-twenty-day courses that circulate are the Khavinson range's standard schedule, not a measured result.</p>"
+      "heading": "How long did the studies follow people?",
+      "lede": "The knee patent assessed a 20-day injection course. The oral clinic report describes 30–45 days of treatment. A study visit at the end of a course does not identify the first day someone felt better or how long an effect lasted. {{cite:knee-patent}} {{cite:oral-clinic}}",
+      "html": "<table class=\"case-table\"><caption>Study windows and outcomes</caption><thead><tr><th scope=\"col\">Time or setting</th><th scope=\"col\">What was checked</th><th scope=\"col\">What remains unknown</th></tr></thead><tbody><tr><th scope=\"row\">20 days • knee patent</th><td>Pain, mobility and knee X-rays. The patent gives no significant X-ray change. {{cite:knee-patent}}</td><td>Onset of relief, durable improvement and an optimal course length.</td></tr><tr><th scope=\"row\">30–45 days • oral clinic</th><td>The methods give this range. A passage on lumbar spine symptoms also mentions at least 45–60 days, without identifying the patients who continued. {{cite:oral-clinic}}</td><td>How much improvement was due to Cartalax or when an individual would notice a change.</td></tr><tr><th scope=\"row\">After dental surgery • 2015 study</th><td>Clinical and X-ray signs of healing in the jaw after surgery for chronic infection. {{cite:jaw-clinical}}</td><td>Whether any observed difference applies to knee cartilage or nonsurgical joint pain.</td></tr></tbody></table><p>For a discussion with a clinician, record which joint hurts, when symptoms began, and which activities are limited. Those details are more informative than trying to match a study’s last visit to a personal treatment deadline.</p>",
+      "legacy_anchors": [
+        "timelines",
+        "durations"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>No storage or stability study of Cartalax is indexed. Vendor sheets follow general practice for lyophilised peptides. A tripeptide is chemically simple and stable as a powder; its stability in solution and in a vial of unknown origin is unmeasured.</p>"
+      "id": "troubleshooting",
+      "heading": "Cartalax troubleshooting and common label mix-ups",
+      "lede": "First check the name, route and units. Three common errors are treating the capsule weight as active peptide, mistaking a drinking ampoule for an injection and interpreting two different study populations as a dose increase.",
+      "html": "<table class=\"case-table\"><caption>How to resolve the discrepancy</caption><thead><tr><th scope=\"col\">What you see</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">A tablet marked 0.215 g</th><td>This is the complete tablet presentation listed in the Russian record. It does not mean 215 mg of active AED. {{cite:solid-registration}}</td></tr><tr><th scope=\"row\">A 1 mL glass ampoule</th><td>Read the route. The Lingval certificate describes an oral liquid. {{cite:lingval-registration}}</td></tr><tr><th scope=\"row\">Micrograms in one patent group and milligrams in another</th><td>Read the subgroup labels. The patients differed in age and disease severity. A change of unit across rows is not an escalation. {{cite:knee-patent}}</td></tr><tr><th scope=\"row\">A result for Sigumir or AEDG</th><td>Match the name and sequence to the study. Sigumir is an extract, and AEDG has a fourth amino acid. {{cite:pmid-37782637}} {{cite:pmid-27259496}}</td></tr><tr><th scope=\"row\">A vial with a “purity” number</th><td>Check the batch, analyte and test. A chemical purity result alone does not tell you the product’s sterility or stability. <a href=\"#purity-testing\">Read the COA checklist.</a> {{cite:quality-tests}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "mistakes",
+        "monitoring"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how Cartalax is discussed",
-      "html": "<ol class=\"list\"><li><strong>Counting the Sigumir study as Cartalax evidence.</strong> Sigumir is the extract; Cartalax is the tripeptide modelled on it. The only indexed human study is of the extract.{{cite:pmid-22708467}}</li><li><strong>Treating cell markers as joint outcomes.</strong> Sirtuins and collagen I in skin fibroblasts are not cartilage in a knee. No study has measured cartilage in a living animal.</li><li><strong>Quoting an injected dose.</strong> There is none, in any species. The 10 and 20 mg figures are vendor conventions.</li><li><strong>Assuming independent replication.</strong> Every paper is from Khavinson's institute or its collaborators; none has been replicated elsewhere.</li><li><strong>Missing the comparison the developers ran.</strong> In rats and in kidney cultures, the extract beat the peptide.{{cite:pmid-18306703}}{{cite:pmid-26033601}} The peptide's advantage is that it is definable and synthetic, not that it works better.</li><li><strong>Searching one name.</strong> A search for 'Cartalax' finds two papers. The evidence is under AED, Ala-Glu-Asp and T-31, and a reader who does not know that concludes there is none.</li></ol>"
+      "id": "comparisons",
+      "heading": "Cartalax vs Sigumir, BPC-157 and other peptides",
+      "lede": "If your question is knee pain, check which substance was actually given, how and for what outcome. There is no verified direct comparison here that ranks Cartalax against BPC-157 for knee pain or cartilage healing. {{cite:knee-patent}} {{cite:bpc-knee}}",
+      "html": "<table class=\"case-table\"><caption>How to read the common comparisons</caption><thead><tr><th scope=\"col\">Compound or product</th><th scope=\"col\">Why people compare it</th><th scope=\"col\">Finding that belongs to that product</th></tr></thead><tbody><tr><th scope=\"row\">Cartalax • AED</th><td>Synthetic three-amino-acid peptide discussed for joint symptoms.</td><td>The patent describes experimental injections into muscle for knee osteoarthritis. No important X-ray change was reported. {{cite:knee-patent}}</td></tr><tr><th scope=\"row\">Sigumir</th><td>Mixture extracted from animal cartilage and bone.</td><td>A 62-person jaw-joint study combined Sigumir with other care. It cannot be counted as a study of isolated AED. {{cite:pmid-22708467}} {{cite:pmid-37782637}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/bpc-157\">BPC-157</a> and <a href=\"/compounds/tb-500\">TB-500</a></th><td>Often discussed for musculoskeletal injury.</td><td>A retrospective BPC-157 paper describes injection into the knee, in some patients alongside thymosin beta-4. It does not identify a Cartalax combination or establish an effect of a TB-500 fragment. {{cite:bpc-knee}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/ghk-cu\">GHK-Cu</a> and topical Cartalax claims</th><td>Both appear in skincare discussions.</td><td>Youth Gems literature describes AED within a multi-ingredient cosmetic. Its ingredient list cannot isolate an AED effect or establish equivalence with a copper peptide. {{cite:cosmetic-formula}} {{cite:cosmetic-cream}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/pinealon\">Pinealon</a></th><td>Another short peptide from the same research program.</td><td>The Pinealon clinic report concerns an oral neurological product. Its study population and its separate supplement registration cannot establish how Cartalax works in joints. {{cite:pinealon-center-report}} {{cite:pinealon-oral-certificate}}</td></tr></tbody></table><p>For questions about using more than one product, see <a href=\"#interactions-stacking\">interactions and stacking</a>.</p>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "Cartalax vs Sigumir, BPC-157, TB-500, GHK-Cu and its sibling peptides",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Cartalax beside the substances it is confused with or stacked with, from their own records where one exists.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>Cartalax (AED)</strong></td><td>Khavinson tripeptide modelled on a cartilage extract</td><td>None under its own name; unindexed Russian oral reports{{cite:pmid-37782637}}</td><td>Supplement in Russia; research chemical elsewhere</td></tr><tr><td>Sigumir</td><td>Cartilage-and-bone polypeptide extract of young animals</td><td>One uncontrolled study of 62 elderly TMJ patients{{cite:pmid-22708467}}</td><td>Supplement in Russia; no record on this site</td></tr><tr><td><a href=\"/compounds/bpc-157\">BPC-157</a></td><td>Gastric pentadecapeptide fragment; 228 indexed publications</td><td>2 human studies in its ledger, small and uncontrolled</td><td>Not approved; WADA S0</td></tr><tr><td><a href=\"/compounds/tb-500\">TB-500</a></td><td>Thymosin beta-4 fragment; 1257 indexed publications</td><td>14 human studies in its ledger</td><td>Not approved; WADA S2</td></tr><tr><td><a href=\"/compounds/ghk-cu\">GHK-Cu</a></td><td>Copper tripeptide; 169 indexed publications</td><td>9 human studies in its ledger, mostly topical</td><td>Cosmetic ingredient; not approved as a drug</td></tr><tr><td><a href=\"/compounds/pinealon\">Pinealon</a> and <a href=\"/compounds/epitalon\">Epitalon</a></td><td>Different synthetic short peptides from the same research program</td><td>A Pinealon clinic report compared 42 capsule recipients on usual care with 32 on usual care alone. The <a href=\"/compounds/epitalon\">Epitalon guide</a> distinguishes that compound from Epithalamin. {{cite:pinealon-center-report}}</td><td>Specific Russian Pinealon oral products are registered as food supplements. {{cite:pinealon-oral-certificate}}</td></tr></tbody></table></div></div><p>Of everything Cartalax is stacked with, only BPC-157 has been discussed in a Western clinical review, and even that rests on a single uncontrolled series. The sibling comparison is the fair one: Cartalax has less evidence than Pinealon or Epitalon, and the same structure of it, a Russian extract with human reports and a synthetic peptide without.</p>",
-      "added_after_review": "2026-12-03"
+      "id": "faq",
+      "heading": "Frequently asked questions about Cartalax",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and editorial review",
+      "lede": "Sources include a dental journal report, the inventors’ knee patent, the institute’s original Cartalax and Sigumir chapters, supplement registrations and two dated community comments. Each source is linked where its findings are discussed.",
+      "html": "",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "guide_version": 2,
+  "guide_revision": "2026-12-12.3"
 }

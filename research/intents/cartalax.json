@@ -1,7 +1,7 @@
 {
   "slug": "cartalax",
   "type": "compound",
-  "generated": "2026-09-24",
+  "generated": "2026-12-12",
   "sources": [
     "dataforseo-keyword-overview-clickstream",
     "dataforseo-serp-organic-live",
@@ -9,7 +9,7 @@
     "competitor-h2",
     "competitor-faq"
   ],
-  "scope": "Informational intent only. 'where can i buy cartalax peptide online' (People also ask) declined as commercial.",
+  "scope": "U.S. informational demand, with route-specific data from foreign supplement registrations, original human reports and clearly labeled anecdotal material. For buying questions, explain how to check local product status and certificate scope.",
   "thin_serp": false,
   "stage0_note": "The registry alias set was empty, so fetch_evidence found 0 publications. A refetch with the sequence aliases (AED, Ala-Glu-Asp, T-31) returned 66 sources of which about 55 were false positives (automated external defibrillators, Epitalon papers, unrelated 'T-31' strings), so it was reverted and the ledger was curated by hand to the twelve papers that name the tripeptide or the Cartalax product. The alias problem is recorded as an open accept-script item.",
   "serp_2026-09-24": {
@@ -33,8 +33,8 @@
     "note": "No primary literature ranks; the AI Overview cites clinic blogs and vendors. The incumbent dosing guide is absent."
   },
   "demand_findings": "'cartalax' 4,172 and 'cartalax peptide' 1,577 at KD 0; reddit 407; bioregulator, dosage and 'what is' tie at 152; side effects 101. Every other modifier, including benefits, injection, vs BPC-157 and Sigumir, has Ads volume only. The smallest head of any page written so far, and the emptiest SERP.",
-  "h1": "Cartalax (AED, Ala-Glu-Asp) peptide: what the cell and rat studies show, what the Russian extract Sigumir is, and what has never been tested",
-  "dek": "A Khavinson tripeptide for cartilage sold as an injectable research chemical. Its evidence hides under four names, almost all of it in cell cultures from the developer's group. This page finds it, tables it, separates the peptide from the extract it was modelled on, and says plainly that nobody has injected it into anything in a study.",
+  "h1": "Cartalax Peptide for Joint Pain: Dosage, Evidence & Safety",
+  "dek": "Cartalax (Ala-Glu-Asp, or AED) has been studied for joint symptoms and jawbone healing. Small human reports describe changes in pain and movement, but they do not establish that it rebuilds knee cartilage. Russian oral supplement instructions and an experimental injection described in a patent apply to different products.",
   "queries": [
     {
       "query": "cartalax",
@@ -46,8 +46,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Cartalax is, and the four names its evidence hides under"
+      "section": "quick-answer",
+      "heading": "Cartalax at a glance"
     },
     {
       "query": "cartalax peptide",
@@ -59,8 +59,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What Cartalax is, and the four names its evidence hides under"
+      "section": "quick-answer",
+      "heading": "Cartalax at a glance"
     },
     {
       "query": "cartalax reddit",
@@ -72,9 +72,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe joint comfort, no effect, or uncertainty about vial contents. None comes from a study; the injectable form has no study at all."
+      "section": "dosage",
+      "heading": "Community-reported doses and suggestions",
+      "boundary": "Forum reports describe joint comfort, no effect, or uncertainty about vial contents. None comes from a study; the injectable form has no study at all.",
+      "anchor": "community-doses"
     },
     {
       "query": "cartalax bioregulator",
@@ -87,7 +88,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How Cartalax is thought to work: a tripeptide, DNA and cartilage genes"
+      "heading": "What is Cartalax and how might it work?"
     },
     {
       "query": "cartalax dosage",
@@ -99,8 +100,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every Cartalax concentration and dose in the literature, in one table",
+      "section": "dosage",
+      "heading": "Cartalax dosage chart and schedules",
       "boundary": "No study states a dose of Cartalax given to a person or an animal by injection. The table holds the cell concentrations and the one rat study; the 10 mg and 20 mg figures on vendor pages have never been tested."
     },
     {
@@ -113,8 +114,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Cartalax?",
+      "section": "quick-answer",
+      "heading": "Cartalax at a glance",
       "answer": "Cartalax is the tripeptide alanine-glutamate-aspartate (Ala-Glu-Asp, written AED and, in older Russian papers, T-31), designed by Vladimir Khavinson's group in St Petersburg from the composition of Sigumir, an extract of young animals' cartilage and bone. In Russia it is sold as an oral supplement for joints; elsewhere it is sold as an injectable research chemical. Its literature is a dozen papers, almost all in cell cultures, from the developer's group."
     },
     {
@@ -127,8 +128,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: nothing recorded, in any species",
+      "section": "safety",
+      "heading": "Cartalax side effects, safety and stacking",
       "boundary": "No study has recorded adverse events for Cartalax in any species. What follows is what is known about the peptide's actions and what is not."
     },
     {
@@ -141,8 +142,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
+      "section": "clinical-evidence",
+      "heading": "Does Cartalax work for joint pain or cartilage repair?",
       "boundary": "Results in cultured cells and in one rat study, all from the developer's group, plus a Russian review's statement that the oral form helped older patients with osteoarthritis, which rests on studies not indexed anywhere. No controlled human study of Cartalax exists."
     },
     {
@@ -155,8 +156,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: what the studies used, and what people buy",
+      "section": "dosage",
+      "heading": "Cartalax dosage chart and schedules",
       "boundary": "Culture medium in most studies; unstated route in the rat study; oral capsules in the Russian patient reports the review cites. No study has injected Cartalax into any animal or person, which is the only way it is sold outside Russia."
     },
     {
@@ -168,10 +169,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Cartalax product formats and reconstitution",
+      "optional_tool": "/tools/reconstitution-calculator"
     },
     {
       "query": "cartalax vs bpc-157",
@@ -183,8 +184,8 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Cartalax vs Sigumir, BPC-157, TB-500, GHK-Cu and its sibling peptides",
+      "section": "comparisons",
+      "heading": "Cartalax vs Sigumir, BPC-157 and other peptides",
       "boundary": "Sigumir is the cartilage-and-bone extract Cartalax was modelled on and the substance in the one human study; BPC-157, TB-500 and GHK-Cu are the repair peptides Cartalax is stacked with. No study has compared or combined any of them with Cartalax."
     },
     {
@@ -197,8 +198,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Sigumir, and is it the same as Cartalax?",
+      "section": "comparisons",
+      "heading": "Cartalax vs Sigumir, BPC-157 and other peptides",
       "answer": "Sigumir is a polypeptide complex extracted from the cartilage and bone of young animals, marketed in Russia as a peptide bioregulator; Cartalax is the single synthetic tripeptide AED designed from its composition. The one indexed human study in this record, 62 elderly patients with jaw-joint disease in 2012, used Sigumir, not Cartalax. The two are as different as an extract and a molecule."
     },
     {
@@ -211,8 +212,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Cartalax used for?",
+      "section": "clinical-evidence",
+      "heading": "Does Cartalax work for joint pain or cartilage repair?",
       "answer": "In the literature, as a laboratory tool: it has been added to cultures of kidney cells, skin fibroblasts, stem cells and neurons to study proliferation, apoptosis and gene expression, and given to ovariectomised rats to study bone density. A 2023 Russian review says the oral form has been given to older patients with osteoarthritis; those studies are not indexed. Outside the literature it circulates for joint pain and cartilage repair, untested.",
       "source": "people-also-ask"
     },
@@ -227,7 +228,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "timeline",
-      "heading": "What is measured over time, and what is not",
+      "heading": "How long did the studies follow people?",
       "source": "people-also-ask"
     },
     {
@@ -240,8 +241,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Is Cartalax legit?",
+      "section": "approval",
+      "heading": "Is Cartalax approved? U.S. status, purity and testing",
       "answer": "The molecule is real and its cell studies are real, published in peer-reviewed journals by the group that designed it. What is not real is any human evidence for the injectable product: no controlled study of Cartalax in people exists under any of its names, no study has injected it into anything, and the Russian patient reports are unindexed. Whether a given vial contains Ala-Glu-Asp is a separate question no study answers.",
       "source": "people-also-ask"
     },
@@ -254,10 +255,11 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "decline",
-      "section": "none",
+      "policy": "evidence-only",
+      "section": "approval",
       "source": "people-also-ask",
-      "note": "Commercial intent; out of scope per docs/content-sop.md."
+      "note": "Commercial intent; out of scope per docs/content-sop.md.",
+      "heading": "Is Cartalax approved? U.S. status, purity and testing"
     }
   ],
   "competitors": [
@@ -271,7 +273,7 @@
       "sci_links": 5,
       "byline": "Garret Grant, B.S. Civil Engineering, no medical credential",
       "score": 25,
-      "gap": "Seventeen tables including a 20 mg vial protocol and a 'is it dosed at 10 mg for 20 days' section for a compound with no injected dose in any study; concedes the 200 ng/mL cell concentration cannot convert to a dose; not in the Google top 10 for 'cartalax' on 2026-09-24",
+      "gap": "September comparison baseline. Vendor-style vial charts do not establish a subcutaneous human regimen. The December recheck located a historical intramuscular patent example with separate age/disease-severity subgroups.",
       "source": "fetched 2026-09-24, metrics measured; scored D9 F9 S4 U3"
     },
     {
@@ -329,51 +331,90 @@
       "source": "SERP result; not fetched"
     }
   ],
-  "information_gain": "The only page that assembles Cartalax's literature under all four of its names (Cartalax, AED, Ala-Glu-Asp, T-31) and tables it: a dozen papers, one in rats, the rest in cell cultures, all from the developer's group, plus a 2023 Russian review whose human claim rests on unindexed studies; that separates the tripeptide from Sigumir, the cartilage-and-bone extract in the only indexed human study; that states no study has injected Cartalax into any animal or person, so the 20 mg vials and 10-day courses have no study behind them; and that gives the one measured animal result (bone density in ovariectomised rats, where the extract beat the peptide).",
+  "information_gain": "Identify the actual 2007 human intramuscular knee patent and 2015 journal study of postoperative jawbone. Distinguish these from the developer’s oral clinic compilation, whose Cartalax and Sigumir tables match. Trace registered oral servings, shelf life, and external community accounts to the source for that exact presentation.",
   "serp_format_rewarded": "Explainer. The SERP has no cited page above 800 words apart from the vendor-adjacent guides; a short, sourced explainer with a name-by-name table fills the gap.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "names",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "fetch_evidence.py searches aliases as free text; short or ambiguous aliases (AED, T-31) flood the ledger. It needs phrase matching with a co-term (peptide, Khavinson) or a per-alias exclusion list; accept-script.",
-    "Russian-language patient studies of oral Kartalaks in osteoarthritis, cited by the 2023 review, are not indexed; locate and add if they exist.",
-    "The Sigumir human study (2012, 62 TMJ patients) is in the ledger as the extract's evidence and must not be re-drafted as Cartalax evidence."
-  ]
+    "Seek the complete 2015 journal article for dental dose and follow-up details, plus independent outcome data or an explanation of the matching institute tables.",
+    "Recheck U.S. approval, registrations and long-term outcome evidence when sources change.",
+    "Search short aliases only with peptide co-terms to avoid unrelated AED and T-31 results."
+  ],
+  "regulatory_check": {
+    "checked": "2026-12-12",
+    "jurisdiction": "US",
+    "databases": [
+      "Drugs@FDA via openFDA, matched to the proprietary or active ingredient fields",
+      "ClinicalTrials.gov intervention search"
+    ],
+    "aliases": [
+      "CARTALAX",
+      "KARTALAKS",
+      "ALA-GLU-ASP",
+      "ALANYL-GLUTAMYL-ASPARTIC ACID"
+    ],
+    "result": "No matching approved drug. The official Russian certificates establish supplementary food status only for named oral products. Positive-control treatment query confirmed the U.S. endpoint returned approvals."
+  },
+  "dosage_evidence_check": {
+    "checked": "2026-12-12",
+    "sources": [
+      "knee-patent",
+      "oral-clinic",
+      "jaw-clinical",
+      "solid-registration",
+      "lingval-registration"
+    ],
+    "display": "Use original source tables. The patent assigns three fixed intramuscular amounts to different ages AND disease severities; mixed mass units and incomparable subgroups do not support a dose-response graph. The oral report has contradictory capsule/tablet counts. The dental abstract supplies no active dose. No scheduled weekly increases, directly comparable trial dose series or validated retail mixing instructions. Keep neutral calculator and fictional example on the compound page. The 2011 report specifies 0.100 mg active substance per historical tablet or capsule; counts actually taken differ across sections."
+  },
+  "storage_by_format": {
+    "checked": "2026-12-12",
+    "forms": {
+      "solid": "2025 certificate: 2–25°C protected from direct sunlight in dry conditions; three years; opened period unspecified.",
+      "oral_liquid": "Separate certificate: unopened 2–25°C, three years. Opened dropper refrigerated up to ten days, numeric refrigerated range unspecified. No verified opened oral ampoule lifetime.",
+      "research_powder": "Named Moxi AED product sheet reports –20°C powder; laboratory solution 2–8°C short-term, ≤–20°C in compatible buffer for longer storage; no exact interval or human-use claims.",
+      "topical": "Distributor’s multi-ingredient 50 mL Youth Gems Day Face Cream page and cosmetic formula sources: no product-specific numeric temperature or shelf life verified.",
+      "nasal": "No authoritative nasal label or distinct product-specific temperature or shelf life verified; no borrowing from other routes."
+    }
+  },
+  "community_dosage_check": {
+    "checked": "2026-12-12",
+    "searches": [
+      "Cartalax subcutaneous dose first person injection original Reddit",
+      "Cartalax injection dose KPV Cartalax knee results forum",
+      "Cartalax nasal intranasal topical firsthand dose original",
+      "Cartalax Reddit subcutaneous suggestions"
+    ],
+    "originals": [
+      {
+        "source_id": "community-injection",
+        "date": "2026-03-22",
+        "provenance": "First-person injection account; depth unspecified",
+        "finding": "1.5 mg/day reported. 20 mg described total vial mass. Initial KPV and BPC-157/TB-500 history confound attribution."
+      },
+      {
+        "source_id": "community-suggestion",
+        "date": "2026-05-07",
+        "provenance": "Unverified suggestion addressed to another poster",
+        "finding": "1 mg/day subcutaneous, maximum 20 days, at most twice per year. No self-use confirmation."
+      }
+    ],
+    "other_routes": "No independently checkable community nasal or topical AED-only dose met the inclusion rule. Oral supplement directions take precedence for the registered products.",
+    "handling": "Two source-linked entries appear only in the separate dosage block, outside calculator data, protocol, study chart, and structured FAQ. Exclude ambiguous route shortcuts, vendor schedules and unstarted multi-drug stack."
+  }
 }
