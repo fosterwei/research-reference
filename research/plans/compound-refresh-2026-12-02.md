@@ -56,6 +56,10 @@ Within each group, reuse the measured order. Reclassify any product with a new a
 
 Check the exact name and use in Drugs@FDA. Advisory proceedings, nominations for compounding and cosmetic marketing have different meanings from drug approval. [Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/) · [FDA compounding safety information](https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks) · [FDA pharmacy compounding advisory meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026)
 
+## December 12 Cartalax draft handoff
+
+Cartalax revision `2026-12-12.3` passed independent audit at content commit `63c4cefb08e8805209fb2f8de2863b037ef9c1df`. It awaits named human editorial confirmation. Read the [audit and verified preview details](../audits/cartalax-2026-12-12.md). In the prior batch, [Epitalon #156](https://github.com/fosterwei/research-reference/pull/156), [Kisspeptin #157](https://github.com/fosterwei/research-reference/pull/157) and [Tesofensine #158](https://github.com/fosterwei/research-reference/pull/158) also await individual editorial decisions. AOD-9604 is the next unapproved-use candidate after sign-offs and outstanding work are checked.
+
 ## December 9 editorial handoff
 
 The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his review of the four revisions below. Each guide displays December 2026. December 9 is the batch confirmation date. Epitalon is next in the refresh queue.
