@@ -44,6 +44,12 @@ Combined preview verified at 23:03 Shanghai time on December 2. All ten guides m
 
 The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The batch confirmation date is December 4. Each guide credits Adam with the public review date December 2026. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
 
+## December 13 AOD-9604 editorial handoff
+
+AOD-9604 revision `2026-12-13.3` passed independent audit and the local release checks at content commit `e1fed2e6b719e54ad70852bf19bd0da0bdd15550`. This counts as one audited page. Its standalone calculator was verified alongside it. Human editorial confirmation and production release are pending. [Audit and verified preview hashes](../audits/aod-9604-2026-12-13.md)
+
+The next unapproved-use candidate is ARA-290. Resume confirmed editorial sign-offs first.
+
 ## After the evening batch
 
 Within each group, reuse the measured order. Reclassify any product with a new approval before selecting it. The original queue's “done” refers to the earlier content pass.
