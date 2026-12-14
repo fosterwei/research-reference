@@ -9,7 +9,7 @@
     "competitor-h2",
     "competitor-faq"
   ],
-  "scope": "Informational intent only. 'where can i buy ara-290 peptide in the usa' (People also ask) declined as commercial.",
+  "scope": "US informational searches. Decline the commercial purchase query. Answer the separate US authorization and quality questions without naming sellers.",
   "thin_serp": false,
   "serp_2026-09-24": {
     "query": "ara-290",
@@ -32,8 +32,8 @@
     "note": "Two primary trials and a Pain Reports review rank; the AI Overview cites PMC three times. The incumbent dosing guide is absent."
   },
   "demand_findings": "Four spellings of the head carry 6,613 clickstream (KD 3 to 10); 'cibinetide' 152 shows the generic name barely registers. Dosage 152 ties the generic name; reddit, 'vs bpc-157', 'araim' and 'what is' at 101 each. Every indication query (neuropathy, sarcoidosis, diabetic neuropathy, long covid) is Ads-only or unindexed, which says the searcher knows the name before the disease.",
-  "h1": "ARA-290 (cibinetide) peptide: what four placebo-controlled trials found for nerve pain, why development stopped, and what the vials people buy rest on",
-  "dek": "An erythropoietin fragment designed to repair tissue without making blood, with four real trials in sarcoidosis and diabetic neuropathy that all pointed the same way, and then nothing. This page tables the trials, gives the doses they used, explains the two-minute half-life, and says what a phase 2 programme that stalled does and does not tell a buyer.",
+  "h1": "ARA-290 (Cibinetide) for Nerve Pain: Dosage & Safety",
+  "dek": "ARA-290 (cibinetide) is an experimental peptide studied for small fiber neuropathy. In a 64-person trial, one dose improved a nerve measurement in the eye. The trial did not establish better pain relief than placebo.",
   "queries": [
     {
       "query": "ara-290",
@@ -45,8 +45,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What ARA-290 (cibinetide) is, and what its four trials found"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ara 290",
@@ -58,8 +58,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What ARA-290 (cibinetide) is, and what its four trials found"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ara-290 peptide",
@@ -71,8 +71,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What ARA-290 (cibinetide) is, and what its four trials found"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ara290",
@@ -84,8 +84,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What ARA-290 (cibinetide) is, and what its four trials found"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ara-290 dosage",
@@ -96,10 +96,9 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "ARA-290 dosing guide: dose and schedule",
-      "boundary": "Every figure here is a dose a trial gave: 2 mg intravenously three times a week, or 1 to 8 mg subcutaneously once a day, for 28 days to 12 weeks. Vendor vials copy the 4 mg figure; the trials that used it were four weeks long."
+      "policy": "evidence-only",
+      "section": "dosage",
+      "heading": "Dosage chart & schedule"
     },
     {
       "query": "cibinetide",
@@ -111,8 +110,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What ARA-290 (cibinetide) is, and what its four trials found"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ara-290 reddit",
@@ -123,10 +122,9 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe use for nerve pain, small-fibre neuropathy, long-COVID symptoms and inflammation, at the trial dose or above, for months. The trials ran four weeks; nobody has measured what months of use does."
+      "policy": "evidence-only",
+      "section": "dosage",
+      "heading": "Dosage chart & schedule"
     },
     {
       "query": "ara-290 vs bpc-157",
@@ -137,10 +135,9 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "ARA-290 vs BPC-157, erythropoietin and the neuropathy drugs",
-      "boundary": "BPC-157 is a repair peptide with no controlled human trial; ARA-290 has four. The comparison people search for runs the wrong way: ARA-290 is the one with evidence, and it is the one whose development stopped."
+      "policy": "evidence-only",
+      "section": "comparisons",
+      "heading": "ARA-290 vs. BPC-157 and other options"
     },
     {
       "query": "araim pharmaceuticals",
@@ -152,8 +149,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: orphan designation, phase 2, then silence"
+      "section": "approval",
+      "heading": "Approval & product quality"
     },
     {
       "query": "what is ara-290",
@@ -165,9 +162,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is ARA-290?",
-      "answer": "ARA-290, generic name cibinetide, is an 11-amino-acid peptide copied from one helix of erythropoietin, designed by Araim Pharmaceuticals so that it activates the tissue-protective receptor erythropoietin uses (the EPO receptor paired with the beta common receptor, which Araim calls the innate repair receptor) without touching the receptor that makes red blood cells. It reached phase 2 in sarcoidosis-associated small-fibre neuropathy and diabetic neuropathy between 2012 and 2017, then stalled."
+      "section": "mechanism",
+      "heading": "What ARA-290 is and how it works"
     },
     {
       "query": "ara-290 benefits",
@@ -178,10 +174,9 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what ARA-290 did in people",
-      "boundary": "Outcomes from four placebo-controlled trials in sarcoidosis neuropathy and type 2 diabetes, 22 to 64 people each and 28 days long, all run by the developer, plus a nine-patient eye study that found nothing. Nothing has been tested for longer than 12 weeks, and development stopped after phase 2."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps"
     },
     {
       "query": "ara-290 half life",
@@ -194,8 +189,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What is the half-life of ARA-290?",
-      "answer": "About two minutes in plasma, by the developers' own account, and anti-doping laboratories found it broken down quickly by exopeptidases in blood. The developers argue that a brief receptor signal triggers effects lasting days, which is why once-daily dosing was used in the trials; that is a hypothesis about mechanism, not a measurement of how long the peptide persists."
+      "heading": "What is the half-life of ARA-290?"
     },
     {
       "query": "ara-290 reconstitution",
@@ -206,10 +200,9 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-only",
+      "section": "reconstitution",
+      "heading": "Reconstitution & product formats"
     },
     {
       "query": "ara-290 side effects",
@@ -220,10 +213,9 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what four placebo-controlled trials recorded",
-      "boundary": "From placebo-controlled trials: no safety concerns and no antibodies in any of them. The limit of that reassurance is 28 days in most trials and 12 weeks in one, all under supervision."
+      "policy": "evidence-only",
+      "section": "safety",
+      "heading": "Side effects & safety"
     },
     {
       "query": "ara-290 neuropathy",
@@ -234,10 +226,9 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what ARA-290 did in people",
-      "boundary": "Outcomes from four placebo-controlled trials in sarcoidosis neuropathy and type 2 diabetes, 22 to 64 people each and 28 days long, all run by the developer, plus a nine-patient eye study that found nothing. Nothing has been tested for longer than 12 weeks, and development stopped after phase 2."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps"
     },
     {
       "query": "ara-290 small fiber neuropathy",
@@ -248,10 +239,9 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what ARA-290 did in people",
-      "boundary": "Outcomes from four placebo-controlled trials in sarcoidosis neuropathy and type 2 diabetes, 22 to 64 people each and 28 days long, all run by the developer, plus a nine-patient eye study that found nothing. Nothing has been tested for longer than 12 weeks, and development stopped after phase 2."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps"
     },
     {
       "query": "ara-290 sarcoidosis",
@@ -262,10 +252,9 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what ARA-290 did in people",
-      "boundary": "Outcomes from four placebo-controlled trials in sarcoidosis neuropathy and type 2 diabetes, 22 to 64 people each and 28 days long, all run by the developer, plus a nine-patient eye study that found nothing. Nothing has been tested for longer than 12 weeks, and development stopped after phase 2."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps"
     },
     {
       "query": "ara-290 diabetic neuropathy",
@@ -276,10 +265,9 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what ARA-290 did in people",
-      "boundary": "Outcomes from four placebo-controlled trials in sarcoidosis neuropathy and type 2 diabetes, 22 to 64 people each and 28 days long, all run by the developer, plus a nine-patient eye study that found nothing. Nothing has been tested for longer than 12 weeks, and development stopped after phase 2."
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps"
     },
     {
       "query": "ara-290 fda",
@@ -291,8 +279,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: orphan designation, phase 2, then silence"
+      "section": "approval",
+      "heading": "Approval & product quality"
     },
     {
       "query": "ara-290 injection",
@@ -303,10 +291,9 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: intravenous in the first trial, subcutaneous in the rest",
-      "boundary": "Intravenous three times a week in the 2012 pilot; self-administered subcutaneous injection once daily in every later trial. The route people use is the route the trials used, which is unusual for this site."
+      "policy": "evidence-only",
+      "section": "dosage",
+      "heading": "Dosage chart & schedule"
     },
     {
       "query": "ara-290 erythropoietin",
@@ -319,7 +306,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How ARA-290 works: erythropoietin's repair signal without its blood effect"
+      "heading": "What ARA-290 is and how it works"
     },
     {
       "query": "ara-290 long covid",
@@ -332,8 +319,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does ARA-290 help long COVID?",
-      "answer": "No study has tested it. The idea comes from its small-fibre neuropathy trials and from reports of small-fibre neuropathy in some people after COVID-19. That is a hypothesis one step removed from the evidence, and no trial has been registered for it."
+      "heading": "Does ARA-290 work for long COVID?"
     },
     {
       "query": "what is ara 290 used for",
@@ -345,10 +331,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is ARA-290 used for?",
-      "answer": "In trials, for neuropathic pain and small nerve fibre loss in sarcoidosis, for neuropathy and metabolic control in type 2 diabetes, and once for diabetic macular oedema, where it did nothing measurable. It has never been approved for any of them. Outside the trials it circulates for nerve pain, inflammation and long-COVID symptoms.",
-      "source": "people-also-ask"
+      "section": "eligibility",
+      "source": "people-also-ask",
+      "heading": "Who was studied and who was excluded?"
     },
     {
       "query": "does ara 290 actually work",
@@ -359,11 +344,10 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what ARA-290 did in people",
-      "boundary": "Outcomes from four placebo-controlled trials in sarcoidosis neuropathy and type 2 diabetes, 22 to 64 people each and 28 days long, all run by the developer, plus a nine-patient eye study that found nothing. Nothing has been tested for longer than 12 weeks, and development stopped after phase 2.",
-      "source": "people-also-ask"
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "source": "people-also-ask",
+      "heading": "Clinical evidence & research gaps"
     },
     {
       "query": "where can i buy ara-290 peptide in the usa",
@@ -388,11 +372,10 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "ARA-290 vs BPC-157, erythropoietin and the neuropathy drugs",
-      "boundary": "BPC-157 is a repair peptide with no controlled human trial; ARA-290 has four. The comparison people search for runs the wrong way: ARA-290 is the one with evidence, and it is the one whose development stopped.",
-      "source": "people-also-ask"
+      "policy": "evidence-only",
+      "section": "comparisons",
+      "source": "people-also-ask",
+      "heading": "ARA-290 vs. BPC-157 and other options"
     }
   ],
   "competitors": [
@@ -464,53 +447,84 @@
       "source": "SERP result; both papers in the ledger"
     }
   ],
-  "information_gain": "The only page that tables ARA-290's human trials with size, route, dose, duration and primary result, showing that four placebo-controlled trials of 22 to 64 people over 28 days consistently improved neuropathic symptoms and corneal nerve fibre counts while a nine-patient eye study found nothing; that reports the developers' own two-minute plasma half-life and their hypothesis for why once-daily dosing still works; that states the route people use is the route the trials used, a rarity on this site, and that the exposure people use (months) is not; and that separates the orphan designation and phase 2 history from approval, of which there is none, with development stalled since 2017.",
+  "information_gain": "Compare pain relief with the corneal nerve finding at day 28. Show all four randomized groups, explain why the highest-dose safety denominator fell to 14, and distinguish fixed assignments from visit dates. Match storage to the exact trial kit or lab catalog number. Separate an unverified nasal report from human trial doses and calculator inputs.",
   "serp_format_rewarded": "Evidence explainer. Two primary trials and a review rank above the vendors; a cited page with a trial table and a plain mechanism section fits.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add the FDA orphan-drug designation record for cibinetide in sarcoidosis-associated small fibre neuropathy to the ledger; cited editorially with pending_source.",
-    "The Dahan 2013 trial abstract omits its sample size and dose; the full text or the trial registration should supply them.",
-    "Araim's later long-acting derivatives and any post-2017 trial registrations should be checked; the record ends at the 2020 eye study."
-  ]
+    "Hold the new revision for independent audit and named editorial review. Recheck exact product labels, trial results, post-mix dating and route-specific reports on the next refresh."
+  ],
+  "refreshed_at": "2026-12-14",
+  "refresh_2026-12-14": {
+    "demand": "Preserve the September US measurements and original competitor audit as dated observations. No search volumes inferred from consumer posts. Baseline rendered headings reached 20/26 queries and 11% of recorded demand.",
+    "pages": {
+      "https://www.dashnaiv.com/compounds/ara-290": "Replace the broad pain claim and the statement that development stopped. A 2020 eye study and later registrations provide added context. Distinguish ongoing evidence gaps from a claim that no further development is possible.",
+      "https://www.peptidedosingprotocols.com/protocol/ara-290": "Preserve fast navigation, lookup tables and conversion practice. Distinguish the photographed nerve area from a patient rating. Replace generic cycles and post-mix dates with actual study visits, trial-specific pharmacy conditions and explicit unknowns."
+    },
+    "dose_figure": "Culver et al. 2017, Methods and Figure 1. Three fixed subcutaneous assignments or placebo through day 28. Weeks 2 and 4 were visits. Use one fixed-arm chart, no staircase or fabricated dose changes. Distinguish two pharmacy discrepancies from the original assignments.",
+    "access": "US Drugs@FDA data through December 11, checked December 14 for ARA 290, ARA-290, ARA290, cibinetide and cibinetide acetate. No approved US drug match. FDA orphan file 349111, FDA 503A Category 3, EMA EU/3/13/1191 and WADA S2.1.5 each answer a different question.",
+    "formats": "Compare the Dutch powder-for-solution entry, the EU trial results describing the solution administered and the DMO protocol section 9 bespoke kit. The DMO concentration cannot be recovered by treating added liquid as final volume. Check manufacturer sheets Cayman 34943 and MCE HY-P0168 by catalog and physical state. Separate lab materials from medicines. Require a product label or in-use stability data for any oral, nasal, topical, unknown powder or mixed-vial expiry.",
+    "community_search": {
+      "official": "Checked US approval records, published human trials and the DMO protocol. The subcutaneous and intravenous research doses do not resolve retail powder, nasal spray, oral or topical amounts.",
+      "nasal": "Original r/Peptides comment j40tdc4, January 12, 2023. Nasal self-report with co-use of GHK-Cu. No verified per-spray content or duration. Cite only in the visible community block.",
+      "oral_topical": "Checked Reddit, Peptide Source and GLP1Forum alongside ClinicalTrials.gov and published studies. No direct dated amount and timing identified for oral, sublingual, topical or eye-drop ARA-290. The nasal account names topical co-medications, not topical ARA-290. The eye study used injections.",
+      "retail": "Reddit r/smallfiberneuropathy, gmzk9ku, February 11, 2021. A self-report for self-prepared powder by injection under the skin, 5 mg in 2 mL daily. Product identity, co-use, sterility and duration not confirmed. An additional 10 mg solubility discussion lacked a verified route and schedule. No verified branded formulation.",
+      "permalinks": [
+        "https://www.reddit.com/r/smallfiberneuropathy/comments/lhdpl4/comment/gmzk9ku/",
+        "https://www.reddit.com/r/Peptides/comments/109m7gv/comment/j40tdc4/"
+      ]
+    },
+    "calculator": "Keep both calculator entry points. Remove clinical calculator_doses presets. Retain distinct human masses as citations and render only fictional conversion practice. Do not pass forum amounts into figures, calculators or structured data.",
+    "study_checks": "Dahan full text resolved 38 patients and 4 mg SC daily for 28 days. Distinguish week 5 interference from pain intensity and 9-month follow-up. Brines reported adverse events and different changes on two scales. NCT06626971 was posted in 2024 for the eye study completed in 2017. Avoid a statement about the entire development program. Brines reports approximately 20 minutes for terminal half-life after 4 mg SC in healthy volunteers. The earlier two-minute figure lacks that context. Culver assignments were fixed, with one voluntary 4 mg withdrawal and two 8 mg treatment uncertainties.",
+    "primary_sources": {
+      "pmid-28475703": "https://www.stopsarcoidosis.org/wp-content/uploads/Culver-et-al-2017.pdf",
+      "drug-lookup": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "trial-dmo": "https://www.isrctn.com/editorial/retrieveFile/9e7f8eeb-de49-4005-a578-88564f660145/30790#page=19",
+      "cayman": "https://cdn.caymanchem.com/cdn/insert/34943.pdf",
+      "poison": "https://www.poison.org/need-immediate-assistance",
+      "fda-bpc": "https://www.fda.gov/media/193773/download#page=54",
+      "pmid-25387363": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4365069/",
+      "fda-orphan": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=349111",
+      "fda-503a": "https://www.fda.gov/media/94155/download#page=4",
+      "ema-orphan": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-13-1191",
+      "coa": "https://www.law.cornell.edu/cfr/text/21/211.194",
+      "sterility": "https://www.law.cornell.edu/cfr/text/21/211.167",
+      "endotoxin": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pyrogen-and-endotoxins-testing-questions-and-answers",
+      "sport": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=7",
+      "pmid-24136731": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3883966/",
+      "pmid-23168581": "https://pubmed.ncbi.nlm.nih.gov/23168581/",
+      "registry-search": "https://clinicaltrials.gov/search?intr=ARA%20290%20OR%20ARA-290%20OR%20ARA290%20OR%20cibinetide",
+      "trial-eu": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003016-45/results",
+      "pmid-32674280": "https://pubmed.ncbi.nlm.nih.gov/32674280/",
+      "powder-report": "https://www.reddit.com/r/smallfiberneuropathy/comments/lhdpl4/comment/gmzk9ku/",
+      "nasal-report": "https://www.reddit.com/r/Peptides/comments/109m7gv/comment/j40tdc4/",
+      "trial-powder": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003016-45/NL",
+      "mce": "https://file.medchemexpress.com/batch_PDF/HY-P0168/Cibinetide-DataSheet-MedChemExpress.pdf",
+      "stability": "https://www.law.cornell.edu/cfr/text/21/211.166",
+      "in-use": "https://www.ema.europa.eu/en/scientific-guidelines/use-stability-testing-human-medicinal-products",
+      "nasal-stability": "https://www.fda.gov/media/70857/download#page=32",
+      "skin-stability": "https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-equivalence-locally-applied-locally-acting-cutaneous-products_en.pdf#page=13",
+      "lyrica": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022488s23lbl.pdf#page=3",
+      "aan": "https://www.aan.com/PressRoom/Home/PressRelease/4944",
+      "pmid-25728128": "https://europepmc.org/article/MED/25728128",
+      "eye-registry": "https://clinicaltrials.gov/study/NCT06626971",
+      "nimh-emergency": "https://www.nimh.nih.gov/health/publications/suicide-faq"
+    }
+  }
 }
