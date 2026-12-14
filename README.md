@@ -54,6 +54,10 @@ The editor covers existing blog articles, homepage and About copy, and compound 
 
 Edit article text, table cells and captions directly in the visual editor. Select text to format it or add a link. Pasted text loses its original formatting. **HTML** opens the source view and **Rich text** returns to the visual editor. If a section contains unsupported markup, the editor keeps the original HTML in source view.
 
+To insert an image in a blog introduction or an article section, click in the paragraph, table or list it should follow. Choose **Add image**, then **Upload image** or **Choose from library**. Use JPEG, PNG, WebP, GIF or AVIF. Describe the image in **Alt text**, optionally add a caption and display width in pixels, and choose **Insert image**. Images shrink to fit narrow screens. Save the entry to save its uploads under `public/images/editorial/`.
+
+Click an image in the editing pane or choose **Edit image** on the toolbar. You can replace the file, edit the description, caption or width, then choose **Apply changes**. Existing citation markers and full-size links stay in the caption. **Remove image** removes the figure and its caption from this article and leaves the saved file in the library. Charts generated from study data are separate from images in the editor.
+
 In GitHub mode, save a draft and submit it for review. Open the pull request’s Vercel preview to check the actual page, including tables, citation links and the byline. The reviewer merges in GitHub after approval and successful content and build checks. A merged change deploys through the existing Vercel integration.
 
 If the Astro build requests a refreshed sitemap manifest, open the **Content quality gate** run for that draft. Download and unzip **cms-sitemap-manifest**. On the pull request’s source branch, open the `research` directory in GitHub, choose **Add file → Upload files**, and commit the supplied `lastmod.json` to the same branch. Wait for the checks and preview to rerun. If the artifact is absent, the build log identifies the changelog or validation issue to correct before retrying.

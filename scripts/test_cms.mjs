@@ -67,6 +67,48 @@ try {
     return JSON.parse(await (await handle.getFile()).text()).body === expected;
   }, { file, expected }, { timeout: 10000 });
   console.log('CMS saved the edited caption with table markup, link and citation intact.');
+
+  await page.waitForURL(url => !url.hash.includes('/entries/'));
+  await page.getByText(post.title, { exact: true }).first().click();
+  const button = name => editor.getByRole('button', { name, exact: true });
+  const upload = editor.locator('input[type=file]');
+  await caption.click();
+  await button('Add image').click();
+  await upload.setInputFiles('public/icon-192.png');
+  await button('Insert image').click();
+  await editor.getByRole('alert').waitFor();
+  await editor.getByLabel('Alt text').fill('First image');
+  await editor.getByLabel('Caption (optional)').fill('Illustration [[1]]');
+  await button('Insert image').click();
+  // A caret in a table places the figure after its wrapper, before the next paragraph.
+  await editor.locator('.tblwrap + figure img').click();
+  await upload.setInputFiles('public/icon-512.png');
+  await page.waitForFunction(() => document.querySelector('.image-details img')?.naturalWidth === 512);
+  await editor.getByLabel('Alt text').fill('Replacement image');
+  await editor.getByLabel('Caption (optional)').fill('Updated illustration');
+  await editor.getByLabel(/Display width/).fill('120');
+  await button('Apply changes').click();
+  await page.getByRole('button', { name: 'Save', exact: true }).click();
+  await page.waitForURL(url => !url.hash.includes('/entries/'));
+  const saved = await page.evaluate(async file => {
+    const root = await window.showDirectoryPicker();
+    const posts = await (await root.getDirectoryHandle('data')).getDirectoryHandle('posts');
+    const handle = await posts.getFileHandle(file.split('/').at(-1));
+    const images = await (await root.getDirectoryHandle('public')).getDirectoryHandle('images');
+    const library = await images.getDirectoryHandle('editorial');
+    const names = [];
+    for await (const name of library.keys()) names.push(name);
+    return { body: JSON.parse(await (await handle.getFile()).text()).body, names };
+  }, file);
+  assert.deepEqual(saved.names, ['icon-512.png']);
+  assert.equal(saved.body.replace(/<figure.*?<\/figure>/, ''), expected);
+  assert.ok(saved.body.includes('src="/images/editorial/icon-512.png"'));
+  assert.match(saved.body, /width="512" height="512"/);
+  assert.match(saved.body, /width:120px/);
+  assert.match(saved.body, /alt="Replacement image"/);
+  assert.ok(saved.body.includes('<figcaption>Updated illustration [[1]]</figcaption>'));
+  assert.doesNotMatch(saved.body, /blob:|srcset=/);
+  console.log('CMS saved the replacement file, alt text, width and caption with its citation.');
 } finally {
   await browser.close();
 }

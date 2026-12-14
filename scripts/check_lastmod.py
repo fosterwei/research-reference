@@ -29,8 +29,8 @@ After a build this script fingerprints every page again and compares.
                                Google asks for lastmod to change on significant
                                updates only, so a renamed column is not news.
 
-The fingerprint is the text inside <main>, plus tag names and link targets,
-with scripts, styles, classes and ids removed. It catches what a reader sees
+The fingerprint includes text inside <main>, tag names, link targets and
+image sources, descriptions and display widths. It catches what a reader sees
 and where the links go, and ignores build noise like Astro's scoped-style
 hashes.
 """
@@ -70,6 +70,12 @@ def fingerprint(html: str) -> str:
 
     def keep(tag: re.Match) -> str:
         slash, name = tag.group(1), tag.group(2).lower()
+        if name == "img":
+            # Replacing an image or editing its alt text may leave the
+            # surrounding paragraph and caption completely unchanged.
+            attrs = dict(re.findall(r'\s(src|alt|style)="([^"]*)"', tag.group(0)))
+            widths = re.findall(r'(?:^|;)\s*((?:max-)?width)\s*:\s*([^;]+)', attrs.get("style", ""))
+            return f"<img {attrs.get('src', '')} {attrs.get('alt', '')} {widths}>"
         href = re.search(r'\bhref="([^"]*)"', tag.group(0))
         return f"<{slash}{name}{' ' + href.group(1) if href else ''}>"
 
@@ -91,20 +97,33 @@ def sitemap() -> dict[str, str | None]:
 
 def cms_record_update(base: str) -> tuple[str | None, str | None]:
     """Only a one-entry CMS diff can explain changes to links on other records."""
-    changed = subprocess.check_output(
-        ["git", "diff", "--name-only", base, "HEAD", "--"], cwd=ROOT, text=True
-    ).splitlines()
-    entries = [name for name in changed if name != "research/lastmod.json"]
+    def changed_files(*options: str) -> set[str]:
+        paths = subprocess.check_output(
+            ["git", "diff", "--no-renames", "--name-only", "-z", *options, base, "HEAD", "--"], cwd=ROOT
+        )
+        return set(paths.decode("utf-8").split("\0")) - {""}
+
+    # Sveltia commits uploads alongside the entry. Only new images used by
+    # this article qualify. Replacing a shared file could change other pages.
+    uploads = {name for name in changed_files("--diff-filter=A")
+               if re.fullmatch(r"public/images/editorial/.+\.(?:jpe?g|png|gif|webp|avif)", name, re.I)}
+    entries = changed_files() - uploads - {"research/lastmod.json"}
     if len(entries) != 1:
         raise ValueError("Expected one CMS entry in this pull request.")
-    name = entries[0]
-    if name in ("src/copy/home.json", "src/copy/about.json"):
+    name = entries.pop()
+    if not uploads and name in ("src/copy/home.json", "src/copy/about.json"):
         return None, None
     match = re.fullmatch(r"data/(posts|compounds)/([a-z0-9-]+)\.json", name)
     if not match or not (ROOT / name).is_file():
         raise ValueError("Expected an existing blog or compound entry.")
     original = json.loads(subprocess.check_output(["git", "show", f"{base}:{name}"], cwd=ROOT))
     current = json.loads((ROOT / name).read_text(encoding="utf-8"))
+    if uploads:
+        sections = current.get("sections" if match[1] == "posts" else "guide", [])
+        html = "\n".join([current.get("body", ""), *(s.get("html", "") for s in sections)])
+        sources = set(re.findall(r'<img\b[^>]*?\bsrc="([^"]+)"', html, re.I))
+        if any(path.removeprefix("public") not in sources for path in uploads):
+            raise ValueError("Each uploaded image must be used in the edited article.")
     old_log = original["changelog"]
     new_log = current["changelog"]
     if new_log[:len(old_log)] != old_log or len(new_log) <= len(old_log):
