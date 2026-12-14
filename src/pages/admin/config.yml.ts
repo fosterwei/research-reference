@@ -8,9 +8,8 @@ const labelFor = (name: string) => {
   return words[0].toUpperCase() + words.slice(1);
 };
 const field = (name: string, widget = 'string', label = labelFor(name)) => ({ name, widget, label });
-const richText = (name: string, label: string) => ({
-  ...field(name, 'richtext', label), format: 'html', editor_components: [],
-});
+// The built-in HTML importer rejects captions, wrappers and definition lists.
+const richText = (name: string, label: string) => field(name, 'article-html', label);
 const seo = {
   ...field('seo', 'object', 'Search preview'),
   fields: [

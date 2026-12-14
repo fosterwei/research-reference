@@ -1,0 +1,59 @@
+.article-editor {
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.article-editor:focus-within { outline: 2px solid Highlight; }
+.article-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 5px;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+.article-tools button {
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+  padding: 5px 8px;
+  font: inherit;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+.article-tools button:hover, .article-tools button:focus-visible {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+.article-tools button:first-child:not(:last-child) { font-weight: bold; }
+.article-tools button:nth-child(2) { font-style: italic; }
+.article-tools button:last-child { margin-inline-start: auto; }
+.article-tools button:disabled { opacity: 0.6; cursor: default; }
+.article-editor textarea, .article-editor .article-copy {
+  display: block;
+  box-sizing: border-box;
+  padding: 12px;
+  min-height: 7em;
+  max-height: 55vh;
+  width: 100%;
+  outline: none;
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+.article-editor textarea { font: 0.9em/1.5 monospace; }
+.article-copy { overflow: auto; line-height: 1.55; overflow-wrap: anywhere; }
+.article-copy :is(p, ol, ul, dl, figure) { margin: .7em 0; }
+.article-copy :is(ol, ul, dd) { padding-inline-start: 1.5em; }
+.article-copy ul { list-style: disc; }
+.article-copy ol { list-style: decimal; }
+.article-copy :is(strong, b, th, dt, caption) { font-weight: bold; }
+.article-copy a { text-decoration: underline; color: LinkText; }
+.article-copy img { max-width: 100%; height: auto; }
+.article-copy table { border-collapse: collapse; width: 100%; }
+.article-copy caption { text-align: start; margin-bottom: .4em; }
+.article-copy :is(th, td) {
+  padding: .4em .6em;
+  min-width: 6em;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  vertical-align: top;
+}
