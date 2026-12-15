@@ -40,11 +40,11 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
-## December 14 · ARA-290 editorial handoff
+## December 15 · ARA-290 release
 
-One new compound is ready for editorial review. ARA-290 (cibinetide) revision `2026-12-14.2` at [b3007d0](https://github.com/fosterwei/research-reference/commit/b3007d0ff7f4935e3508f3da3fbc72ecab6865e6) passed independent audit and the local gates after corrections. The [audit and verification record](../audits/ara-290-2026-12-14.md) covers the [guide](http://127.0.0.1:43174/compounds/ara-290/) and [calculator](http://127.0.0.1:43174/calculators/ara-290/) together. Branch `codex/refresh-20261214-ara-290` retains both outputs' source files.
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
 
-Editorial confirmation is pending. Merge and live verification remain outstanding. The September review covers only the earlier edition. Resume any confirmed editorial handoff first. Otherwise verify current US status for Survodutide before starting the next page.
+[PR #163](https://github.com/fosterwei/research-reference/pull/163) tracks the merge and deployment. The [independent audit](../audits/ara-290-2026-12-14.md) identifies the [reviewed content](https://github.com/fosterwei/research-reference/commit/b3007d0ff7f4935e3508f3da3fbc72ecab6865e6) and both rendered pages. Verify the [guide](https://www.dashnaiv.com/compounds/ara-290) and [calculator](https://www.dashnaiv.com/calculators/ara-290) after production deployment. Resume any confirmed handoffs first. Otherwise check Survodutide’s current US status before beginning the next refresh.
 
 ## December 4 release
 
