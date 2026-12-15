@@ -454,6 +454,10 @@ the drafting script, not the record, so the fix applies to every page.
 
 ## Changelog
 
+- 2026-12-15 — Checked the single-group study chart on `/compounds/survodutide`.
+  The caption identifies study weeks. Compact column headings keep the numbers
+  together on small screens. Each accessible heading retains the full week label.
+  Only charts with multiple groups explain overlapping lines.
 - 2026-11-12 — v3 adopted as the shared compound template: `CompoundV2.astro`
   renders every compound with the layer trialled on `/compounds/bpc-157-v3`
   (now removed and redirected to `/compounds/bpc-157`). The brand-blue header
