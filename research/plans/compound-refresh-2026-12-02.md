@@ -40,6 +40,12 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
+## December 15 · ARA-290 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
+
+[PR #163](https://github.com/fosterwei/research-reference/pull/163) tracks the merge and deployment. The [independent audit](../audits/ara-290-2026-12-14.md) identifies the [reviewed content](https://github.com/fosterwei/research-reference/commit/b3007d0ff7f4935e3508f3da3fbc72ecab6865e6) and both rendered pages. Verify the [guide](https://www.dashnaiv.com/compounds/ara-290) and [calculator](https://www.dashnaiv.com/calculators/ara-290) after production deployment. Resume any confirmed handoffs first. Otherwise check Survodutide’s current US status before beginning the next refresh.
+
 ## December 4 release
 
 The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The batch confirmation date is December 4. Each guide credits Adam with the public review date December 2026. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
