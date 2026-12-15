@@ -36,7 +36,7 @@ type DoseGroup = { claim: PClaim; sourceId: string; doses: PlottedDose[]; claims
 
 // Accept exact amounts and same-unit lists. Keep ranges, combinations and
 // qualified values in the table, where the source's wording stays intact.
-function plottedDoses(dose: string): PlottedDose[] {
+export function plottedDoses(dose: string): PlottedDose[] {
   const parts = dose.trim().split(/,\s+(?:(?:or|and)\s+)?|\s+(?:or|and)\s+/i);
   const matches = parts.map((part) => part.match(/^(\d+(?:\.\d+)?)\s*(mg|g|mcg|µg|μg|microg|IU|units?|%)?(\/kg|\/mL|\/cm²|\/day)?$/i));
   const last = matches.at(-1);
@@ -53,7 +53,18 @@ function plottedDoses(dose: string): PlottedDose[] {
   return values;
 }
 
-export function doseFigureGroup(claims: PClaim[], sources: DoseSource[]): DoseGroup | undefined {
+// The CJC guide compares separate single-dose arms of one study. Its table,
+// bar chart and CMS editor must all select the same rows.
+export const teichmanArms = <T extends PClaim>(claims: T[]) => claims.filter(arm =>
+  arm.fields?.phase === 'single' && arm.source_ids?.includes('pmid-16352683'));
+
+export function doseFigureGroup(claims: PClaim[], sources: DoseSource[], slug?: string): DoseGroup | undefined {
+  if (slug === 'cjc-1295') {
+    const arms = teichmanArms(claims);
+    if (!arms.length || !sources.some(source => source.id === 'pmid-16352683')) return;
+    return { claim: arms[0], claims: arms, sourceId: 'pmid-16352683',
+      doses: arms.flatMap(arm => plottedDoses(arm.fields?.dose ?? '')) };
+  }
   const sourcesById = new Map(sources.map((source) => [source.id, source]));
   const { label, studied } = splitProtocol(claims);
   const groups = new Map<string, DoseGroup>();
@@ -110,7 +121,9 @@ export function doseFigureTimeline(group: DoseGroup | undefined, sources: DoseSo
     const [target] = targets;
     const { steps, end_week: endWeek } = timeline;
     if (steps[0]?.week !== 0 || steps.at(-1)?.amount !== target.value ||
-      steps.some(({ week }, index) => week >= endWeek || (index > 0 && week <= steps[index - 1].week))) return;
+      !Number.isSafeInteger(endWeek) || endWeek < 1 ||
+      steps.some(({ week, amount }, index) => !Number.isSafeInteger(week) || week >= endWeek ||
+        !Number.isFinite(amount) || amount <= 0 || (index > 0 && week <= steps[index - 1].week))) return;
     arms.push({ target, steps });
   }
   if (!arms.some((arm) => arm.steps.length > 1)) return;

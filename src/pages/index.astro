@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import '../styles/compound-v2.css';
 import '../styles/home.css';
+import copy from '../copy/home.json';
 import Base from '../layouts/Base.astro';
 import Tier from '../components/v2/Tier.astro';
 import Faq from '../components/v2/Faq.astro';
@@ -104,21 +105,12 @@ const humanRows = (e: any) => ((e.data.attributes?.evidence_table ?? []) as any[
   .filter((r) => r.fields?.species === 'Humans' && !/method|in vitro|measured, not given/i.test(r.fields?.design ?? '')).length;
 const reference = [...written].sort((a, b) => en(a.data.preferred_name, b.data.preferred_name));
 
-const faq = [
-  { question: 'What is this site?', answer: `A research reference for peptides. Every page is built from a record of indexed studies, restated statement by statement in plain English, each cited to its paper and labelled by the kind of evidence it is: approved label, clinical trial, observational, animal, laboratory. Where nothing has been studied, the page says so. The site sells nothing.` },
-  { question: 'Does it give dosing information?', answer: `Yes. The protocol section cites the doses reported in human studies or stated on an approved product label, where available. A practical schedule cites the label that supports it. The calculators convert known masses and volumes into syringe units.` },
-  { question: 'Where do the numbers come from?', answer: `Europe PMC, which indexes the biomedical literature, and ChEMBL for compound identity and approval status. Each statement ends with a numbered mark that links to the paper it came from, so any claim can be checked against its source in one click.` },
-  { question: 'How do I work out syringe units for a dose?', answer: `Divide the mass in the vial by the diluent volume to get the concentration, then divide the mass you want by that concentration to get the volume. Units on a U-100 syringe are that volume in millilitres times 100. A 5 mg vial in 2 mL is 2,500 mcg/mL, so 250 mcg is 0.1 mL, which is 10 units. The reconstitution calculator does this and shows its working.` },
-  { question: 'What does the evidence tier mean?', answer: `The strongest kind of study that exists for that compound, not a judgment of the compound. "Human clinical trial" means at least one indexed trial in people exists; it says nothing about the trial's size or whether it found an effect. The evidence table on each page shows that.` },
-  { question: 'Who checks the pages?', answer: `Look for the reviewer’s name, credential and review date under a compound guide’s title. A pending review means the editor has yet to confirm that revision.` },
-];
-
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: Astro.site?.toString() },
   { '@context': 'https://schema.org', '@type': 'Organization', name: SITE_NAME, url: Astro.site?.toString(), logo: imageObjects(Astro.site).logo },
 ];
 ---
-<Base title="Peptide Research, Cited and Tiered | Dashnaiv Peptides" description="Peptide research reference: the doses studies used, side effects reported, evidence tiers on every claim, and calculators that show their working. Nothing sold." path="/" indexable={written.length > 0} jsonld={jsonld}>
+<Base title={copy.seo.title} description={copy.seo.description} path="/" indexable={written.length > 0} jsonld={jsonld}>
   <Fragment slot="head">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -127,7 +119,7 @@ const jsonld = [
   <article class="v2 home">
     <section class="band hero-band" aria-label="Introduction"><div class="hero">
       <div class="text">
-        <h1>Peptide research, cited to its source.</h1>
+        <h1>{copy.heading}</h1>
         {hero && (
           <figure class="claim" style={`--tier: var(${TIER_VAR[hero.tier] ?? '--rule'})`}>
             <p class="hero-claim">{hero.text}</p>
@@ -147,12 +139,12 @@ const jsonld = [
           <li><a href="/calculators">Dosage calculators</a></li>
           <li><a href="/about">How the pages are made</a></li>
         </ul>
-        <p class="note">General information from published studies and labels, not individual medical advice. A dose on these pages is one a study, a label or our protocol section reports, with its source beside it.</p>
+        <p class="note">{copy.notice}</p>
       </div>
       <div class="hero-side">
         <aside class="source-card" aria-labelledby="preferred-source-heading">
-          <h2 id="preferred-source-heading">Find Dashnaiv on Google</h2>
-          <p>Add Dashnaiv as a preferred source to see more of our coverage when it’s relevant to your search.</p>
+          <h2 id="preferred-source-heading">{copy.preferredSourceHeading}</h2>
+          <p>{copy.preferredSourceIntro}</p>
           <a class="source-link" href="https://www.google.com/preferences/source?q=dashnaiv.com" rel="nofollow">Add as a Preferred Source on Google</a>
         </aside>
         <figure class="figure"><img src="/images/home/hero.webp" width="1200" height="1200" alt="A researcher in safety glasses holds a small vial up to a transparent display showing a molecule, a chart, and a page of text with one line highlighted." fetchpriority="high" decoding="async" /></figure>
@@ -160,7 +152,7 @@ const jsonld = [
     </div></section>
 
     <div class="content">
-      <section id="reference" class="band tint"><div class="head"><h2>Evidence at a glance</h2><p class="lede">Every written compound, with the strongest evidence that exists for it and how much of its ledger is human. No dose ranges: a dose belongs beside the study that used it, which is where each page keeps them.</p></div>
+      <section id="reference" class="band tint"><div class="head"><h2>{copy.referenceHeading}</h2><p class="lede">{copy.referenceIntro}</p></div>
         <div class="card clip"><div class="tblwrap"><table class="tbl">
           <caption>Counts from each record's own ledger. Publications and randomised trials are as indexed in Europe PMC for the compound or a listed alias.</caption>
           <thead><tr><th scope="col">Compound</th><th scope="col">Class</th><th scope="col">Evidence tier</th><th scope="col" class="num">Publications</th><th scope="col" class="num">RCTs</th><th scope="col" class="num">Human studies</th><th scope="col">Calculator</th></tr></thead>
@@ -181,7 +173,7 @@ const jsonld = [
       </section>
 
       {mostSearched.length > 0 && (
-        <section id="most-searched" class="band"><div class="head"><h2>Most searched compounds</h2><p class="lede">Ranked by measured monthly searches, from the demand research behind each page. What people look for, not what we chose to promote.</p></div>
+        <section id="most-searched" class="band"><div class="head"><h2>{copy.mostSearchedHeading}</h2><p class="lede">{copy.mostSearchedIntro}</p></div>
           <ol class="rank">
             {mostSearched.map(({ e, v }, i) => (
               <li><span class="n">{i + 1}</span><a class="name" href={`/compounds/${e.data.slug}`}>{e.data.preferred_name}</a><Tier tier={e.data.evidence_tier} /><span class="meta">{v.toLocaleString('en-US')} a month</span></li>
@@ -190,7 +182,7 @@ const jsonld = [
         </section>
       )}
 
-      <section id="reconstitution" class="band tint"><div class="head"><h2>Reconstitution quick reference</h2><p class="lede">Two divisions, and the one error that causes most of the rest.</p></div>
+      <section id="reconstitution" class="band tint"><div class="head"><h2>{copy.reconstitutionHeading}</h2><p class="lede">{copy.reconstitutionIntro}</p></div>
         <figure class="figure"><img src="/images/home/reconstitution.webp" width="1600" height="700" alt="A researcher at a laboratory bench holds a vial of clear liquid above a row of vials, some holding white powder and some holding liquid, beside a microscope." loading="lazy" decoding="async" /></figure>
         <ReconstitutionMath />
         <ul class="links">
@@ -202,7 +194,7 @@ const jsonld = [
 
       <section id="stacks" class="band" aria-label="Stacks, comparisons and calculators"><div class="two">
         <div>
-          <div class="head"><h2>Stacks and comparisons</h2><p class="lede">A stack page states whether any study gave the components together, which is usually the finding. A comparison page states whether a head-to-head trial exists before it compares anything.</p></div>
+          <div class="head"><h2>{copy.stacksHeading}</h2><p class="lede">{copy.stacksIntro}</p></div>
           <ul class="links" style="margin-top:16px">
             {writtenStacks.map((s) => { const reg = regStacks.find((r) => r.slug === s.data.slug); const n = ((s.data as any).attributes?.combination_evidence ?? []).length; return (
               <li><a href={`/stacks/${s.data.slug}`}>{reg?.name ?? (s.data as any).title}</a><span class="what">{n === 0 ? 'No indexed paper names every component' : `${n} indexed ${n === 1 ? 'paper names' : 'papers name'} every component`}</span></li>
@@ -211,7 +203,7 @@ const jsonld = [
           </ul>
         </div>
         <div id="calculators">
-          <div class="head"><h2>Calculators that show their working</h2><p class="lede">Each prints its formula above the inputs so any result can be checked by hand, runs entirely in your browser, and refuses one input: a body weight, because that would turn arithmetic into individual advice.</p></div>
+          <div class="head"><h2>{copy.calculatorsHeading}</h2><p class="lede">{copy.calculatorsIntro}</p></div>
           <ul class="links" style="margin-top:16px">
             {regTools.map((t) => <li><a href={`/tools/${t.slug}`}>{t.name}</a><span class="what">{t.computes}</span></li>)}
             <li><a href="/calculators">Per-compound calculators</a><span class="what">{withCalculator.length} compounds, each with a units chart whose rows are the doses its own studies used</span></li>
@@ -219,10 +211,10 @@ const jsonld = [
         </div>
       </div></section>
 
-      <section id="method" class="band navy"><div class="head"><h2>How these pages are made</h2></div>
+      <section id="method" class="band navy"><div class="head"><h2>{copy.methodHeading}</h2></div>
         <figure class="figure"><img src="/images/home/process.webp" width="1800" height="600" alt="Four round scenes joined by arrows: a researcher reading papers, a screen showing a page with one line highlighted, a vial beside a molecular model, and a reviewer at a screen with a check mark." loading="lazy" decoding="async" /></figure>
         <div class="two">
-          <p class="prose-lg">For each compound, every publication in Europe PMC naming it or a listed alias is retrieved with its indexing. Each is labelled by study design and species. Sentences that state a dose, an outcome, an adverse event or a duration become plain-English claims, tiered by the evidence they came from, and linked to their paper with a numbered mark. Reviews are kept as background and never become claims. The guide shows who reviewed the current revision once the editor confirms it. Corrections are dated in the record.</p>
+          <p class="prose-lg">{copy.methodIntro}</p>
           <ul class="links">
             <li><a href="/about">The method in full</a><span class="what">Retrieval, tiers, review, and what the site deliberately does not do</span></li>
             <li><a href="/contact">Report a correction</a><span class="what">A statement that differs from its source, a wrong tier, a changed status</span></li>
@@ -233,7 +225,7 @@ const jsonld = [
 
       <section id="contains" class="band"><div class="two">
         <div>
-          <div class="head"><h2>What every compound record contains</h2><p class="lede">The same sections in the same order on every page, so a reader who has used one has used them all. A section with no evidence is not rendered; a zero is reported as a zero.</p></div>
+          <div class="head"><h2>{copy.containsHeading}</h2><p class="lede">{copy.containsIntro}</p></div>
           <ol class="list" style="margin-top:16px">
             <li><strong>In two minutes.</strong> What it is, the best-evidenced number, and what has not happened yet.</li>
             <li><strong>What it is and how it is thought to work.</strong> Marked as editorial synthesis where it draws on general knowledge.</li>
@@ -253,7 +245,7 @@ const jsonld = [
         <figure class="figure"><img src="/images/home/record.webp" width="900" height="1200" alt="A researcher examines a vial while a screen beside him shows a page of text with one line highlighted, next to a microscope and a rack of test tubes." loading="lazy" decoding="async" /></figure>
       </div></section>
 
-      <section id="faq" class="band tint"><h2>Questions people ask</h2><Faq items={faq} /></section>
+      <section id="faq" class="band tint"><h2>Questions people ask</h2><Faq items={copy.faq} /></section>
     </div>
   </article>
 </Base>
