@@ -9,9 +9,14 @@
     <title>Dashnaiv content editor</title>
   </head>
   <body>
-    <script src="https://cdn.jsdelivr.net/npm/@sveltia/cms@5.7.2/dist/sveltia-cms.js"
+    <script is:inline>window.CMS_MANUAL_INIT = true;</script>
+    <script is:inline src="https://cdn.jsdelivr.net/npm/@sveltia/cms@5.7.2/dist/sveltia-cms.js"
       integrity="sha384-H9ljCgwx8Mt60A6YqSB7GaMLnGxxmZgetaT6g6MPlTomBUOgMZoWIv1Byc+SRWbi" crossorigin="anonymous"></script>
-    <script src="/admin/article-html.js"></script>
-    <script src="/admin/revision.js"></script>
+    <script is:inline src="/admin/article-html.js"></script>
+    <script is:inline src="/admin/revision.js"></script>
+    <script>
+      import '../../admin/study-chart.js';
+      (window as any).CMS.init();
+    </script>
   </body>
 </html>

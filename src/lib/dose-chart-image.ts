@@ -6,10 +6,12 @@ export function doseChartImageSize(timeline: TrialDoseTimeline) {
   return { width: Math.max(720, 190 + columns.length * 132), height: 306 + rows.length * 64 };
 }
 
-export function renderDoseChartImage(name: string, timeline: TrialDoseTimeline, source: { title: string; url: string }) {
+export function renderDoseChartImage(name: string, timeline: TrialDoseTimeline, source: { title: string; url: string },
+  chart?: { title?: string; alt?: string }) {
   const { columns, rows } = trialDoseLookup(timeline);
   const { width, height } = doseChartImageSize(timeline);
-  const heading = `${name} dosage chart`;
+  const heading = chart?.title || `${name} dosage chart`;
+  const description = chart?.alt || `Planned doses in the ${timeline.endWeek}-week trial. Each row represents a separate study group, and arrows identify planned dose increases.`;
   const subtitle = `${timeline.unit} per dose · ${timeline.frequency ?? 'One row per assigned group'}`;
   const cellWidth = (width - 190) / columns.length;
   const x = (column: number) => 158 + column * cellWidth;
@@ -18,7 +20,7 @@ export function renderDoseChartImage(name: string, timeline: TrialDoseTimeline, 
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title description">
   <title id="title">${esc(heading)}</title>
-  <desc id="description">Planned doses in the ${timeline.endWeek}-week trial. Each row represents a separate study group, and arrows identify planned dose increases.</desc>
+  <desc id="description">${esc(description)}</desc>
   <style>
     text { font-family: system-ui, sans-serif; fill: #183449; }
     .kicker { font-size: 19px; font-weight: 750; letter-spacing: 1.3px; fill: #a4e2d7; }

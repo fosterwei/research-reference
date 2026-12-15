@@ -76,6 +76,10 @@ def fingerprint(html: str) -> str:
             attrs = dict(re.findall(r'\s(src|alt|style)="([^"]*)"', tag.group(0)))
             widths = re.findall(r'(?:^|;)\s*((?:max-)?width)\s*:\s*([^;]+)', attrs.get("style", ""))
             return f"<img {attrs.get('src', '')} {attrs.get('alt', '')} {widths}>"
+        if name == "figure" and re.search(r'\sclass="dose-(?:figure|chart-image)"', tag.group(0)):
+            options = re.findall(r'\s(aria-label|style)="([^"]+)"', tag.group(0))
+            if options:
+                return f"<figure {options}>"
         href = re.search(r'\bhref="([^"]*)"', tag.group(0))
         return f"<{slash}{name}{' ' + href.group(1) if href else ''}>"
 
@@ -122,6 +126,8 @@ def cms_record_update(base: str) -> tuple[str | None, str | None]:
         sections = current.get("sections" if match[1] == "posts" else "guide", [])
         html = "\n".join([current.get("body", ""), *(s.get("html", "") for s in sections)])
         sources = set(re.findall(r'<img\b[^>]*?\bsrc="([^"]+)"', html, re.I))
+        if match[1] == "compounds":
+            sources.add((current.get("dose_chart") or {}).get("image"))
         if any(path.removeprefix("public") not in sources for path in uploads):
             raise ValueError("Each uploaded image must be used in the edited article.")
     old_log = original["changelog"]

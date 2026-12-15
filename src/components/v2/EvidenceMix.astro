@@ -7,9 +7,10 @@
 // and colour is the second channel. Plain HTML, no script; each dot's title
 // is its study and design.
 import { formatCount } from '../../lib/site';
+import type { CollectionEntry } from 'astro:content';
 interface Row { evidence_label: string; source_ids: string[]; fields?: Record<string, any> }
-interface Props { rows: Row[]; pubs: Record<string, number | undefined>; name: string }
-const { rows, pubs, name } = Astro.props;
+interface Props { rows: Row[]; pubs: Record<string, number | undefined>; name: string; chart?: CollectionEntry<'compounds'>['data']['evidence_chart'] }
+const { rows, pubs, name, chart } = Astro.props;
 const TIER: Record<string, string> = { 'approved-label': 'Approved label', 'human-clinical-trial': 'Human clinical trial', 'observational-human': 'Observational, human', 'animal-preclinical': 'Animal, preclinical', 'mechanistic-in-vitro': 'Mechanistic, in vitro', 'community-reported': 'Community-reported', editorial: 'Editorial' };
 const ORDER = Object.keys(TIER);
 const groupOf = (r: Row) => {
@@ -21,15 +22,18 @@ const groupOf = (r: Row) => {
 };
 const groups = new Map<string, Row[]>();
 for (const r of rows) groups.set(groupOf(r), [...(groups.get(groupOf(r)) ?? []), r]);
-// People first, then by size.
-const ordered = [...groups.entries()].sort((a, b) => (a[0] === 'People' ? -1 : b[0] === 'People' ? 1 : b[1].length - a[1].length));
+const ordered = [...groups.entries()].sort(([a, left], [b, right]) => {
+  if (chart?.order === 'alphabetical') return a.localeCompare(b, 'en');
+  if (chart?.order !== 'count' && (a === 'People' || b === 'People')) return a === 'People' ? -1 : 1;
+  return right.length - left.length;
+});
 const tiersPresent = ORDER.filter((t) => rows.some((r) => r.evidence_label === t));
 const humans = rows.filter((r) => /human/i.test(String(r.fields?.species ?? ''))).length;
 const rcts = pubs.randomized_controlled_trials ?? 0;
 const label = (r: Row) => `${r.fields?.study || r.source_ids[0]}: ${r.fields?.design || 'design not stated'}${r.fields?.n ? `, n = ${r.fields.n}` : ''}, ${TIER[r.evidence_label] ?? r.evidence_label}`;
 ---
 <figure class="evmix" aria-describedby="evmix-note">
-  <figcaption><b>{rows.length}</b> primary studies of {name} in this record, one dot each</figcaption>
+  <figcaption>{chart?.caption || <Fragment><b>{rows.length}</b> primary studies of {name} in this record, one dot each</Fragment>}</figcaption>
   <div class="rows">
     {ordered.map(([g, rs]) => (
       <div class="row">

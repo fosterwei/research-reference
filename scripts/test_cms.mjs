@@ -8,6 +8,8 @@ import { chromium } from 'playwright-core';
 const config = readFileSync('dist/admin/config.yml', 'utf8');
 const file = 'data/posts/amylin-analogs.json';
 const post = JSON.parse(readFileSync(file, 'utf8'));
+const compoundFile = 'data/compounds/retatrutide.json';
+const compound = JSON.parse(readFileSync(compoundFile, 'utf8'));
 // Put a captioned table in the first visible rich field to avoid scrolling through
 // the CMS's virtualized section list. A bare table doesn't trigger the import error.
 post.body = '<div class="tblwrap"><table class="tbl"><caption>Title</caption>' +
@@ -20,7 +22,7 @@ try {
   const page = await browser.newPage({ locale: 'en-US' });
   await page.route('http://localhost/**', route => {
     const path = new URL(route.request().url()).pathname;
-    if (!/^\/admin\/[\w.-]*$/.test(path)) return route.fulfill({ status: 404 });
+    if (!/^\/(?:admin|_astro)\/[\w.-]*$/.test(path)) return route.fulfill({ status: 404 });
     return route.fulfill({ path: 'dist' + (path === '/admin/' ? '/admin/index.html' : path) });
   });
   await page.addInitScript(() => {
@@ -42,7 +44,7 @@ try {
       await writer.close();
     }
   }, { '.git/config': '[core]\nrepositoryformatversion = 0\n', 'public/admin/config.yml': config,
-    [file]: JSON.stringify(post) });
+    [file]: JSON.stringify(post), [compoundFile]: JSON.stringify(compound) });
   await page.getByRole('button', { name: /Local Repository/i }).click();
   await page.getByText(post.title, { exact: true }).first().click();
   const error = page.getByText(/Unable to enable rich text mode/);
@@ -109,6 +111,42 @@ try {
   assert.ok(saved.body.includes('<figcaption>Updated illustration [[1]]</figcaption>'));
   assert.doesNotMatch(saved.body, /blob:|srcset=/);
   console.log('CMS saved the replacement file, alt text, width and caption with its citation.');
+
+  await page.goto('http://localhost/admin/#/collections/compounds/entries/retatrutide');
+  const chart = page.locator('.study-chart:has(button)').first();
+  const chartButton = name => chart.getByRole('button', { name, exact: true });
+  if (!compound.dose_chart) await page.getByText(/Add .*Generated chart/i).first().click();
+  await page.getByLabel('Chart title', { exact: true }).first().fill('Trial groups & timeline');
+  await page.getByLabel('Display width in pixels', { exact: true }).first().fill('560');
+  await chartButton('Edit chart data').click();
+  const amount = chart.getByLabel('Amount (mg)').first();
+  await amount.fill('0');
+  assert.ok(await chartButton('Apply chart data').isDisabled());
+  await page.getByRole('button', { name: 'Save', exact: true }).click();
+  const warning = page.getByRole('alertdialog');
+  await warning.getByText(/Apply or cancel the chart edits/).waitFor();
+  await warning.getByRole('button', { name: 'OK' }).click();
+  const first = compound.attributes.protocol.find(row => row.dose_timeline);
+  const edited = first.dose_timeline.steps[0].amount + 0.125;
+  await amount.fill(String(edited));
+  await chartButton('Apply chart data').click();
+  const svg = decodeURIComponent(await chart.locator('img').getAttribute('src'));
+  assert.ok(svg.includes('Trial groups &amp; timeline') && svg.includes('>' + edited + '</text>'));
+  await page.getByRole('button', { name: 'Save', exact: true }).click();
+  await page.waitForURL(url => !url.hash.includes('/entries/'));
+  const entry = await page.evaluate(async () => {
+    const root = await window.showDirectoryPicker();
+    const folder = await (await root.getDirectoryHandle('data')).getDirectoryHandle('compounds');
+    const handle = await folder.getFileHandle('retatrutide.json');
+    return JSON.parse(await (await handle.getFile()).text());
+  });
+  first.dose_timeline.steps[0].amount = edited;
+  assert.deepEqual(entry.attributes, compound.attributes);
+  assert.deepEqual(entry.sources, compound.sources);
+  assert.equal(entry.dose_chart.title, 'Trial groups & timeline');
+  assert.equal(entry.dose_chart.width, 560);
+  assert.notEqual(entry.guide_revision, compound.guide_revision);
+  console.log('CMS validated, previewed and saved the timeline with its cited records intact.');
 } finally {
   await browser.close();
 }
