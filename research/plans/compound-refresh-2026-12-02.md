@@ -40,6 +40,12 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
+## December 15 · Survodutide editorial handoff
+
+[Survodutide revision 2026-12-15.4](https://github.com/fosterwei/research-reference/commit/13d7414b7db9ab147f886b1dd585112733967aa0) passed independent audit and the rebuilt preview checks. Count one guide. The companion calculator belongs to the same handoff. The [audit](../audits/survodutide-2026-12-15.md) records the evidence, corrections, checks and file hashes. Review the [local guide](http://127.0.0.1:43175/compounds/survodutide/) and [calculator](http://127.0.0.1:43175/calculators/survodutide/). The branch is `codex/refresh-20261215-survodutide`.
+
+Human confirmation for this revision is pending. Merge, publication and live verification remain open. Preserve the existing live guide until release. Resume confirmed handoffs first. Otherwise recheck GHRP-6 against current US product records before drafting.
+
 ## December 15 · ARA-290 release
 
 The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
