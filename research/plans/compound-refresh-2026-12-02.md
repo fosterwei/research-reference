@@ -40,6 +40,12 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
+## December 16 · GHRP-6 editorial handoff
+
+One revision completed the drafting and independent audit cycle. [GHRP-6 revision 2026-12-16.2](https://github.com/fosterwei/research-reference/commit/a57a1153adb2d0f3c8b3a3876fa0b7f4ec190666) on `codex/refresh-20261216-ghrp-6` covers all 31 recorded queries. The [audit and verification record](../audits/ghrp-6-2026-12-16.md) links the exact preview, sources and corrected build. See the [guide](http://127.0.0.1:43176/compounds/ghrp-6/), [study lookup](http://127.0.0.1:43176/compounds/ghrp-6/#dosage) and [unit calculator](http://127.0.0.1:43176/calculators/ghrp-6/).
+
+Human review is pending. The September credit covers the previous guide. Merge and live verification are pending separately. Resume any confirmed reviews first. Otherwise check the current US status and exact formulation of Thymosin alpha-1 before starting the next guide. The separate ipamorelin comparison needs an editorial check on appetite evidence and registration status.
+
 ## December 15 · ARA-290 release
 
 The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
