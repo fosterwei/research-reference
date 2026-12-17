@@ -23,7 +23,8 @@ Two rules, both easy to break by accident and invisible until someone clicks:
   5. No page renders the same H2 twice. A generic block heading and an authored
      one drifted into the same words on 32 pages, twice into an exact match, and
      nothing in the build could see it.
-  6. robots.txt and the sitemap agree. The Sitemap line must name the same
+  6. robots.txt, the sitemap and rendered images agree. Each listed page
+     must include its images once. The Sitemap line must name the same
      origin the build used, and no URL in the sitemap may be blocked by a
      Disallow rule. A robots.txt that blocks a page the sitemap advertises is
      the one SEO error that silently un-indexes a site while every other check
@@ -56,8 +57,10 @@ import json
 import pathlib
 import re
 import sys
+import xml.etree.ElementTree as ET
 from collections import Counter
 from html import unescape
+from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
@@ -77,7 +80,7 @@ IMG = re.compile(r'<img\b[^>]*>', re.I)
 OLD_NOTICE = re.compile(r"nothing here is (?:medical|dosing)[^.]{0,40}advice", re.I)
 NEW_NOTICE = re.compile(r"not individual medical advice", re.I)
 PROTOCOL_SECTION = re.compile(r'<section id="protocol"', re.I)
-IMG_SRC = re.compile(r'\bsrc="([^"]+)"', re.I)
+IMG_SRC = re.compile(r"""\ssrc\s*=\s*["']([^"']+)["']""", re.I)
 # The workflow vocabulary from src/content.config.ts. A reader has no use for
 # any of it, and seeing it in a <code> element means a template printed the
 # field rather than what the field is for.
@@ -143,16 +146,39 @@ def privacy_discloses_analytics() -> list[str]:
     return problems
 
 
-def robots_agrees_with_sitemap() -> list[str]:
-    """Disallow rules that contradict the sitemap, and a mismatched origin."""
+def check_sitemap(page_images: dict[str, set[str]]) -> list[str]:
+    """Compare each page's images and check robots rules for pages and images."""
     robots, sitemap = DIST / "robots.txt", DIST / "sitemap.xml"
     if not robots.exists():
         return ["robots.txt was not generated"]
     if not sitemap.exists():
         return ["sitemap.xml was not generated"]
     text = robots.read_text(encoding="utf-8")
-    locs = re.findall(r"<loc>([^<]+)</loc>", sitemap.read_text(encoding="utf-8"))
+    xml = ET.parse(sitemap)
+    image_ns = "{http://www.google.com/schemas/sitemap-image/1.1}"
+    locs: list[str] = []
     problems: list[str] = []
+    for entry in xml.findall("{*}url"):
+        page = entry.findtext("{*}loc")
+        if not page:
+            problems.append("sitemap entry has no page URL")
+            continue
+        locs.append(page)
+        images = [node.findtext(image_ns + "loc") or "" for node in entry.findall(image_ns + "image")]
+        locs.extend(images)
+        if len(images) != len(set(images)) or len(images) > 1000:
+            problems.append(f"{page} has duplicate or excessive sitemap images")
+        owner = urlsplit(page)
+        expected = set()
+        for src in page_images.get(owner.path, set()):
+            image = urlsplit(urljoin(page, src))
+            if (image.scheme, image.netloc) == (owner.scheme, owner.netloc):
+                expected.add(unquote(image._replace(fragment="").geturl()))
+        actual = {unquote(url) for url in images}
+        for url in sorted(expected - actual):
+            problems.append(f"{page} is missing sitemap image {url}")
+        for url in sorted(actual - expected):
+            problems.append(f"{page} lists an unused sitemap image {url}")
 
     declared = re.findall(r"(?im)^\s*Sitemap:\s*(\S+)", text)
     if not declared:
@@ -199,7 +225,7 @@ def main() -> int:
     bad_card: Counter[str] = Counter()
     dupe_h2: Counter[str] = Counter()
     leaked_status: Counter[str] = Counter()
-    robots_bad: Counter[str] = Counter()
+    page_images: dict[str, set[str]] = {}
     bad_img: Counter[str] = Counter()
     notice_bad: Counter[str] = Counter()
     privacy_bad: Counter[str] = Counter()
@@ -219,11 +245,17 @@ def main() -> int:
         if PROTOCOL_SECTION.search(html) and not NEW_NOTICE.search(text):
             notice_bad[f"{where} -> renders a protocol section without the 'not individual medical advice' notice"] += 1
 
+        images = set()
+        page_images["/" if where == "." else "/" + where] = images
         for tag in IMG.finditer(html):
             m = IMG_SRC.search(tag.group(0))
-            if not m or not m.group(1).startswith("/"):
+            if not m:
                 continue
-            rel = m.group(1).split("?")[0].lstrip("/")
+            src = unescape(m.group(1)).strip()
+            images.add(src)
+            if not src.startswith("/") or src.startswith("//"):
+                continue
+            rel = unquote(urlsplit(src).path).lstrip("/")
             if not (DIST / rel).is_file():
                 bad_img[f"{where} -> <img> missing: /{rel}"] += 1
             if not re.search(r'\bwidth="\d+"', tag.group(0)) or not re.search(r'\bheight="\d+"', tag.group(0)):
@@ -309,8 +341,7 @@ def main() -> int:
                 bad_card[f"{where} -> /{src} is {size[0]}x{size[1]},"
                          f" declared {declared.group(0)}"] += 1
 
-    for problem in robots_agrees_with_sitemap():
-        robots_bad[problem] += 1
+    sitemap_bad = Counter(check_sitemap(page_images))
     for problem in privacy_discloses_analytics():
         privacy_bad[problem] += 1
 
@@ -323,7 +354,7 @@ def main() -> int:
                            ("card, icon or manifest assets missing or mis-sized", bad_card),
                            ("pages rendering the same H2 twice", dupe_h2),
                            ("pages printing an internal record status", leaked_status),
-                           ("robots.txt disagreeing with the sitemap", robots_bad),
+                           ("sitemap mismatches with images or robots.txt", sitemap_bad),
                            ("analytics shipping without a matching privacy page", privacy_bad),
                            ("images missing or without declared size", bad_img),
                            ("dosing notice out of step with the contract", notice_bad)):
