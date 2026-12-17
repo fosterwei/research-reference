@@ -40,6 +40,19 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
+## December 17 · Thymosin alpha-1 editorial handoff
+
+One guide is ready for human review. The December 17 US status check and the three independent roles are documented in the [audit](../audits/thymosin-alpha-1-2026-12-17.md). Retain the [original demand and intent map](../intents/thymosin-alpha-1.json).
+
+| Stage | Status |
+| --- | --- |
+| Draft | [Revision 2026-12-17.3](https://github.com/fosterwei/research-reference/commit/e1a907536b1099efba37dd47439545ee77eed70c) on `codex/refresh-20261217-thymosin-alpha-1` |
+| Independent audit | Corrections verified on the rebuilt [guide](http://127.0.0.1:43177/compounds/thymosin-alpha-1/), [calculator](http://127.0.0.1:43177/calculators/thymosin-alpha-1/) and [cycle lookup](http://127.0.0.1:43177/cycles/#thymosin-alpha-1). Local checks passed. |
+| Human editor | Pending for this revision. Retain the September 29 signature only in history. Clinical and protocol review are separate. |
+| Release | Draft PR for editorial review. Merge, deployment and live verification remain pending. |
+
+GHRP-6 remains a separate [draft PR #165](https://github.com/fosterwei/research-reference/pull/165). Resume confirmed reviews or interrupted work first. Otherwise recheck LL-37 for US approval of the exact formulation and use before selecting it.
+
 ## December 15 · ARA-290 release
 
 The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
