@@ -72,3 +72,13 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | CJC-1295 | `2026-12-04.5` | [#152](https://github.com/fosterwei/research-reference/pull/152) |
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
+
+## December 18 · LL-37 editorial handoff
+
+[LL-37](http://127.0.0.1:53002/compounds/ll-37/) · [Calculator](http://127.0.0.1:53002/calculators/ll-37/) · [Audit](../audits/ll-37-2026-12-18.md) · [Content commit 064a3bf47](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2)
+
+| Revision | Draft | Independent audit and corrections | Human editorial review | Release and merge | Live verification |
+| --- | --- | --- | --- | --- | --- |
+| `2026-12-18.3` | Built on `codex/refresh-20261218-ll-37` | Passed on the rebuilt preview | Pending for this revision | Pending | Pending |
+
+Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.
