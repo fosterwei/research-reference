@@ -1,5 +1,15 @@
 # Survodutide audit, December 15, 2026
 
+## December 19 · Editorial release check
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Survodutide revision `2026-12-15.4` in December 2026 and authorized publication. December 19 is the confirmation date. The public byline and review details show the month only. The 2026-09-25 credit belongs to the prior edition. This confirmation covers editorial review only.
+
+The release build preserves the [reviewed guide](https://github.com/fosterwei/research-reference/commit/6875fdf4ae16f0a6acefbd75e3701ec3ed98f4ce). The main content matches after excluding the two review notices and normalizing formatting and style identifiers. The standalone calculator page also matches the reviewed preview. The linked reviewer, credential, month and Article.editor match the signed record. Content validation, registry, drafting and calculator tests, internal links, attribution, workflow and sitemap checks passed. [PR #164](https://github.com/fosterwei/research-reference/pull/164) tracks deployment and verification of the [live guide](https://www.dashnaiv.com/compounds/survodutide).
+
+## Audited preview
+
+The review status below describes the preview before confirmation.
+
 Baseline from [main at 85808f3](https://github.com/fosterwei/research-reference/commit/85808f307db4b2d3118424d6e93d5e5c62296dd5). The automated reports are snapshots of the rendered pages. Their scores measure template signals and do not attest to medical review.
 
 ## Part 1: audit
