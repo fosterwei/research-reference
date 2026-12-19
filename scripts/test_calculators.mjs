@@ -235,16 +235,26 @@ if (fs.existsSync(CALC_DIR)) {
   }
 }
 
-// Each compound that has a calculator page also embeds the calculator on its
-// own record and links to the page. The two must agree: a calculator page with
-// no inbound link from its compound is an orphan, and a compound page whose
-// embedded tool does not compute is the same defect as the empty tools were.
+// Every companion must be reachable from its compound. Test the guide's stated
+// format decision as well as the live widget wherever the guide includes one.
 if (fs.existsSync(CALC_DIR)) {
   for (const slug of fs.readdirSync(CALC_DIR, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)) {
     const file = path.join(DIST, 'compounds', slug, 'index.html');
     if (!fs.existsSync(file)) { fails.push(`compounds/${slug}: no compound page for calculator page`); continue; }
     const html = fs.readFileSync(file, 'utf8');
     if (!html.includes(`href="/calculators/${slug}"`)) fails.push(`compounds/${slug}: no link to /calculators/${slug}`);
+    const record = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'data', 'compounds', slug + '.json'), 'utf8'));
+    if (record.guide_version === 2 && !record.guide.some((section) => section.id === 'calculator')) {
+      const intent = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'research', 'intents', slug + '.json'), 'utf8'));
+      if (!intent.suppress?.includes('calculator')) fails.push(slug + ': calculator omission needs a documented format decision');
+      if (record.attributes.study_doses?.some((claim) => claim.calculator_doses?.length)) fails.push(slug + ': omitted calculator has attributed injectable masses');
+      // A bookmark from the old guide may still point into the product formats section.
+      if (/<section\b[^>]*\bid="calculator"/.test(html)) fails.push(slug + ': omitted calculator still has a guide section');
+      for (const fragment of ['href="#calculator"', 'id="calculator-example"', 'href="#calculator-example"', 'id="r-out"']) {
+        checkAbsent(slug + ': guide omits inapplicable calculator markup', html, fragment);
+      }
+      continue;
+    }
     if (!/<section\b[^>]*\bid="calculator"[^>]*>/.test(html)) { fails.push(`compounds/${slug}: no calculator section`); continue; }
     if (!/id="r-out"/.test(html)) { fails.push(`compounds/${slug}: calculator section has no output element`); continue; }
     const m = html.match(/<script type="module">([\s\S]*?)<\/script>/i);
