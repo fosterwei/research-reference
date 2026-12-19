@@ -40,7 +40,7 @@ const width = chart.width ? `width:min(100%, ${chart.width}px)` : undefined;
       {group && <span>{scope}{context.length > 0 && ` · ${context.join(' · ')}`}</span>}
       {fields.population && !/^not stated/i.test(fields.population) && <span>{fields.population}</span>}
     </slot>
-    {timeline && <span>Planned doses for the trial groups. Individual doses could differ.</span>}
+    {timeline && <span>{timeline.arms.length === 1 ? 'The line shows the planned dose. Individual doses could differ.' : 'Planned doses for the trial groups. Individual doses could differ.'}</span>}
     {!image && chart.caption && <span>{chart.caption}</span>}
   </figcaption>
   {timeline ? <DoseTimeline timeline={timeline} name={name} /> : chart.image ? null : doses.length > 1 ? (

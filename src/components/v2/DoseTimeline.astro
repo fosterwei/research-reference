@@ -9,6 +9,7 @@ interface Props {
 const { timeline, name } = Astro.props;
 const { arms, endWeek, unit } = timeline;
 const { columns, rows } = trialDoseLookup(timeline);
+const singleGroup = rows.length === 1;
 const ticks = [...columns.map(({ week }) => week), endWeek];
 const largest = Math.max(...arms.flatMap(({ steps }) => steps.map(({ amount }) => amount)));
 const doses = [0, largest / 3, largest * 2 / 3, largest];
@@ -68,13 +69,15 @@ const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.va
     ))}
     <text x={(left + right) / 2} y={axisY} text-anchor="middle" class="dose-timeline-axis">Study week</text>
   </svg>
-  <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>
+  {!singleGroup && <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>}
   <table class="dose-timeline-table">
     <caption>Planned doses by study week ({unit})</caption>
     <thead>
       <tr>
-        <th scope="col">Assigned target</th>
-        {columns.map(({ label }) => <th scope="col">{label}</th>)}
+        <th scope="col">{singleGroup ? 'Target' : 'Assigned target'}</th>
+        {columns.map(({ label }) => (
+          <th scope="col" aria-label={singleGroup ? label : undefined}>{singleGroup ? label.replace(/^Weeks? /, '') : label}</th>
+        ))}
       </tr>
     </thead>
     <tbody>
