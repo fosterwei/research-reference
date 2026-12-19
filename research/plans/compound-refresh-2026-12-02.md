@@ -73,12 +73,10 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
 
-## December 18 · LL-37 editorial handoff
+## December 19 · LL-37 release
 
-[LL-37](http://127.0.0.1:53002/compounds/ll-37/) · [Calculator](http://127.0.0.1:53002/calculators/ll-37/) · [Audit](../audits/ll-37-2026-12-18.md) · [Content commit 064a3bf47](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2)
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed LL-37 revision `2026-12-18.3` in December 2026 and authorized publication. December 19 is the confirmation date. Both review notices show the month only.
 
-| Revision | Draft | Independent audit and corrections | Human editorial review | Release and merge | Live verification |
-| --- | --- | --- | --- | --- | --- |
-| `2026-12-18.3` | Built on `codex/refresh-20261218-ll-37` | Passed on the rebuilt preview | Pending for this revision | Pending | Pending |
+The [audit](../audits/ll-37-2026-12-18.md) verifies the signed build against the [reviewed preview](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2). [PR #168](https://github.com/fosterwei/research-reference/pull/168) tracks the merge and deployment. Check the [guide](https://www.dashnaiv.com/compounds/ll-37) and [unit calculator](https://www.dashnaiv.com/calculators/ll-37) after deployment.
 
 Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.
