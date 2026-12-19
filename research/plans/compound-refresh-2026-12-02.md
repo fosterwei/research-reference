@@ -40,6 +40,12 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
+## December 15 · ARA-290 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
+
+[PR #163](https://github.com/fosterwei/research-reference/pull/163) tracks the merge and deployment. The [independent audit](../audits/ara-290-2026-12-14.md) identifies the [reviewed content](https://github.com/fosterwei/research-reference/commit/b3007d0ff7f4935e3508f3da3fbc72ecab6865e6) and both rendered pages. Verify the [guide](https://www.dashnaiv.com/compounds/ara-290) and [calculator](https://www.dashnaiv.com/calculators/ara-290) after production deployment. Resume any confirmed handoffs first. Otherwise check Survodutide’s current US status before beginning the next refresh.
+
 ## December 4 release
 
 The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The batch confirmation date is December 4. Each guide credits Adam with the public review date December 2026. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
@@ -67,13 +73,18 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
 
+## December 19 · LL-37 release
 
-[PR #155](https://github.com/fosterwei/research-reference/pull/155) merged the four reviewed revisions. Production verification on December 9 found the linked byline “Reviewed by Adam Mirando, PharmD · December 2026” and matching Article editor on [Pinealon](https://www.dashnaiv.com/compounds/pinealon), [CJC-1295](https://www.dashnaiv.com/compounds/cjc-1295), [IGF-1 LR3](https://www.dashnaiv.com/compounds/igf-1-lr3), and [DSIP](https://www.dashnaiv.com/compounds/dsip). Their titles, descriptions, canonical URLs, indexing directives and sitemap entries matched the release. The three referenced guide images returned HTTP 200 with image content types.
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed LL-37 revision `2026-12-18.3` in December 2026 and authorized publication. December 19 is the confirmation date. Both review notices show the month only.
 
-During the queued Cartalax revision, check its claim that synthetic Epitalon lacks human reports against the [retinal study](https://khavinson.info/downloads/2002-Khavinson_Razumovsky-Pineal.pdf) and the [sublingual study](https://khavinson.info/assets/files/skan/2021-khavinson_linkova_ivko.pdf).
+The [audit](../audits/ll-37-2026-12-18.md) verifies the signed build against the [reviewed preview](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2). [PR #168](https://github.com/fosterwei/research-reference/pull/168) tracks the merge and deployment. Check the [guide](https://www.dashnaiv.com/compounds/ll-37) and [unit calculator](https://www.dashnaiv.com/calculators/ll-37) after deployment.
 
-### Epitalon
+Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.
 
-One new draft reached independent audit on December 9. Epitalon revision **2026-12-09.2** is ready for human review. [Review the draft](http://127.0.0.1:56309/compounds/epitalon/) · [Audited content commit](https://github.com/fosterwei/research-reference/commit/355c8ef53aa8bbc9ab22e624a0b5c26874838803) · [Audit and gate results](../audits/epitalon-2026-12-09.md)
+## December 19 · Batch of eight confirmed reviews
 
-The prior September credit remains historical. Confirmation of the current reviewer, production merge and verification of the live Epitalon revision are pending. Kisspeptin is the next unapproved candidate after verifying its current product status.
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed each listed revision in December 2026 and authorized publication. December 19 is the confirmation date. Public credits show the month only. Each pull request tracks deployment and live verification. Count each guide once.
+
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Epitalon](https://www.dashnaiv.com/compounds/epitalon) | `2026-12-09.2` | [#156](https://github.com/fosterwei/research-reference/pull/156) | [Verification](../audits/epitalon-2026-12-09.md) |

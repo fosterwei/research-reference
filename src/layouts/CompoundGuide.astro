@@ -27,7 +27,7 @@ const hasCalc = sections.some(s => s.id === 'calculator');
 const exampleParent = sections.some(s => s.id === 'reconstitution') ? 'reconstitution' : 'calculator';
 const jumps = sections.filter(s => ['safety','approval','clinical-evidence','calculator','dosage','reconstitution','storage'].includes(s.id));
 const claims = (d.attributes.protocol ?? []) as PClaim[];
-const figure = doseFigureGroup(claims, d.sources);
+const figure = doseFigureGroup(claims, d.sources, d.slug);
 const organization = { '@type': 'Organization', name: SITE_NAME, url: Astro.site?.href };
 const images = imageObjects(Astro.site);
 const article = { '@context':'https://schema.org', '@type':'Article', headline:title(entry), description:description(entry),
@@ -65,7 +65,7 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
           {(s.legacy_anchors ?? []).map(id => <span id={id} />)}
           <h2 id={s.id+'-heading'}>{s.heading}</h2>
           {s.lede && <p class="section-answer" set:html={cite.tokens(s.lede)} />}
-          {s.id === 'dosage' && figure && <DoseFigure claims={claims} sources={d.sources} name={d.preferred_name} slug={d.slug} />}
+          {s.id === 'dosage' && figure && <DoseFigure claims={claims} sources={d.sources} name={d.preferred_name} slug={d.slug} chart={d.dose_chart} />}
           {s.html && <div class="section-copy" set:html={cite.tokens(s.html)} />}
           {s.id === 'calculator' && <>
             <Calculators slug="reconstitution-calculator" headingLevel={3} startWithExample={false} />

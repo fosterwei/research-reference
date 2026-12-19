@@ -29,8 +29,8 @@ After a build this script fingerprints every page again and compares.
                                Google asks for lastmod to change on significant
                                updates only, so a renamed column is not news.
 
-The fingerprint is the text inside <main>, plus tag names and link targets,
-with scripts, styles, classes and ids removed. It catches what a reader sees
+The fingerprint includes text inside <main>, tag names, link targets and
+image sources, descriptions and display widths. It catches what a reader sees
 and where the links go, and ignores build noise like Astro's scoped-style
 hashes.
 """
@@ -43,7 +43,9 @@ import html as htmllib
 import json
 import pathlib
 import re
+import subprocess
 import sys
+import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
@@ -69,6 +71,16 @@ def fingerprint(html: str) -> str:
 
     def keep(tag: re.Match) -> str:
         slash, name = tag.group(1), tag.group(2).lower()
+        if name == "img":
+            # Replacing an image or editing its alt text may leave the
+            # surrounding paragraph and caption completely unchanged.
+            attrs = dict(re.findall(r'\s(src|alt|style)="([^"]*)"', tag.group(0)))
+            widths = re.findall(r'(?:^|;)\s*((?:max-)?width)\s*:\s*([^;]+)', attrs.get("style", ""))
+            return f"<img {attrs.get('src', '')} {attrs.get('alt', '')} {widths}>"
+        if name == "figure" and re.search(r'\sclass="dose-(?:figure|chart-image)"', tag.group(0)):
+            options = re.findall(r'\s(aria-label|style)="([^"]+)"', tag.group(0))
+            if options:
+                return f"<figure {options}>"
         href = re.search(r'\bhref="([^"]*)"', tag.group(0))
         return f"<{slash}{name}{' ' + href.group(1) if href else ''}>"
 
@@ -81,11 +93,53 @@ def fingerprint(html: str) -> str:
 
 
 def sitemap() -> dict[str, str | None]:
-    xml = (DIST / "sitemap.xml").read_text(encoding="utf-8")
+    xml = ET.parse(DIST / "sitemap.xml")
     out: dict[str, str | None] = {}
-    for loc, mod in re.findall(r"<url><loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?</url>", xml):
-        out[re.sub(r"^https?://[^/]+", "", loc) or "/"] = mod or None
+    for entry in xml.findall("{*}url"):
+        loc = entry.findtext("{*}loc")
+        if not loc:
+            raise ValueError("Sitemap entry is missing its page URL")
+        out[re.sub(r"^https?://[^/]+", "", loc) or "/"] = entry.findtext("{*}lastmod")
     return out
+
+
+def cms_record_update(base: str) -> tuple[str | None, str | None]:
+    """Only a one-entry CMS diff can explain changes to links on other records."""
+    def changed_files(*options: str) -> set[str]:
+        paths = subprocess.check_output(
+            ["git", "diff", "--no-renames", "--name-only", "-z", *options, base, "HEAD", "--"], cwd=ROOT
+        )
+        return set(paths.decode("utf-8").split("\0")) - {""}
+
+    # Sveltia commits uploads alongside the entry. Only new images used by
+    # this article qualify. Replacing a shared file could change other pages.
+    uploads = {name for name in changed_files("--diff-filter=A")
+               if re.fullmatch(r"public/images/editorial/.+\.(?:jpe?g|png|gif|webp|avif)", name, re.I)}
+    entries = changed_files() - uploads - {"research/lastmod.json"}
+    if len(entries) != 1:
+        raise ValueError("Expected one CMS entry in this pull request.")
+    name = entries.pop()
+    if not uploads and name in ("src/copy/home.json", "src/copy/about.json"):
+        return None, None
+    match = re.fullmatch(r"data/(posts|compounds)/([a-z0-9-]+)\.json", name)
+    if not match or not (ROOT / name).is_file():
+        raise ValueError("Expected an existing blog or compound entry.")
+    original = json.loads(subprocess.check_output(["git", "show", f"{base}:{name}"], cwd=ROOT))
+    current = json.loads((ROOT / name).read_text(encoding="utf-8"))
+    if uploads:
+        sections = current.get("sections" if match[1] == "posts" else "guide", [])
+        html = "\n".join([current.get("body", ""), *(s.get("html", "") for s in sections)])
+        sources = set(re.findall(r'<img\b[^>]*?\bsrc="([^"]+)"', html, re.I))
+        if match[1] == "compounds":
+            sources.add((current.get("dose_chart") or {}).get("image"))
+        if any(path.removeprefix("public") not in sources for path in uploads):
+            raise ValueError("Each uploaded image must be used in the edited article.")
+    old_log = original["changelog"]
+    new_log = current["changelog"]
+    if new_log[:len(old_log)] != old_log or len(new_log) <= len(old_log):
+        raise ValueError("Append a dated revision history entry describing the change.")
+    date = max(entry["date"] for entry in new_log[len(old_log):])
+    return f"/{'blog' if match[1] == 'posts' else 'compounds'}/{match[2]}", date
 
 
 def main() -> int:
@@ -93,9 +147,16 @@ def main() -> int:
     ap.add_argument("--write", action="store_true", help="update the manifest after a change")
     ap.add_argument("--trivial", metavar="REASON", help="with --write: accept changed fingerprints without moving dates")
     ap.add_argument("--today", help="override today's date (YYYY-MM-DD), for tests")
+    ap.add_argument("--cms-base", help="PR base commit for a single-entry CMS manifest update")
     args = ap.parse_args()
     if args.trivial and not args.write:
         ap.error("--trivial only makes sense with --write")
+    if args.cms_base and not args.write:
+        ap.error("--cms-base requires --write")
+    try:
+        edited_url, edit_date = cms_record_update(args.cms_base) if args.cms_base else (None, None)
+    except (ValueError, subprocess.CalledProcessError) as exc:
+        ap.error(str(exc))
 
     if not (DIST / "sitemap.xml").exists():
         print("dist/sitemap.xml not found: run npm run build first", file=sys.stderr)
@@ -144,7 +205,8 @@ def main() -> int:
             continue
 
         # The page's content changed.
-        if record and mod > known.get("lastmod", ""):
+        same_day_edit = path == edited_url and mod == edit_date == known.get("lastmod")
+        if record and (mod > known.get("lastmod", "") or same_day_edit):
             if args.write:
                 pages[path] = {"lastmod": mod, "hash": fp}
                 changed.append(f"{path}: content changed, changelog dated {mod}")
@@ -152,7 +214,10 @@ def main() -> int:
                 problems.append(f"{path}: content changed with a changelog entry dated {mod}; run --write")
             continue
 
-        if args.trivial:
+        # A changed article can update its title or excerpt in another record's
+        # related-reading list. Preserve that unchanged record's editorial date.
+        related = record and edited_url and path != edited_url and mod == known.get("lastmod")
+        if args.trivial or related:
             known["hash"] = fp
             accepted_trivial.append(path)
             continue
@@ -177,7 +242,8 @@ def main() -> int:
             problems.append(f"{path}: tracked but no longer in the sitemap; run --write")
 
     if accepted_trivial:
-        trivial_log.append({"date": today, "reason": args.trivial, "pages": accepted_trivial})
+        reason = args.trivial or f"Related content updated by the CMS edit to {edited_url}"
+        trivial_log.append({"date": today, "reason": reason, "pages": accepted_trivial})
 
     print(f"{len(listed)} sitemap URLs | {len(pages)} tracked | "
           f"{sum(1 for p in listed if is_record(p))} dated by changelog, "
