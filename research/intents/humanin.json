@@ -669,7 +669,7 @@
     "quick-answer": "Definition and ADEX finding",
     "safety": "Animal oncology experiments and exposure contacts",
     "approval": "U.S. database, compounding, batch checks, sport",
-    "clinical-evidence": "ADEX, centenarian family study, animal limits",
+    "clinical-evidence": "ADEX group comparison, Conte age groups, Yen family study and separate mouse experiment",
     "calculator": "Blank conversion tool",
     "dosage": "No verified regimen, separate firsthand reports",
     "reconstitution": "Format lookup and fictional worked example",
@@ -693,14 +693,15 @@
     "FDA": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
     "FDA_result": "December 18 file. No match across 52,143 Products.txt records using Humanin, HNG, S14G-HN, HNGF6A and Gly14-HN. U.S. search only.",
     "registry": "https://clinicaltrials.gov/api/v2/studies?query.term=Humanin&countTotal=true",
-    "result": "Humanin returned NCT06125249, NCT03431844, NCT06105229, NCT04104958, NCT07678073, NCT05506228 and NCT07438002. No intervention with the peptide. HNG acronym hits included unrelated bintrafusp alfa. ADEX week 0 and 16 are sample times. No planned or received trial dose or transition weeks identified. No chart, card, SVG, human protocol rows or injectable calculator presets."
+    "result": "Humanin returned NCT06125249, NCT03431844, NCT06105229, NCT04104958, NCT07678073, NCT05506228 and NCT07438002. No intervention with the peptide. HNG acronym hits included unrelated bintrafusp alfa. ADEX week 0 and 16 are sample times. No planned or received trial dose or transition weeks identified. No chart, card, SVG, human protocol rows or injectable calculator presets.",
+    "calculator": "The shared fictional example predates this refresh. Its mass per draw matches a number in one personal account by coincidence. It supplies no product-specific preset, and both forms open blank."
   },
   "community_research": {
     "checked": "2026-12-19",
     "official_checks": "See dose_research for the FDA file and registry. No applicable human schedule for the routes below.",
     "search": "Humanin, HN, Humanin-G, HNG and S14G paired with dose, subcutaneous, injection, oral, nasal and topical. Public originals on LongeCity and Reddit. MESO-Rx results screened.",
     "subcutaneous": [
-      "https://www.longecity.org/forum/viewtopic.php?p=1834319#p1834319 — November 27, 2017. Two amounts actually tried with S14G, timing unknown. Exclude quantities purchased and the preceding vial-size discussion.",
+      "https://www.longecity.org/forum/viewtopic.php?p=1834319#p1834319 — November 27, 2017. Two amounts actually tried with S14G, timing and co-use unknown. Exclude quantities purchased and the preceding vial-size discussion.",
       "https://www.longecity.org/forum/viewtopic.php?p=1908913#p1908913 — August 6, 2021. Self-reported injection followed by swelling. Molecule and concurrent exposures uncertain."
     ],
     "other_injection": [
@@ -717,7 +718,8 @@
       "https://cdn.caymanchem.com/cdn/insert/24150.pdf — human Humanin trifluoroacetate 24150, as supplied and laboratory preparation. No after-mixing expiry or excursion allowance.",
       "https://www.sigmaaldrich.com/US/en/product/sigma/h6161 — H6161 Gly14 powder, shipping and closed storage. No in-use life.",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046509/ — §§2.1, 2.3 and 3.1, Fig. 3, HNG in water versus acidic MO. Different concentrations. No sterility or bacteriostatic water study.",
-      "https://www.law.cornell.edu/cfr/text/21/211.166 — principles for package-specific stability and testing after reconstitution."
+      "https://www.law.cornell.edu/cfr/text/21/211.166 — principles for package-specific stability and testing after reconstitution.",
+      "https://www.thno.org/v13p3330.htm — Methods, Humanin administration. The temperature for a DMSO laboratory stock does not apply to the aqueous drops used in mice or to any human nasal device."
     ],
     "gaps": "FDA and registry links in dose_research and searches for product-specific stability studies yielded no human directions for unverified dry, mixed or punctured vials, warm shipments, oral solids or opened liquid, nasal devices before or after first use, or sealed or opened topical products. No transfer of laboratory conditions."
   }
