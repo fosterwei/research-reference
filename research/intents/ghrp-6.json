@@ -31,9 +31,9 @@
     ],
     "note": "Two reagent vendors, a clinic, a wiki and a 1997 paper; the AI Overview cites YouTube, a vendor and Rite Aid. The incumbent dosing guide is absent."
   },
-  "demand_findings": "Three head spellings carry 4,221 clickstream at KD 0 to 11; the long name has 6,600 Ads and no clickstream. Dosage and 'peptide' 101 each; reddit and side effects 50. 'vs ghrp-2' (480 Ads) and 'vs ipamorelin' (90 Ads) are the comparison searchers, and the site already holds an ipamorelin-vs-GHRP-6 page. Hunger and appetite queries exist but are unindexed; the People-also-ask questions are about benefits, weight and 'strongest'.",
-  "h1": "GHRP-6 peptide: what the endocrine studies and the Cuban stroke trial measured, why it makes you hungry, and what was never tested",
-  "dek": "The first growth hormone releasing peptide, from 1984, with a real literature: single-dose hormone studies, a diagnostic test validated in 250 people, and a phase 3 stroke trial of a fixed combination. None of it is about muscle or fat. This page tables the studies, explains the hunger and the cortisol, and says what the three-times-daily injection pattern rests on.",
+  "demand_findings": "The three head spellings account for 4,221 historical US clickstream searches. Dosage and peptide have 101 each, Reddit and side effects 50 each. GHRP-2 and ipamorelin comparisons carry 480 and 90 Google Ads searches respectively. Keep the measured zeroes for appetite, cycle and other long-tail questions. Queue rank 24 uses its own head and cluster estimates of 2,238 and 2,490. None of these September 24, 2026 estimates are fresh December measurements.",
+  "h1": "GHRP-6 Dosage, Side Effects and Evidence for Muscle Gain",
+  "dek": "GHRP-6 can raise growth hormone. Does that mean more muscle or a bigger appetite? See what researchers measured, which side effects matter and how study doses differ.",
   "queries": [
     {
       "query": "ghrp-6",
@@ -45,8 +45,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHRP-6 is, and what the endocrine studies actually measured"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ghrp 6",
@@ -58,8 +58,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHRP-6 is, and what the endocrine studies actually measured"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ghrp6",
@@ -71,8 +71,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHRP-6 is, and what the endocrine studies actually measured"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ghrp-6 dosage",
@@ -84,9 +84,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every GHRP-6 dose in the studies, in one table",
-      "boundary": "Every figure here is a dose a study gave: intravenous boluses by body weight, an oral or nasal dose in a sleep study, or the stroke trial's fixed combination. The 100 to 300 mcg subcutaneous figures on vendor pages come from forums, not from these studies."
+      "section": "dosage",
+      "heading": "GHRP-6 doses studied in people",
+      "boundary": "Separate the intravenous hormone test from the paired subcutaneous detection sample. No established starting dose or schedule for muscle gain. Distinguish forum reports from human results."
     },
     {
       "query": "ghrp-6 peptide",
@@ -98,8 +98,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHRP-6 is, and what the endocrine studies actually measured"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ghrp-6 reddit",
@@ -111,9 +111,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe intense hunger within minutes, water retention, tiredness and a warm flush, with three-times-daily injection for months. None of the studies used that pattern, and none measured what months of ghrelin-receptor stimulation does."
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "boundary": "Separate the intravenous hormone test from the paired subcutaneous detection sample. No established starting dose or schedule for muscle gain. Distinguish forum reports from human results."
     },
     {
       "query": "ghrp-6 side effects",
@@ -125,9 +125,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: cortisol, prolactin, hunger, and what was never measured",
-      "boundary": "Cortisol and prolactin rise with GHRP-6 in the studies that measured them, more than with ipamorelin; hunger is its signature. Beyond single-dose endocrine work and one 7-day stroke trial, no safety data exist for the way it is used."
+      "section": "safety",
+      "heading": "What side effects did researchers see?",
+      "boundary": "Cortisol and prolactin changes occurred in one intravenous test. FDA flags glucose and immune risks. The GHRH test did not establish the safety of CJC-1295 combinations."
     },
     {
       "query": "ghrp-6 appetite",
@@ -138,10 +138,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-only",
+      "policy": "evidence-with-boundary",
       "section": "faq",
-      "heading": "Why does GHRP-6 cause hunger?",
-      "answer": "Because it is a ghrelin mimic. Ghrelin is the stomach's hunger hormone, and GHRP-6 was the compound that led to the discovery of its receptor; activating that receptor in the hypothalamus drives food intake, which is why a 2025 mouse study chose GHRP-6 as the tool to engage the brain's ghrelin system and why hunger is the first thing users report. The effect is the mechanism, not a side effect of it."
+      "heading": "Can GHRP-6 increase hunger or body weight?",
+      "boundary": "The human meal study tested GHRP-2. Animal feeding data cannot predict GHRP-6 weight change in a person."
     },
     {
       "query": "ghrp-6 hunger",
@@ -152,9 +152,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-only",
+      "policy": "evidence-with-boundary",
       "section": "faq",
-      "heading": "Why does GHRP-6 cause hunger?"
+      "heading": "Can GHRP-6 increase hunger or body weight?",
+      "boundary": "The human meal study tested GHRP-2. Animal feeding data cannot predict GHRP-6 weight change in a person."
     },
     {
       "query": "ghrp-6 before and after",
@@ -166,9 +167,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe intense hunger within minutes, water retention, tiredness and a warm flush, with three-times-daily injection for months. None of the studies used that pattern, and none measured what months of ghrelin-receptor stimulation does."
+      "section": "clinical-evidence",
+      "heading": "Which benefits have been tested in people?",
+      "boundary": "The human tests measured hormones or disability after stroke. A brief rise in GH and before-and-after pictures cannot establish a bodybuilding benefit."
     },
     {
       "query": "ghrp-6 benefits",
@@ -180,9 +181,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Study by study: what GHRP-6 did in people",
-      "boundary": "Hormone responses to single doses in endocrine studies of the 1990s and 2000s, a diagnostic-test validation in 250 people, and a Cuban stroke trial of the peptide combined with EGF. No trial has tested GHRP-6 for muscle, fat or recovery, which is what it circulates for."
+      "section": "clinical-evidence",
+      "heading": "Which benefits have been tested in people?",
+      "boundary": "The human tests measured hormones or disability after stroke. A brief rise in GH and before-and-after pictures cannot establish a bodybuilding benefit."
     },
     {
       "query": "ghrp-6 bodybuilding",
@@ -194,9 +195,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe intense hunger within minutes, water retention, tiredness and a warm flush, with three-times-daily injection for months. None of the studies used that pattern, and none measured what months of ghrelin-receptor stimulation does."
+      "section": "clinical-evidence",
+      "heading": "Which benefits have been tested in people?",
+      "boundary": "The human tests measured hormones or disability after stroke. A brief rise in GH and before-and-after pictures cannot establish a bodybuilding benefit."
     },
     {
       "query": "ghrp-6 cycle",
@@ -208,9 +209,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe intense hunger within minutes, water retention, tiredness and a warm flush, with three-times-daily injection for months. None of the studies used that pattern, and none measured what months of ghrelin-receptor stimulation does."
+      "section": "timeline",
+      "heading": "When were results measured?",
+      "boundary": "Distribution, elimination and study follow-up answer different questions. None sets a bodybuilding cycle."
     },
     {
       "query": "ghrp-6 injection",
@@ -222,9 +223,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: intravenous in the studies, oral and nasal once, subcutaneous only on vendor pages",
-      "boundary": "Intravenous bolus in almost every human study; oral capsules and a nasal spray in one sleep study; intravenous in the stroke trial. No human study in the ledger gave GHRP-6 by subcutaneous injection, the route it is sold for."
+      "section": "dosage",
+      "heading": "GHRP-6 doses studied in people",
+      "boundary": "Separate the intravenous hormone test from the paired subcutaneous detection sample. No established starting dose or schedule for muscle gain. Distinguish forum reports from human results."
     },
     {
       "query": "ghrp-6 reconstitution",
@@ -235,10 +236,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "How much bacteriostatic water goes in the vial?",
+      "boundary": "No verified consumer diluent or volume. The blank form and fictional example teach conversions only."
     },
     {
       "query": "ghrp-6 results",
@@ -250,9 +251,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Study by study: what GHRP-6 did in people",
-      "boundary": "Hormone responses to single doses in endocrine studies of the 1990s and 2000s, a diagnostic-test validation in 250 people, and a Cuban stroke trial of the peptide combined with EGF. No trial has tested GHRP-6 for muscle, fat or recovery, which is what it circulates for."
+      "section": "clinical-evidence",
+      "heading": "Which benefits have been tested in people?",
+      "boundary": "The human tests measured hormones or disability after stroke. A brief rise in GH and before-and-after pictures cannot establish a bodybuilding benefit."
     },
     {
       "query": "ghrp-6 vs ghrp-2",
@@ -264,9 +265,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "GHRP-6 vs GHRP-2, ipamorelin, hexarelin and MK-677",
-      "boundary": "Ipamorelin, GHRP-2, hexarelin and MK-677 all act on the same ghrelin receptor. Comparisons on this page come from separate studies; the one direct comparison in the ledger is with GHRH and ghrelin, not with the other GHRPs."
+      "section": "comparisons",
+      "heading": "GHRP-6 vs. GHRP-2 and ipamorelin",
+      "boundary": "Different study endpoints and populations cannot identify a strongest peptide for muscle gain."
     },
     {
       "query": "ghrp-6 vs ipamorelin",
@@ -277,10 +278,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "compare",
-      "target": "/compare/ipamorelin-vs-ghrp-6",
-      "heading": "Other compounds in its class"
+      "policy": "evidence-with-boundary",
+      "section": "comparisons",
+      "heading": "GHRP-6 vs. GHRP-2 and ipamorelin",
+      "boundary": "Different study endpoints and populations cannot identify a strongest peptide for muscle gain."
     },
     {
       "query": "growth hormone releasing peptide 6",
@@ -292,8 +293,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What GHRP-6 is, and what the endocrine studies actually measured"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "what is ghrp-6",
@@ -305,9 +306,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is GHRP-6?",
-      "answer": "GHRP-6 is a six-amino-acid synthetic peptide (His-D-Trp-Ala-Trp-D-Phe-Lys-NH2) described by Cyril Bowers in 1984, the first growth hormone releasing peptide. It acts on the ghrelin receptor to make the pituitary release growth hormone, and its discovery led to the identification of that receptor and of ghrelin itself. It has been used as a research tool and a diagnostic test agent, never approved as a medicine, and is sold as a research chemical."
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "ghrp-6 half life",
@@ -318,10 +318,10 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
+      "policy": "evidence-with-boundary",
+      "section": "timeline",
       "heading": "What is the half-life of GHRP-6?",
-      "answer": "Short. A 2013 pharmacokinetic study gave nine men single intravenous boluses of 100, 200 and 400 micrograms per kilogram and found a two-phase decline with the peptide still measurable at 12 hours; the half-life figures are in the full text, not the abstract. The growth hormone pulse it triggers lasts about an hour, which is why the community injects it several times a day."
+      "boundary": "Distribution, elimination and study follow-up answer different questions. None sets a bodybuilding cycle."
     },
     {
       "query": "ghrp-6 cortisol",
@@ -333,9 +333,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: cortisol, prolactin, hunger, and what was never measured",
-      "boundary": "Cortisol and prolactin rise with GHRP-6 in the studies that measured them, more than with ipamorelin; hunger is its signature. Beyond single-dose endocrine work and one 7-day stroke trial, no safety data exist for the way it is used."
+      "section": "safety",
+      "heading": "What side effects did researchers see?",
+      "boundary": "Cortisol and prolactin changes occurred in one intravenous test. FDA flags glucose and immune risks. The GHRH test did not establish the safety of CJC-1295 combinations."
     },
     {
       "query": "ghrp-6 prolactin",
@@ -347,9 +347,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: cortisol, prolactin, hunger, and what was never measured",
-      "boundary": "Cortisol and prolactin rise with GHRP-6 in the studies that measured them, more than with ipamorelin; hunger is its signature. Beyond single-dose endocrine work and one 7-day stroke trial, no safety data exist for the way it is used."
+      "section": "safety",
+      "heading": "What side effects did researchers see?",
+      "boundary": "Cortisol and prolactin changes occurred in one intravenous test. FDA flags glucose and immune risks. The GHRH test did not establish the safety of CJC-1295 combinations."
     },
     {
       "query": "ghrp-6 cjc-1295",
@@ -360,10 +360,10 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "stacks",
-      "target": "/stacks/cjc-1295-ipamorelin",
-      "heading": "GHRH plus GHRP stacking: the tested pairing"
+      "policy": "evidence-with-boundary",
+      "section": "safety",
+      "heading": "Interactions and stacking",
+      "boundary": "Cortisol and prolactin changes occurred in one intravenous test. FDA flags glucose and immune risks. The GHRH test did not establish the safety of CJC-1295 combinations."
     },
     {
       "query": "ghrp-6 wada",
@@ -375,8 +375,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: never approved, named by WADA, a diagnostic relative approved in Japan"
+      "section": "approval",
+      "heading": "Is GHRP-6 banned in sport?"
     },
     {
       "query": "ghrp-6 fda",
@@ -388,8 +388,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: never approved, named by WADA, a diagnostic relative approved in Japan"
+      "section": "approval",
+      "heading": "Can a US pharmacy compound it?"
     },
     {
       "query": "ghrp-6 gh test",
@@ -401,9 +401,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Study by study: what GHRP-6 did in people",
-      "boundary": "Hormone responses to single doses in endocrine studies of the 1990s and 2000s, a diagnostic-test validation in 250 people, and a Cuban stroke trial of the peptide combined with EGF. No trial has tested GHRP-6 for muscle, fat or recovery, which is what it circulates for."
+      "section": "clinical-evidence",
+      "heading": "Which benefits have been tested in people?",
+      "boundary": "The human tests measured hormones or disability after stroke. A brief rise in GH and before-and-after pictures cannot establish a bodybuilding benefit."
     },
     {
       "query": "what are the benefits of ghrp-6",
@@ -415,10 +415,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Study by study: what GHRP-6 did in people",
-      "boundary": "Hormone responses to single doses in endocrine studies of the 1990s and 2000s, a diagnostic-test validation in 250 people, and a Cuban stroke trial of the peptide combined with EGF. No trial has tested GHRP-6 for muscle, fat or recovery, which is what it circulates for.",
-      "source": "people-also-ask"
+      "section": "clinical-evidence",
+      "heading": "Which benefits have been tested in people?",
+      "source": "people-also-ask",
+      "boundary": "The human tests measured hormones or disability after stroke. A brief rise in GH and before-and-after pictures cannot establish a bodybuilding benefit."
     },
     {
       "query": "does ghrp-6 increase weight",
@@ -429,11 +429,11 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-only",
+      "policy": "evidence-with-boundary",
       "section": "faq",
-      "heading": "Does GHRP-6 increase weight?",
-      "answer": "No human study has measured body weight or composition after GHRP-6. It increases hunger, which is why the community expects weight gain and why a 2025 mouse study found intranasal GHRP-6 increased food intake; whether the growth hormone pulses change body composition in people has never been tested.",
-      "source": "people-also-ask"
+      "heading": "Can GHRP-6 increase hunger or body weight?",
+      "source": "people-also-ask",
+      "boundary": "The human meal study tested GHRP-2. Animal feeding data cannot predict GHRP-6 weight change in a person."
     },
     {
       "query": "what is the strongest ghrp",
@@ -445,10 +445,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "GHRP-6 vs GHRP-2, ipamorelin, hexarelin and MK-677",
-      "boundary": "Ipamorelin, GHRP-2, hexarelin and MK-677 all act on the same ghrelin receptor. Comparisons on this page come from separate studies; the one direct comparison in the ledger is with GHRH and ghrelin, not with the other GHRPs.",
-      "source": "people-also-ask"
+      "section": "comparisons",
+      "heading": "GHRP-6 vs. GHRP-2 and ipamorelin",
+      "source": "people-also-ask",
+      "boundary": "Different study endpoints and populations cannot identify a strongest peptide for muscle gain."
     },
     {
       "query": "what is the strongest peptide to build muscle",
@@ -459,11 +459,11 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "stacks",
-      "target": "/stacks",
-      "heading": "Stacks: what has been tested in combination",
-      "source": "people-also-ask"
+      "policy": "evidence-with-boundary",
+      "section": "comparisons",
+      "heading": "GHRP-6 vs. GHRP-2 and ipamorelin",
+      "source": "people-also-ask",
+      "boundary": "Different study endpoints and populations cannot identify a strongest peptide for muscle gain."
     }
   ],
   "competitors": [
@@ -531,53 +531,61 @@
       "source": "SERP result; not fetched"
     }
   ],
-  "information_gain": "The only page that tables GHRP-6's human studies by what was given and measured, showing that they are single intravenous doses measuring growth hormone, ACTH and cortisol, a 250-person validation of the GHRH plus GHRP-6 diagnostic test, one oral and nasal sleep study, and a 188-patient Cuban phase 3 stroke trial of GHRP-6 with EGF that found no difference in disability; that says no human study in the ledger gave it subcutaneously, the only route it is sold for, or measured weight, muscle or fat; that explains hunger as the mechanism (a ghrelin mimic that led to the receptor's discovery) rather than a side effect; and that separates GHRP-6 from GHRP-2, which is approved in Japan as a diagnostic agent, and from the antagonist [D-Lys3]-GHRP-6 that the drafter's search pulled in.",
+  "information_gain": "Read dose and peak growth hormone together in one placebo-controlled test. Check what the human appetite study actually used, why an injection under the skin appears in a detection study and what the trial pharmacy and stability experiments tell us about specific packages.",
   "serp_format_rewarded": "Explainer. A wiki guide and a 1997 paper rank; a cited page with a study table and a plain mechanism section fits.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
-  "open_actions": [
-    "The fetcher pulled a cattle study of the antagonist [D-Lys3]-GHRP-6 (Zhao 2016) in as a human RCT row; removed at triage, and the alias problem (antagonist name contains the agonist name) is an accept-script item.",
-    "Add Bowers 1984 and the 1990s dose-response papers (e.g. the 1997 paper ranking fifth) to the ledger.",
-    "The Cabrales 2013 half-life figures are in the full text; add them when retrievable.",
-    "The Cuban CIGB-500 and COURAGE programme's earlier phase results should be added when indexed."
-  ]
+  "suppress": [],
+  "open_actions": [],
+  "refreshed_at": "2026-12-16",
+  "refresh_2026-12-16": {
+    "scope": "US reader guide. Preserve the original 31 queries, volumes and historical SERP sample. No new monthly search volumes are inferred.",
+    "competitors_checked": [
+      "Peptide Dosing Protocols features Quick Start, PepPal, a forum schedule and a stack tab. Retain the short answers, form jumps and lookups. Put human results and safety first. https://www.peptidedosingprotocols.com/protocol/ghrp-6",
+      "Peptidepedia groups protocols by experience. Use a dose-response comparison in one study instead. https://peptidepedia.org/performance/ghrp-6"
+    ],
+    "supplemental_unmeasured": {
+      "approval": "Can a batch certificate verify sterility? Is the Japanese diagnostic product GHRP-6?",
+      "calculator": "How do mass, final volume and syringe scale affect the reading?",
+      "dosage": "What do oral, nasal, sublingual and subcutaneous studies actually report?",
+      "storage": "Which dry and liquid products have stability data? Does a mixed vial have a discard date?",
+      "troubleshooting": "Who should I contact after a possible error?"
+    },
+    "regulatory": [
+      "December 16 check using the December 15 Drugs@FDA dataset. No active ingredient or brand matches for GHRP-6, GHRP 6, GHRP6, GHRP-6 acetate, growth hormone releasing peptide-6 or growth hormone releasing hexapeptide. Semaglutide control returned six. https://open.fda.gov/apis/drug/drugsfda/",
+      "FDA 503B risk notice for GHRP-6 on September 29, 2023. Read the GHRP-6 row separately. PMDA Kaken §§3–4 concerns pralmorelin. WADA 2026 S2.2.4 p. 8 covers both peptides."
+    ],
+    "evidence": [
+      "Bowers 1990 PMID 2108187, placebo and three IV doses in 18 men, mean peak GH and the dose at which prolactin and cortisol rose. Use bars and an adjacent lookup. No week-by-week change occurred.",
+      "PMIDs 10336729 and 7952160, plus the 1991 nasal study doi:10.1507/endocrj1954.38.15, separate delivery route and population. Lange 2020 doi:10.1007/s00216-020-02634-4, post-administration samples, under-skin co-exposure in a detection study.",
+      "PMIDs 11030292 and 42462342, two combination studies with different endpoints. PMID 23099431 distinguishes distribution and elimination. PMID 39813130 and PMC2824650 separate mouse feeding from human evidence for another peptide.",
+      "CIGB-500 phase 1 safety report, p. 82. Verify 12 of 18 participants reported events after a single IV exposure. The design had no control group. The separate pharmacokinetic report may include some of the same participants, so the sample sizes are not additive.",
+      "PMIDs 10583306, 7734029 and 14693411 address dexamethasone, age and blood sugar in GH tests, respectively. Each describes an acute hormone response. The last is a combined test in men with type 2 diabetes."
+    ],
+    "storage_by_format": [
+      "Trial kits. The 2024 stroke paper PMID 38638315 gives the pharmacy temperature for separate freeze-dried supplies. No verified post-mix expiry for consumer vials. Lange serum samples do not supply product conditions.",
+      "EP4285891A1 Examples 5 and 6, Tables 7 and 8. Check liquid concentrations against powder mass per vial. Report study periods separately from in-use dating. https://patentimages.storage.googleapis.com/59/0c/d5/270c4e0251d113/EP4285891A1.pdf#page=9",
+      "Oral, sublingual and nasal. Drugs@FDA plus the route studies above give no verified package-specific consumer storage, pump discard or opening limits. Check 21 CFR 211.166 and FDA nasal spray guidance III.H. Skin formulations have no applicable US drug label here. Check the exact product and packaging."
+    ],
+    "community_by_route": [
+      "Drugs@FDA, Bowers, Lange and the route studies above do not supply a repeated single-agent subcutaneous regimen for bodybuilding. EliteFitness #9 (October 12, 2006) clarified that GHRP-6 was used under the skin for a knee complaint, with an earlier conflicting unit in #2. Keep the daily amount as written in #9, note the discrepancy and missing schedule details, and use one attributed account below the human material. https://www.elitefitness.com/forum/threads/anyone-have-tried-ghrp-6-or-hexarelin-from-ag-guys-yet.511391/#post-6697836",
+      "The question in r/Peptides 12wh7ch concerns a combination. A different user describes multiple substances. AnabolicMinds 156557 also lacks a traceable route and regimen from the same author. Exclude those doses and explain how readers can check the limits of blend reports. https://www.reddit.com/r/Peptides/comments/12wh7ch/cjc1295_ghrp6_10mg/",
+      "Nasal, oral and sublingual tests exist in the cited human studies. The quantities do not transfer to consumer packages. No traceable skin gel regimen found. Keep community figures out of the chart, conversion tools, metadata and structured data."
+    ]
+  }
 }
