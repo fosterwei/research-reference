@@ -1,6 +1,8 @@
 ---
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import DoseFigure from '../../components/v2/DoseFigure.astro';
+import type { PClaim } from '../../lib/protocol';
 import Calculators from '../../components/Calculators.astro';
 import CalculatorExample from '../../components/shared/CalculatorExample.astro';
 import EditorialByline from '../../components/EditorialByline.astro';
@@ -283,142 +285,16 @@ const questions = {
           <h3 id="doses-as-studied">As studied in human trials</h3>
           <h4>When did doses change in the 26-week trial?</h4>
           <p>The trial schedule kept two groups at their starting doses. It assigned the other three groups to reach their targets at weeks 2, 4 or 6. Week 0 was the start of treatment. <a class="ref" href="#source-17" aria-label="Source 17">[17]</a></p>
-          <figure class="dose-figure">
-            <figcaption>
-              <strong>Cagrilintide dose changes by study week <a class="ref" href="#source-17" aria-label="Source 17">[17]</a> <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></strong>
+          <DoseFigure claims={entry.data.attributes.protocol as PClaim[]} sources={entry.data.sources}
+            name={entry.data.preferred_name} slug={entry.data.slug} chart={entry.data.dose_chart}
+            imagePath="/images/cagrilintide-dosage-chart.svg">
+            <Fragment slot="citations">{' '}<a class="ref" href="#source-17" aria-label="Source 17">[17]</a> <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></Fragment>
+            <Fragment slot="context">
               <span>26-week phase 2 trial (Lau et al., 2021) · One injection under the skin per week</span>
               <span>Adults with overweight or obesity without diabetes</span>
-              <span>Planned doses for the trial groups. Individual doses could differ.</span>
-            </figcaption>
-            <div class="dose-timeline">
-              <svg viewBox="0 0 482 242" role="img" aria-label="Cagrilintide planned trial doses over 26 weeks. Exact values are in the table below.">
-                <text x="48" y="20" class="dose-timeline-axis">Dose per administration (mg)</text>
-                <g>
-                  <line x1="48" x2="411" y1="192" y2="192" class="dose-timeline-grid" />
-                  <text x="40" y="192" dominant-baseline="middle" text-anchor="end">0</text>
-                </g>
-                <g>
-                  <line x1="48" x2="411" y1="139.33333333333334" y2="139.33333333333334" class="dose-timeline-grid" />
-                  <text x="40" y="139.33333333333334" dominant-baseline="middle" text-anchor="end">1.5</text>
-                </g>
-                <g>
-                  <line x1="48" x2="411" y1="86.66666666666667" y2="86.66666666666667" class="dose-timeline-grid" />
-                  <text x="40" y="86.66666666666667" dominant-baseline="middle" text-anchor="end">3</text>
-                </g>
-                <g>
-                  <line x1="48" x2="411" y1="34" y2="34" class="dose-timeline-grid" />
-                  <text x="40" y="34" dominant-baseline="middle" text-anchor="end">4.5</text>
-                </g>
-                <g>
-                  <line x1="48" x2="48" y1="34" y2="192" class="dose-timeline-grid" />
-                  <text x="48" y="211" text-anchor="middle">0</text>
-                </g>
-                <g>
-                  <line x1="75.92307692307692" x2="75.92307692307692" y1="34" y2="192" class="dose-timeline-grid" />
-                  <text x="75.92307692307692" y="211" text-anchor="middle">2</text>
-                </g>
-                <g>
-                  <line x1="103.84615384615384" x2="103.84615384615384" y1="34" y2="192" class="dose-timeline-grid" />
-                  <text x="103.84615384615384" y="211" text-anchor="middle">4</text>
-                </g>
-                <g>
-                  <line x1="131.76923076923077" x2="131.76923076923077" y1="34" y2="192" class="dose-timeline-grid" />
-                  <text x="131.76923076923077" y="211" text-anchor="middle">6</text>
-                </g>
-                <g>
-                  <line x1="411" x2="411" y1="34" y2="192" class="dose-timeline-grid" />
-                  <text x="411" y="211" text-anchor="middle">26</text>
-                </g>
-                <path d="M 48 181.46666666666667  H 411" class="dose-timeline-line" />
-                <path d="M 48 170.93333333333334  H 411" class="dose-timeline-line" />
-                <path d="M 48 170.93333333333334 H 75.92307692307692 V 149.86666666666667 H 411" class="dose-timeline-line" />
-                <path d="M 48 170.93333333333334 H 75.92307692307692 V 149.86666666666667 H 103.84615384615384 V 107.73333333333333 H 411" class="dose-timeline-line" />
-                <path d="M 48 170.93333333333334 H 75.92307692307692 V 149.86666666666667 H 103.84615384615384 V 107.73333333333333 H 131.76923076923077 V 34 H 411" class="dose-timeline-line" />
-                <g>
-                  <circle cx="411" cy="34" r="3.5" class="dose-timeline-end" />
-                  <line x1="411" x2="421" y1="34" y2="34" class="dose-timeline-leader" />
-                  <text x="425" y="34" dominant-baseline="middle" class="dose-timeline-axis">4.5 mg</text>
-                </g>
-                <g>
-                  <circle cx="411" cy="107.73333333333333" r="3.5" class="dose-timeline-end" />
-                  <line x1="411" x2="421" y1="107.73333333333333" y2="107.73333333333333" class="dose-timeline-leader" />
-                  <text x="425" y="107.73333333333333" dominant-baseline="middle" class="dose-timeline-axis">2.4 mg</text>
-                </g>
-                <g>
-                  <circle cx="411" cy="149.86666666666667" r="3.5" class="dose-timeline-end" />
-                  <line x1="411" x2="421" y1="149.86666666666667" y2="149.86666666666667" class="dose-timeline-leader" />
-                  <text x="425" y="149.86666666666667" dominant-baseline="middle" class="dose-timeline-axis">1.2 mg</text>
-                </g>
-                <g>
-                  <circle cx="411" cy="170.93333333333334" r="3.5" class="dose-timeline-end" />
-                  <line x1="411" x2="421" y1="170.93333333333334" y2="170.93333333333334" class="dose-timeline-leader" />
-                  <text x="425" y="170.93333333333334" dominant-baseline="middle" class="dose-timeline-axis">0.6 mg</text>
-                </g>
-                <g>
-                  <circle cx="411" cy="181.46666666666667" r="3.5" class="dose-timeline-end" />
-                  <line x1="411" x2="421" y1="181.46666666666667" y2="187.93333333333334" class="dose-timeline-leader" />
-                  <text x="425" y="187.93333333333334" dominant-baseline="middle" class="dose-timeline-axis">0.3 mg</text>
-                </g>
-                <text x="229.5" y="234" text-anchor="middle" class="dose-timeline-axis">Study week</text>
-              </svg>
-              <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>
-              <table class="dose-timeline-table">
-                <caption>Planned doses by study week (mg)</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Assigned target</th>
-                    <th scope="col">Week 0</th>
-                    <th scope="col">Week 2</th>
-                    <th scope="col">Week 4</th>
-                    <th scope="col">Weeks 6–26</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">0.3 mg</th>
-                    <td>0.3</td>
-                    <td>0.3</td>
-                    <td>0.3</td>
-                    <td>0.3</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">0.6 mg</th>
-                    <td>0.6</td>
-                    <td>0.6</td>
-                    <td>0.6</td>
-                    <td>0.6</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">1.2 mg</th>
-                    <td>0.6</td>
-                    <td>1.2</td>
-                    <td>1.2</td>
-                    <td>1.2</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">2.4 mg</th>
-                    <td>0.6</td>
-                    <td>1.2</td>
-                    <td>2.4</td>
-                    <td>2.4</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">4.5 mg</th>
-                    <td>0.6</td>
-                    <td>1.2</td>
-                    <td>2.4</td>
-                    <td>4.5</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </figure>
-          <figure class="dose-chart-image" id="dosage-chart-image">
-            <img src="/images/cagrilintide-dosage-chart.svg" width="720" height="626"
-              alt="Cagrilintide dosage chart showing planned trial doses by group over 26 weeks"
-              loading="lazy" decoding="async">
-            <figcaption>Planned trial doses by group <a class="ref" href="#source-17" aria-label="Source 17">[17]</a> · <a href="/images/cagrilintide-dosage-chart.svg">Open full-size dosage chart</a></figcaption>
-          </figure>
+            </Fragment>
+            <Fragment slot="image-reference">{' '}<a class="ref" href="#source-17" aria-label="Source 17">[17]</a></Fragment>
+          </DoseFigure>
           <h4>How did outcomes compare across dose groups?</h4>
           <div class="table-wrap">
             <table class="numeric-table" aria-describedby="phase2-dose-note">

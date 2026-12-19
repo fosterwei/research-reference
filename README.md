@@ -46,6 +46,30 @@ Compatible with SiteGround and Hostinger WordPress staging; no provider-specific
 
 ## Content workflow
 
+### Browser editor
+
+Open `/admin/` on the deployment and choose **Sign In Using Access Token**. Each editor uses their own GitHub account with write access to this repository. Scope their fine-grained token to this repository with Contents and Pull requests set to read/write. Enter it in the editor’s sign-in dialog. For a local preview, run `npm run dev`, open `/admin/` in desktop Chrome or Edge, choose **Work with Local Repository**, and select the repository root. Local mode saves to that checkout. [Sveltia GitHub authentication](https://sveltiacms.app/docs/backends/github#access-token-quick-start)
+
+The editor covers existing blog articles, homepage and About copy, refreshed compound guides and generated compound charts. Entries marked **(charts only)** expose chart controls and revision history. Open an entry, edit its fields, and append a dated revision history entry for an article or compound. Keep existing section anchors and source IDs. Blog citations use numbered markers such as `[[1]]`. Compound citations use `{{cite:source-id}}`. Append new sources at the end. Each CMS save of a compound guide creates a new revision for the existing editorial sign-off process.
+
+Edit article text, table cells and captions directly in the visual editor. Select text to format it or add a link. Pasted text loses its original formatting. **HTML** opens the source view and **Rich text** returns to the visual editor. If a section contains unsupported markup, the editor keeps the original HTML in source view.
+
+To insert an image in a blog introduction or an article section, click in the paragraph, table or list it should follow. Choose **Add image**, then **Upload image** or **Choose from library**. Use JPEG, PNG, WebP, GIF or AVIF. Describe the image in **Alt text**, optionally add a caption and display width in pixels, and choose **Insert image**. Images shrink to fit narrow screens. Save the entry to save its uploads under `public/images/editorial/`.
+
+Click an image in the editing pane or choose **Edit image** on the toolbar. You can replace the file, edit the description, caption or width, then choose **Apply changes**. Existing citation markers and full-size links stay in the caption. **Remove image** removes the figure and its caption from this article and leaves the saved file in the library. Charts generated from study data are separate from images in the editor.
+
+Under **Compound guides**, open the compound and use the controls shown for its charts.
+
+- Enable **Generated chart settings** to change the title, caption, alt text or display width, hide the figure, or upload a replacement. On timelines the upload replaces the downloadable image and keeps the line graph and study table. Clear the replacement to restore the generated image. Empty text and width fields use the site defaults.
+- For numeric charts, choose **Chart data → Edit chart data**. Check the linked study before editing amounts or adding, removing or changing timeline steps. The last step sets the group target. Units, study groups, week zero and study duration stay fixed. Check the preview and choose **Apply chart data**. This edits the underlying study rows. Check any surrounding prose, separate illustrations and source excerpts against the study before submitting.
+- Enable **Study dot chart settings** to change the caption, choose how to sort groups or hide the chart. Counts come from the evidence table.
+
+In GitHub mode, save a draft and submit it for review. Open the pull request’s Vercel preview to check the actual page, including charts, tables, citation links and the byline. The reviewer merges in GitHub after approval and successful content and build checks. A merged change deploys through the existing Vercel integration.
+
+If the Astro build requests a refreshed sitemap manifest, open the **Content quality gate** run for that draft. Download and unzip **cms-sitemap-manifest**. On the pull request’s source branch, open the `research` directory in GitHub, choose **Add file → Upload files**, and commit the supplied `lastmod.json` to the same branch. Wait for the checks and preview to rerun. If the artifact is absent, the build log identifies the changelog or validation issue to correct before retrying.
+
+### File-based editing
+
 1. Open an Issue with the **New or update content record** form.
 2. Add a JSON record in the folder for its type under `data/`, starting from the matching file in `data/examples/`.
 3. Fill the source ledger: each source needs `id`, `title`, `url`, and `published` date. Every claim in `attributes` cites source ids and carries an evidence label.
@@ -75,7 +99,7 @@ Requires PHP 8.2+ and WordPress 6.4+.
 
 ## Branch protection
 
-This repository is private on a free GitHub plan, so branch protection rules are not available. Until it is made public or upgraded to GitHub Pro, the PR gate relies on CI results and on the deploy process only shipping merged `main`. `.github/CODEOWNERS` documents who must review each area and becomes enforceable the moment protection is enabled.
+The protection settings verified on December 12, 2026 require **Validate content records** and **Lint WordPress plugin and theme** on `main`. The reviewer listed in `.github/CODEOWNERS` also checks the Astro build and approves the preview before merging. Those last two steps rely on the reviewer’s action under the current settings.
 
 ## Safety and agent boundaries
 

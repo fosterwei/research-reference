@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url">
+    <link rel="stylesheet" href="/admin/article-html.css">
+    <title>Dashnaiv content editor</title>
+  </head>
+  <body>
+    <script is:inline>window.CMS_MANUAL_INIT = true;</script>
+    <script is:inline src="https://cdn.jsdelivr.net/npm/@sveltia/cms@5.7.2/dist/sveltia-cms.js"
+      integrity="sha384-H9ljCgwx8Mt60A6YqSB7GaMLnGxxmZgetaT6g6MPlTomBUOgMZoWIv1Byc+SRWbi" crossorigin="anonymous"></script>
+    <script is:inline src="/admin/article-html.js"></script>
+    <script is:inline src="/admin/revision.js"></script>
+    <script>
+      import '../../admin/study-chart.js';
+      (window as any).CMS.init();
+    </script>
+  </body>
+</html>

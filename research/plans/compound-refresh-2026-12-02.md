@@ -40,6 +40,12 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
+## December 15 · ARA-290 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
+
+[PR #163](https://github.com/fosterwei/research-reference/pull/163) tracks the merge and deployment. The [independent audit](../audits/ara-290-2026-12-14.md) identifies the [reviewed content](https://github.com/fosterwei/research-reference/commit/b3007d0ff7f4935e3508f3da3fbc72ecab6865e6) and both rendered pages. Verify the [guide](https://www.dashnaiv.com/compounds/ara-290) and [calculator](https://www.dashnaiv.com/calculators/ara-290) after production deployment. Resume any confirmed handoffs first. Otherwise check Survodutide’s current US status before beginning the next refresh.
+
 ## December 4 release
 
 The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The batch confirmation date is December 4. Each guide credits Adam with the public review date December 2026. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
@@ -56,10 +62,6 @@ Within each group, reuse the measured order. Reclassify any product with a new a
 
 Check the exact name and use in Drugs@FDA. Advisory proceedings, nominations for compounding and cosmetic marketing have different meanings from drug approval. [Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/) · [FDA compounding safety information](https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks) · [FDA pharmacy compounding advisory meeting](https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026)
 
-## December 12 Cartalax draft handoff
-
-Cartalax revision `2026-12-12.3` passed independent audit at content commit `63c4cefb08e8805209fb2f8de2863b037ef9c1df`. It awaits named human editorial confirmation. Read the [audit and verified preview details](../audits/cartalax-2026-12-12.md). In the prior batch, [Epitalon #156](https://github.com/fosterwei/research-reference/pull/156), [Kisspeptin #157](https://github.com/fosterwei/research-reference/pull/157) and [Tesofensine #158](https://github.com/fosterwei/research-reference/pull/158) also await individual editorial decisions. AOD-9604 is the next unapproved-use candidate after sign-offs and outstanding work are checked.
-
 ## December 9 editorial handoff
 
 The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his review of the four revisions below. Each guide displays December 2026. December 9 is the batch confirmation date. Epitalon is next in the refresh queue.
@@ -70,3 +72,22 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | CJC-1295 | `2026-12-04.5` | [#152](https://github.com/fosterwei/research-reference/pull/152) |
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
+
+## December 19 · LL-37 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed LL-37 revision `2026-12-18.3` in December 2026 and authorized publication. December 19 is the confirmation date. Both review notices show the month only.
+
+The [audit](../audits/ll-37-2026-12-18.md) verifies the signed build against the [reviewed preview](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2). [PR #168](https://github.com/fosterwei/research-reference/pull/168) tracks the merge and deployment. Check the [guide](https://www.dashnaiv.com/compounds/ll-37) and [unit calculator](https://www.dashnaiv.com/calculators/ll-37) after deployment.
+
+Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.
+
+## December 19 · Batch of eight confirmed reviews
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed each listed revision in December 2026 and authorized publication. December 19 is the confirmation date. Public credits show the month only. Each pull request tracks deployment and live verification. Count each guide once.
+
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Epitalon](https://www.dashnaiv.com/compounds/epitalon) | `2026-12-09.2` | [#156](https://github.com/fosterwei/research-reference/pull/156) | [Verification](../audits/epitalon-2026-12-09.md) |
+| [Kisspeptin](https://www.dashnaiv.com/compounds/kisspeptin) | `2026-12-10.2` | [#157](https://github.com/fosterwei/research-reference/pull/157) | [Verification](../audits/kisspeptin-2026-12-10.md) |
+| [Tesofensine](https://www.dashnaiv.com/compounds/tesofensine) | `2026-12-11.2` | [#158](https://github.com/fosterwei/research-reference/pull/158) | [Verification](../audits/tesofensine-2026-12-11.md) |
+| [Cartalax](https://www.dashnaiv.com/compounds/cartalax) | `2026-12-12.3` | [#160](https://github.com/fosterwei/research-reference/pull/160) | [Verification](../audits/cartalax-2026-12-12.md) |

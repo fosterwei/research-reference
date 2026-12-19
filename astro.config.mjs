@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { addSitemapImages } from './scripts/sitemap-images.mjs';
 import { resolveSiteUrl } from './site-url.mjs';
 
 // Canonical tags, the sitemap and JSON-LD all derive from `site`, so it must be
@@ -13,4 +14,8 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'never',
   build: { format: 'directory' },
+  integrations: [{
+    name: 'sitemap-images',
+    hooks: { 'astro:build:done': addSitemapImages },
+  }],
 });
