@@ -1,5 +1,15 @@
 # Kisspeptin refresh, December 10, 2026
 
+## December 19 · Editorial release check
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Kisspeptin revision `2026-12-10.2` in December 2026 and authorized publication. December 19 is the confirmation date. The public byline and review details show the month only. The 2026-09-25 credit belongs to the prior edition. This confirmation covers editorial review only.
+
+The release build preserves the [reviewed guide](https://github.com/fosterwei/research-reference/commit/14581c2ca188995af6c8bff7d24a3fe61ae5f558). The main content matches after excluding the two review notices and normalizing formatting and style identifiers. The linked reviewer, credential, month and Article.editor match the signed record. Content validation, registry, drafting and calculator tests, internal links, attribution, workflow and sitemap checks passed. [PR #157](https://github.com/fosterwei/research-reference/pull/157) tracks deployment and verification of the [live guide](https://www.dashnaiv.com/compounds/kisspeptin).
+
+## Audited preview
+
+The review status below describes the preview before confirmation.
+
 ## Part 1 · Baseline on main before the refresh
 
 This report describes the September guide and its historical reviewer. The independently verified December revision is recorded in Part 3.
