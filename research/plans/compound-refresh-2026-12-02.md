@@ -80,3 +80,11 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 The [audit](../audits/ll-37-2026-12-18.md) verifies the signed build against the [reviewed preview](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2). [PR #168](https://github.com/fosterwei/research-reference/pull/168) tracks the merge and deployment. Check the [guide](https://www.dashnaiv.com/compounds/ll-37) and [unit calculator](https://www.dashnaiv.com/calculators/ll-37) after deployment.
 
 Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.
+
+## December 19 · Batch of eight confirmed reviews
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed each listed revision in December 2026 and authorized publication. December 19 is the confirmation date. Public credits show the month only. Each pull request tracks deployment and live verification. Count each guide once.
+
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Epitalon](https://www.dashnaiv.com/compounds/epitalon) | `2026-12-09.2` | [#156](https://github.com/fosterwei/research-reference/pull/156) | [Verification](../audits/epitalon-2026-12-09.md) |
