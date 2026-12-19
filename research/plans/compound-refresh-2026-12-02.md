@@ -72,3 +72,11 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | CJC-1295 | `2026-12-04.5` | [#152](https://github.com/fosterwei/research-reference/pull/152) |
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
+
+## December 19 · LL-37 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed LL-37 revision `2026-12-18.3` in December 2026 and authorized publication. December 19 is the confirmation date. Both review notices show the month only.
+
+The [audit](../audits/ll-37-2026-12-18.md) verifies the signed build against the [reviewed preview](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2). [PR #168](https://github.com/fosterwei/research-reference/pull/168) tracks the merge and deployment. Check the [guide](https://www.dashnaiv.com/compounds/ll-37) and [unit calculator](https://www.dashnaiv.com/calculators/ll-37) after deployment.
+
+Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.

@@ -2,16 +2,16 @@
   "_comment": "Maintained by scripts/check_lastmod.py. Record pages are dated by their own changelog; everything else by the date below. Seeded 2026-10-13 from git history and changelogs, not from the build date.",
   "pages": {
     "/": {
-      "lastmod": "2026-12-15",
-      "hash": "bd8266e34047ef15dd599941929804a9089762dd"
+      "lastmod": "2026-12-19",
+      "hash": "9a681595690dbda71b8e687e85f393e3369eb75d"
     },
     "/about": {
-      "lastmod": "2026-12-15",
-      "hash": "372c8c70bad99817d79a5190e322ba6f3033c538"
+      "lastmod": "2026-12-19",
+      "hash": "4df68a94e73331a467728bb2a9eeb4dbd191fd4f"
     },
     "/calculators": {
-      "lastmod": "2026-12-14",
-      "hash": "7cc20c9ec832201503645d51d88fd774f6812ee1"
+      "lastmod": "2026-12-18",
+      "hash": "bae3c181d9924b7fc2f931285ce8610f38d63978"
     },
     "/calculators/aod-9604": {
       "lastmod": "2026-12-02",
@@ -130,8 +130,8 @@
       "hash": "76f4107608293fb81a47ca555e1f6d598187db78"
     },
     "/compounds": {
-      "lastmod": "2026-12-15",
-      "hash": "4ad101b6234ee164fed102387f0c0e02e7dfe655"
+      "lastmod": "2026-12-19",
+      "hash": "32818646e03ea260cc23e3d5fcf805181648d055"
     },
     "/compounds/aod-9604": {
       "lastmod": "2026-11-30",
@@ -198,8 +198,8 @@
       "hash": "2fa5c5abdbf04617b48ce5018a283c39f1e818c0"
     },
     "/compounds/ll-37": {
-      "lastmod": "2026-11-30",
-      "hash": "cebf0cd70bf03a543d25788048add62ce80e3e34"
+      "lastmod": "2026-12-19",
+      "hash": "38fdd790c65963258313432973ba78e70fbaeccd"
     },
     "/compounds/melanotan-ii": {
       "lastmod": "2026-11-25",
@@ -251,7 +251,7 @@
     },
     "/compounds/thymosin-alpha-1": {
       "lastmod": "2026-11-30",
-      "hash": "160042eef8925ddedab915d4162800d0e0534553"
+      "hash": "d9fb660988e84ac73ef9834c7d7cef0543c573c7"
     },
     "/contact": {
       "lastmod": "2026-11-07",
@@ -402,12 +402,16 @@
       "hash": "77bd0d906e4d838232c51a7ada78dc50c8e57ca9"
     },
     "/cycles": {
-      "lastmod": "2026-12-14",
-      "hash": "4fc3efb2399c25f81dddc3296d67e57ea2cdbf4a"
+      "lastmod": "2026-12-18",
+      "hash": "6b3bfe3002083b4f728a588bdbdff9d2a41b8075"
     },
     "/glossary": {
       "lastmod": "2026-11-09",
       "hash": "bdf0eb7d0aca58de07ed7fa730ab3afa272c45d6"
+    },
+    "/calculators/ll-37": {
+      "lastmod": "2026-12-18",
+      "hash": "521a690c779d9c9dd287083b728638525a3b5bc1"
     }
   },
   "trivial": [
@@ -1132,6 +1136,20 @@
       "reason": "Only the related ARA-290 review date in the FOXO4-DRI table changed from 2026-09-25 to December 2026.",
       "pages": [
         "/compounds/foxo4-dri"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "reason": "The related LL-37 row now shows pending editorial review. The Thymosin alpha-1 article is unchanged.",
+      "pages": [
+        "/compounds/thymosin-alpha-1"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "reason": "Only the related LL-37 review badge changed to December 2026. The Thymosin alpha-1 article is unchanged.",
+      "pages": [
+        "/compounds/thymosin-alpha-1"
       ]
     }
   ]
