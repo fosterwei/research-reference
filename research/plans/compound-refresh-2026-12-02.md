@@ -40,12 +40,6 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
-## December 16 · GHRP-6 editorial handoff
-
-One revision completed the drafting and independent audit cycle. [GHRP-6 revision 2026-12-16.2](https://github.com/fosterwei/research-reference/commit/a57a1153adb2d0f3c8b3a3876fa0b7f4ec190666) on `codex/refresh-20261216-ghrp-6` covers all 31 recorded queries. The [audit and verification record](../audits/ghrp-6-2026-12-16.md) links the exact preview, sources and corrected build. See the [guide](http://127.0.0.1:43176/compounds/ghrp-6/), [study lookup](http://127.0.0.1:43176/compounds/ghrp-6/#dosage) and [unit calculator](http://127.0.0.1:43176/calculators/ghrp-6/).
-
-Human review is pending. The September credit covers the previous guide. Merge and live verification are pending separately. Resume any confirmed reviews first. Otherwise check the current US status and exact formulation of Thymosin alpha-1 before starting the next guide. The separate ipamorelin comparison needs an editorial check on appetite evidence and registration status.
-
 ## December 15 · ARA-290 release
 
 The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
@@ -78,3 +72,25 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | CJC-1295 | `2026-12-04.5` | [#152](https://github.com/fosterwei/research-reference/pull/152) |
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
+
+## December 19 · LL-37 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed LL-37 revision `2026-12-18.3` in December 2026 and authorized publication. December 19 is the confirmation date. Both review notices show the month only.
+
+The [audit](../audits/ll-37-2026-12-18.md) verifies the signed build against the [reviewed preview](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2). [PR #168](https://github.com/fosterwei/research-reference/pull/168) tracks the merge and deployment. Check the [guide](https://www.dashnaiv.com/compounds/ll-37) and [unit calculator](https://www.dashnaiv.com/calculators/ll-37) after deployment.
+
+Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.
+
+## December 19 · Batch of eight confirmed reviews
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed each listed revision in December 2026 and authorized publication. December 19 is the confirmation date. Public credits show the month only. Each pull request tracks deployment and live verification. Count each guide once.
+
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Epitalon](https://www.dashnaiv.com/compounds/epitalon) | `2026-12-09.2` | [#156](https://github.com/fosterwei/research-reference/pull/156) | [Verification](../audits/epitalon-2026-12-09.md) |
+| [Kisspeptin](https://www.dashnaiv.com/compounds/kisspeptin) | `2026-12-10.2` | [#157](https://github.com/fosterwei/research-reference/pull/157) | [Verification](../audits/kisspeptin-2026-12-10.md) |
+| [Tesofensine](https://www.dashnaiv.com/compounds/tesofensine) | `2026-12-11.2` | [#158](https://github.com/fosterwei/research-reference/pull/158) | [Verification](../audits/tesofensine-2026-12-11.md) |
+| [Cartalax](https://www.dashnaiv.com/compounds/cartalax) | `2026-12-12.3` | [#160](https://github.com/fosterwei/research-reference/pull/160) | [Verification](../audits/cartalax-2026-12-12.md) |
+| [AOD-9604](https://www.dashnaiv.com/compounds/aod-9604) | `2026-12-13.3` | [#161](https://github.com/fosterwei/research-reference/pull/161) | [Verification](../audits/aod-9604-2026-12-13.md) |
+| [Survodutide](https://www.dashnaiv.com/compounds/survodutide) | `2026-12-15.4` | [#164](https://github.com/fosterwei/research-reference/pull/164) | [Verification](../audits/survodutide-2026-12-15.md) |
+| [GHRP-6](https://www.dashnaiv.com/compounds/ghrp-6) | `2026-12-16.2` | [#165](https://github.com/fosterwei/research-reference/pull/165) | [Verification](../audits/ghrp-6-2026-12-16.md) |

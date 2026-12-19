@@ -45,6 +45,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
@@ -92,10 +93,13 @@ def fingerprint(html: str) -> str:
 
 
 def sitemap() -> dict[str, str | None]:
-    xml = (DIST / "sitemap.xml").read_text(encoding="utf-8")
+    xml = ET.parse(DIST / "sitemap.xml")
     out: dict[str, str | None] = {}
-    for loc, mod in re.findall(r"<url><loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?</url>", xml):
-        out[re.sub(r"^https?://[^/]+", "", loc) or "/"] = mod or None
+    for entry in xml.findall("{*}url"):
+        loc = entry.findtext("{*}loc")
+        if not loc:
+            raise ValueError("Sitemap entry is missing its page URL")
+        out[re.sub(r"^https?://[^/]+", "", loc) or "/"] = entry.findtext("{*}lastmod")
     return out
 
 

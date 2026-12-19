@@ -21,7 +21,7 @@ import Faq from '../components/v2/Faq.astro';
 import ReconstitutionMath from '../components/shared/ReconstitutionMath.astro';
 import { records } from '../lib/collections';
 import { isIndexable, lastmod, formatCount, SITE_NAME, imageObjects } from '../lib/site';
-import { qualifies } from '../lib/calculators';
+import { chartDoses, qualifies } from '../lib/calculators';
 import { loadIntent } from '../lib/intents';
 import { compound as regCompound, className, stacks as regStacks, tools as regTools } from '../lib/registry';
 import { timeTag } from '../lib/format';
@@ -165,7 +165,7 @@ const jsonld = [
                 <td class="num">{formatCount(p.total)}</td>
                 <td class="num">{formatCount(p.randomized_controlled_trials)}</td>
                 <td class="num">{humanRows(e)}</td>
-                <td>{qualifies(e) ? <a href={`/calculators/${e.data.slug}`}>Units chart</a> : ''}</td>
+                <td>{qualifies(e) ? <a href={`/calculators/${e.data.slug}`}>{chartDoses(e).length ? 'Units chart' : 'Unit calculator'}</a> : ''}</td>
               </tr>
             ); })}
           </tbody>
@@ -206,7 +206,7 @@ const jsonld = [
           <div class="head"><h2>{copy.calculatorsHeading}</h2><p class="lede">{copy.calculatorsIntro}</p></div>
           <ul class="links" style="margin-top:16px">
             {regTools.map((t) => <li><a href={`/tools/${t.slug}`}>{t.name}</a><span class="what">{t.computes}</span></li>)}
-            <li><a href="/calculators">Per-compound calculators</a><span class="what">{withCalculator.length} compounds, each with a units chart whose rows are the doses its own studies used</span></li>
+            <li><a href="/calculators">Per-compound calculators</a><span class="what">{withCalculator.length} calculators with cited study doses and unit conversions</span></li>
           </ul>
         </div>
       </div></section>
