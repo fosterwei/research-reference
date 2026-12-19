@@ -33,8 +33,8 @@
     "note": "A clinical-publisher SERP: two primary phase 3 papers, the sponsor, the originator and Wikipedia. The AI Overview cites the sponsor, PMC, NEJM and Nature. No vendor and no dosing guide in the top 10."
   },
   "demand_findings": "Head 4,833 clickstream at KD 17; 'survodutide peptide' 814 (KD 9) is the gray-market searcher; 'vs tirzepatide' 508, 'what is' 203, 'vs retatrutide' 152, 'vs semaglutide' 101. Every People-also-ask question is a comparison with an approved GLP-1 drug. Dosage and side effects are Ads-only or near zero. The page's job is the comparison and the peptide-searcher, not the trial news the head searcher gets from NEJM.",
-  "h1": "Survodutide (BI 456906): what the phase 3 trials found, how it compares with tirzepatide and retatrutide, and what 'survodutide peptide' vials are",
-  "dek": "A glucagon-plus-GLP-1 dual agonist with completed phase 3 trials in obesity and metabolic liver disease and no approval yet. This page tables the trials with dose, duration and result, sets it beside the approved GLP-1 drugs and its phase 3 rivals without pretending the comparisons are head-to-head, and says what a vial sold as 'survodutide peptide' actually is.",
+  "h1": "Survodutide Dosage, Weight Loss Results & Side Effects",
+  "dek": "Survodutide (BI 456906) is a GLP-1 and glucagon receptor agonist under study for obesity and liver disease. The two 76-week phase 3 trials reported different weight changes in adults with and without type 2 diabetes.",
   "queries": [
     {
       "query": "survodutide",
@@ -46,8 +46,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What survodutide is, and where its trials stand"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "survodutide peptide",
@@ -59,8 +59,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What survodutide is, and where its trials stand"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "survodutide vs tirzepatide",
@@ -72,9 +72,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Survodutide vs tirzepatide, semaglutide, retatrutide and mazdutide",
-      "boundary": "Tirzepatide and semaglutide are approved; retatrutide and survodutide are in phase 3. Comparisons across their trials are indirect, and no head-to-head trial of survodutide against any of them exists."
+      "section": "comparisons",
+      "heading": "Survodutide vs. tirzepatide, semaglutide and retatrutide",
+      "boundary": "The direct semaglutide comparison studied diabetes for 16 weeks. Separate obesity trials cannot establish which treatment is best."
     },
     {
       "query": "what is survodutide",
@@ -86,8 +86,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is survodutide?",
+      "section": "quick-answer",
+      "heading": "Quick answer",
       "answer": "Survodutide (BI 456906) is a once-weekly injectable peptide that activates both the glucagon receptor and the GLP-1 receptor. Zealand Pharma designed it and Boehringer Ingelheim is developing it for obesity, type 2 diabetes and metabolic liver disease. In the phase 3 SYNCHRONIZE-1 trial published in June 2026, adults with obesity lost 12 to 13 percent of body weight over 76 weeks against 5 percent on placebo. It is not yet approved anywhere."
     },
     {
@@ -100,9 +100,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Survodutide vs tirzepatide, semaglutide, retatrutide and mazdutide",
-      "boundary": "Tirzepatide and semaglutide are approved; retatrutide and survodutide are in phase 3. Comparisons across their trials are indirect, and no head-to-head trial of survodutide against any of them exists."
+      "section": "comparisons",
+      "heading": "Survodutide vs. tirzepatide, semaglutide and retatrutide",
+      "boundary": "The direct semaglutide comparison studied diabetes for 16 weeks. Separate obesity trials cannot establish which treatment is best."
     },
     {
       "query": "survodutide vs semaglutide",
@@ -114,9 +114,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Survodutide vs tirzepatide, semaglutide, retatrutide and mazdutide",
-      "boundary": "Tirzepatide and semaglutide are approved; retatrutide and survodutide are in phase 3. Comparisons across their trials are indirect, and no head-to-head trial of survodutide against any of them exists."
+      "section": "comparisons",
+      "heading": "Survodutide vs. tirzepatide, semaglutide and retatrutide",
+      "boundary": "The direct semaglutide comparison studied diabetes for 16 weeks. Separate obesity trials cannot establish which treatment is best."
     },
     {
       "query": "bi 456906",
@@ -128,8 +128,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What survodutide is, and where its trials stand"
+      "section": "quick-answer",
+      "heading": "Quick answer"
     },
     {
       "query": "survodutide buy",
@@ -153,10 +153,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "Survodutide dosing guide: dose and schedule",
-      "boundary": "Every figure here is a dose a trial gave: once-weekly subcutaneous injections titrated to 3.6 or 6.0 mg. The drug is not approved or sold by any pharmacy; vials sold as 'survodutide peptide' are unregulated copies of an investigational medicine."
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Dosage chart & schedule",
+      "boundary": "The study targets do not establish a dose for a research vial."
     },
     {
       "query": "survodutide reddit",
@@ -168,9 +168,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports are experiences with grey-market vials of an investigational drug. The trial results are public; the vials' contents are not."
+      "section": "dosage",
+      "heading": "Dosage chart & schedule",
+      "boundary": "The study targets do not establish a dose for a research vial."
     },
     {
       "query": "survodutide boehringer",
@@ -182,8 +182,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: phase 3 complete in obesity, not yet approved"
+      "section": "approval",
+      "heading": "Approval & product quality"
     },
     {
       "query": "survodutide dose",
@@ -194,10 +194,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "Survodutide dosing guide: dose and schedule",
-      "boundary": "Every figure here is a dose a trial gave: once-weekly subcutaneous injections titrated to 3.6 or 6.0 mg. The drug is not approved or sold by any pharmacy; vials sold as 'survodutide peptide' are unregulated copies of an investigational medicine."
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Dosage chart & schedule",
+      "boundary": "The study targets do not establish a dose for a research vial."
     },
     {
       "query": "survodutide fda approval",
@@ -209,8 +209,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: phase 3 complete in obesity, not yet approved"
+      "section": "approval",
+      "heading": "Approval & product quality"
     },
     {
       "query": "survodutide injection",
@@ -222,9 +222,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: once-weekly subcutaneous injection in every trial",
-      "boundary": "Subcutaneous once a week in every human trial, titrated over weeks. Nothing else has been studied in people."
+      "section": "reconstitution",
+      "heading": "Reconstitution & product formats",
+      "boundary": "A trial injection does not establish a mixing volume for an online vial."
     },
     {
       "query": "survodutide mash",
@@ -236,9 +236,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what survodutide did in people",
-      "boundary": "Results from Boehringer Ingelheim's phase 1 to phase 3 programme, including the 725-person SYNCHRONIZE-1 obesity trial and the 216-person liver trial published in June 2026. Weight and liver fat were measured; cardiovascular outcomes are still being collected."
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps",
+      "boundary": "Each result applies to the population and analysis shown."
     },
     {
       "query": "survodutide phase 3",
@@ -250,9 +250,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what survodutide did in people",
-      "boundary": "Results from Boehringer Ingelheim's phase 1 to phase 3 programme, including the 725-person SYNCHRONIZE-1 obesity trial and the 216-person liver trial published in June 2026. Weight and liver fat were measured; cardiovascular outcomes are still being collected."
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps",
+      "boundary": "Each result applies to the population and analysis shown."
     },
     {
       "query": "survodutide results",
@@ -264,9 +264,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what survodutide did in people",
-      "boundary": "Results from Boehringer Ingelheim's phase 1 to phase 3 programme, including the 725-person SYNCHRONIZE-1 obesity trial and the 216-person liver trial published in June 2026. Weight and liver fat were measured; cardiovascular outcomes are still being collected."
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps",
+      "boundary": "Each result applies to the population and analysis shown."
     },
     {
       "query": "survodutide side effects",
@@ -278,9 +278,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what the trials recorded, and what is still being measured",
-      "boundary": "From placebo-controlled trials with hundreds of participants: gastrointestinal events lead, are dose-related and are reduced by slower titration. The cardiovascular outcomes trial has not reported."
+      "section": "safety",
+      "heading": "Side effects & safety",
+      "boundary": "Trial rates describe the study population and do not predict an individual’s risk."
     },
     {
       "query": "survodutide trial",
@@ -292,9 +292,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what survodutide did in people",
-      "boundary": "Results from Boehringer Ingelheim's phase 1 to phase 3 programme, including the 725-person SYNCHRONIZE-1 obesity trial and the 216-person liver trial published in June 2026. Weight and liver fat were measured; cardiovascular outcomes are still being collected."
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps",
+      "boundary": "Each result applies to the population and analysis shown."
     },
     {
       "query": "survodutide weight loss",
@@ -306,9 +306,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what survodutide did in people",
-      "boundary": "Results from Boehringer Ingelheim's phase 1 to phase 3 programme, including the 725-person SYNCHRONIZE-1 obesity trial and the 216-person liver trial published in June 2026. Weight and liver fat were measured; cardiovascular outcomes are still being collected."
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps",
+      "boundary": "Each result applies to the population and analysis shown."
     },
     {
       "query": "survodutide half life",
@@ -334,9 +334,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what survodutide did in people",
-      "boundary": "Results from Boehringer Ingelheim's phase 1 to phase 3 programme, including the 725-person SYNCHRONIZE-1 obesity trial and the 216-person liver trial published in June 2026. Weight and liver fat were measured; cardiovascular outcomes are still being collected."
+      "section": "clinical-evidence",
+      "heading": "Clinical evidence & research gaps",
+      "boundary": "Each result applies to the population and analysis shown."
     },
     {
       "query": "survodutide glucagon",
@@ -349,7 +349,7 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How survodutide works: glucagon plus GLP-1 in one molecule"
+      "heading": "What survodutide is and how it works"
     },
     {
       "query": "survodutide nausea",
@@ -361,9 +361,9 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what the trials recorded, and what is still being measured",
-      "boundary": "From placebo-controlled trials with hundreds of participants: gastrointestinal events lead, are dose-related and are reduced by slower titration. The cardiovascular outcomes trial has not reported."
+      "section": "safety",
+      "heading": "Side effects & safety",
+      "boundary": "Trial rates describe the study population and do not predict an individual’s risk."
     },
     {
       "query": "survodutide reconstitution",
@@ -374,10 +374,10 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution & product formats",
+      "boundary": "A trial injection does not establish a mixing volume for an online vial."
     },
     {
       "query": "what is the difference between survodutide and tirzepatide",
@@ -389,10 +389,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Survodutide vs tirzepatide, semaglutide, retatrutide and mazdutide",
-      "boundary": "Tirzepatide and semaglutide are approved; retatrutide and survodutide are in phase 3. Comparisons across their trials are indirect, and no head-to-head trial of survodutide against any of them exists.",
-      "source": "people-also-ask"
+      "section": "comparisons",
+      "heading": "Survodutide vs. tirzepatide, semaglutide and retatrutide",
+      "source": "people-also-ask",
+      "boundary": "The direct semaglutide comparison studied diabetes for 16 weeks. Separate obesity trials cannot establish which treatment is best."
     },
     {
       "query": "is survodutide available now",
@@ -404,8 +404,8 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Is survodutide available now?",
+      "section": "approval",
+      "heading": "Approval & product quality",
       "answer": "Not as a medicine. As of the sources available on 2026-09-24 it has completed phase 3 in obesity and metabolic liver disease and is under regulatory review or heading there; no approval is documented, and no licensed pharmacy sells it. Vials sold online as 'survodutide peptide' are unregulated products claiming to contain an investigational drug.",
       "source": "people-also-ask"
     },
@@ -419,10 +419,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Survodutide vs tirzepatide, semaglutide, retatrutide and mazdutide",
-      "boundary": "Tirzepatide and semaglutide are approved; retatrutide and survodutide are in phase 3. Comparisons across their trials are indirect, and no head-to-head trial of survodutide against any of them exists.",
-      "source": "people-also-ask"
+      "section": "comparisons",
+      "heading": "Survodutide vs. tirzepatide, semaglutide and retatrutide",
+      "source": "people-also-ask",
+      "boundary": "The direct semaglutide comparison studied diabetes for 16 weeks. Separate obesity trials cannot establish which treatment is best."
     },
     {
       "query": "how does survodutide compare to ozempic",
@@ -434,10 +434,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Survodutide vs tirzepatide, semaglutide, retatrutide and mazdutide",
-      "boundary": "Tirzepatide and semaglutide are approved; retatrutide and survodutide are in phase 3. Comparisons across their trials are indirect, and no head-to-head trial of survodutide against any of them exists.",
-      "source": "people-also-ask"
+      "section": "comparisons",
+      "heading": "Survodutide vs. tirzepatide, semaglutide and retatrutide",
+      "source": "people-also-ask",
+      "boundary": "The direct semaglutide comparison studied diabetes for 16 weeks. Separate obesity trials cannot establish which treatment is best."
     }
   ],
   "competitors": [
@@ -494,54 +494,230 @@
       "source": "SERP result; not fetched"
     }
   ],
-  "information_gain": "The only page that tables survodutide's human trials from phase 1 to the June 2026 phase 3 papers with dose, titration, duration and primary result (SYNCHRONIZE-1: -12.2% and -13.0% vs -5.4% at 76 weeks; SYNCHRONIZE-MASLD: 84% vs 24% achieving a 30% liver-fat reduction at 6 mg), states plainly that every comparison with tirzepatide, semaglutide and retatrutide is indirect because no head-to-head trial exists, explains the glucagon half of the mechanism and why it matters for the liver and for energy expenditure, and tells the 'survodutide peptide' searcher that the product is an unregulated copy of an investigational drug whose approval is pending.",
+  "information_gain": "Separate the two 76-week populations, keep placebo beside both target groups and reconcile the different estimates for weight loss. Give readers the direct 16-week semaglutide comparison in diabetes and explain why it cannot rank treatments for obesity. Distinguish an MRI response from a liver biopsy result and a cardiovascular safety test from proven prevention.",
   "serp_format_rewarded": "Clinical summary. The SERP is primary literature and sponsor pages; a cited trial table with an honest comparison section fits the comparison intent that the primary papers do not serve.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
-  "open_actions": [
-    "Add the SYNCHRONIZE-2 (type 2 diabetes) phase 3 results when published; the ledger holds only its baseline paper.",
-    "Add the regulatory filing or decision documents when they appear; the status paragraph is editorial with pending_source.",
-    "SYNCHRONIZE-CVOT (4,935 participants) is the trial that will answer the cardiovascular question; track it.",
-    "The drafter tagged a trial's 'interactive response technology' randomisation as a drug interaction and its dose-titration sentences as escalation claims; the first removed at triage, the second kept where genuine."
-  ]
+  "suppress": [],
+  "open_actions": [],
+  "refreshed_at": "2026-12-15",
+  "refresh_2026-12-15": {
+    "demand": "Preserved September 24 US query-level measurements and scoring. Historical clickstream head 4,833, cluster 5,697, dosage 50 and difficulty 17 for the head. Only the 29 original queries count toward measured coverage. The eight supplemental reader questions are unmeasured and excluded from the coverage denominator. Commercial sourcing stays outside the guide.",
+    "pages": [
+      {
+        "url": "https://www.dashnaiv.com/compounds/survodutide",
+        "gap": "Fragmented legacy answers and outdated diabetes and cardiovascular results. Preserve existing anchors and put safety and human evidence above the working tool."
+      },
+      {
+        "url": "https://www.peptidedosingprotocols.com/protocol/survodutide",
+        "score_basis": "22 in the original September assessment. No December rescoring.",
+        "observed": "Quick Start, calculator, phase 2 escalation, April 28 phase 3 topline, dosage chart, vial examples and supplies.",
+        "improvement": "Keep the number lookup and worked unit example. Place blinded trial outcomes beside placebo for each population. Separate the study drug, research powder and hypothetical math. Exclude shopping links."
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42820639/",
+        "improvement": "Use the two 76-week trials side by side, with the same treatment-regimen analysis and separate control groups."
+      }
+    ],
+    "answers": {
+      "safety": "Group-specific side effects, combinations and when to seek urgent help.",
+      "approval": "Check the US product record and distinguish batch purity, identity and sterile testing.",
+      "evidence": "Separate body weight, MRI liver fat, biopsy and heart outcomes.",
+      "comparisons": "Use a three-way receptor and regulatory table, then the direct semaglutide reference arm.",
+      "dosage": "Map studied schedule and formulation, separate from the tool and any anecdotal accounts.",
+      "calculator": "A blank general conversion and a fictional example. The linked calculator keeps published clinical references and no retail-vial assumptions.",
+      "storage": "Link every format to a source defining the product, evidence gap and next contact."
+    },
+    "access": "US Drugs@FDA through 2026-12-14 checked December 15, 2026. No exact name or ingredient match on survodutide, survodutide acetate or BI 456906 variants. Positive control semaglutide returned six records. FDA also cited an online survodutide product in an August 24, 2026 warning letter.",
+    "dose_figure": "Nature Medicine 2026, SYNCHRONIZE-MASLD Extended Data Fig. 1 (PDF p. 17) and amended protocol p. 186 document the complete planned once-weekly subcutaneous sequence. Weeks 0, 4, 8, 12, 16, 20, 24 correspond to 0.3, 0.6, 1.2, 2.4, 3.6, 4.8, 6.0 mg with the target planned through week 48. The study randomized 218 adults. Of 216 treated adults, 146 received survodutide and 70 received placebo. Only 86 continued on study drug and 80.2% of those 86 maintained 6.0 mg to the end. The figure draws the plan. Do not apply it to other trials. The SYNCHRONIZE-1/-2 design paper Fig. 1 gives targets and total duration without a complete week-by-week sequence. A different 16-week trial in diabetes tested both weekly and twice weekly arms. No extrapolation to retail powder.",
+    "formats": [
+      {
+        "format": "SYNCHRONIZE-MASLD 0.5 mL prefilled syringes",
+        "source": "masld-storage, amended July 3, 2025, Table 2 and §4.1.7, PDF pp. 184, 186, 190, 198",
+        "result": "Refrigeration, original packaging and light protection. Follow study label, numeric range and expiry not stated publicly in those sections. Separate obesity study NCT04667377 §4.1.7 p. 40 defers to label, insulated transport and escalation of excursions to study staff."
+      },
+      {
+        "format": "Liquid vial and prefilled syringe in phase 2 diabetes",
+        "source": "diabetes-supp p. 4",
+        "result": "Liquid vials weeks 1–6, then prefilled syringes weeks 7–16. No verified expiry after first puncture."
+      },
+      {
+        "format": "Unopened powder and mixed research vial",
+        "source": "FDA unapproved GLP-1 notice and warning letter, Drugs@FDA, trial protocols, 21 CFR 211.166 and EMA in-use guidance",
+        "result": "No US patient formulation, diluent volume, storage temperature or validated use period for a retail vial identified."
+      },
+      {
+        "format": "Oral, nasal or topical",
+        "source": "Drugs@FDA, ClinicalTrials.gov survodutide and BI 456906 search, PubMed and finished-product stability checks. See in-use, nasal-stability, skin-stability.",
+        "result": "No matching human medicine with verified temperature, shelf life, delivery device or time after opening. Generic test guidance describes the missing data."
+      }
+    ],
+    "community_search": {
+      "checked": "2026-12-15",
+      "gaps": "US product label and published protocols do not establish a dose for a research powder, oral product, nasal spray or topical product. Search original discussions for survodutide and BI 456906, vial, units, injection, spray, nasal, oral and topical dose and timing.",
+      "included": [
+        {
+          "url": "https://www.reddit.com/r/survodutide/comments/1fk3hrm/comment/njibnfq/?force-legacy-sct=1",
+          "dates": [
+            "2025-10-14",
+            "2025-10-22"
+          ],
+          "result": "One injection self-report. The author described 2.5 mg each with retatrutide every six days plus a blend, then corrected the estimate, reporting 60 units each from separate vials. The 10 mg label and 3 mL vial size do not establish concentration. No exact injection route, scale, duration or verified contents. Pair both posts in one distinct block under #dosage. No calculation or other placement."
+        }
+      ],
+      "excluded": [
+        {
+          "url": "https://www.reddit.com/r/survodutide/comments/1mfhdgu/started_survo_yesterday/",
+          "reason": "No verified route or format."
+        },
+        {
+          "url": "https://www.reddit.com/r/survodutide/comments/1mp88vg/stacking_tirz_survo/",
+          "reason": "Question only."
+        }
+      ],
+      "other_routes": "No traceable route-specific dose and timing found for oral, nasal or topical survodutide."
+    },
+    "study_checks": [
+      "SYNCHRONIZE-1 Fig. 1 and Table 3 and SYNCHRONIZE-2 results. Keep estimates that include stopping treatment distinct from results assuming continued treatment.",
+      "CVOT results through December 15. Pooled 136/3671 vs 76/1836 meets the non-inferiority criterion. No proven decrease in cardiovascular events.",
+      "Phase 2 biopsy outcome in MASH differs from the phase 3 MRI threshold. Keep each time point and endpoint with its comparator.",
+      "Phase 2 diabetes secondary outcomes, DG3 compared with open-label semaglutide, n=36 and n=45 with adjusted weight estimates. These are distinct from the randomized and treated sample sizes.",
+      "NCT04771273 p. 4 establishes two simultaneous injections for one weekly dose in the MASH study. The lookup shows weekly totals."
+    ],
+    "primary_sources": [
+      "diabetes-paper",
+      "pmid-42252333",
+      "drug-lookup",
+      "sync1-paper",
+      "pmid-39495965",
+      "fda-vial",
+      "masld-storage",
+      "pmid-42820639",
+      "poison",
+      "fda-glp",
+      "sync1-registry",
+      "compounding",
+      "coa",
+      "sterility",
+      "endotoxin",
+      "sport",
+      "pmid-38847460",
+      "pmid-43003106",
+      "masld-figure",
+      "vial-report",
+      "registry-search",
+      "diabetes-supp",
+      "stability",
+      "trial-shipping",
+      "in-use",
+      "nasal-stability",
+      "skin-stability",
+      "pmid-41187967",
+      "pmid-41216778",
+      "pmid-36356832",
+      "fda-brands",
+      "pmid-42814954",
+      "pmid-43074490",
+      "mash-protocol",
+      "pmid-42331726",
+      "pmid-42253238",
+      "pmid-39821928",
+      "pmid-38095657"
+    ],
+    "supplemental_questions": [
+      {
+        "query": "survodutide reconstitution calculator",
+        "volume": null,
+        "source": "competitor calculator",
+        "intent": "informational",
+        "section": "calculator",
+        "policy": "evidence-with-boundary",
+        "heading": "Reconstitution calculator",
+        "boundary": "This is a general unit conversion. No product-specific inputs have been verified."
+      },
+      {
+        "query": "survodutide storage after mixing",
+        "volume": null,
+        "source": "competitor storage section",
+        "intent": "informational",
+        "section": "storage",
+        "policy": "evidence-with-boundary",
+        "heading": "Storage & handling",
+        "boundary": "The exact formulation and package determine which storage data apply."
+      },
+      {
+        "query": "survodutide and other GLP-1 drugs",
+        "volume": null,
+        "source": "interaction and stacking questions",
+        "intent": "informational",
+        "section": "safety",
+        "policy": "evidence-with-boundary",
+        "heading": "Side effects & safety",
+        "boundary": "Trial rates describe the study population and do not predict an individual’s risk."
+      },
+      {
+        "query": "survodutide purity and COA",
+        "volume": null,
+        "source": "FDA warning letter and product testing questions",
+        "intent": "informational",
+        "section": "approval",
+        "policy": "evidence-only",
+        "heading": "Approval & product quality"
+      },
+      {
+        "query": "survodutide missed dose",
+        "volume": null,
+        "source": "trial dosing questions",
+        "intent": "informational",
+        "section": "troubleshooting",
+        "policy": "evidence-with-boundary",
+        "heading": "Troubleshooting",
+        "boundary": "Missed-dose instructions for other drugs cannot be applied to an investigational study product."
+      },
+      {
+        "query": "survodutide trial exclusions",
+        "volume": null,
+        "source": "phase 3 study design",
+        "intent": "informational",
+        "section": "eligibility",
+        "policy": "evidence-only",
+        "heading": "Who was studied and who was excluded?"
+      },
+      {
+        "query": "how long does survodutide take to work",
+        "volume": null,
+        "source": "trial endpoint questions",
+        "intent": "informational",
+        "section": "timeline",
+        "policy": "evidence-with-boundary",
+        "heading": "Timeline & monitoring",
+        "boundary": "Follow-up times describe trial measurements. They do not predict when an individual will see a result."
+      },
+      {
+        "query": "survodutide cardiovascular outcomes",
+        "volume": null,
+        "source": "SYNCHRONIZE-CVOT results",
+        "intent": "informational",
+        "section": "clinical-evidence",
+        "policy": "evidence-with-boundary",
+        "heading": "Clinical evidence & research gaps",
+        "boundary": "Each result applies to the population and analysis shown."
+      }
+    ]
+  }
 }
