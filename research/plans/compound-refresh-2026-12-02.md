@@ -91,3 +91,4 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [Kisspeptin](https://www.dashnaiv.com/compounds/kisspeptin) | `2026-12-10.2` | [#157](https://github.com/fosterwei/research-reference/pull/157) | [Verification](../audits/kisspeptin-2026-12-10.md) |
 | [Tesofensine](https://www.dashnaiv.com/compounds/tesofensine) | `2026-12-11.2` | [#158](https://github.com/fosterwei/research-reference/pull/158) | [Verification](../audits/tesofensine-2026-12-11.md) |
 | [Cartalax](https://www.dashnaiv.com/compounds/cartalax) | `2026-12-12.3` | [#160](https://github.com/fosterwei/research-reference/pull/160) | [Verification](../audits/cartalax-2026-12-12.md) |
+| [AOD-9604](https://www.dashnaiv.com/compounds/aod-9604) | `2026-12-13.3` | [#161](https://github.com/fosterwei/research-reference/pull/161) | [Verification](../audits/aod-9604-2026-12-13.md) |
