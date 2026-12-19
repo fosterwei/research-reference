@@ -17,6 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { APIRoute } from 'astro';
+import { escapeText } from 'entities';
 import { records } from '../lib/collections';
 import { isIndexable, lastmod } from '../lib/site';
 import { qualifies } from '../lib/calculators';
@@ -37,7 +38,7 @@ const manifest: Manifest = (() => {
 })();
 const tracked = (p: string) => manifest.pages?.[p]?.lastmod;
 
-const entry = (loc: string, mod?: string) => `<url><loc>${loc}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}</url>`;
+const entry = (loc: string, mod?: string) => `<url><loc>${escapeText(loc)}</loc>${mod ? `<lastmod>${mod}</lastmod>` : ''}</url>`;
 
 export const GET: APIRoute = async ({ site }) => {
   const urls: string[] = [];
@@ -59,6 +60,11 @@ export const GET: APIRoute = async ({ site }) => {
     urls.push(entry(new URL(p, site).toString(), tracked(p)));
   }
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
+  // The build hook adds images once the HTML and generated charts exist.
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${urls.join('\n')}
+</urlset>
+`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 };
