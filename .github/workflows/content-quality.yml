@@ -41,6 +41,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -52,7 +54,26 @@ jobs:
       - name: Calculators compute
         run: node scripts/test_calculators.mjs
       - name: Every sitemap lastmod matches its page's content
+        id: lastmod
         run: python3 scripts/check_lastmod.py
+      # An editor can apply the generated file from the PR branch in GitHub's web UI.
+      # Keep the check red until the committed manifest matches the rendered site.
+      - name: Prepare a sitemap manifest for the CMS reviewer
+        id: prepare-manifest
+        if: failure() && steps.lastmod.outcome == 'failure' && startsWith(github.head_ref, 'cms/')
+        env:
+          CMS_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python3 scripts/check_lastmod.py --write --cms-base "$CMS_BASE"
+          npm run build
+          python3 scripts/check_lastmod.py --write --cms-base "$CMS_BASE"
+          npm run build
+          python3 scripts/check_lastmod.py
+      - uses: actions/upload-artifact@v4
+        if: failure() && steps.prepare-manifest.outcome == 'success'
+        with:
+          name: cms-sitemap-manifest
+          path: research/lastmod.json
       - name: Links resolve, and nothing outbound follows
         run: python3 scripts/check_links.py
       - name: Compound editorial bylines match the confirmed revisions

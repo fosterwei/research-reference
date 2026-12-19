@@ -6,6 +6,7 @@
 // step in it names the rows it derives from, and it is signed by the reviewer
 // separately from the page.
 import Tier from './Tier.astro';
+import type { CollectionEntry } from 'astro:content';
 import DoseFigure from './DoseFigure.astro';
 import { timeTag } from '../../lib/format';
 import { splitProtocol, quickStart, whenLabel, type PClaim } from '../../lib/protocol';
@@ -15,6 +16,7 @@ interface Props {
   sources: any[];
   name: string;
   slug: string;
+  chart?: CollectionEntry<'compounds'>['data']['dose_chart'];
   review: { reviewer?: string; reviewer_credential?: string; protocol_reviewed_at?: string };
 }
 const { claims, sources, name, slug, review } = Astro.props;
@@ -35,7 +37,7 @@ const signed = Boolean(review?.protocol_reviewed_at);
       {facts.map((f) => <div class="fact"><dt class="k">{f.k}</dt><dd class="v sm">{f.v}</dd>{f.s && <dd class="s">{f.s}</dd>}</div>)}
     </dl>
   </div>
-  <DoseFigure claims={claims} sources={sources} name={name} slug={slug} />
+  <DoseFigure claims={claims} sources={sources} name={name} slug={slug} chart={Astro.props.chart} />
   {label.length > 0 && (
     <div class="prov">
       <h3>Approved label dosing</h3>
