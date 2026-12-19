@@ -1,17 +1,23 @@
 {
   "slug": "humanin",
   "type": "compound",
-  "generated": "2026-09-24",
+  "generated": "2026-12-19",
   "sources": [
     "dataforseo-keyword-overview-clickstream",
     "dataforseo-serp-organic-live",
     "people-also-ask",
     "competitor-h2",
-    "competitor-faq"
+    "competitor-faq",
+    "2026-12-19-live-page-and-competitor-review",
+    "clinicaltrials.gov",
+    "drugs@fda",
+    "primary-studies",
+    "product-inserts",
+    "community-originals"
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "stage0_note": "All seventeen human rows in the ledger are studies that measured endogenous humanin (exercise, diet, hyperbaric oxygen, disease biomarkers); none administered it. The trial table says so; the tier 'human clinical trial' reflects trial design, not treatment evidence. Same administered-versus-measured script item as kisspeptin and LL-37. The 2020 tumour-promotion paper (PMID 32444831) that ranks second on the SERP is not in the ledger and is cited editorially.",
+  "stage0_note": "The legacy source ledger contains studies of endogenous Humanin and preclinical experiments. Human trial labels can describe an assigned exercise program. Check what was administered before inferring evidence for a peptide treatment.",
   "serp_2026-09-24": {
     "query": "humanin peptide",
     "features": [
@@ -32,9 +38,9 @@
     ],
     "note": "Primary papers, reviews, a reagent vendor and one physician-reviewed guide. The AI Overview cites PMC, ScienceDirect, Aging, PubMed and vendors. The incumbent dosing guide is absent."
   },
-  "demand_findings": "'humanin' 1,984 (KD 13) and 'humanin peptide' 1,322 (KD 0); reddit 101; 'hng peptide' and 'humanin hng' 50. Every other query, including dosage, benefits, Alzheimer's and 'mitochondrial derived peptides', is unindexed or Ads-only. The People-also-ask questions are about uses, linked diseases, FDA status and side effects. The smallest-demand compound page written so far after Cartalax; measured in the same batch, melanotan 2 carries 12,261 across two spellings and is the next page.",
-  "h1": "Humanin peptide: what the mouse and cell studies show, why nobody has given it to a person, and what the tumour study means for the vials",
-  "dek": "A peptide encoded in mitochondrial DNA that protects cells from dying, discovered in an Alzheimer's screen and sold for longevity. Every human study measured the body's own humanin; none gave it. This page tables the animal work with its doses, the human biomarker studies for what they are, and the 2020 finding that vendors leave out: in mice with breast cancer, humanin protected the tumour.",
+  "demand_findings": "US English, September 24, 2026. DataForSEO clickstream estimates were 1,984 for humanin (KD 13), 1,322 for humanin peptide, 101 for humanin reddit and 50 each for hng peptide and humanin hng. The two main terms gave the queue score of 2,004. Historical zeros below reflect that instrument and date. Original unindexed terms and additional questions have unknown demand. No new paid estimates.",
+  "h1": "Humanin Peptide Benefits, Side Effects and Dosage",
+  "dek": "What exercise studies measured, how HNG differs from Humanin and why a vial label or a mouse study cannot settle a human dose.",
   "queries": [
     {
       "query": "humanin",
@@ -44,10 +50,12 @@
         "kd": 13,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What humanin is, and why the body makes more of it with age"
+      "section": "quick-answer",
+      "heading": "What is Humanin?",
+      "answer_format": "Definition, human finding, safety and direct links to dosage and handling."
     },
     {
       "query": "humanin peptide",
@@ -57,10 +65,12 @@
         "kd": 0,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What humanin is, and why the body makes more of it with age"
+      "section": "quick-answer",
+      "heading": "What is Humanin?",
+      "answer_format": "Definition, human finding, safety and direct links to dosage and handling."
     },
     {
       "query": "humanin reddit",
@@ -70,11 +80,13 @@
         "kd": 0,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe subcutaneous injection of humanin or HNG for longevity, energy and 'mitochondrial health'. No study has given either to a person; the doses people use are scaled from mouse experiments."
+      "section": "dosage",
+      "heading": "Is there a Humanin dose for people?",
+      "answer_format": "Distinguish the registry search from the rodent routes and separately labelled, unverified accounts.",
+      "boundary": "The U.S. label and trial searches found no verified starting dose or schedule for people."
     },
     {
       "query": "hng peptide",
@@ -84,11 +96,12 @@
         "kd": 0,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is HNG (humanin-G)?",
-      "answer": "HNG is humanin with glycine replacing serine at position 14 (S14G), an analogue roughly a thousand times more potent than the natural peptide in cell-protection assays. It is the form used in most animal studies, including the retinal-degeneration rat work and the mouse healthspan study, and the form usually sold as a research chemical. Like humanin itself, it has never been given to a person in a study."
+      "section": "comparisons",
+      "heading": "Humanin vs HNG vs MOTS-c",
+      "answer_format": "Compare native peptide, single substitution and distinct mitochondrial peptide, with links to studies and the MOTS-c page."
     },
     {
       "query": "humanin hng",
@@ -98,38 +111,12 @@
         "kd": null,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is HNG (humanin-G)?"
-    },
-    {
-      "query": "humanin alzheimer",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 10,
-        "kd": null,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Does humanin help Alzheimer's disease?",
-      "answer": "Humanin was discovered in 2001 in a screen for genes that protected neurons from Alzheimer's-type insults, and it protects cultured neurons and mouse models from amyloid toxicity. In people, an exercise study found neuron-derived vesicles carrying more humanin after training in Alzheimer's patients, and a dementia trial measured serum humanin as a marker. No one with Alzheimer's has been given humanin in a study."
-    },
-    {
-      "query": "humanin benefits",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 30,
-        "kd": 1,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "evidence_table",
-      "heading": "What did the studies find?",
-      "boundary": "Results in mice, rats and cells, plus human studies that measured the body's own humanin after exercise, diet or disease. No study has given humanin or its analogue HNG to a person."
+      "section": "comparisons",
+      "heading": "Humanin vs HNG vs MOTS-c",
+      "answer_format": "Compare native peptide, single substitution and distinct mitochondrial peptide, with links to studies and the MOTS-c page."
     },
     {
       "query": "humanin dosage",
@@ -139,11 +126,13 @@
         "kd": 0,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every humanin and HNG dose in the literature, in one table",
-      "boundary": "Every figure here was injected into a mouse or rat, or added to a culture. No human dose exists, and the figures that circulate are not reproduced."
+      "section": "dosage",
+      "heading": "Is there a Humanin dose for people?",
+      "answer_format": "Distinguish the registry search from the rodent routes and separately labelled, unverified accounts.",
+      "boundary": "The U.S. label and trial searches found no verified starting dose or schedule for people."
     },
     {
       "query": "humanin g",
@@ -153,10 +142,44 @@
         "kd": 33,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is HNG (humanin-G)?"
+      "section": "comparisons",
+      "heading": "Humanin vs HNG vs MOTS-c",
+      "answer_format": "Compare native peptide, single substitution and distinct mitochondrial peptide, with links to studies and the MOTS-c page."
+    },
+    {
+      "query": "humanin alzheimer",
+      "volume": {
+        "clickstream": 0,
+        "google_ads": 10,
+        "kd": null,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "source": "DataForSEO US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "What did researchers measure in people?",
+      "answer_format": "Show the two ADEX groups at baseline and 16 weeks, distinguish offspring from centenarians, and separate mouse survival from human observations.",
+      "boundary": "Humanin studies in people measured the peptide their bodies made. They do not show that taking it helps."
+    },
+    {
+      "query": "humanin benefits",
+      "volume": {
+        "clickstream": 0,
+        "google_ads": 30,
+        "kd": 1,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "source": "DataForSEO US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "What did researchers measure in people?",
+      "answer_format": "Show the two ADEX groups at baseline and 16 weeks, distinguish offspring from centenarians, and separate mouse survival from human observations.",
+      "boundary": "Humanin studies in people measured the peptide their bodies made. They do not show that taking it helps."
     },
     {
       "query": "humanin supplement",
@@ -166,11 +189,13 @@
         "kd": 38,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe subcutaneous injection of humanin or HNG for longevity, energy and 'mitochondrial health'. No study has given either to a person; the doses people use are scaled from mouse experiments."
+      "section": "reconstitution",
+      "heading": "What does a supplement label tell me?",
+      "answer_format": "Contrast oral claims and lab powder. Look for verified product directions.",
+      "boundary": "The U.S. label and trial searches found no verified starting dose or schedule for people."
     },
     {
       "query": "mitochondrial derived peptides",
@@ -180,323 +205,520 @@
         "kd": 2,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
+      "source": "DataForSEO US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How humanin works: a peptide encoded in mitochondrial DNA"
-    },
-    {
-      "query": "humanin side effects",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: nothing recorded in people, and a tumour signal in mice",
-      "boundary": "No human has received humanin in a study, so there is no side-effect record. What exists is the biology: humanin blocks the cell-death machinery, and in a 2020 mouse study of breast cancer it protected the tumour and sped its spread."
-    },
-    {
-      "query": "humanin half life",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is the half-life of humanin?",
-      "answer": "Not measured in people. Humanin is a 24-amino-acid peptide degraded quickly in plasma; the analogue HNG was made partly for stability, and animal studies dose it every few days to twice a week. No human pharmacokinetic study exists, and no abstract in the ledger states a figure."
-    },
-    {
-      "query": "humanin longevity",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Does humanin extend lifespan?",
-      "answer": "In mice, one study gave old females the analogue HNG twice a week for six months and found better cognition and metabolic markers, not a longer life; the study is cited editorially and is not in the ledger. In people, humanin levels rise with age and are highest in centenarians, which the field reads as a stress response rather than a cause of longevity. No human has been given humanin to test the idea."
-    },
-    {
-      "query": "humanin mitochondria",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "mechanism",
-      "heading": "How humanin works: a peptide encoded in mitochondrial DNA"
-    },
-    {
-      "query": "humanin vs mots-c",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "Humanin vs MOTS-c, SS-31 and the other mitochondrial peptides",
-      "boundary": "MOTS-c and SS-31 are the compounds humanin is paired with. SS-31 is an approved medicine with trials; MOTS-c has small human studies; humanin has none. The trio is sold as a set, and its evidence is not."
-    },
-    {
-      "query": "humanin reconstitution",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
-    },
-    {
-      "query": "humanin injection",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "routes_studied",
-      "heading": "Routes: intraperitoneal and subcutaneous in rodents, nothing in people",
-      "boundary": "Intraperitoneal injection in most rodent studies, a subcutaneous infusion pump in one rat study, and culture medium. No study has given humanin to a person by any route."
-    },
-    {
-      "query": "humanin fda",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: a research reagent with no development programme"
-    },
-    {
-      "query": "humanin levels",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Human studies: what was measured, since nothing was given",
-      "boundary": "Every human study in the ledger measured the body's own humanin, in blood, muscle or vesicles, after exercise, diet, hyperbaric oxygen or in disease. None gave the peptide."
-    },
-    {
-      "query": "humanin centenarians",
-      "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
-        "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Human studies: what was measured, since nothing was given",
-      "boundary": "Every human study in the ledger measured the body's own humanin, in blood, muscle or vesicles, after exercise, diet, hyperbaric oxygen or in disease. None gave the peptide."
+      "heading": "How does Humanin protect cells in experiments?",
+      "answer_format": "Explain its mitochondrial origin and an example from cell studies."
     },
     {
       "query": "what is humanin",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
       },
+      "source": "Legacy search brief, US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is humanin?",
-      "answer": "Humanin is a 24-amino-acid peptide encoded, unusually, in mitochondrial DNA, within the 16S ribosomal RNA gene. Discovered in 2001 in a search for genes that protected neurons from Alzheimer's-type damage, it blocks the cell-death machinery (BAX and BID) and signals through a cell-surface receptor complex. Its blood levels rise with age and after exercise. It has been given to mice and rats, never to people."
+      "section": "quick-answer",
+      "heading": "What is Humanin?",
+      "answer_format": "Definition, human finding, safety and direct links to dosage and handling."
     },
     {
-      "query": "what is humanin peptide used for",
+      "query": "humanin injection",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
       },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Is there a Humanin dose for people?",
+      "answer_format": "Distinguish the registry search from the rodent routes and separately labelled, unverified accounts.",
+      "boundary": "The U.S. label and trial searches found no verified starting dose or schedule for people."
+    },
+    {
+      "query": "humanin vs mots-c",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is humanin used for?",
-      "answer": "In research, as a tool for studying cell survival, mitochondrial stress and ageing, and as a candidate neuroprotectant and cardioprotectant in animal models. In people it is measured as a biomarker. Outside the literature it circulates for longevity and 'mitochondrial health', a use with no human study behind it.",
-      "source": "people-also-ask"
+      "section": "comparisons",
+      "heading": "Humanin vs HNG vs MOTS-c",
+      "answer_format": "Compare native peptide, single substitution and distinct mitochondrial peptide, with links to studies and the MOTS-c page."
+    },
+    {
+      "query": "humanin longevity",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "What did researchers measure in people?",
+      "answer_format": "Show the two ADEX groups at baseline and 16 weeks, distinguish offspring from centenarians, and separate mouse survival from human observations.",
+      "boundary": "Humanin studies in people measured the peptide their bodies made. They do not show that taking it helps."
+    },
+    {
+      "query": "humanin centenarians",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "What did researchers measure in people?",
+      "answer_format": "Show the two ADEX groups at baseline and 16 weeks, distinguish offspring from centenarians, and separate mouse survival from human observations.",
+      "boundary": "Humanin studies in people measured the peptide their bodies made. They do not show that taking it helps."
     },
     {
       "query": "what diseases is humanin linked to",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
       },
+      "source": "people-also-ask",
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What diseases is humanin linked to?",
-      "answer": "As a biomarker, its levels shift in Alzheimer's disease, type 2 diabetes, kidney disease, heart failure, atrial fibrillation, inflammatory bowel disease in children, and several cancers, where it is often raised. As an intervention in animals it has protected heart, brain, retina, kidney and testis. As a possible driver, a 2020 mouse study found it protected breast-cancer cells and sped tumour spread.",
-      "source": "people-also-ask"
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "What did researchers measure in people?",
+      "answer_format": "Show the two ADEX groups at baseline and 16 weeks, distinguish offspring from centenarians, and separate mouse survival from human observations.",
+      "boundary": "Humanin studies in people measured the peptide their bodies made. They do not show that taking it helps."
     },
     {
-      "query": "is humanin fda approved",
+      "query": "humanin mitochondria",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
       },
+      "source": "Legacy search brief, US/en 2026-09-24",
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: a research reagent with no development programme",
-      "source": "people-also-ask"
+      "section": "mechanism",
+      "heading": "How does Humanin protect cells in experiments?",
+      "answer_format": "Explain its mitochondrial origin and an example from cell studies."
+    },
+    {
+      "query": "humanin side effects",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "safety",
+      "heading": "What side effects are known?",
+      "answer_format": "Separate unknown human rates from different chemotherapy findings in mice and give U.S. exposure steps.",
+      "boundary": "Studies of exercise cannot tell us how often someone has side effects after an injection."
     },
     {
       "query": "what are the potential side effects of humanin peptide",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
       },
+      "source": "people-also-ask",
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: nothing recorded in people, and a tumour signal in mice",
-      "boundary": "No human has received humanin in a study, so there is no side-effect record. What exists is the biology: humanin blocks the cell-death machinery, and in a 2020 mouse study of breast cancer it protected the tumour and sped its spread.",
-      "source": "people-also-ask"
+      "section": "safety",
+      "heading": "What side effects are known?",
+      "answer_format": "Separate unknown human rates from different chemotherapy findings in mice and give U.S. exposure steps.",
+      "boundary": "Studies of exercise cannot tell us how often someone has side effects after an injection."
+    },
+    {
+      "query": "humanin half life",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "timeline",
+      "heading": "What changed over time?",
+      "answer_format": "Compare muscle and serum in the same study. Identify the mouse model behind the half-life figure."
+    },
+    {
+      "query": "humanin levels",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "timeline",
+      "heading": "What changed over time?",
+      "answer_format": "Compare muscle and serum in the same study. Identify the mouse model behind the half-life figure."
+    },
+    {
+      "query": "humanin reconstitution",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Can I use bacteriostatic water?",
+      "answer_format": "Use a format lookup and a fictional calculator example with input and result rows.",
+      "boundary": "No applicable human product instructions specify a safe diluent or volume."
+    },
+    {
+      "query": "humanin fda",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "Legacy search brief, US/en 2026-09-24",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Is Humanin FDA approved?",
+      "answer_format": "Date and scope the U.S. product search and distinguish pharmacy rules from product approval."
+    },
+    {
+      "query": "is humanin fda approved",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "people-also-ask",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Is Humanin FDA approved?",
+      "answer_format": "Date and scope the U.S. product search and distinguish pharmacy rules from product approval."
+    },
+    {
+      "query": "what is humanin peptide used for",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No index entry in US DataForSEO check on 2026-09-24"
+      },
+      "source": "people-also-ask",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "eligibility",
+      "heading": "Who has been studied?",
+      "answer_format": "Distinguish study groups from approved indications, exclusions and contraindications."
+    },
+    {
+      "query": "humanin cycle length",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Peptide Dosing Protocols, Humanin guide headings, 2026-12-19",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "timeline",
+      "heading": "When would results appear?",
+      "answer_format": "Connect sampling windows to the study design and link the durations hub.",
+      "boundary": "The exercise follow-up periods are not Humanin treatment cycles."
+    },
+    {
+      "query": "humanin reconstitution calculator",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Peptide Dosing Protocols, Humanin guide headings, 2026-12-19",
+      "intent": "informational",
+      "policy": "redirect",
+      "section": "calculator",
+      "heading": "Can a calculator choose a dose?",
+      "answer_format": "Include a blank tool and link to original study routes and amounts.",
+      "target": "/calculators/humanin"
+    },
+    {
+      "query": "humanin storage after mixing",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Humanin Stability, r/Peptides, and Peptide Dosing Protocols storage section",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "storage",
+      "heading": "How long does Humanin last after mixing?",
+      "answer_format": "Compare labelled laboratory powders against day 28 solution tests. Identify missing temperature and use-by limits by package.",
+      "boundary": "Results for laboratory solutions cannot set a safe discard date for another vial."
+    },
+    {
+      "query": "humanin with mots-c or ss-31",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "r/Peptides MOTS-c and Humanin discussion and live comparison",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "safety",
+      "heading": "Interactions and stacking",
+      "answer_format": "Separate unverified co-use from mouse drug experiments and human interaction evidence."
+    },
+    {
+      "query": "humanin purity and COA",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Live product quality section and LongeCity, 2026-12-19",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Can a purity report verify a vial?",
+      "answer_format": "Identify lot, assay, sterility and endotoxin evidence separately."
+    },
+    {
+      "query": "humanin nasal spray or skin cream",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Formulation and regulator searches, 2026-12-19",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Are there instructions for other routes?",
+      "answer_format": "Check nasal device, topical formulation and oral product separately, with storage follow-up.",
+      "boundary": "The U.S. label and trial searches found no verified starting dose or schedule for people."
+    },
+    {
+      "query": "humanin wrong amount",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Peptide Dosing Protocols, Humanin guide headings, 2026-12-19",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "troubleshooting",
+      "heading": "What if I used the wrong amount?",
+      "answer_format": "Match errors to a contact and information to gather."
+    },
+    {
+      "query": "is humanin banned in sport",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Live FAQ, 2026-12-19",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Can a tested athlete use Humanin?",
+      "answer_format": "Explain WADA S0 and the limits of a U.S. search."
+    },
+    {
+      "query": "humanin blood tests",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "No new measurement on 2026-12-19"
+      },
+      "source": "Peptide Dosing Protocols, Humanin guide headings, 2026-12-19",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "faq",
+      "heading": "Can a blood test show whether I need Humanin?",
+      "answer_format": "Give a direct answer and link to the monitoring evidence."
     }
   ],
   "competitors": [
     {
-      "url": "https://superpower.com/guides/peptides/humanin",
-      "rank": 8,
-      "words": 5679,
-      "tables": 0,
-      "h2": 14,
-      "h3": 24,
-      "sci_links": 45,
-      "byline": "Reviewed by William Maish, MD MBA MPH",
-      "score": 25,
-      "gap": "45 citations, a physician reviewer, correct that no human trial exists; cites the mouse HNG healthspan study and the centenarian data; no trial table separating given from measured",
-      "source": "fetched 2026-09-24, metrics measured; scored D8 F4 S9 U4"
-    },
-    {
       "url": "https://www.peptidedosingprotocols.com/protocol/humanin",
       "rank": null,
-      "words": 5309,
+      "h2": 21,
       "tables": 9,
-      "h2": 20,
-      "h3": 76,
-      "sci_links": 8,
-      "byline": "Garret Grant, B.S. Civil Engineering, no medical credential",
-      "score": 24,
-      "gap": "States plainly there is no human RCT, then builds nine tables around the mouse HNG protocol scaled to humans; flags cancer history as a caution; not in the Google top 10 for 'humanin peptide' on 2026-09-24",
-      "source": "fetched 2026-09-24, metrics measured; scored D9 F8 S4 U3"
+      "score": 33,
+      "scores": {
+        "depth": 8,
+        "formatting": 9,
+        "seo": 8,
+        "ux": 8
+      },
+      "format": "Quick start, calculator, storage, comparisons and troubleshooting",
+      "gap": "The storage recommendations do not establish shelf life for the exact formulation and package.",
+      "source": "Live HTML checked 2026-12-19. Editorial scores out of ten per dimension. Current Google rank unmeasured."
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Humanin",
+      "url": "https://pepmg.com/field-notes/humanin-measured-in-people-never-given-no-human-trials/",
       "rank": null,
-      "words": 3355,
-      "tables": 17,
       "h2": 9,
-      "sci_links": 141,
-      "score": 24,
-      "gap": "141 references on gene, protein, interactions and discovery; research section; nothing on the products people buy",
-      "source": "fetched 2026-09-24, metrics measured; scored D6 F4 S9 U5"
+      "tables": 1,
+      "score": 30,
+      "scores": {
+        "depth": 8,
+        "formatting": 7,
+        "seo": 8,
+        "ux": 7
+      },
+      "format": "A trial lookup separates biomarker studies from treatment trials.",
+      "gap": "No decision table for storage states or interpretation of a batch certificate.",
+      "source": "Live HTML checked 2026-12-19. Editorial scores out of ten per dimension. Current Google rank unmeasured."
     },
     {
-      "url": "https://www.nature.com/articles/s41598-020-65381-7",
-      "rank": 2,
-      "score": null,
-      "gap": "The 2020 tumour-progression paper ranks second: the SERP itself surfaces the safety signal vendors omit",
-      "source": "SERP result; abstract retrieved, not in the ledger"
-    },
-    {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135985/",
-      "rank": 6,
-      "score": null,
-      "gap": "A 2023 ageing review ranks sixth and a 2013 review eleventh",
-      "source": "SERP result; not fetched"
+      "url": "https://vialog.org/compounds/humanin/",
+      "rank": null,
+      "h2": 14,
+      "tables": 1,
+      "score": 28,
+      "scores": {
+        "depth": 8,
+        "formatting": 6,
+        "seo": 7,
+        "ux": 7
+      },
+      "format": "Explainer of the native peptide, S14G and human biomarkers.",
+      "gap": "No practical comparison of handling evidence for specific powders and mixed solutions.",
+      "source": "Live HTML checked 2026-12-19. Editorial scores out of ten per dimension. Current Google rank unmeasured."
     }
   ],
-  "information_gain": "The only page that states that all seventeen human studies of humanin in the ledger measured the body's own peptide and none administered it, tabulating what each measured (blood, muscle, neuron-derived vesicles; after exercise, diet, hyperbaric oxygen, in dementia, dialysis, cancer); that tables every animal dose (HNG 4 mg/kg intraperitoneally twice weekly, 0.4 to 4 mg/kg in rats, 1 mg/kg/day by subcutaneous pump) beside the fact that the products sold are scaled from them; that reports the 2020 mouse finding that systemic humanin protected triple-negative breast-cancer cells, blunted chemotherapy and accelerated metastasis, which the SERP surfaces and vendors omit; and that explains why a peptide that rises with age and peaks in centenarians is read as a stress signal rather than a fountain of youth.",
-  "serp_format_rewarded": "Review-style explainer. Primary papers and reviews rank; a cited page with a measured-versus-given table, an animal-dose table and the tumour finding fits what the SERP already rewards.",
+  "information_gain": "Unlike the three guides checked, this page pairs baseline and week 16 Humanin measurements from both ADEX groups with two distinct mouse chemotherapy models and shows exactly why the day 28 HNG stability measurements cannot supply a discard date for a mixed vial.",
+  "serp_format_rewarded": "Historical results favor explainers and primary research. The current guides show demand for a biomarker comparison, molecule lookup and practical format-specific questions.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
-  ],
-  "suppress": [
-    "storage"
+    "sources"
   ],
   "open_actions": [
-    "Add Moreno Ayala 2020 (Sci Rep, PMID 32444831), the tumour-progression paper, to the ledger; it is the most important safety signal and is cited editorially.",
-    "Add Yen 2020 (Aging), the HNG healthspan mouse study, and Hashimoto 2001 (PNAS), the discovery paper; both cited editorially.",
-    "The fetcher's human rows should distinguish administered from measured studies; seventeen of seventeen here measured (accept-script, precedent kisspeptin, LL-37).",
-    "No pharmacokinetic study of humanin or HNG in any species is in the ledger."
-  ]
+    "Check any new Humanin or analogue administration protocol for route, formulation, safety findings and measured outcomes.",
+    "Revisit storage when an exact finished product has public validated packaging and in-use data.",
+    "Editorial review pending for the new revision."
+  ],
+  "page_review": {
+    "checked": "2026-12-19",
+    "live": "https://www.dashnaiv.com/compounds/humanin",
+    "finding": "The 28 main headings separate risks from the opening. The title merges HNG with Humanin. The storage text lacks formulation data. Preserve old fragments while replacing unsupported route and safety claims.",
+    "benchmark": "https://www.peptidedosingprotocols.com/protocol/cagrilintide",
+    "format": "Combine quick facts, move safety and human evidence ahead of the calculator, keep direct jumps and troubleshooting. A dose chart requires actual matching data."
+  },
+  "outline_evidence": {
+    "quick-answer": "Definition and ADEX finding",
+    "safety": "Animal oncology experiments and exposure contacts",
+    "approval": "U.S. database, compounding, batch checks, sport",
+    "clinical-evidence": "ADEX, centenarian family study, animal limits",
+    "calculator": "Blank conversion tool",
+    "dosage": "No verified regimen, separate firsthand reports",
+    "reconstitution": "Format lookup and fictional worked example",
+    "storage": "Two inserts, solution experiment, unresolved states",
+    "eligibility": "Human study populations only",
+    "mechanism": "Discovery and BAX",
+    "timeline": "Muscle and serum vs rodent half-life",
+    "troubleshooting": "Wrong amount, missed timing or uncertain vial",
+    "comparisons": "Native vs HNG vs MOTS-c",
+    "faq": "Blood test, dose conversion and format questions",
+    "sources": "Dated checks and unsigned handoff"
+  },
+  "related_destinations": {
+    "/calculators/humanin": "Unit conversion with original animal evidence",
+    "/tools/reconstitution-calculator": "Standalone general converter",
+    "/compounds/mots-c": "Separate MOTS-c study information",
+    "/cycles": "Duration comparisons where human studies report a course"
+  },
+  "dose_research": {
+    "checked": "2026-12-19",
+    "FDA": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+    "FDA_result": "December 18 file. No match across 52,143 Products.txt records using Humanin, HNG, S14G-HN, HNGF6A and Gly14-HN. U.S. search only.",
+    "registry": "https://clinicaltrials.gov/api/v2/studies?query.term=Humanin&countTotal=true",
+    "result": "Humanin returned NCT06125249, NCT03431844, NCT06105229, NCT04104958, NCT07678073, NCT05506228 and NCT07438002. No intervention with the peptide. HNG acronym hits included unrelated bintrafusp alfa. ADEX week 0 and 16 are sample times. No planned or received trial dose or transition weeks identified. No chart, card, SVG, human protocol rows or injectable calculator presets."
+  },
+  "community_research": {
+    "checked": "2026-12-19",
+    "official_checks": "See dose_research for the FDA file and registry. No applicable human schedule for the routes below.",
+    "search": "Humanin, HN, Humanin-G, HNG and S14G paired with dose, subcutaneous, injection, oral, nasal and topical. Public originals on LongeCity and Reddit. MESO-Rx results screened.",
+    "subcutaneous": [
+      "https://www.longecity.org/forum/viewtopic.php?p=1834319#p1834319 — November 27, 2017. Two amounts actually tried with S14G, timing unknown. Exclude quantities purchased and the preceding vial-size discussion.",
+      "https://www.longecity.org/forum/viewtopic.php?p=1908913#p1908913 — August 6, 2021. Self-reported injection followed by swelling. Molecule and concurrent exposures uncertain."
+    ],
+    "other_injection": [
+      "https://www.reddit.com/r/Peptides/comments/etq4xz/comment/fw4kose/ — June 27, 2020. Humanin amount and interval in combination with MOTS-c. Injection subtype unconfirmed. Do not attribute an earlier MOTS-c route to Humanin.",
+      "https://www.reddit.com/r/Peptides/comments/etq4xz/comment/fw492v9/ — same poster and co-use, no extra entry.",
+      "https://www.reddit.com/r/Peptides/comments/etq4xz/comment/fw49sz3/ — preparation mentioned but delivery unclear.",
+      "https://www.reddit.com/r/Peptides/comments/j8qqvo/comment/gplee62/ — timing described without route. Earlier proposed conversions in the thread were secondhand."
+    ],
+    "other_routes": "No traceable route-specific oral, nasal or topical use or original proposal verified in these results. Omit speculative schedules."
+  },
+  "storage_research": {
+    "checked": "2026-12-19",
+    "sources_and_states": [
+      "https://cdn.caymanchem.com/cdn/insert/24150.pdf — human Humanin trifluoroacetate 24150, as supplied and laboratory preparation. No after-mixing expiry or excursion allowance.",
+      "https://www.sigmaaldrich.com/US/en/product/sigma/h6161 — H6161 Gly14 powder, shipping and closed storage. No in-use life.",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046509/ — §§2.1, 2.3 and 3.1, Fig. 3, HNG in water versus acidic MO. Different concentrations. No sterility or bacteriostatic water study.",
+      "https://www.law.cornell.edu/cfr/text/21/211.166 — principles for package-specific stability and testing after reconstitution."
+    ],
+    "gaps": "FDA and registry links in dose_research and searches for product-specific stability studies yielded no human directions for unverified dry, mixed or punctured vials, warm shipments, oral solids or opened liquid, nasal devices before or after first use, or sealed or opened topical products. No transfer of laboratory conditions."
+  }
 }
