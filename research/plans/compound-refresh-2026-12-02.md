@@ -94,3 +94,4 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [AOD-9604](https://www.dashnaiv.com/compounds/aod-9604) | `2026-12-13.3` | [#161](https://github.com/fosterwei/research-reference/pull/161) | [Verification](../audits/aod-9604-2026-12-13.md) |
 | [Survodutide](https://www.dashnaiv.com/compounds/survodutide) | `2026-12-15.4` | [#164](https://github.com/fosterwei/research-reference/pull/164) | [Verification](../audits/survodutide-2026-12-15.md) |
 | [GHRP-6](https://www.dashnaiv.com/compounds/ghrp-6) | `2026-12-16.2` | [#165](https://github.com/fosterwei/research-reference/pull/165) | [Verification](../audits/ghrp-6-2026-12-16.md) |
+| [Thymosin alpha-1](https://www.dashnaiv.com/compounds/thymosin-alpha-1) | `2026-12-17.3` | [#167](https://github.com/fosterwei/research-reference/pull/167) | [Verification](../audits/thymosin-alpha-1-2026-12-17.md) |
