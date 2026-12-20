@@ -36,8 +36,8 @@
     "note": "A harm-oriented SERP: a case report, WebMD, a dermatology clinic against it, a university science page and Wikipedia; the AI Overview cites PMC, the Skin Cancer Foundation, McGill, UNSW and an academic journal. One vendor in the top 10; the incumbent dosing guide is absent."
   },
   "demand_findings": "Historical US English clickstream estimates. The alias study measured “melanotan 2” at 9,412, “melanotan” at 6,359 and “melanotan ii” at 2,849. These are separate queries with overlapping intent. The cluster in research/queue.json uses a different set of terms.",
-  "h1": "Melanotan II (Melanotan 2) Tanning Results, Risks & Doses",
-  "dek": "What the skin study measured, how much was in tested sprays and vials, and where to get help after exposure.",
+  "h1": "Melanotan II Tanning Results, Risks & Study Doses",
+  "dek": "Melanotan II (Melanotan 2 or MT-II) is a synthetic peptide sold for tanning. No FDA-approved product was found. Australia’s medicines regulator warns against using it.",
   "queries": [
     {
       "query": "melanotan 2",
@@ -652,7 +652,7 @@
     {
       "id": "storage",
       "heading": "Storage & Handling",
-      "answer": "Separate unverified consumer shelf lives from one named lab material and its solution."
+      "answer": "Explain HSE refrigeration advice, what it leaves unknown after opening or mixing, and the separate limits of one laboratory product."
     },
     {
       "id": "eligibility",
@@ -721,7 +721,7 @@
       "volume": null,
       "section": "storage",
       "policy": "evidence-only",
-      "improvement": "By product and state with next contact for warm packages."
+      "improvement": "Distinguish HSE refrigeration advice from verified temperature ranges and shelf life. Show who to contact after a warm shipment."
     },
     {
       "query": "What if I already used the wrong amount?",
@@ -752,7 +752,7 @@
     "date": "2026-12-20",
     "live": "https://www.dashnaiv.com/compounds/melanotan-ii",
     "baseline": "30 H2s, incorrectly counted the pooled report as an extra trial, confused the timing of pigment assessment, treated oral pigmentation as an oral route and missed kidney reports.",
-    "benchmark": "https://www.peptidedosingprotocols.com/protocol/cagrilintide",
+    "benchmark": "https://www.peptidedosingprotocols.com/protocol/melanotan-ii",
     "observations": "Keep direct access to preparation and the calculator. Consolidate duplicate lookups. Melanotan II benchmark has 23 H2 elements and 12 tables. Its safety section comes after the quick start, calculator, schedule, supplies, mixing and dose chart."
   },
   "primary_sources": {
@@ -797,9 +797,9 @@
   "evidence_check": {
     "date": "2026-12-20",
     "approval": "FDA Drugs@FDA Products.txt, 2026-12-18 release. Checked 52,143 records. No product match for Melanotan, Melanotan II/2 or MTII/MT2 with and without hyphen. Scenesse and Vyleesi have distinct ingredients and indications. Product data cannot resolve pending filings, all compounding decisions or worldwide legality. ZIP SHA256 1efb16cc214d5b0093f2e2ce1d55094523cb78fcd64e270d637489aed87a5db7.",
-    "jurisdictions": "UK answer 97023 distinguishes injections and pens from purely cosmetic nasal claims. TGA alert concerns Australia and five seized bottles. WADA 2026 S0 is a conditional rule. Seek a sport-specific ruling.",
+    "jurisdictions": "Checked December 20, 2026. UK answer 97023 distinguishes injections and pens from purely cosmetic nasal claims. TGA alert concerns Australia and five seized bottles. WADA 2026 S0 is a conditional rule. Seek a sport-specific ruling.",
     "pilot": "Dorr 1996 DOI 10.1016/0024-3205(96)00160-9 and Dose Escalation and Side Effects transcription. Single-blind, n=3 men. Weekdays over 2 weeks, alternating five subcutaneous active injections with saline. First 0.01 mg/kg, increments 0.005 mg/kg. One repeated 0.01 and reached 0.025. Two reached 0.03. No complete calendar Table II available. Use bars of observed maxima plus HTML lookup, no fabricated weeks or image. Skin assessment one week after treatment ended.",
-    "ed": "PMIDs 9679884 and 11018622 each involve ten men. PMID 11035391 (DOI 10.1038/sj.ijir.3900582), pp. S75–S77 and Tables 1–4, combines those two. Planned two active and two placebo visits per man at least 48 h apart. The combined reported range of 0.025–0.157 mg/kg cannot be attributed to a single arm. One vial error yielded 39 and 41 doses. Table 4 severe nausea 6 vs 1 overall. Its active nausea cells sum to 38 so avoid recomputing totals. Four severe cases in 31 injections at the named dose across studies and four in 19 active injections in the organic trial are distinct analyses.",
+    "ed": "PMIDs 9679884 and 11018622 each involve ten men. PMID 11035391 (DOI 10.1038/sj.ijir.3900582), pp. S75–S77 and Tables 1–4, combines those two. Planned two active and two placebo visits per man at least 48 h apart. The combined reported range of 0.025–0.157 mg/kg cannot be attributed to a single arm. One vial error yielded 39 and 41 doses. Table 4 severe nausea 6 vs 1 overall. Its active nausea cells sum to 38 so avoid recomputing totals. Four severe cases in 31 injections at the named dose across studies and four in 19 active injections in the organic trial are distinct analyses. Each of four injections was followed by six hours of monitoring. The 1998 abstract's conclusion mentions only 0.025 mg/kg. Cite the combined paper’s Experimental design, p. S75, for the range across trials. The public Wessells transcription prints interval dashes as ± and slashes as =, including in ages and testosterone units. Retain the text in the source excerpt. Compare the pooled interval with the AHRQ 2009 evidence report, Melanotan II versus placebo, PDF p. 90, https://www.ahrq.gov/downloads/pub/evidence/pdf/erectiledys/erecdys.pdf#page=90.",
     "registry": "NCT07437560 updated November 12, 2026. Stable nonsegmental vitiligo, MT-II plus narrowband UVB vs placebo plus UVB for 24 weeks. Described as an example trial. No results, dose, route, handling or confirmed administration. Do not use as a completed course.",
     "quality": "Breindahl Table 1 and Methods describe 26 analyzed vials from 73 purchased, 4.32–8.84 mg versus the advertised 10 mg. TGA 22–54 mg per bottle estimates based on 20 mL labeled volume. Neither study measured delivery per spray.",
     "safety": "Correct oral pigment site vs injection route (41752902), oral melanoma after nasal use (40210573), kidney case reports (23121206, 31953620), surgical priapism (33460908) and sunbed co-exposure (24355990). No reliable death rate, quantified melanoma risk, human half-life, eye lightening, personal onset or fat loss estimate."
@@ -838,15 +838,15 @@
   },
   "storage_search": {
     "date": "2026-12-20",
-    "method": "Checked official product data and warnings, trial reports, registry interventions and primary stability or product-specific documentation. No verified consumer expiry, post-opening limit, light, freezing, moisture or excursion allowance found.",
+    "method": "Checked product data, official warnings, trial reports, registry interventions and original stability or product-specific documents. HSE offers general refrigeration guidance. No verified consumer temperature range, expiry, post-opening limit, light, freezing, moisture or excursion allowance was found.",
     "formats": [
       [
         "Unopened powder, mixed vial, prefilled syringe or pen",
-        "FDA data, HSE, UK 97023, Dorr, Wessells, NCT07437560, Breindahl Methods and Table 2. Laboratory sample handling and 48-hour response testing do not validate use after mixing or puncture."
+        "FDA data, HSE Reducing risks, UK 97023, Dorr, Wessells, NCT07437560, Breindahl Methods and Table 2. HSE advises keeping liquids and prefilled syringes refrigerated out of children's reach, cautions even a normal-looking liquid may be contaminated, and gives no exact temperature range or use-by time. General guidance on liquids cannot settle a device-specific question about pens. The lab’s 48-hour response testing does not establish how long to keep a mixed vial."
       ],
       [
         "Nasal device before and after first use",
-        "TGA August alert, UK answer, HSE and PubMed nasal reports. No verified pump, temperature, first-use limit or cleaning instructions."
+        "HSE Reducing risks advises refrigeration away from children. TGA August alert, UK answer, HSE and PubMed nasal reports give no verified pump delivery, numeric temperature range, first-use limit or cleaning instructions."
       ],
       [
         "Oral tablets and topical creams",

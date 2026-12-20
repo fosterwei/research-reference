@@ -50,6 +50,10 @@ const neutralExample = d.guide_version === 2 && doses.length === 0;
 const routeContext = neutralExample && !d.guide?.some((section: { id: string }) => section.id === 'calculator')
   ? routes[0]
   : undefined;
+// Keep route-specific introductions and the animal-only scaling warning intact.
+// A human study table can already contain the entire per-kilogram list.
+const weightOnly = neutralExample && !routeContext && human.length > 0 && perKg.length === rows.length
+  && perKg.every((r, i) => r.display === rows[i].display && r.sourceIds.join() === rows[i].sourceIds.join());
 const citations = citer(d.sources ?? []);
 const pageHeading = neutralExample ? `${name} unit calculator` : `${name} dosage calculator`;
 const hasFormats = Array.isArray(d.guide) && d.guide.some((section: { id: string }) => section.id === 'reconstitution');
@@ -132,7 +136,14 @@ const description = neutralExample
   <article class="prose-page compound-calculator">
     <p class="eyebrow"><a href="/calculators">Calculators</a></p>
     <h1>{pageHeading}</h1>
-    {routeContext ? (
+    {weightOnly ? (
+      <p class="dek">
+        The <a href="#studied">{name} studies</a> report amounts per kilogram.
+        This calculator converts a known mass to volume and syringe markings.
+        Try the <a href="#calculator-example">fictional example</a> or
+        check the <a href={formatsPath}>product formats</a>.
+      </p>
+    ) : routeContext ? (
       <p class="dek">
         {routeContext.display ?? routeContext.value}{routeContext.sourceIds.map((id) => (
           <sup class="cite">[<a href={`/compounds/${d.slug}#${id}`} aria-label={`Source ${citations.number(id)}`}>{citations.number(id)}</a>]</sup>
@@ -264,7 +275,17 @@ const description = neutralExample
       ))}</tbody>
     </table></div></div>
 
-    {perKg.length > 0 && (
+    {weightOnly ? (
+      <Fragment>
+        <h2 id="perkg">Why can’t I convert the study doses to syringe units?</h2>
+        <p class="prose">
+          Every amount in the <a href="#studied">study table</a> is per kilogram of body weight.
+          The <a href="#calculator-example">fictional example</a> starts with a fixed mass and
+          assumes the volume of diluent added equals the final volume. The calculator cannot
+          choose a dose from someone’s weight.
+        </p>
+      </Fragment>
+    ) : perKg.length > 0 && (
       <Fragment>
         <h2 id="perkg">Weight-normalised doses, and why they are not on the chart</h2>
         <p class="prose">
