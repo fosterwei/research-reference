@@ -53,7 +53,7 @@ const width = chart.width ? `width:min(100%, ${chart.width}px)` : undefined;
           </li>
         ))}
       </ul>
-      <p>{evidence === 'approved-label' ? 'Each bar shows a dose listed in the label.' : 'Each bar shows a separate dose group in the cited study.'}</p>
+      {!chart.caption && <p>{evidence === 'approved-label' ? 'Each bar shows a dose listed in the label.' : 'Each bar shows a separate dose group in the cited study.'}</p>}
     </Fragment>
   ) : doses.length === 1 ? (
     <p class="dose-figure-single"><strong>{doses[0].text}</strong>{' '}{evidence === 'approved-label' ? 'Dose in the cited label' : 'Dose in the cited study'}</p>

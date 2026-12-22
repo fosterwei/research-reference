@@ -103,3 +103,4 @@ The site owner confirmed on December 22 that editorial review was complete for t
 | Guide | Reviewed revision | Release | Audit |
 | --- | --- | --- | --- |
 | [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |
+| [Melanotan II](https://www.dashnaiv.com/compounds/melanotan-ii) | `2026-12-20.2` | [#170](https://github.com/fosterwei/research-reference/pull/170) | [Verification](../audits/melanotan-ii-2026-12-20.md) |
