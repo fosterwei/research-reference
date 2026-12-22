@@ -2,9 +2,9 @@
 
 ## December 22 · Editorial release check
 
-The site owner confirmed on December 22 that editorial review of Melanotan II revision `2026-12-20.2` was complete and authorized publication. The public page shows the month of confirmation. The 2026-09-29 credit belongs to the prior edition. This confirmation covers editorial review only.
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Melanotan II revision `2026-12-20.2` in December 2026 and authorized publication. December 22 is the confirmation date. The public byline and review details show the month only. The 2026-09-29 credit belongs to the prior edition. This confirmation covers editorial review only.
 
-The release build preserves the [reviewed guide](https://github.com/fosterwei/research-reference/commit/caa2f0869cd13d434740508c9616eb9f47b41a3a). The main content matches after excluding the two review notices and normalizing formatting and style identifiers. The standalone calculator page also matches the reviewed preview. The confirmation month matches the record. Personal attribution and Article.editor are withheld until the editor is identified for this revision. Content validation, registry, drafting and calculator tests, internal links, attribution, workflow and sitemap checks passed. [PR #170](https://github.com/fosterwei/research-reference/pull/170) tracks deployment and verification of the [live guide](https://www.dashnaiv.com/compounds/melanotan-ii).
+The release build preserves the [reviewed guide](https://github.com/fosterwei/research-reference/commit/caa2f0869cd13d434740508c9616eb9f47b41a3a). The main content matches after excluding the two review notices and normalizing formatting and style identifiers. The standalone calculator page also matches the reviewed preview. The linked reviewer, credential, month and Article.editor match the signed record. Content validation, registry, drafting and calculator tests, internal links, attribution, workflow and sitemap checks passed. [PR #170](https://github.com/fosterwei/research-reference/pull/170) tracks deployment and verification of the [live guide](https://www.dashnaiv.com/compounds/melanotan-ii). [PR #171](https://github.com/fosterwei/research-reference/pull/171) adds the confirmed credit after the initial deployment.
 
 ## Audited preview
 

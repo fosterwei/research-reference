@@ -53,7 +53,6 @@ const review = z.object({
   reviewer_credential: z.string().default(''),
   reviewed_at: z.string().default(''),
   editorial_review_confirmed_at: z.string().date().optional(),
-  completion: z.object({ revision: z.string().min(1), confirmed_at: z.string().date() }).optional(),
   review_date_precision: z.enum(['day', 'month']).optional(),
 }).passthrough();
 

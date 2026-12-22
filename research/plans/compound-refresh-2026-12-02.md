@@ -96,11 +96,12 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [GHRP-6](https://www.dashnaiv.com/compounds/ghrp-6) | `2026-12-16.2` | [#165](https://github.com/fosterwei/research-reference/pull/165) | [Verification](../audits/ghrp-6-2026-12-16.md) |
 | [Thymosin alpha-1](https://www.dashnaiv.com/compounds/thymosin-alpha-1) | `2026-12-17.3` | [#167](https://github.com/fosterwei/research-reference/pull/167) | [Verification](../audits/thymosin-alpha-1-2026-12-17.md) |
 
-## December 22 · Batch of three completed reviews
+## December 22 · Batch of three confirmed reviews
 
-The site owner confirmed on December 22 that editorial review was complete for the listed revisions and authorized publication. Only the confirmation month is shown. The reviewer has yet to be identified for these revisions. Preserve the prior credits as history. Each pull request tracks deployment and live verification. Count each guide once.
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed each listed revision in December 2026 and authorized publication. December 22 is the confirmation date. Public credits show the month only. [PR #171](https://github.com/fosterwei/research-reference/pull/171) includes the confirmed credits for all three guides. Each pull request tracks deployment and live verification. Count each guide once.
 
 | Guide | Reviewed revision | Release | Audit |
 | --- | --- | --- | --- |
 | [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |
 | [Melanotan II](https://www.dashnaiv.com/compounds/melanotan-ii) | `2026-12-20.2` | [#170](https://github.com/fosterwei/research-reference/pull/170) | [Verification](../audits/melanotan-ii-2026-12-20.md) |
+| [FOXO4-DRI](https://www.dashnaiv.com/compounds/foxo4-dri) | `2026-12-21.2` | [#171](https://github.com/fosterwei/research-reference/pull/171) | [Verification](../audits/foxo4-dri-2026-12-21.md) |

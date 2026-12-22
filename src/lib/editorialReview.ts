@@ -19,24 +19,12 @@ function reviewMonth(review: ReviewRecord) {
   return { iso: review.reviewed_at.slice(0, 7), label: monthYear.format(new Date(review.reviewed_at)) };
 }
 
-// A site owner can confirm completion before identifying the editor.
-// This supplies a month only. Personal credit and Article.editor still require a signed revision.
-export function reviewCompletionMonth(entry: CollectionEntry<'compounds'>) {
-  const { status, review, guide_revision } = entry.data;
-  const completion = review.completion;
-  const modified = lastmod(entry);
-  if (status !== 'published' || !completion || !guide_revision || completion.revision !== guide_revision) return;
-  if (!modified || completion.confirmed_at < modified) return;
-  return { iso: completion.confirmed_at.slice(0, 7), label: monthYear.format(new Date(completion.confirmed_at)) };
-}
-
 // A link to a refreshed guide must describe the revision the reader will open.
 export function listedReviewDate(entry: CollectionEntry<'compounds'>) {
   const { review, guide_revision } = entry.data;
   if (!guide_revision) return review.reviewer ? review.reviewed_at : undefined;
   const credit = confirmedEditorialReview(review, guide_revision, lastmod(entry));
-  if (!credit) return reviewCompletionMonth(entry)?.label;
-  return credit.monthOnly ? credit.dateLabel : credit.date;
+  return credit?.monthOnly ? credit.dateLabel : credit?.date;
 }
 
 export function confirmedEditorialReview(review: ReviewRecord, revision: unknown, modified?: string) {
