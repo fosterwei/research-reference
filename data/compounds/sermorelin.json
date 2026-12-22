@@ -15,10 +15,10 @@
   "slug": "sermorelin",
   "status": "draft",
   "evidence_tier": "approved-label",
-  "summary": "Sermorelin is a peptide in the ghrh analogs class (GHRH receptor agonist, GHRH(1-29)). Europe PMC indexes 579 publications naming it or a listed alias in a title or abstract, including 39 randomized controlled trials and 71 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is an approved medicine with a regulator-reviewed label. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "Sermorelin prompts the pituitary to release growth hormone. Healthy older adults in a six-month study had higher growth hormone levels with Geref than with placebo. The evidence leaves long-term effects on weight, sleep and aging uncertain. The U.S. Geref approvals ended in 2009.",
   "seo": {
-    "title": "Sermorelin: what the research shows",
-    "description": "Sermorelin research, cited: 579 indexed publications, 39 randomized trials. Evidence tier on every claim; nothing is advice."
+    "title": "Sermorelin Benefits, Dosage Studies & Side Effects",
+    "description": "See what sermorelin trials found about weight, sleep and growth hormone. Compare study doses, side effects, FDA status and storage by product."
   },
   "attributes": {
     "routes_studied": [
@@ -562,6 +562,136 @@
         },
         "plain": "In a 1991 study developing a GHRH blood test (Zhang), people with kidney failure on dialysis had significantly higher blood GHRH (38.7 ng/l) than normal; GHRH was measured, not given."
       }
+    ],
+    "protocol": [
+      {
+        "value": "The men received 0.5 mg per injection in one randomized crossover period. The two periods had a 14-day break between them.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-1379256"
+        ],
+        "source_excerpt": "both low (0.5 mg) and high (1 mg) dose GHRH-(1-29) sc injections twice daily for 14 days, with an intervening 14-day nontreatment period.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.5 mg",
+          "frequency": "Twice daily",
+          "route": "Under the skin",
+          "duration": "14 days at each amount",
+          "population": "Corpas et al., 10 healthy older men without obesity"
+        }
+      },
+      {
+        "value": "The men received 1 mg per injection in one randomized crossover period. The two periods had a 14-day break between them.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-1379256"
+        ],
+        "source_excerpt": "both low (0.5 mg) and high (1 mg) dose GHRH-(1-29) sc injections twice daily for 14 days, with an intervening 14-day nontreatment period.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "1 mg",
+          "frequency": "Twice daily",
+          "route": "Under the skin",
+          "duration": "14 days at each amount",
+          "population": "Corpas et al., 10 healthy older men without obesity"
+        }
+      },
+      {
+        "value": "The starting injection contained 1 mg in 1 mL of diluent.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16399214"
+        ],
+        "source_excerpt": "1 mg (∼14μg/kg) of drug in 1 ml of diluent",
+        "fields": {
+          "phase": "start",
+          "dose": "1 mg",
+          "frequency": "Daily, about an hour before bedtime",
+          "route": "Under the skin",
+          "duration": "Six months with a conditional check after two weeks",
+          "population": "Vitiello et al., healthy adults aged 60–85 assigned Geref"
+        }
+      },
+      {
+        "value": "The investigator doubled the initial amount only for a qualifying IGF-I result. The placebo group had matched changes.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16399214"
+        ],
+        "source_excerpt": "the amount of drug was doubled to ∼2 mg in 1 ml of diluent.",
+        "fields": {
+          "phase": "step",
+          "dose": "About 2 mg",
+          "frequency": "Daily, about an hour before bedtime",
+          "route": "Under the skin",
+          "duration": "Only after a rise in IGF-I below 15% at two weeks, through month six",
+          "population": "Vitiello et al., Geref recipients meeting the adjustment rule"
+        }
+      },
+      {
+        "value": "Men received 2 mg per injection during an uncontrolled study.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-9005976"
+        ],
+        "source_excerpt": "nightly subcutaneous self-injections of 2 mg GHRH for 6 weeks.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "2 mg",
+          "frequency": "Nightly",
+          "route": "Under the skin",
+          "duration": "Six weeks",
+          "population": "Vittone et al., 11 men aged 64–76 with low IGF-I"
+        }
+      },
+      {
+        "value": "Children received a daily weight-based study dose.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-8772599"
+        ],
+        "source_excerpt": "30 micrograms/kg GHRH-(1-29)/day, sc, given at bedtime.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "30 mcg/kg",
+          "frequency": "Once daily at bedtime",
+          "route": "Under the skin",
+          "duration": "Up to one year",
+          "population": "Geref International Study Group, 110 untreated children with GH deficiency before puberty"
+        }
+      },
+      {
+        "value": "The trial used a specific intranasal formulation in children.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-8329828"
+        ],
+        "source_excerpt": "GHRH, 50 micrograms/kg, was insufflated intranasally three times per day over 6 months.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "50 mcg/kg",
+          "frequency": "Three times daily",
+          "route": "Intranasal study formulation",
+          "duration": "Six months planned, two early discontinuations",
+          "population": "Hümmelink et al., eight short children before puberty"
+        }
+      },
+      {
+        "value": "A retrospective study documented concurrent treatment with three peptides and testosterone.",
+        "evidence_label": "observational-human",
+        "source_ids": [
+          "sigalos"
+        ],
+        "source_excerpt": "100 mcg of each compound delivered via subcutaneous injection",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "100 mcg each of sermorelin, GHRP-2 and GHRP-6",
+          "frequency": "Three times daily",
+          "route": "Under the skin",
+          "duration": "134 days on average",
+          "population": "Sigalos et al., 14 selected men on testosterone therapy"
+        }
+      }
     ]
   },
   "evidence_summary": {
@@ -588,7 +718,7 @@
       "chembl_id": "CHEMBL1201490",
       "pref_name": "SERMORELIN ACETATE",
       "molecule_type": "Protein",
-      "max_phase": 4.0,
+      "max_phase": 4,
       "first_approval": 1990,
       "atc": [
         "V04CD03",
@@ -614,15 +744,14 @@
     },
     "hand_curation": "On 2026-09-24, 7 sources matched by an alias but not about this compound were removed with their rows and claims, after scripts/fetch_evidence.subject_match flagged them; the fetcher's publication counts still include them."
   },
-  "comparison_peers": [],
+  "comparison_peers": [
+    "tesamorelin",
+    "ipamorelin"
+  ],
   "open_questions": [
-    "No study in this record's ledger reports doses used for Sermorelin.",
-    "No study in this record's ledger reports weight-normalized doses for Sermorelin.",
-    "No study in this record's ledger reports dose-escalation schedules for Sermorelin.",
-    "No study in this record's ledger reports interactions with other agents for Sermorelin.",
-    "No study in this record's ledger reports exclusion criteria for Sermorelin.",
-    "No study in this record's ledger reports adverse events or their frequency for Sermorelin.",
-    "No study in this record's ledger reports onset or duration of effects for Sermorelin."
+    "Can changes in hormone levels improve daily function or long-term health in older adults?",
+    "Which risks emerge with longer follow-up or among adults excluded from the six-month trial?",
+    "Which stability data support storage after opening, reconstitution or a warm shipment for each dispensed product?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -630,23 +759,253 @@
   },
   "faq": [
     {
-      "question": "Has Sermorelin been tested in humans?",
-      "answer": "Yes. Europe PMC indexes 71 clinical trials and 39 randomized controlled trials naming Sermorelin or a listed alias in the title or abstract. The evidence table above lists the ones in this record's ledger with their design and sample size; check the study name, since an alias can refer to a different formulation of the same molecule."
+      "question": "Why was sermorelin discontinued in the United States?",
+      "answer": "The sponsor asked FDA to withdraw the Geref approvals. FDA later found that the withdrawals were unrelated to safety or effectiveness. The notice does not give a business reason. {{cite:geref-us}}"
     },
     {
-      "question": "What kind of evidence exists for Sermorelin?",
-      "answer": "The strongest tier is approved label: an approved medicine with a regulator-reviewed label. Every claim on this page carries its own tier, because a compound with one human trial and forty animal studies is described by both facts, not the better one."
+      "question": "Is five days on and two days off a proven sermorelin schedule?",
+      "answer": "No such schedule was established in the <a href=\"#dosage\">trials reviewed</a>. The six-month Geref study used daily injections. A different study used a 14-day break to separate two treatment periods. {{cite:pmid-16399214}}{{cite:pmid-1379256}}"
     },
     {
-      "question": "Is Sermorelin an approved medicine?",
-      "answer": "ChEMBL records CHEMBL1201490 at maximum clinical phase 4, first approved 1990. Approval status differs by jurisdiction and is pending human review on this record."
+      "question": "Is bedtime better than morning for sermorelin?",
+      "answer": "The studies here did not compare those times for the same purpose. Researchers gave Geref before bed in the six-month trial. The historical morning injection was a fasting diagnostic test. {{cite:pmid-16399214}}{{cite:geref-ie}}"
     },
     {
-      "question": "Which species has Sermorelin been studied in?",
-      "answer": "Studies in this record's ledger report work in: Humans, Mice, Swine. Findings in one species do not transfer to another, and weight-normalized doses in particular do not scale linearly between them."
+      "question": "Can a 5 mL vial tell me how many syringe units I need?",
+      "answer": "No. The same 5 mL bottle size can hold different strengths. Check the concentration and prescribed amount with the pharmacist. The <a href=\"#calculator\">reconstitution calculator</a> shows how units vary with the scale. {{cite:lake-hills}}"
+    },
+    {
+      "question": "Does mixed sermorelin last 28 days in the fridge?",
+      "answer": "There is no universal 28-day limit. The Irish test kit required immediate disposal of leftovers. For a multidose product, check the <a href=\"#storage\">label’s first-puncture limit</a> and beyond-use date. {{cite:geref-ie}}{{cite:lake-hills}}"
+    },
+    {
+      "question": "Does a rise in growth hormone mean I’m losing fat?",
+      "answer": "No. In 11 older men, overnight GH rose after six weeks while weight and body fat measurements showed no significant change. {{cite:pmid-9005976}}"
     }
   ],
   "sources": [
+    {
+      "id": "geref-us",
+      "title": "FDA · Geref approvals, indications, withdrawal and determination on safety and effectiveness, 78 FR 14095–96",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2013-03-04/html/2013-04827.htm",
+      "published": "2013-03-04",
+      "kind": "regulatory"
+    },
+    {
+      "id": "drugs-fda",
+      "title": "FDA · Drugs@FDA data files, Geref and sermorelin product and marketing status search (checked December 21, 2026)",
+      "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "published": "2026-12-21",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "pmid-16399214",
+      "title": "Vitiello et al. · Growth hormone releasing hormone improves the cognition of healthy older adults. Online 2005, Neurobiology of Aging 2006, pp. 319–321, sections 2–3 and Tables 1–2",
+      "url": "https://faculty.washington.edu/vitiello/Recent%20Publications/GHRH%20and%20Cognition%20in%20Aging.pdf#page=2",
+      "published": "2005-03-23",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-9005976",
+      "title": "Vittone et al. · Effects of single nightly injections of GHRH (1–29) in healthy elderly men, six-week study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9005976/",
+      "published": "1997-01-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "geref-ie",
+      "title": "Irish Medicines Board · Geref 50 diagnostic powder and solvent, product information printed July 13, 2006, sections 2–6",
+      "url": "https://assets.hpra.ie/products/Human/16600/LicenseSPC_PA0285-006-001_13072006155719.pdf",
+      "published": "2006-07-13",
+      "kind": "regulatory"
+    },
+    {
+      "id": "lake-hills",
+      "title": "Lake Hills Pharmacy · Sermorelin acetate injection, available strengths, storage, stability and beyond-use dating (checked December 22, 2026)",
+      "url": "https://www.lakehillsrx.com/medications/sermorelin-acetate-injection",
+      "published": "2026-12-22",
+      "kind": "other",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "pmid-1379256",
+      "title": "Corpas et al. · GHRH (1–29) twice daily in older men, randomized crossover periods and hormone response",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1379256/",
+      "published": "1992-08-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-8772599",
+      "title": "Once daily subcutaneous growth hormone-releasing hormone therapy accelerates growth in growth hormone-deficient children during the first year of therapy. Geref International Study Group.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8772599/",
+      "published": "1996-03-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-8329825",
+      "title": "Pharmacokinetics of growth hormone-releasing hormone(1-29)-NH2 and stimulation of growth hormone secretion in healthy subjects after intravenous or intranasal administration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8329825/",
+      "published": "1993-03-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-8329828",
+      "title": "Intranasal administration of growth hormone-releasing hormone(1-29)-NH2 in children with growth hormone deficiency: effects on growth hormone secretion and growth.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8329828/",
+      "published": "1993-03-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-22034239",
+      "title": "Vitiello et al. · Treating age-related changes in somatotrophic hormones, sleep, and cognition. Preliminary body composition and sleep questionnaire findings",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3181657/",
+      "published": "2001-09-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "sigalos",
+      "title": "Sigalos et al. · Growth hormone secretagogues in men receiving testosterone, Methods, Results, Tables 1–2 and Figure 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5675260/",
+      "published": "2017-08-22",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "us-expiry",
+      "title": "FDA · Geref diagnostic powder, NDA 19-863/S-001, approval letter and chemistry review, pp. 4 and 6, boxes 12 and 16",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/pre96/019863_S001_GEREF.pdf#page=4",
+      "published": "1991-08-26",
+      "kind": "regulatory"
+    },
+    {
+      "id": "mint-spray",
+      "title": "Mint Med · Compounded sermorelin nasal spray, pump and storage instructions (checked December 22, 2026)",
+      "url": "https://mintmed.com/products/compounded-sermorelin-nasal-spray",
+      "published": "2026-12-22",
+      "kind": "other",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "ivim",
+      "title": "Ivim · Does my medication require refrigeration? Final paragraph on sermorelin troches",
+      "url": "https://ivim.zendesk.com/hc/en-us/articles/32916719291035-Does-my-medication-require-refrigeration",
+      "published": "2025-05-22",
+      "kind": "other"
+    },
+    {
+      "id": "troche-report",
+      "title": "Reddit · PowerfulCoffee9 reports eight weeks with sublingual sermorelin troches in r/PeptideDiscussion",
+      "url": "https://www.reddit.com/r/PeptideDiscussion/comments/1op4zny/comment/nnba0iu/",
+      "published": "2025-11-05",
+      "kind": "community"
+    },
+    {
+      "id": "ct-serm",
+      "title": "ClinicalTrials.gov · Search for sermorelin interventions, including related terms. Check individual products in each record (checked December 22, 2026)",
+      "url": "https://clinicaltrials.gov/search?intr=sermorelin",
+      "published": "2026-12-22",
+      "kind": "clinical-registry",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "nct07979257",
+      "title": "ClinicalTrials.gov · Hims & Hers Longevity Patient Registry, NCT07979257, observational plan",
+      "url": "https://clinicaltrials.gov/study/NCT07979257",
+      "published": "2026-12-07",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "poison",
+      "title": "National Capital Poison Center · When to call Poison Control or emergency services (checked December 22, 2026)",
+      "url": "https://www.poison.org/need-immediate-assistance",
+      "published": "2026-12-22",
+      "kind": "other",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "fda-compound",
+      "title": "FDA · Compounding and the FDA, questions and answers about approval and safety (checked December 22, 2026)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
+      "published": "2026-12-22",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "fda-bulk",
+      "title": "FDA · Bulk drug substances used in compounding under sections 503A and 503B (checked December 22, 2026)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding",
+      "published": "2026-12-22",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "q7",
+      "title": "FDA · Q7 Good manufacturing practice for active ingredients, section 11.4 on certificates of analysis (checked December 22, 2026)",
+      "url": "https://www.fda.gov/media/71518/download#page=35",
+      "published": "2026-12-22",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "quality",
+      "title": "21 CFR 211.165 · Finished batch testing, identity and strength (checked December 22, 2026)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/211.165",
+      "published": "2026-12-22",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "sterile",
+      "title": "21 CFR 211.167 · Special testing requirements including sterility and pyrogens (checked December 22, 2026)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/211.167",
+      "published": "2026-12-22",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "endotoxin",
+      "title": "FDA · Pyrogen and endotoxins testing, questions and answers (checked December 22, 2026)",
+      "url": "https://www.fda.gov/media/83477/download",
+      "published": "2026-12-22",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "stability",
+      "title": "21 CFR 211.166 · Stability testing for the specific package and after reconstitution (checked December 22, 2026)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/211.166",
+      "published": "2026-12-22",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "wada",
+      "title": "World Anti-Doping Agency · 2026 Prohibited List, effective January 1, section S2.2.4, p. 8",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=8",
+      "published": "2026-01-01",
+      "kind": "regulatory"
+    },
+    {
+      "id": "egrifta",
+      "title": "FDA · Egrifta WR (tesamorelin) prescribing information, section 1, indication and limitations",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/022505s020lbl.pdf",
+      "published": "2025-03-01",
+      "kind": "regulatory"
+    },
+    {
+      "id": "pmid-25331030",
+      "title": "Beck et al. · Randomized trial of the ghrelin receptor agonist ipamorelin after bowel resection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25331030/",
+      "published": "2014-10-21",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "genotropin",
+      "title": "DailyMed · U.S. Genotropin (somatropin) label, adult growth hormone deficiency and description, sections 1.2 and 11",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ffebf88b-d257-4542-9808-74d9b7167765",
+      "published": "2026-07-30",
+      "kind": "regulatory"
+    },
     {
       "id": "doi-10-20944-preprints202512-1011-v3",
       "title": "Safety and Efficacy of Approved and Unapproved Peptide Therapies for Musculoskeletal Injuries and Athletic Performance",
@@ -802,13 +1161,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-8772599",
-      "title": "Once daily subcutaneous growth hormone-releasing hormone therapy accelerates growth in growth hormone-deficient children during the first year of therapy. Geref International Study Group.",
-      "url": "https://europepmc.org/article/MED/8772599",
-      "published": "1996-03-01",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-8950613",
       "title": "Growth hormone-releasing peptides: clinical and basic aspects.",
       "url": "https://europepmc.org/article/MED/8950613",
@@ -851,20 +1203,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-8329825",
-      "title": "Pharmacokinetics of growth hormone-releasing hormone(1-29)-NH2 and stimulation of growth hormone secretion in healthy subjects after intravenous or intranasal administration.",
-      "url": "https://europepmc.org/article/MED/8329825",
-      "published": "1993-03-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-8329828",
-      "title": "Intranasal administration of growth hormone-releasing hormone(1-29)-NH2 in children with growth hormone deficiency: effects on growth hormone secretion and growth.",
-      "url": "https://europepmc.org/article/MED/8329828",
-      "published": "1993-03-01",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-1687674",
       "title": "Radioimmunoassay of growth hormone-releasing hormone (GHRH) with a polyclonal antibody against synthetic GHRH(1-29)-Gly4-Cys-NH2: method and clinical studies.",
       "url": "https://europepmc.org/article/MED/1687674",
@@ -879,8 +1217,12 @@
       "kind": "peer-reviewed"
     }
   ],
-  "related": [],
-  "uniqueness_pct": 77.7,
+  "related": [
+    "cjc-1295",
+    "tesamorelin",
+    "ipamorelin"
+  ],
+  "uniqueness_pct": 94.2,
   "review": {
     "author": "",
     "reviewer": "",
@@ -927,6 +1269,199 @@
     {
       "date": "2026-11-19",
       "change": "Corrected extracted study durations that included participant ages."
+    },
+    {
+      "date": "2026-12-22",
+      "change": "Guide revision 2026-12-22.1 separates discontinued Geref approvals from compounding, compares hormone and cognitive outcomes with placebo, documents trial timing and a separate sublingual account, and adds a blank calculator, preparation and storage by product, and comparisons. Editorial review pending."
+    }
+  ],
+  "guide_revision": "2026-12-22.1",
+  "guide_version": 2,
+  "dose_chart": {
+    "title": "Sermorelin per injection in the Corpas crossover study",
+    "caption": "Each man received both amounts in random order, with 14 days off between periods. No fixed increase was planned.",
+    "alt": "Sermorelin trial amounts per injection, 0.5 mg and 1 mg, tested in random order in the same older men."
+  },
+  "evidence_assessment": {
+    "availability": "Human studies and historical labels",
+    "strength": "Randomized trial and smaller human studies",
+    "efficacy_label": "Hormone response documented",
+    "efficacy_summary": "In healthy older adults, mean 24-hour GH doubled over six months with Geref and stayed unchanged with placebo. Evidence for adult weight loss remains limited.",
+    "limitations": [
+      "The six-month trial excluded obesity and diabetes.",
+      "Short studies of strength and growth cannot establish long-term safety.",
+      "Historical product instructions apply only to the named package."
+    ]
+  },
+  "guide": [
+    {
+      "id": "quick-answer",
+      "heading": "Quick Answer",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card"
+      ],
+      "lede": "Sermorelin is a peptide that prompts the pituitary gland to release growth hormone (GH). It can raise GH in older adults, but the studies here don’t establish that it slows aging or causes weight loss. Both U.S. Geref approvals ended in 2009. {{cite:geref-ie}}{{cite:pmid-16399214}}{{cite:pmid-9005976}}{{cite:geref-us}}",
+      "html": "<ul><li><strong>Benefits.</strong> In a six-month trial in healthy adults aged 60–85, average 24-hour GH doubled with Geref and stayed flat with placebo. {{cite:pmid-16399214}}</li><li><strong>Side effects.</strong> Some participants reported redness or swelling where they injected. The study gave no separate rates for Geref and placebo. {{cite:pmid-16399214}}</li><li><strong>Starting dose.</strong> There’s no current FDA-approved schedule for adult weight loss or muscle gain. {{cite:geref-us}}{{cite:drugs-fda}}</li><li><strong>Have a vial?</strong> Check whether it contains powder or a prepared liquid. Some pharmacies supply a solution that needs no mixing. {{cite:lake-hills}}</li></ul>"
+    },
+    {
+      "id": "safety",
+      "heading": "Side Effects & Safety",
+      "legacy_anchors": [
+        "adverse",
+        "adverse_events",
+        "combination",
+        "interactions"
+      ],
+      "lede": "Injection-site reactions occurred in a six-month study of sermorelin in healthy older adults. The authors reported the figures for both groups together, so we can’t tell whether reactions were more common with Geref than with placebo. {{cite:pmid-16399214}}",
+      "html": "<div class=\"table-wrap\"><table class=\"case-table\"><caption>Vitiello trial of daily injections in adults aged 60–85, 100 randomized to Geref or placebo (sections 2.1 and 3)</caption><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">What the researchers reported</th></tr></thead><tbody><tr><th scope=\"row\">Redness or swelling</th><td>About 2% of participants reported occasional reactions at the injection site. {{cite:pmid-16399214}}</td></tr><tr><th scope=\"row\">Leaving the study</th><td>Eleven people left. Researchers linked two exits to the injection protocol, one for hives at the site and one for feeling unwell. They did not identify the treatment groups. {{cite:pmid-16399214}}</td></tr></tbody></table></div><p>The former Irish <strong>Geref 50 diagnostic injection</strong> could cause brief facial warmth, flushing or pain at the injection site. In a separate nasal study, children reported sneezing, runny nose and mild burning. Two of eight stopped early. {{cite:geref-ie}}{{cite:pmid-8329828}}</p><h3>When is it urgent?</h3><ul><li>In the U.S., <strong>call 911 immediately</strong> for trouble breathing, collapse, a seizure or inability to wake the person. {{cite:poison}}</li><li>For a possible overdose or exposure to an unknown product, <strong>call U.S. Poison Control now</strong> at <a href=\"tel:+18002221222\">1-800-222-1222</a>. Keep the container handy. {{cite:poison}}</li></ul><h3 id=\"interactions-stacking\">Interactions &amp; Stacking</h3><p><strong>Medicines that can change test results.</strong> Insulin, glucocorticoids, somatostatin, aspirin and indomethacin can affect GH release during the historical Geref test. Review medicines with the specialist before a test. The label describes interference with the test, which is different from proving a combination harmful. {{cite:geref-ie}}</p><p><strong>Testosterone replacement therapy (TRT).</strong> A review of 105 records included 14 men on TRT who also received sermorelin, GHRP-2 and <a href=\"/compounds/ghrp-6\">GHRP-6</a>. Their levels of insulin-like growth factor 1 (IGF-I) rose. The study could not isolate sermorelin’s contribution or establish the combination’s safety. {{cite:sigalos}}</p><p><strong>Ipamorelin, tesamorelin and <a href=\"/compounds/cjc-1295\">CJC-1295</a>.</strong> None was part of that combination. The studies and registry entries checked give no reliable safety data for combining these drugs with sermorelin or alternating them. {{cite:sigalos}}{{cite:ct-serm}}</p>"
+    },
+    {
+      "id": "approval",
+      "heading": "Approval & Product Quality",
+      "legacy_anchors": [
+        "regulatory",
+        "regulatory_status",
+        "method-coa"
+      ],
+      "lede": "The latest U.S. Drugs@FDA check on December 21, 2026 found only discontinued Geref products. FDA withdrew both approvals at the sponsor’s request effective June 18, 2009. In 2013, FDA concluded that safety or effectiveness concerns had not caused the withdrawals. {{cite:drugs-fda}}{{cite:geref-us}}",
+      "html": "<div class=\"table-wrap\"><table class=\"case-table\"><caption>Former U.S. Geref approvals by package. The amounts describe the contents of each container.</caption><thead><tr><th scope=\"col\">Geref product</th><th scope=\"col\">Original FDA indication</th></tr></thead><tbody><tr><th scope=\"row\">0.05 mg per ampoule, 1990</th><td>Test how much GH the pituitary could release (NDA 19-863). {{cite:geref-us}}</td></tr><tr><th scope=\"row\">0.5 mg or 1 mg per vial, 1997</th><td>Treat children with growth failure due to GH deficiency of unknown cause (NDA 20-443). {{cite:geref-us}}</td></tr></tbody></table></div><h3>Can a pharmacy fill a prescription for sermorelin?</h3><p>Some U.S. pharmacies describe compounding sermorelin for individual prescriptions. The FDA does not approve these preparations or verify their safety, quality or effectiveness before sale. Rules for bulk ingredients differ for traditional pharmacies under section 503A and outsourcing facilities under 503B. Ask the dispensing pharmacist which rules apply to the product. {{cite:lake-hills}}{{cite:fda-compound}}{{cite:fda-bulk}}</p><h3 id=\"purity-coa\">Purity, Gray-Market Products &amp; COAs</h3><p>A <a href=\"/glossary#certificate-of-analysis\">certificate of analysis (COA)</a> from an online seller only covers the samples and tests it describes. Match the product, lot number, testing laboratory and date. A generic report leaves your batch unverified. {{cite:q7}}</p><ul><li><strong>Identity and amount.</strong> Look for separate results showing which peptide the lab found and how much was present. {{cite:quality}}</li><li><strong>Purity.</strong> Check which impurities the test can detect. A purity percentage alone cannot tell you the mass in a vial. {{cite:q7}}{{cite:quality}}</li><li><strong>Sterility and endotoxins.</strong> Look for finished-product tests for living microbes and for bacterial toxins. One result cannot answer both questions. {{cite:sterile}}{{cite:endotoxin}}</li></ul><h3>Is sermorelin banned in tested sport?</h3><p>Yes. The World Anti-Doping Agency’s 2026 list names sermorelin in section S2.2.4. It is prohibited both in and out of competition. {{cite:wada}}</p>"
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "legacy_anchors": [
+        "human-gap",
+        "evmix-note",
+        "assessment",
+        "assessment-title",
+        "human-trials",
+        "trials",
+        "evidence",
+        "evidence-table",
+        "open",
+        "more-findings"
+      ],
+      "lede": "In a randomized study of healthy older adults, average 24-hour GH rose 100% with Geref and 0% with placebo over six months. Participants also improved on some thinking tests. The trial didn’t establish that sermorelin prolongs life. {{cite:pmid-16399214}}",
+      "html": "<div class=\"table-wrap\"><table class=\"comparison-table\"><caption>Vitiello et al., six-month results for 89 completers aged 60–85. Group means from section 3 and Tables 1–2. {{cite:pmid-16399214}}</caption><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">Geref (44)</th><th scope=\"col\">Placebo (45)</th></tr></thead><tbody><tr><th scope=\"row\">24-hour mean GH, change from baseline</th><td>+100%</td><td>0%</td></tr><tr><th scope=\"row\">IGF-I, change from baseline</th><td>+33.8%</td><td>+0.8%</td></tr><tr><th scope=\"row\">Performance IQ, start to month 6</th><td>114.68 to 119.02</td><td>115.22 to 116.60</td></tr></tbody></table></div><p>The performance IQ test included tasks like arranging pictures and assembling objects. Scores improved more with Geref over time (group-by-time p = 0.02). This result applies to that test and population. {{cite:pmid-16399214}}</p><h3>Does sermorelin help with weight loss or muscle gain?</h3><p>In 11 men aged 64–76 with low IGF-I, nightly injections raised overnight GH over six weeks. Weight, body mass index and scans of muscle and fat showed no significant change. Two of six strength tests improved. There was no placebo group. {{cite:pmid-9005976}}</p><p>A preliminary report in older adults described less body fat as a percentage of total weight in some groups. A shift in the proportion of fat and lean tissue can occur without weight loss. {{cite:pmid-22034239}}</p><h3>Does sleep improve?</h3><p>Self-rated sleep got slightly worse in the Geref group of a five-month study. On a scale where higher scores mean poorer sleep, scores rose from 4.1 to 5.4 in 37 people on Geref and from 4.5 to 4.6 in 38 on placebo. The preliminary report gave no statistical comparison of how the groups changed. {{cite:pmid-22034239}}</p><h3>What changed in children with GH deficiency?</h3><p>In an open study, 86 of 110 children qualified for the growth analysis. Their average rate of growth rose from 4.1 cm per year at baseline to 8.0 at six months and 7.2 at one year. These are annualized rates in children before puberty, with no placebo group. {{cite:pmid-8772599}}</p><h3 id=\"research-gaps\">What we don’t know yet</h3><ul><li>Whether changes in GH or test scores prevent dementia or improve day-to-day function over years. {{cite:pmid-16399214}}</li><li>Whether similar results apply to people with obesity or diabetes, whom the six-month study excluded. {{cite:pmid-16399214}}</li><li>How long-term benefits and harms compare across current formulations. The U.S. longevity registry that lists sermorelin assigns no treatment and has no posted results. {{cite:nct07979257}}</li></ul>"
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution Calculator",
+      "legacy_anchors": [
+        "calculator-tool",
+        "method-equipment"
+      ],
+      "lede": "This calculator converts known amounts. It cannot choose a dose or a mixing volume. It starts blank because a specific pharmacy liquid may already contain 1 or 2 mg/mL and need no diluent. {{cite:lake-hills}}",
+      "html": "<p>Check the <a href=\"#reconstitution\">product format</a> first. For the <a href=\"#calculator-example\">fictional vial below</a>, divide the mass by the liquid volume to get the concentration. Divide the mass per draw by that concentration for the volume, then multiply by the scale’s units per mL. The <a href=\"/tools/unit-converter\">unit converter</a> checks mg and mcg.</p>"
+    },
+    {
+      "id": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "legacy_anchors": [
+        "protocol",
+        "dosage-chart",
+        "doses",
+        "escalation",
+        "weight",
+        "reported-use",
+        "reported_use",
+        "study_doses",
+        "weight_normalized_doses"
+      ],
+      "lede": "The studies do not establish a starting dose, increase or cycle for weight loss, muscle gain or better sleep. Researchers tested different schedules. In the crossover study, each man received both amounts in random order. {{cite:pmid-1379256}}{{cite:pmid-16399214}}{{cite:pmid-9005976}}",
+      "html": "<div class=\"table-wrap\"><table class=\"case-table\"><caption>Corpas trial in 10 older men. Each amount was given under the skin twice daily. {{cite:pmid-1379256}}</caption><thead><tr><th scope=\"col\">Per injection</th><th scope=\"col\">Treatment period</th></tr></thead><tbody><tr><th scope=\"row\">0.5 mg</th><td>14 days at the lower amount, first or second.</td></tr><tr><th scope=\"row\">1 mg</th><td>14 days at the higher amount, first or second.</td></tr></tbody></table></div><h3>When did the six-month Geref trial change the dose?</h3><p>The investigators based the decision on a blood test. They randomized 100 healthy adults aged 60–85 to daily <a href=\"/glossary#subcutaneous\">injections under the skin</a> of Geref or placebo. {{cite:pmid-16399214}}</p><div class=\"table-wrap\"><table class=\"case-table\"><caption>Vitiello trial, Geref schedule and actual use across both groups (section 2.2)</caption><thead><tr><th scope=\"col\">Timing</th><th scope=\"col\">Study details</th></tr></thead><tbody><tr><th scope=\"row\">Start</th><td>The Geref group received 1 mg in 1 mL of diluent about an hour before bedtime each day. {{cite:pmid-16399214}}</td></tr><tr><th scope=\"row\">After two weeks</th><td>Only if IGF-I rose less than 15% did the investigator double the amount to about 2 mg in 1 mL. A paired placebo recipient also had an adjustment to keep treatment assignments hidden. {{cite:pmid-16399214}}</td></tr><tr><th scope=\"row\">At six months</th><td>Of 89 completers, 83 were on the initial amount and 6 on the higher amount. <strong>Those six include placebo recipients.</strong> {{cite:pmid-16399214}}</td></tr></tbody></table></div><h3>Which other doses were studied?</h3><ul><li><strong>Older men.</strong> In a separate study of 11 men aged 64–76, participants received 2 mg under the skin nightly for six weeks. {{cite:pmid-9005976}}</li><li><strong>Children with GH deficiency.</strong> The Geref International Study Group gave 110 children 30 mcg/kg under the skin once daily at bedtime for up to one year. {{cite:pmid-8772599}}</li><li><strong>Combination with testosterone.</strong> In the record review, 14 men received 100 mcg each of sermorelin, GHRP-2 and GHRP-6 under the skin three times daily for an average of 134 days. This was a combined treatment. {{cite:sigalos}}</li></ul><h3>Can injection doses be converted to sprays or troches?</h3><p>No reliable conversion emerged. In 30 healthy men aged 19–43, only 3–5% of the experimental nasal dose reached the bloodstream. A pediatric pilot used 50 mcg/kg through the nose three times daily for up to six months. Neither study establishes a dose per spray for a compounded pump or an amount for a lozenge. {{cite:pmid-8329825}}{{cite:pmid-8329828}}{{cite:mint-spray}}</p><h3 id=\"community-reported-doses\">Community-reported doses</h3><p><strong>Community self-report, sublingual troches.</strong> On November 5, 2025, a Reddit commenter described eight weeks of use and mentioned 1,000 mcg of sermorelin. The account leaves unclear whether that was the amount per lozenge or per day. Frequency, timing and other medicines were unspecified. This unverified account cannot establish a safe or effective dose. {{cite:troche-report}}</p>"
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "legacy_anchors": [
+        "routes",
+        "routes_studied",
+        "method",
+        "method-recon"
+      ],
+      "lede": "The right diluent and volume depend on the exact product. A prepared liquid needs no mixing. No single amount of <a href=\"/glossary#bacteriostatic-water\">bacteriostatic water</a> applies to every powder sold as sermorelin. {{cite:lake-hills}}{{cite:geref-ie}}{{cite:stability}}",
+      "html": "<div class=\"table-wrap\"><table class=\"case-table\"><caption>Sermorelin package check before preparation</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">Unopened powder</th><td>Keep it sealed until the pharmacy confirms the vial strength, exact solvent, volume, supplies and final concentration. A study’s diluent volume applies only to the study product. {{cite:pmid-16399214}}{{cite:stability}}</td></tr><tr><th scope=\"row\">Liquid or mixed vial</th><td>Check the label for mg/mL. Lake Hills supplies ready-made liquid in two strengths. If the mixture is uncertain, leave it unused and contact the pharmacy. {{cite:lake-hills}}</td></tr><tr><th scope=\"row\">Mint Med nasal spray</th><td>Check the dispensing label for pump priming before first use. Ask the pharmacist about cleaning that device. Keep the tip clean and capped. {{cite:mint-spray}}</td></tr><tr><th scope=\"row\">Troche or lozenge</th><td>Check whether the prescription specifies use under the tongue. Ask about food, handling and the amount per troche. Ivim’s refrigeration note does not supply these instructions. {{cite:ivim}}</td></tr></tbody></table></div><h3>What did the historical Geref 50 kit contain?</h3><p>The Irish diagnostic kit paired a 50 mcg powder ampoule with 1 mL of sterile 0.9% sodium chloride. The following details describe the specialist test in sections 4.2 and 6.6 of the historical label. {{cite:geref-ie}}</p><ol><li>Immediately before the test, the clinician mixed the powder with at least 0.5 mL of the supplied saline. The minimum volume leaves the final concentration variable. {{cite:geref-ie}}</li><li>After an overnight fast, the patient received one morning injection into a vein at 1 mcg/kg under specialist supervision. {{cite:geref-ie}}</li><li>The clinician discarded any remainder after use. The kit had no multidose storage period. {{cite:geref-ie}}</li></ol><p>For different packages, check the <a href=\"#storage\">storage and discard limits</a>. For a possible wrong dose, seek <a href=\"#safety\">exposure help</a> right away.</p>"
+    },
+    {
+      "id": "storage",
+      "heading": "Storage & Handling",
+      "legacy_anchors": [
+        "storage-guide"
+      ],
+      "lede": "Check the exact product and when it was opened. The historical Irish Geref 50 kit required immediate disposal of leftovers. A pharmacy multidose liquid can have separate dates for the unopened vial and for use after first puncture. {{cite:geref-ie}}{{cite:lake-hills}}",
+      "html": "<div class=\"table-wrap\"><table class=\"comparison-table\"><caption>Sermorelin storage and use-by limits for named packages</caption><thead><tr><th scope=\"col\">Package and state</th><th scope=\"col\">Temperature and time limit</th><th scope=\"col\">What to check</th></tr></thead><tbody><tr><th scope=\"row\">U.S. diagnostic Geref powder, unopened</th><td>The 1991 supplement extended the expiry to 24 months at 7 °C.</td><td>Historical product only. The supplement gives no mixed-vial or shipping limit. {{cite:us-expiry}}</td></tr><tr><th scope=\"row\">Irish Geref 50 kit, unopened</th><td>2–8 °C, protected from light. Two-year shelf life.</td><td>Check the expiry printed on the pack. {{cite:geref-ie}}</td></tr><tr><th scope=\"row\">Irish Geref 50, mixed</th><td>Prepared immediately before the test. No later storage period.</td><td>The label required disposal of any remainder after use. {{cite:geref-ie}}</td></tr><tr><th scope=\"row\">Lake Hills liquid, sealed 5 mL vial</th><td>1 or 2 mg/mL. Store at 2–8 °C, protected from light. Do not freeze.</td><td>Check the beyond-use date on the prescription label. {{cite:lake-hills}}</td></tr><tr><th scope=\"row\">Same liquid after first puncture</th><td>Keep at 2–8 °C, protected from light. Do not freeze.</td><td>Record the first puncture date. Check the label for the in-use limit. The pharmacy gives no universal number of days. {{cite:lake-hills}}</td></tr><tr><th scope=\"row\">Other powders and mixed vials</th><td>No shared temperature, expiry or time after mixing was verified.</td><td>Ask the pharmacy or study team for written limits for that strength, solvent and package. {{cite:stability}}{{cite:pmid-16399214}}</td></tr><tr><th scope=\"row\">Mint Med nasal spray, sealed or in use</th><td>Refrigerate unless the label differs. Avoid heat and freezing. No exact range specified.</td><td>Keep capped and the tip clean. Follow the label date. No separate limit after priming was found. {{cite:mint-spray}}</td></tr><tr><th scope=\"row\">Ivim troches, sealed or opened</th><td>Refrigerate. No precise temperature or shelf life stated.</td><td>Ask the pharmacy about the original container, moisture and time after opening. {{cite:ivim}}</td></tr></tbody></table></div><h3>What if the shipment arrived warm or froze?</h3><p>No verified time out of refrigeration or return-to-fridge rule was found for these compounded products. Set the package aside and give the dispensing pharmacy the lot number, highest and lowest known temperatures and time in transit. {{cite:lake-hills}}{{cite:mint-spray}}{{cite:ivim}}{{cite:stability}}</p>"
+    },
+    {
+      "id": "eligibility",
+      "heading": "Indications & Who Should Avoid It",
+      "legacy_anchors": [
+        "who",
+        "exclusion",
+        "exclusion_criteria"
+      ],
+      "lede": "The former U.S. indications were a test of pituitary function and treatment of certain children with growth failure. Neither covered routine treatment of aging, sleep problems or obesity. {{cite:geref-us}}",
+      "html": "<h3>Who could not receive the Irish Geref 50 test?</h3><p>The historical Irish label ruled out the diagnostic injection during pregnancy or breastfeeding and in people allergic to sermorelin acetate or other ingredients. It called for particular caution with diabetes or epilepsy. Untreated low thyroid function could alter the test result. {{cite:geref-ie}}</p><h3>Who was excluded from the six-month adult trial?</h3><p>Participants were healthy nonsmokers aged 60–85. The study excluded people with obesity, diabetes, uncontrolled high blood pressure, known pituitary disease, sleep disorders and certain personal or family cancer histories. These <a href=\"/glossary#exclusion-criteria\">trial exclusions</a> limit how widely the results apply. {{cite:pmid-16399214}}</p>"
+    },
+    {
+      "id": "mechanism",
+      "heading": "What It Is & How It Works",
+      "legacy_anchors": [
+        "what",
+        "names"
+      ],
+      "lede": "Sermorelin acetate is a synthetic version of the first 29 amino acids of growth hormone-releasing hormone (GHRH). It signals the pituitary to release the body’s own GH. Somatropin supplies human growth hormone directly. {{cite:geref-ie}}{{cite:genotropin}}",
+      "html": "<p>The names GHRH (1–29) and GRF (1–29) describe that short sequence. Other <a href=\"/compounds#ghrh-analogs\">GHRH analogs</a> can differ in structure. A study of the modified peptide labeled Nle27, for example, cannot establish the effect of unmodified sermorelin. {{cite:geref-ie}}{{cite:pmid-9141536}}</p><p>Researchers often measure <a href=\"/glossary#igf-1\">IGF-I, also written IGF-1</a>, because its blood level is steadier than GH. In the six-week study of older men, overnight GH rose while IGF-I stayed about the same. {{cite:sigalos}}{{cite:pmid-9005976}}</p>"
+    },
+    {
+      "id": "timeline",
+      "heading": "Timeline & Monitoring",
+      "legacy_anchors": [
+        "timelines",
+        "durations",
+        "monitoring",
+        "biomarkers",
+        "reported_timelines",
+        "study_durations",
+        "biomarkers_monitored"
+      ],
+      "lede": "Study visits show when researchers measured a change. They cannot predict when an individual will see results. After intravenous Geref 50, GH typically peaked in about 30 minutes. The adult injection studies assessed longer-term outcomes over weeks or months. {{cite:geref-ie}}{{cite:pmid-16399214}}{{cite:pmid-9005976}}",
+      "html": "<div class=\"table-wrap\"><table class=\"comparison-table\"><caption>Sermorelin test timing and research follow-up by study</caption><thead><tr><th scope=\"col\">Time point</th><th scope=\"col\">Measurement</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><th scope=\"row\">6–7 minutes</th><td>Plasma <a href=\"/glossary#half-life\">half-life</a> of IV sermorelin</td><td>The blood concentration falls by half. The GH response lasts longer. {{cite:geref-ie}}</td></tr><tr><th scope=\"row\">15–60 minutes</th><td>Peak GH response after IV Geref 50</td><td>The response usually peaked near 30 minutes and lasted 2–3 hours. {{cite:geref-ie}}</td></tr><tr><th scope=\"row\">Two weeks</th><td>IGF-I in the six-month Geref trial</td><td>This blood test determined whether the investigator changed the amount. {{cite:pmid-16399214}}</td></tr><tr><th scope=\"row\">Six weeks</th><td>Overnight GH, strength and body scans in 11 older men</td><td>Higher GH did not translate into measurable weight loss. {{cite:pmid-9005976}}</td></tr><tr><th scope=\"row\">Six months</th><td>Hormones and cognitive tests in 89 older adults</td><td>The <a href=\"#clinical-evidence\">placebo comparison</a> covers this interval only. {{cite:pmid-16399214}}</td></tr></tbody></table></div><h3>How long is a cycle, and when is bloodwork due?</h3><p>The 14-day break in the crossover trial separated two treatment periods. It offers no evidence for planned breaks during long-term use. Ask the clinician ordering a test what it measures and when it is due. The <a href=\"/cycles\">study duration guide</a> compares research follow-up across compounds. {{cite:pmid-1379256}}{{cite:pmid-16399214}}</p>"
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "legacy_anchors": [
+        "mistakes"
+      ],
+      "lede": "If the wrong amount may already have been given, contact Poison Control now. In the U.S., call 911 for <a href=\"#safety\">emergency symptoms</a>. {{cite:poison}}",
+      "html": "<div class=\"table-wrap\"><table class=\"comparison-table\"><caption>Sermorelin problems and who can help</caption><thead><tr><th scope=\"col\">What happened</th><th scope=\"col\">Next step</th><th scope=\"col\">Have ready</th></tr></thead><tbody><tr><th scope=\"row\">Missed a dose</th><td>Ask the prescriber, pharmacist or study team for the product’s missed-dose instructions before changing the schedule. {{cite:lake-hills}}{{cite:pmid-16399214}}</td><td>Prescription, time of last dose and scheduled time.</td></tr><tr><th scope=\"row\">Label and syringe disagree</th><td>Pause and have the pharmacist check the units and concentration. {{cite:lake-hills}}</td><td>Label, syringe scale and any mixing record.</td></tr><tr><th scope=\"row\">Wrong solvent or unknown date</th><td>Leave the mixture unused. Ask the pharmacy to check the <a href=\"#storage\">product limits</a>. {{cite:stability}}{{cite:lake-hills}}</td><td>Vial, solvent, volume, mixing date and first puncture.</td></tr><tr><th scope=\"row\">Possible dosing error</th><td>Call U.S. Poison Control at <a href=\"tel:+18002221222\">1-800-222-1222</a> without waiting for symptoms. {{cite:poison}}</td><td>Package, amount, time, route and any symptoms.</td></tr></tbody></table></div>"
+    },
+    {
+      "id": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "related"
+      ],
+      "lede": "Of these products, only tesamorelin as Egrifta WR has a U.S. indication to reduce excess abdominal fat in adults with HIV and lipodystrophy. Its label excludes general weight-loss management. {{cite:egrifta}}{{cite:geref-us}}{{cite:genotropin}}{{cite:pmid-25331030}}",
+      "html": "<h3>Sermorelin vs. tesamorelin, ipamorelin and HGH</h3><div class=\"table-wrap\"><table class=\"comparison-table\"><caption>Hormone action and evidence for four products</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">How it acts</th><th scope=\"col\">U.S. label or study context</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"#approval\">Sermorelin</a> (Geref)</th><td>Prompts GH release.</td><td>Former U.S. diagnostic and pediatric uses. Both approvals ended in 2009. {{cite:geref-ie}}{{cite:geref-us}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/tesamorelin\">Tesamorelin</a> (Egrifta WR)</th><td>Mimics GH-releasing factor.</td><td>Labeled for excess abdominal fat in adults with HIV and lipodystrophy. {{cite:egrifta}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/ipamorelin\">Ipamorelin</a></th><td>Acts at the ghrelin receptor.</td><td>An IV study tested bowel recovery after surgery and found no significant benefit over placebo on the main outcome. {{cite:pmid-25331030}}</td></tr><tr><th scope=\"row\"><a href=\"#genotropin\">Somatropin</a> (Genotropin)</th><td>Replaces human GH.</td><td>Labeled for adults with GH deficiency who meet the diagnostic criteria. {{cite:genotropin}}</td></tr></tbody></table></div><p>For more detail, see <a href=\"/compare/sermorelin-vs-tesamorelin\">sermorelin vs. tesamorelin</a> or <a href=\"/compare/ipamorelin-vs-sermorelin\">ipamorelin vs. sermorelin</a>. For combined use, see <a href=\"#interactions-stacking\">interactions and stacking</a>.</p>"
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "legacy_anchors": [],
+      "html": ""
+    },
+    {
+      "id": "sources",
+      "heading": "Sources & Updates",
+      "legacy_anchors": [],
+      "lede": "We checked the evidence and product information on December 21–22, 2026. Entries for undated pages identify the date checked. The older Geref documents describe historical products.",
+      "html": ""
     }
   ]
 }
