@@ -95,3 +95,11 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [Survodutide](https://www.dashnaiv.com/compounds/survodutide) | `2026-12-15.4` | [#164](https://github.com/fosterwei/research-reference/pull/164) | [Verification](../audits/survodutide-2026-12-15.md) |
 | [GHRP-6](https://www.dashnaiv.com/compounds/ghrp-6) | `2026-12-16.2` | [#165](https://github.com/fosterwei/research-reference/pull/165) | [Verification](../audits/ghrp-6-2026-12-16.md) |
 | [Thymosin alpha-1](https://www.dashnaiv.com/compounds/thymosin-alpha-1) | `2026-12-17.3` | [#167](https://github.com/fosterwei/research-reference/pull/167) | [Verification](../audits/thymosin-alpha-1-2026-12-17.md) |
+
+## December 22 · Batch of three completed reviews
+
+The site owner confirmed on December 22 that editorial review was complete for the listed revisions and authorized publication. Only the confirmation month is shown. The reviewer has yet to be identified for these revisions. Preserve the prior credits as history. Each pull request tracks deployment and live verification. Count each guide once.
+
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |

@@ -6,7 +6,7 @@ import CalculatorExample from '../components/shared/CalculatorExample.astro';
 import EditorialByline from '../components/EditorialByline.astro';
 import DoseFigure from '../components/v2/DoseFigure.astro';
 import Sources from '../components/v2/Sources.astro';
-import { confirmedEditorialReview } from '../lib/editorialReview';
+import { confirmedEditorialReview, reviewCompletionMonth } from '../lib/editorialReview';
 import { citer } from '../lib/cite';
 import { qualifies as hasCalculatorPage } from '../lib/calculators';
 import { doseFigureGroup, type PClaim } from '../lib/protocol';
@@ -22,6 +22,7 @@ const [quick, ...body] = sections;
 const path = '/compounds/' + d.slug;
 const date = lastmod(entry);
 const credit = confirmedEditorialReview(d.review, d.guide_revision, date);
+const completion = credit ? undefined : reviewCompletionMonth(entry);
 const cite = citer(d.sources);
 const hasCalc = sections.some(s => s.id === 'calculator');
 const exampleParent = sections.some(s => s.id === 'reconstitution') ? 'reconstitution' : 'calculator';
@@ -46,7 +47,9 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/compounds">Compounds</a> / {d.preferred_name}</nav>
       <div class="hero"><section id={quick.id}>
         <h1>{title(entry).split(' | ')[0]}</h1>
-        {credit ? <EditorialByline credit={credit} /> : <p class="lead">Editorial review pending for this revision.</p>}
+        {credit ? <EditorialByline credit={credit} /> : completion
+          ? <p class="lead">Editorial review confirmed in <time datetime={completion.iso}>{completion.label}</time>.</p>
+          : <p class="lead">Editorial review pending for this revision.</p>}
         <h2 class="quick-heading">{quick.heading}</h2>
         {(quick.legacy_anchors ?? []).map(id => <span id={id} />)}
         {quick.lede && <p class="lead" set:html={cite.tokens(quick.lede)} />}
@@ -75,7 +78,9 @@ const schema = [article,breadcrumbs,...(faq.length ? [{'@context':'https://schem
           {hasCalc && s.id === exampleParent && <CalculatorExample />}
           {s.id === 'faq' && faq.map(q => <><h3>{q.question}</h3><p set:html={q.answer} /></>)}
           {s.id === 'sources' && <>
-            <p id="review-details">{credit ? <>{credit.monthOnly ? 'Editorial review confirmed in ' : 'Editorial review confirmed on '}<time datetime={credit.date}>{credit.dateLabel}</time>.</> : 'This revision is awaiting editorial review.'}</p>
+            <p id="review-details">{credit ? <>{credit.monthOnly ? 'Editorial review confirmed in ' : 'Editorial review confirmed on '}<time datetime={credit.date}>{credit.dateLabel}</time>.</> : completion
+              ? <>The site owner confirmed editorial review of this revision in <time datetime={completion.iso}>{completion.label}</time>. Reviewer details are pending.</>
+              : 'This revision is awaiting editorial review.'}</p>
             <Sources sources={d.sources} />
           </>}
         </section>)}
