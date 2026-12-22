@@ -96,10 +96,10 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [GHRP-6](https://www.dashnaiv.com/compounds/ghrp-6) | `2026-12-16.2` | [#165](https://github.com/fosterwei/research-reference/pull/165) | [Verification](../audits/ghrp-6-2026-12-16.md) |
 | [Thymosin alpha-1](https://www.dashnaiv.com/compounds/thymosin-alpha-1) | `2026-12-17.3` | [#167](https://github.com/fosterwei/research-reference/pull/167) | [Verification](../audits/thymosin-alpha-1-2026-12-17.md) |
 
-## December 19 · Humanin editorial handoff
+## December 22 · Batch of three completed reviews
 
-[Humanin 2026-12-19.2](https://github.com/fosterwei/research-reference/commit/2ae42b4d057b0e41433f20e1d867e5cefeb99b3f) is ready for editorial review in [draft PR #169](https://github.com/fosterwei/research-reference/pull/169). [Audit and corrections](../audits/humanin-2026-12-19.md) · [Local guide](http://127.0.0.1:4329/compounds/humanin/) · [Study evidence](http://127.0.0.1:4329/compounds/humanin/#clinical-evidence) · [Dated reports](http://127.0.0.1:4329/compounds/humanin/#dosage) · [Storage](http://127.0.0.1:4329/compounds/humanin/#storage)
+The site owner confirmed on December 22 that editorial review was complete for the listed revisions and authorized publication. Only the confirmation month is shown. The reviewer has yet to be identified for these revisions. Preserve the prior credits as history. Each pull request tracks deployment and live verification. Count each guide once.
 
-Research, drafting, independent audit, corrections and rebuilt checks are complete. The September credit covers an older edition. Editorial confirmation for this revision, publication approval, merge, deployment to production and live verification remain pending. The published edition stays in place.
-
-Count Humanin once. Resume confirmed handoffs or unfinished work first. Otherwise recheck the U.S. status of Melanotan II for the exact formulation before drafting. FOXO4-DRI follows in the queue.
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |
