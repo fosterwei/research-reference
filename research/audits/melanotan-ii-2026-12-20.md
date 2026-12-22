@@ -1,5 +1,15 @@
 # Melanotan II audit, December 20, 2026
 
+## December 22 · Editorial release check
+
+The site owner confirmed on December 22 that editorial review of Melanotan II revision `2026-12-20.2` was complete and authorized publication. The public page shows the month of confirmation. The 2026-09-29 credit belongs to the prior edition. This confirmation covers editorial review only.
+
+The release build preserves the [reviewed guide](https://github.com/fosterwei/research-reference/commit/caa2f0869cd13d434740508c9616eb9f47b41a3a). The main content matches after excluding the two review notices and normalizing formatting and style identifiers. The standalone calculator page also matches the reviewed preview. The confirmation month matches the record. Personal attribution and Article.editor are withheld until the editor is identified for this revision. Content validation, registry, drafting and calculator tests, internal links, attribution, workflow and sitemap checks passed. [PR #170](https://github.com/fosterwei/research-reference/pull/170) tracks deployment and verification of the [live guide](https://www.dashnaiv.com/compounds/melanotan-ii).
+
+## Audited preview
+
+The review status below describes the preview before confirmation.
+
 **Awaiting human editorial review of `2026-12-20.2`** · [Draft PR #170](https://github.com/fosterwei/research-reference/pull/170) · [Guide](http://127.0.0.1:4330/compounds/melanotan-ii/) · [Safety](http://127.0.0.1:4330/compounds/melanotan-ii/#safety) · [Evidence](http://127.0.0.1:4330/compounds/melanotan-ii/#clinical-evidence) · [Study doses and nasal accounts](http://127.0.0.1:4330/compounds/melanotan-ii/#dosage) · [Calculator example](http://127.0.0.1:4330/compounds/melanotan-ii/#calculator-example) · [Storage](http://127.0.0.1:4330/compounds/melanotan-ii/#storage) · [Comparison](http://127.0.0.1:4330/compounds/melanotan-ii/#comparisons) · [Companion calculator](http://127.0.0.1:4330/calculators/melanotan-ii/)
 
 | Stage | Revision | Source | Deployment |

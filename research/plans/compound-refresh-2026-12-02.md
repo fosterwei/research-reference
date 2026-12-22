@@ -96,18 +96,11 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [GHRP-6](https://www.dashnaiv.com/compounds/ghrp-6) | `2026-12-16.2` | [#165](https://github.com/fosterwei/research-reference/pull/165) | [Verification](../audits/ghrp-6-2026-12-16.md) |
 | [Thymosin alpha-1](https://www.dashnaiv.com/compounds/thymosin-alpha-1) | `2026-12-17.3` | [#167](https://github.com/fosterwei/research-reference/pull/167) | [Verification](../audits/thymosin-alpha-1-2026-12-17.md) |
 
-## December 20 · Melanotan II editorial handoff
+## December 22 · Batch of three completed reviews
 
-[Draft PR #170](https://github.com/fosterwei/research-reference/pull/170) · [Audit and verification](../audits/melanotan-ii-2026-12-20.md) · [Preview with Vercel sign-in](https://research-reference-hg900bloy-samyings-8318.vercel.app/compounds/melanotan-ii) · [Local guide](http://127.0.0.1:4330/compounds/melanotan-ii/) · [Companion calculator](http://127.0.0.1:4330/calculators/melanotan-ii/)
+The site owner confirmed on December 22 that editorial review was complete for the listed revisions and authorized publication. Only the confirmation month is shown. The reviewer has yet to be identified for these revisions. Preserve the prior credits as history. Each pull request tracks deployment and live verification. Count each guide once.
 
-| Stage | State |
-|---|---|
-| Initial revision | `2026-12-20.1` at [`d1c7c8cd5`](https://github.com/fosterwei/research-reference/commit/d1c7c8cd54ff1c945cd7c7fbc3b71ff2133b1156) |
-| Rebuilt and independently checked | `2026-12-20.2` at [`caa2f0869`](https://github.com/fosterwei/research-reference/commit/caa2f0869cd13d434740508c9616eb9f47b41a3a) |
-| Human editorial confirmation | Pending for this exact revision. September’s credit is historical. |
-| Merge and release | Draft PR, unmerged and unpublished |
-| Live verification | Pending release |
-
-The [intent map](../intents/melanotan-ii.json) keeps the original U.S. demand, December 18 Drugs@FDA file check, storage review and dated spray reports. The trial figure shows the peaks reached in a single pilot. Review the [six-hour monitoring period](http://127.0.0.1:4330/compounds/melanotan-ii/#timeline) and [refrigeration guidance](http://127.0.0.1:4330/compounds/melanotan-ii/#storage) in the corrected draft.
-
-Resume confirmed reviews first. [Humanin #169](https://github.com/fosterwei/research-reference/pull/169) has a separate handoff. With both reviews still pending, FOXO4-DRI is next for an exact U.S. status check. Leave the original demand file and earlier release records intact.
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |
+| [Melanotan II](https://www.dashnaiv.com/compounds/melanotan-ii) | `2026-12-20.2` | [#170](https://github.com/fosterwei/research-reference/pull/170) | [Verification](../audits/melanotan-ii-2026-12-20.md) |
