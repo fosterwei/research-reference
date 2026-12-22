@@ -105,3 +105,13 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |
 | [Melanotan II](https://www.dashnaiv.com/compounds/melanotan-ii) | `2026-12-20.2` | [#170](https://github.com/fosterwei/research-reference/pull/170) | [Verification](../audits/melanotan-ii-2026-12-20.md) |
 | [FOXO4-DRI](https://www.dashnaiv.com/compounds/foxo4-dri) | `2026-12-21.2` | [#171](https://github.com/fosterwei/research-reference/pull/171) | [Verification](../audits/foxo4-dri-2026-12-21.md) |
+
+## December 22 · Sermorelin editorial preview
+
+**Awaiting human review** of Sermorelin `2026-12-22.2` · [Draft PR #172](https://github.com/fosterwei/research-reference/pull/172) · [Corrected build](https://research-reference-8yy3xku2r-samyings-8318.vercel.app/compounds/sermorelin) · [Local preview](http://127.0.0.1:4332/compounds/sermorelin/) · [Audit and checks](../audits/sermorelin-2026-12-22.md)
+
+The current U.S. check moved Sermorelin ahead of the five candidates with active prescription products. [FDA records](https://www.govinfo.gov/content/pkg/FR-2013-03-04/html/2013-04827.htm) document withdrawal of both Geref approvals in 2009. The archived demand queue stays intact. Research, drafting, independent audit, corrections and verification are complete on [the corrected commit](https://github.com/fosterwei/research-reference/commit/b34932cd89bb88932841aa2cc9cd30608660cfcf). The guide has no named reviewer. Confirmation, release and live verification remain open. The existing production page is unchanged.
+
+**Next product checks.** Recheck SS-31 (Forzinity) before selection, then continue the approved-product group in the order above. Preserve any intervening editor sign-offs and unfinished work.
+
+**Separate status correction to schedule.** The December 2 Cagrilintide guide still describes the combination as investigational. [FDA's December 17, 2026 approval](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026) and [Glemway label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf) cover the semaglutide and cagrilintide injection, NDA 220573. Standalone cagrilintide has no separate entry in the December 21 file. Revisit combination claims separately and keep the December 2 signature tied to that edition.
