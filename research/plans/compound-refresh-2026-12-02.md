@@ -105,3 +105,13 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |
 | [Melanotan II](https://www.dashnaiv.com/compounds/melanotan-ii) | `2026-12-20.2` | [#170](https://github.com/fosterwei/research-reference/pull/170) | [Verification](../audits/melanotan-ii-2026-12-20.md) |
 | [FOXO4-DRI](https://www.dashnaiv.com/compounds/foxo4-dri) | `2026-12-21.2` | [#171](https://github.com/fosterwei/research-reference/pull/171) | [Verification](../audits/foxo4-dri-2026-12-21.md) |
+
+## December 23 · SS-31 editorial preview
+
+**Awaiting human review** of SS-31 `2026-12-23.2` · [Draft PR #173](https://github.com/fosterwei/research-reference/pull/173) · [Corrected build](https://research-reference-bxkhjr71k-samyings-8318.vercel.app/compounds/ss-31) · [Local preview](http://127.0.0.1:4333/compounds/ss-31/) · [Audit and checks](../audits/ss-31-2026-12-23.md)
+
+The [Drugs@FDA search](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:elamipretide) dated December 22 lists prescription Forzinity solution, NDA 215244. [Sermorelin #172](https://github.com/fosterwei/research-reference/pull/172) is separately awaiting editorial review. The historical research queue remains intact.
+
+The author and independent auditor completed the [corrected draft](https://github.com/fosterwei/research-reference/commit/139d8032651e150dacddc0c6b0d5d6d6a22cff8b). The review dated September 29 applies to the older edition. This preview has no current reviewer credit or clinical sign-off. Editor confirmation, merge, production deployment and live verification remain open.
+
+**Next product check.** Check for newly confirmed reviews first. Otherwise verify the current label and marketing status of bremelanotide (PT-141) before the remaining semaglutide, tesamorelin and tirzepatide guides.
