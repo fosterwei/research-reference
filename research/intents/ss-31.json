@@ -37,8 +37,8 @@
     "note": "The AI Overview cites PMC, PNAS and the ADDF PDF. No ranking page tabulates the trials; the Wikipedia article ranks only for the drug name."
   },
   "demand_findings": "Three spellings of the head carry 14,702 clickstream between them ('ss31 peptide' alone has KD 45, the rest KD 6 to 8); 'elamipretide' 1,831 and 'forzinity' 915 show the drug-name searcher exists but is a fifth of the peptide-name searcher. Dosage 1,526 across two phrasings; reddit 508; 'ss-31 vs mots-c' 407 is the only comparison with demand. Side effects has Ads volume (170) but no clickstream.",
-  "h1": "SS-31 (Elamipretide) Dosage, Side Effects & Evidence",
-  "dek": "Check Forzinity doses for Barth syndrome, side effects versus placebo, trial results and storage. See how the ready-to-use liquid differs from SS-31 powder.",
+  "h1": "SS-31 Peptide Dosage & Side Effects",
+  "dek": "SS-31 peptide is elamipretide. Check Forzinity doses for Barth syndrome, kidney adjustments, side effects versus placebo, study results and vial storage.",
   "queries": [
     {
       "query": "ss-31",
@@ -697,7 +697,7 @@
     "Recheck the current FDA label before updating ChEMBL-derived approval metadata.",
     "Editorial review of the exact guide revision remains pending."
   ],
-  "guide_revision": "2026-12-23.1",
+  "guide_revision": "2026-12-23.2",
   "refresh_research": {
     "checked": "2026-12-23",
     "live": {
@@ -716,10 +716,11 @@
     ],
     "research_basis": "September US/en DataForSEO clickstream and Ads snapshots, recorded PAA questions and competitor headings retained below. December checks used search results, clinical sources, live pages and original posts. These checks add questions, not volume estimates.",
     "dose_figure": "Single-value card for the standard Forzinity population followed by a cited lookup. Adult severe renal impairment without dialysis is a different population. The alternate 20 mg amount is a renal adjustment. There is no dose escalation. Label sections 2.1–2.2 and Table 1. No trial timeline or standalone image qualifies.",
-    "study_doses": "TAZPOWER protocol v4.1 §8.1 and label §§6.1,14. Planned 12 weeks per arm, four-week washout, then crossover and optional open-label therapy up to 192 weeks. Ten entered, eight received 168 weeks, three reached 192 weeks per label. MMPOWER-2 four weeks per arm separated by four weeks, MMPOWER-3 24 weeks fixed assignment. PROGRESS-HF parallel arms over 28 days. Older adults received a single two-hour IV infusion. NCT02693119 §§7.2.1–4 assigned drops for 52 weeks. Keep assignment separate from completion and outcome visit.",
+    "study_doses": "TAZPOWER protocol v4.1 §8.1 and label §§6.1,14. Planned 12 weeks per arm, four-week washout, then crossover and optional open-label therapy up to 192 weeks. Ten entered, eight received 168 weeks, three reached 192 weeks per label. MMPOWER-2 four weeks per arm separated by four weeks, MMPOWER-3, PMID 37268435, Table 1 and participant disposition. Age ranges were 16–75 and 16–74. Of the 218 assigned to 24 weeks (109 per arm), 13 stopped treatment early. The planned duration does not establish completion. PROGRESS-HF parallel arms over 28 days. Older adults received a single two-hour IV infusion. NCT02693119 §§7.2.1–4 assigned drops for 52 weeks. Keep assignment separate from completion and outcome visit.",
     "calculator": "Blank general conversion embedded after clinical evidence. Shared fictional example only, 4 mg, 1 mL, 200 mcg, U-100, 1 mL capacity. Result 4 mg/mL, 0.05 mL, 5 units. /tools/reconstitution-calculator owns generic arithmetic. /calculators/ss-31 retains original study doses and routes. Removed only the three optional 40 mg chart mappings because all exceed the 2, 5 and 10 mg preset vials and none supports a powder-specific draw. Neutral example and blank reset on both pages. No SS-31 powder HowTo.",
     "related": "/compounds/mots-c owns the exercise study and native-treatment evidence. /cycles owns cross-compound follow-up. The product label supplies no SS-31 wellness cycle or interval before MOTS-c.",
-    "review": "Preserve the September 29 review in its historical record. December revision awaits separate human confirmation."
+    "review": "Preserve the September 29 review in its historical record. December revision awaits separate human confirmation.",
+    "revision_2": "Corrected MMPOWER-3 assignment and discontinuation, recorded ReCLAIM-2 device storage, clarified the disease and renal limits in dosage answers, and added a COA test glossary. The shorter H1 preserves the original peptide query. The September 29 historical review does not apply to this revision."
   },
   "community_search": {
     "checked": "2026-12-23",
@@ -755,6 +756,7 @@
     "formats": [
       "FDA approval letter NDA 215244 p. 2 and DailyMed §§11,16 and Instructions for Use. Forzinity 280 mg/3.5 mL unused at 2–8°C, dating from manufacture, follow EXP. After first dose 2–8°C or 20–25°C, discard eight days from opening, never freeze. No general shipping allowance.",
       "NCT03323749 §8.2, p. 59. Unused MMPOWER-3 cartridge 2–8°C, specific short excursion with notification, in-use room-temperature pen up to five days. NCT03098797 §8.2 refers to a separate pharmacy manual. No transfer between trials.",
+      "ReCLAIM-2, NCT03891875, protocol v4.0, January 6, 2022, §§8.1.1–8.1.3, p. 44. Refrigerate unused cartridges at 2–8°C. Report temperature excursions. Keep the assembled pen at room temperature up to five doses. Do not refrigerate the pen. This study counts doses while MMPOWER-3 counts days. https://cdn.clinicaltrials.gov/large-docs/75/NCT03891875/Prot_000.pdf#page=44",
       "NCT02693119 §§7.2.2–4, pp. 26–27. LHON eye solution at 2–8°C on site, refrigerator at home. Single-use ampoules, one-day bottles and multidose supply distinguished. No general opened-bottle expiry.",
       "Older-adult IV formulation, PMID 34264994 Methods. No home use or shelf life in that report.",
       "Dry and reconstituted retail SS-31. The approved label, trial packaging records and FDA Inspection Guide 41 section C do not establish temperatures, diluent, shelf life, sterility or transport limits for an unidentified powder or solution. Check the exact package, study pharmacy and formulation-specific stability testing."

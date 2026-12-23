@@ -110,6 +110,11 @@ const jsonld = [
 // dose converted to U-100 units at 2 mL of diluent. A range or a topical
 // concentration is shown as written and not converted.
 const proto = splitProtocol((((d.attributes ?? {}).protocol ?? []) as PClaim[]));
+// Keep weight-based observations in the research table, separate from the product label.
+const weightCasesInTable = neutralExample && proto.label.length > 0 && human.length === rows.length
+  && perKg.length > 0 && perKg.length < rows.length
+  && perKg.every(r => r.tier === 'observational-human' && human.some(h => (h.display ?? h.value) === (r.display ?? r.value)
+    && h.sourceIds.join() === r.sourceIds.join()));
 const signedAt = d.review?.protocol_reviewed_at;
 const SCHED_ML = DILUENT_ML[1];
 const singleMcg = (dose?: string): number | null => {
@@ -259,6 +264,11 @@ const description = neutralExample
     <h2 id="studied">Doses in published studies of {name}</h2>
     {hasManufacturerDoseReport ? (
       <p class="prose">Each row identifies what researchers administered. The source column includes original study papers and manufacturer reports.</p>
+    ) : weightCasesInTable ? (
+      <p class="prose">
+        These rows describe human research. Check the route and population in each row.
+        See the <a href={`/compounds/${d.slug}#dosage`}>approved label doses</a> for prescription information.
+      </p>
     ) : (
     <p class="prose">
       Each row is taken from a paper in this compound's source ledger and carries the kind of evidence
@@ -271,11 +281,19 @@ const description = neutralExample
       <caption>What studies of {name} administered, as published. A record of what happened, not a menu.</caption>
       <thead><tr><th scope="col">Evidence</th><th scope="col">{hasManufacturerDoseReport ? 'Dose reported in the source' : 'Dose as the paper states it'}</th><th scope="col">Source</th></tr></thead>
       <tbody>{rows.map((r) => (
-        <tr><td><Tier tier={r.tier} /></td><td>{r.display ?? r.value}</td><td><SourceIds ids={r.sourceIds} sources={sources} /></td></tr>
+        <tr><td><Tier tier={r.tier} /></td><td role="rowheader">{r.display ?? r.value}</td><td><SourceIds ids={r.sourceIds} sources={sources} /></td></tr>
       ))}</tbody>
     </table></div></div>
 
-    {weightOnly ? (
+    {weightCasesInTable ? (
+      <Fragment>
+        <h2 id="perkg">Can I enter a dose per kilogram?</h2>
+        <p class="prose">
+          The calculator needs a fixed mass. A dose per kilogram in the <a href="#studied">study table</a>
+          describes what someone received in a case report. It cannot tell you how much to draw for yourself.
+        </p>
+      </Fragment>
+    ) : weightOnly ? (
       <Fragment>
         <h2 id="perkg">Why can’t I convert the study doses to syringe units?</h2>
         <p class="prose">
@@ -369,4 +387,5 @@ const description = neutralExample
 <style is:global>
   .compound-calculator .tblwrap { max-width: 100%; overflow-x: auto; }
   .compound-calculator .tbl a { overflow-wrap: anywhere; }
+  .compound-calculator .calculator-example-results { background: var(--sunk); }
 </style>
