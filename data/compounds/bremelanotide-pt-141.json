@@ -11,10 +11,10 @@
   "slug": "bremelanotide-pt-141",
   "status": "draft",
   "evidence_tier": "approved-label",
-  "summary": "Bremelanotide is a peptide in the melanocortin agonists class (MC4 receptor agonist). Europe PMC indexes 127 publications naming it or a listed alias in a title or abstract, including 14 randomized controlled trials and 9 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is an approved medicine with a regulator-reviewed label. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "Bremelanotide (PT-141) is the active ingredient in Vyleesi, a U.S. prescription injection for acquired, generalized hypoactive sexual desire disorder before menopause. Two trials found modest gains in desire and less distress compared with placebo. Nausea was common.",
   "seo": {
-    "title": "Bremelanotide: what the research shows",
-    "description": "Bremelanotide research, cited: 127 indexed publications, 14 randomized trials. Evidence tier on every claim; nothing is advice."
+    "title": "PT-141 (Bremelanotide) Dosage, Timing & Side Effects",
+    "description": "Check Vyleesi dosing limits, PT-141 side effects and trial results versus placebo. See what the pen label says about timing, mixing and storage."
   },
   "attributes": {
     "routes_studied": [
@@ -29,7 +29,7 @@
         "plain": "In the RECONNECT phase 3 studies, women injected bremelanotide 1.75 mg or placebo under the skin themselves with an autoinjector, as needed before sexual activity, for 24 weeks."
       },
       {
-        "value": "Randomized controlled trial, humans, n=267, 2019: administration by subcutaneous route reported. Two identical phase 3, randomized, double-blind, placebo-controlled, multicenter clinical trials (RECONNECT) evaluated the safety and efficacy of bremelanotide 1.75 mg administered subcutaneously as needed in premenopausal women with hypoactive sexual desire disorder.",
+        "value": "Randomized controlled trial, humans, n=1,267, 2019: administration by subcutaneous route reported. Two identical phase 3, randomized, double-blind, placebo-controlled, multicenter clinical trials (RECONNECT) evaluated the safety and efficacy of bremelanotide 1.75 mg administered subcutaneously as needed in premenopausal women with hypoactive sexual desire disorder.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-31599840"
@@ -91,7 +91,7 @@
         "plain": "In the RECONNECT phase 3 studies, women self-injected bremelanotide 1.75 mg or placebo under the skin as needed before sexual activity for 24 weeks."
       },
       {
-        "value": "Randomized controlled trial, humans, n=267, 2019: doses stated in the abstract: 1.75 mg. Two identical phase 3, randomized, double-blind, placebo-controlled, multicenter clinical trials (RECONNECT) evaluated the safety and efficacy of bremelanotide 1.75 mg administered subcutaneously as needed in premenopausal women with hypoactive sexual desire disorder.",
+        "value": "Randomized controlled trial, humans, n=1,267, 2019: doses stated in the abstract: 1.75 mg. Two identical phase 3, randomized, double-blind, placebo-controlled, multicenter clinical trials (RECONNECT) evaluated the safety and efficacy of bremelanotide 1.75 mg administered subcutaneously as needed in premenopausal women with hypoactive sexual desire disorder.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-31599840"
@@ -111,7 +111,7 @@
         "plain": "Following a 2019 phase 2b dose-ranging study (Althof), the phase 3 RECONNECT studies tested a 1.75 mg dose injected under the skin in premenopausal women with low sexual desire."
       },
       {
-        "value": "Randomized controlled trial, humans, 2005: doses stated in the abstract: 25 mg. Nineteen patients with erectile dysfunction who were responders to either Viagra or Levitra by self-report were given 25 mg sildenafil and 7.5 mg intranasal PT-141, 25 mg sildenafil and an intranasal placebo spray, and a placebo tablet and an intranasal placebo spray in a randomized cross-over design.",
+        "value": "Randomized controlled trial, humans, 2005: PT-141 via nasal spray, with oral sildenafil as the other drug. Nineteen patients with erectile dysfunction who were responders to either Viagra or Levitra by self-report were given 25 mg sildenafil and 7.5 mg intranasal PT-141, 25 mg sildenafil and an intranasal placebo spray, and a placebo tablet and an intranasal placebo spray in a randomized cross-over design.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-15833522"
@@ -121,19 +121,18 @@
         "plain": "In a 2005 crossover study (Diamond), nineteen men with erectile dysfunction received 7.5 mg PT-141 nasal spray plus 25 mg sildenafil, compared with sildenafil alone or placebo."
       }
     ],
-    "escalation_schedules": [
-      {
-        "value": "Randomized controlled trial, humans, 2019: Althof S, Derogatis LR, Greenberg S, et al. Responder Analyses from a Phase 2b Dose-Ranging Study of Bremelanotide.",
-        "evidence_label": "human-clinical-trial",
-        "source_ids": [
-          "pmid-31277966"
-        ],
-        "source_excerpt": "Althof S, Derogatis LR, Greenberg S, et al. Responder Analyses from a Phase 2b Dose-Ranging Study of Bremelanotide.",
-        "drafting": "extractive",
-        "plain": "Background: the excerpt is only the citation of a 2019 phase 2b dose-ranging study of bremelanotide (Althof); it describes no dose-increase schedule."
-      }
-    ],
+    "escalation_schedules": [],
     "interactions": [
+      {
+        "value": "Slower stomach emptying with Vyleesi can affect absorption of oral medicines.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "vyleesi"
+        ],
+        "source_excerpt": "VYLEESI may slow gastric emptying and thus has the potential to reduce the rate and extent of absorption of concomitantly administered oral medications.",
+        "drafting": "extractive",
+        "plain": "Slower stomach emptying with Vyleesi can affect absorption of oral medicines."
+      },
       {
         "value": "Randomized controlled trial, humans, n=24, 2017: This was a Phase I study to evaluate the safety, tolerability, and hemodynamic and pharmacokinetic effects of bremelanotide (BMT) coadministered with ethanol to healthy male and female participants.",
         "evidence_label": "human-clinical-trial",
@@ -167,7 +166,7 @@
     ],
     "exclusion_criteria": [
       {
-        "value": "Randomized controlled trial, humans, n=267, 2019: Patients were excluded if they were pregnant or nursing; had any other female sexual dysfunction; or were diagnosed with or being treated for depression, psychosis, bipolar disorder, or substance abuse within 6 months before screening.",
+        "value": "Randomized controlled trial, humans, n=1,267, 2019: Patients were excluded if they were pregnant or nursing; had any other female sexual dysfunction; or were diagnosed with or being treated for depression, psychosis, bipolar disorder, or substance abuse within 6 months before screening.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-31599840"
@@ -335,6 +334,26 @@
     ],
     "storage": [
       {
+        "value": "The Vyleesi pen requires light protection and storage at or below 25°C (77°F) without freezing.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "pen-ifu"
+        ],
+        "source_excerpt": "Store at or below 77°F (25°C). Do not freeze. Protect from light.",
+        "drafting": "extractive",
+        "plain": "The Vyleesi pen requires light protection and storage at or below 25°C (77°F) without freezing."
+      },
+      {
+        "value": "Vyleesi has no storage interval after cap removal. The device instructions call for immediate use or disposal.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "pen-ifu"
+        ],
+        "source_excerpt": "The autoinjector should be used or thrown away right after the cap is removed.",
+        "drafting": "extractive",
+        "plain": "Vyleesi has no storage interval after cap removal. The device instructions call for immediate use or disposal."
+      },
+      {
         "value": "Animal study, 2026: The recent clinical success of macrocyclic peptides, such as bremelanotide and setmelanotide, highlights the potential of this modality as a \"Goldilocks\" chemical class, effectively balancing the properties of small molecules and biologics while optimizing their affinity, stability, and pharmacokinetics.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
@@ -367,7 +386,7 @@
         "plain": "The phase 3 RECONNECT studies were two identical double-blind, placebo-controlled trials followed by an optional 52-week open-label extension (where everyone knew they were taking bremelanotide)."
       },
       {
-        "value": "Randomized controlled trial, humans, n=267, 2019: durations stated: 24 weeks. Patients were randomized 1:1 to 24 weeks of treatment with bremelanotide or placebo.",
+        "value": "Randomized controlled trial, humans, n=1,267, 2019: durations stated: 24 weeks. Patients were randomized 1:1 to 24 weeks of treatment with bremelanotide or placebo.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-31599840"
@@ -410,9 +429,14 @@
     "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "ChEMBL CHEMBL4297533: maximum clinical phase 4, first approval 2019. Jurisdiction-level status pending human review.",
+        "value": "The FDA indication for Vyleesi covers premenopausal women with acquired, generalized hypoactive sexual desire disorder.",
         "evidence_label": "approved-label",
-        "source_ids": []
+        "source_ids": [
+          "vyleesi"
+        ],
+        "source_excerpt": "VYLEESI is indicated for the treatment of premenopausal women with acquired, generalized hypoactive sexual desire disorder (HSDD)",
+        "drafting": "extractive",
+        "plain": "The FDA indication for Vyleesi covers premenopausal women with acquired, generalized hypoactive sexual desire disorder."
       }
     ],
     "evidence_table": [
@@ -501,25 +525,25 @@
         "plain": "In a 2020 questionnaire-validation study (Revicki), women on bremelanotide improved more than those on placebo after 6 months on both versions of a sexual desire questionnaire."
       },
       {
-        "value": "Randomized controlled trial, humans, n=267, 2019: From baseline to end-of-study, women taking bremelanotide had statistically significant increases in sexual desire (study 301: 0.30, P Conclusions Both studies demonstrated that bremelanotide significantly improved sexual desire and related distress in premenopausal women with hypoactive sexual desire disorder.",
+        "value": "RECONNECT randomized 1,267 premenopausal women with HSDD. Researchers analyzed safety in 1,247 and efficacy in 1,202.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-31599840"
         ],
-        "source_excerpt": "From baseline to end-of-study, women taking bremelanotide had statistically significant increases in sexual desire (study 301: 0.30, P Conclusions Both studies demonstrated that bremelanotide significantly improved sexual desire and related distress in premenopausal women with hypoactive sexual desire disorder.",
+        "source_excerpt": "Of the 1,267 women randomized, 1,247 and 1,202 were in the safety and efficacy (modified intent-to-treat) populations, respectively.",
         "drafting": "extractive",
         "fields": {
           "study": "Kingsberg 2019",
           "year": "2019",
           "design": "Randomized controlled trial",
-          "n": 267,
+          "n": 1267,
           "species": "Humans",
           "dose": "1.75 mg",
           "route": "subcutaneous",
           "duration": "24 weeks",
-          "outcome": "From baseline to end-of-study, women taking bremelanotide had statistically significant increases in sexual desire (study 301: 0.30, P Conclusions Both studies demonstrated that bremelanotide significantly improved sexual desire and related distress in premenopausal women with hypoactive sexual desire disorder."
+          "outcome": "RECONNECT randomized 1,267 premenopausal women with HSDD. Researchers analyzed safety in 1,247 and efficacy in 1,202."
         },
-        "plain": "In two 2019 phase 3 trials in premenopausal women with low sexual desire (Kingsberg), bremelanotide significantly increased desire and reduced related distress against placebo over the study period."
+        "plain": "RECONNECT randomized 1,267 premenopausal women with HSDD. Researchers analyzed safety in 1,247 and efficacy in 1,202."
       },
       {
         "value": "Randomized controlled trial, humans, 2019: Bremelanotide was safe and well tolerated and demonstrated significant improvement in efficacy vs placebo in the phase 2b trial.",
@@ -567,7 +591,8 @@
         "value": "Randomized controlled trial, humans, n=24, 2017: No clinically significant pharmacokinetic interactions were found between ethanol and BMT either overall or by sex.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
-          "pmid-28189361"
+          "pmid-28189361",
+          "vyleesi"
         ],
         "source_excerpt": "No clinically significant pharmacokinetic interactions were found between ethanol and BMT either overall or by sex.",
         "drafting": "extractive",
@@ -577,33 +602,33 @@
           "design": "Randomized controlled trial",
           "n": 24,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
+          "dose": "20 mg bremelanotide",
+          "route": "intranasal",
+          "duration": "single exposure per study condition",
           "outcome": "No clinically significant pharmacokinetic interactions were found between ethanol and BMT either overall or by sex."
         },
         "plain": "In a 2017 phase 1 study of 24 healthy adults (Clayton), alcohol and bremelanotide did not meaningfully change each other's blood levels, overall or by sex."
       },
       {
-        "value": "Randomized controlled trial, humans, n=327, 2016: Evaluate efficacy/safety of bremelanotide (BMT), a melanocortin-receptor-4 agonist, to treat female sexual dysfunctions in premenopausal women.",
+        "value": "A dose-finding trial randomized 397 premenopausal women to three separate bremelanotide groups or placebo over 12 weeks.",
         "evidence_label": "human-clinical-trial",
         "source_ids": [
           "pmid-27181790"
         ],
-        "source_excerpt": "Evaluate efficacy/safety of bremelanotide (BMT), a melanocortin-receptor-4 agonist, to treat female sexual dysfunctions in premenopausal women.",
+        "source_excerpt": "A total of 397 women were randomized to receive placebo or bremelanotide (BMT) 0.75, 1.25 or 1.75 mg over 12 weeks.",
         "drafting": "extractive",
         "fields": {
           "study": "Clayton 2016",
           "year": "2016",
           "design": "Randomized controlled trial",
-          "n": 327,
+          "n": 397,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "0.75, 1.25 or 1.75 mg",
+          "route": "subcutaneous",
           "duration": "12 weeks",
-          "outcome": "see source"
+          "outcome": "A dose-finding trial randomized 397 premenopausal women to three separate bremelanotide groups or placebo over 12 weeks."
         },
-        "plain": "Background: the excerpt states only the aim of a 2016 dose-finding trial (Clayton), to test bremelanotide, an MC4R agonist, for sexual dysfunction in premenopausal women; it gives no result."
+        "plain": "A dose-finding trial randomized 397 premenopausal women to three separate bremelanotide groups or placebo over 12 weeks."
       },
       {
         "value": "Randomized controlled trial, humans, 2005: The erectile response induced by co-administration of PT-141 and sildenafil was significantly greater than the response elicited by administration of sildenafil alone.",
@@ -617,11 +642,11 @@
           "study": "Diamond 2005",
           "year": "2005",
           "design": "Randomized controlled trial",
-          "n": null,
+          "n": 19,
           "species": "Humans",
-          "dose": "25 mg",
-          "route": "intranasal",
-          "duration": "not stated in abstract",
+          "dose": "7.5 mg PT-141 plus 25 mg sildenafil",
+          "route": "intranasal PT-141 and oral sildenafil",
+          "duration": "6 hours of observation after dosing",
           "outcome": "The erectile response induced by co-administration of PT-141 and sildenafil was significantly greater than the response elicited by administration of sildenafil alone."
         },
         "plain": "In a 2005 crossover study of men with erectile dysfunction (Diamond), PT-141 nasal spray plus sildenafil gave a significantly greater erectile response than sildenafil alone."
@@ -640,7 +665,7 @@
           "design": "Randomized controlled trial",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
+          "dose": "4 mg or 6 mg PT-141 in the erectile dysfunction crossover",
           "route": "subcutaneous",
           "duration": "not stated in abstract",
           "outcome": "The erectile response induced by PT-141 was statistically significant at both doses."
@@ -693,19 +718,22 @@
         "value": "Human study, humans, 2019: During the 52-week open-label extension of RECONNECT, no new safety signals were observed, and premenopausal women treated with bremelanotide exhibited sustained improvements in hypoactive sexual desire disorder symptoms.",
         "evidence_label": "observational-human",
         "source_ids": [
-          "pmid-31599847"
+          "pmid-31599847",
+          "vyleesi",
+          "nct02333071",
+          "nct02338960"
         ],
         "source_excerpt": "During the 52-week open-label extension of RECONNECT, no new safety signals were observed, and premenopausal women treated with bremelanotide exhibited sustained improvements in hypoactive sexual desire disorder symptoms.",
         "drafting": "extractive",
         "fields": {
           "study": "Simon 2019",
           "year": "2019",
-          "design": "Human study",
-          "n": null,
+          "design": "Open-label extension",
+          "n": 684,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "52 week",
+          "dose": "1.75 mg",
+          "route": "subcutaneous",
+          "duration": "52 weeks",
           "outcome": "During the 52-week open-label extension of RECONNECT, no new safety signals were observed, and premenopausal women treated with bremelanotide exhibited sustained improvements in hypoactive sexual desire disorder symptoms."
         },
         "plain": "In the 52-week open-label extension of RECONNECT (Simon, 2019; no placebo group), no new safety signals were seen and women on bremelanotide kept their improvement in low-desire symptoms."
@@ -732,25 +760,25 @@
         "plain": "Background: a 2026 design paper (Merlino) cites bremelanotide and setmelanotide as successful ring-shaped peptide drugs; the excerpt reports no result in animals or people."
       },
       {
-        "value": "Animal study, dogs, swine, 2025: In beagle dogs, the bioavailability of semaglutide (4.11 kDa) was substantially improved compared to the commercially available tablet, with an application time of only 10 min.",
+        "value": "In an animal study in dogs, researchers measured 26% relative bioavailability for bremelanotide from a cheek patch compared with injection under the skin.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
           "pmid-40513668"
         ],
-        "source_excerpt": "In beagle dogs, the bioavailability of semaglutide (4.11 kDa) was substantially improved compared to the commercially available tablet, with an application time of only 10 min.",
+        "source_excerpt": "Additionally, the patch achieved a relative bioavailability of 26% for bremelanotide (1.03 kDa) compared to subcutaneous administration.",
         "drafting": "extractive",
         "fields": {
           "study": "Krupke 2025",
           "year": "2025",
           "design": "Animal study",
           "n": null,
-          "species": "Dogs, Swine",
+          "species": "Dogs",
           "dose": "not stated in abstract",
-          "route": "subcutaneous",
+          "route": "buccal patch versus subcutaneous injection",
           "duration": "not stated in abstract",
-          "outcome": "In beagle dogs, the bioavailability of semaglutide (4.11 kDa) was substantially improved compared to the commercially available tablet, with an application time of only 10 min."
+          "outcome": "In an animal study in dogs, researchers measured 26% relative bioavailability for bremelanotide from a cheek patch compared with injection under the skin."
         },
-        "plain": "In beagle dogs, a 2025 cheek-patch study (Krupke) found semaglutide, not bremelanotide, was absorbed substantially better than from the commercial tablet, with a 10-minute application."
+        "plain": "In an animal study in dogs, researchers measured 26% relative bioavailability for bremelanotide from a cheek patch compared with injection under the skin."
       },
       {
         "value": "Animal study, 2025: Bremelanotide, trade name Vyleesi, has been approved by the United States Food and Drug Administration to treat HSDD.",
@@ -856,6 +884,239 @@
           "outcome": "see source"
         },
         "plain": "In 2021 lab structural work (Zhang), researchers solved four high-resolution structures of the MC4R receptor protein bound to α-MSH, afamelanotide, bremelanotide or a small molecule, THIQ."
+      },
+      {
+        "value": "In a crossover trial in 18 premenopausal women with arousal disorder, more reported moderate or high desire after nasal bremelanotide than after placebo.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-16839319"
+        ],
+        "source_excerpt": "More women reported moderate or high sexual desire following bremelanotide treatment vs. placebo (P = 0.0114)",
+        "drafting": "extractive",
+        "plain": "In a crossover trial in 18 premenopausal women with arousal disorder, more reported moderate or high desire after nasal bremelanotide than after placebo.",
+        "fields": {
+          "study": "Diamond 2006",
+          "year": "2006",
+          "design": "Randomized crossover trial",
+          "n": 18,
+          "species": "Humans",
+          "dose": "20 mg",
+          "route": "intranasal",
+          "duration": "two clinic visits",
+          "outcome": "More women reported moderate or high desire after bremelanotide than after placebo."
+        }
+      }
+    ],
+    "mechanism": [
+      {
+        "value": "Vyleesi activates several melanocortin receptors. How it improves HSDD remains uncertain.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "vyleesi"
+        ],
+        "source_excerpt": "The mechanism by which VYLEESI improves HSDD in women is unknown.",
+        "drafting": "extractive",
+        "plain": "Vyleesi activates several melanocortin receptors. How it improves HSDD remains uncertain."
+      }
+    ],
+    "reported_use": [
+      {
+        "value": "One person described an injection from a reconstituted vial and flushing soon afterward.",
+        "evidence_label": "community-reported",
+        "source_ids": [
+          "report-vial"
+        ],
+        "source_excerpt": "I pinned at 8:30 PM. Within a few minutes, I felt warmer and certainly could feel the flushing effect in my face and chest.",
+        "drafting": "extractive",
+        "plain": "One person described an injection from a reconstituted vial and flushing soon afterward."
+      },
+      {
+        "value": "One person described a first nasal spray experience and estimated the amount. The delivered mass remains unknown.",
+        "evidence_label": "community-reported",
+        "source_ids": [
+          "report-nasal"
+        ],
+        "source_excerpt": "I decided to do 3 in each nostril to get “1.25 mg”",
+        "drafting": "extractive",
+        "plain": "One person described a first nasal spray experience and estimated the amount. The delivered mass remains unknown."
+      }
+    ],
+    "protocol": [
+      {
+        "value": "Premenopausal women with acquired, generalized HSDD. 1.75 mg by subcutaneous injection in the abdomen or thigh, as needed, at least 45 minutes before sex. stop after 8 weeks if symptoms have not improved.",
+        "source_ids": [
+          "vyleesi"
+        ],
+        "evidence_label": "approved-label",
+        "drafting": "extractive",
+        "source_excerpt": "The recommended dosage of VYLEESI is 1.75 mg administered subcutaneously in the abdomen or thigh, as needed, at least 45 minutes before anticipated sexual activity.",
+        "fields": {
+          "phase": "single",
+          "dose": "1.75 mg",
+          "frequency": "as needed, at least 45 minutes before sex",
+          "route": "subcutaneous injection in the abdomen or thigh",
+          "duration": "stop after 8 weeks if symptoms have not improved",
+          "population": "Premenopausal women with acquired, generalized HSDD"
+        }
+      },
+      {
+        "value": "RECONNECT 301 and 302, premenopausal women with acquired, generalized HSDD. 1.75 mg by subcutaneous autoinjector, as needed, at most once in 24 hours, trial ceiling of 12 per month. 24 weeks.",
+        "source_ids": [
+          "pmid-31599840",
+          "nct02333071",
+          "nct02338960",
+          "vyleesi"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "a fixed dose (1.75 mg) of bremelanotide (BMT) subcutaneously (SC) via auto-injector on an as needed basis with no more than 1 dose taken every 24 hours for 24 weeks",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "1.75 mg",
+          "frequency": "as needed, at most once in 24 hours, trial ceiling of 12 per month",
+          "route": "subcutaneous autoinjector",
+          "duration": "24 weeks",
+          "population": "RECONNECT 301 and 302, premenopausal women with acquired, generalized HSDD"
+        }
+      },
+      {
+        "value": "RECONNECT open-label extension, premenopausal women with acquired, generalized HSDD. 1.75 mg by subcutaneous autoinjector, as needed, at most once in 24 hours. up to 52 weeks.",
+        "source_ids": [
+          "pmid-31599847",
+          "nct02333071",
+          "nct02338960",
+          "vyleesi"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "no more than 1 dose taken every 24 hours for 52 weeks",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "1.75 mg",
+          "frequency": "as needed, at most once in 24 hours",
+          "route": "subcutaneous autoinjector",
+          "duration": "up to 52 weeks",
+          "population": "RECONNECT open-label extension, premenopausal women with acquired, generalized HSDD"
+        }
+      },
+      {
+        "value": "Phase 2b, premenopausal women with low desire or arousal disorder. 0.75 mg by subcutaneous injection, as needed in a separate assigned arm. 12 weeks.",
+        "source_ids": [
+          "pmid-27181790"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "Patients randomized to receive placebo or BMT 0.75, 1.25 or 1.75 mg self-administered subcutaneously, as desired, over 12 weeks.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "0.75 mg",
+          "frequency": "as needed in a separate assigned arm",
+          "route": "subcutaneous injection",
+          "duration": "12 weeks",
+          "population": "Phase 2b, premenopausal women with low desire or arousal disorder"
+        }
+      },
+      {
+        "value": "Phase 2b, premenopausal women with low desire or arousal disorder. 1.25 mg by subcutaneous injection, as needed in a separate assigned arm. 12 weeks.",
+        "source_ids": [
+          "pmid-27181790"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "Patients randomized to receive placebo or BMT 0.75, 1.25 or 1.75 mg self-administered subcutaneously, as desired, over 12 weeks.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "1.25 mg",
+          "frequency": "as needed in a separate assigned arm",
+          "route": "subcutaneous injection",
+          "duration": "12 weeks",
+          "population": "Phase 2b, premenopausal women with low desire or arousal disorder"
+        }
+      },
+      {
+        "value": "Phase 2b, premenopausal women with low desire or arousal disorder. 1.75 mg by subcutaneous injection, as needed in a separate assigned arm. 12 weeks.",
+        "source_ids": [
+          "pmid-27181790"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "Patients randomized to receive placebo or BMT 0.75, 1.25 or 1.75 mg self-administered subcutaneously, as desired, over 12 weeks.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "1.75 mg",
+          "frequency": "as needed in a separate assigned arm",
+          "route": "subcutaneous injection",
+          "duration": "12 weeks",
+          "population": "Phase 2b, premenopausal women with low desire or arousal disorder"
+        }
+      },
+      {
+        "value": "Rosen 2004, men with erectile dysfunction and poor sildenafil response. 4 mg by subcutaneous injection, per active condition with visual stimulation. crossover experiment, no home schedule reported.",
+        "source_ids": [
+          "pmid-14999221"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "ED patients were treated with placebo, 4 or 6 mg PT-141 in a crossover design in the presence of VSS.",
+        "fields": {
+          "phase": "single",
+          "dose": "4 mg",
+          "frequency": "per active condition with visual stimulation",
+          "route": "subcutaneous injection",
+          "duration": "crossover experiment, no home schedule reported",
+          "population": "Rosen 2004, men with erectile dysfunction and poor sildenafil response"
+        }
+      },
+      {
+        "value": "Rosen 2004, men with erectile dysfunction and poor sildenafil response. 6 mg by subcutaneous injection, per active condition with visual stimulation. crossover experiment, no home schedule reported.",
+        "source_ids": [
+          "pmid-14999221"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "ED patients were treated with placebo, 4 or 6 mg PT-141 in a crossover design in the presence of VSS.",
+        "fields": {
+          "phase": "single",
+          "dose": "6 mg",
+          "frequency": "per active condition with visual stimulation",
+          "route": "subcutaneous injection",
+          "duration": "crossover experiment, no home schedule reported",
+          "population": "Rosen 2004, men with erectile dysfunction and poor sildenafil response"
+        }
+      },
+      {
+        "value": "Diamond 2005, 19 men with erectile dysfunction reporting response to Viagra or Levitra. 7.5 mg by intranasal spray, per combined test session with 25 mg oral sildenafil. 6 hours of observation after dosing.",
+        "source_ids": [
+          "pmid-15833522"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "were given 25 mg sildenafil and 7.5 mg intranasal PT-141",
+        "fields": {
+          "phase": "single",
+          "dose": "7.5 mg",
+          "frequency": "per combined test session with 25 mg oral sildenafil",
+          "route": "intranasal spray",
+          "duration": "6 hours of observation after dosing",
+          "population": "Diamond 2005, 19 men with erectile dysfunction reporting response to Viagra or Levitra"
+        }
+      },
+      {
+        "value": "Diamond 2006, 18 premenopausal women with female sexual arousal disorder. 20 mg by intranasal spray, once in the active session. two clinic visits with placebo at the other visit.",
+        "source_ids": [
+          "pmid-16839319"
+        ],
+        "evidence_label": "human-clinical-trial",
+        "drafting": "extractive",
+        "source_excerpt": "a single intranasal dose of 20 mg bremelanotide or matching placebo",
+        "fields": {
+          "phase": "single",
+          "dose": "20 mg",
+          "frequency": "once in the active session",
+          "route": "intranasal spray",
+          "duration": "two clinic visits with placebo at the other visit",
+          "population": "Diamond 2006, 18 premenopausal women with female sexual arousal disorder"
+        }
       }
     ]
   },
@@ -906,8 +1167,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports weight-normalized doses for Bremelanotide.",
-    "No study in this record's ledger reports exclusion criteria for Bremelanotide."
+    "How long does an individual dose improve desire?",
+    "How do benefits and risks compare with placebo beyond 24 weeks?",
+    "Which data verify the contents, delivery and storage limits of a specific spray or mixed vial?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -915,28 +1177,205 @@
   },
   "faq": [
     {
-      "question": "Has Bremelanotide been tested in humans?",
-      "answer": "Yes. Europe PMC indexes 9 clinical trials and 14 randomized controlled trials naming Bremelanotide or a listed alias in the title or abstract. The evidence table above lists the ones in this record's ledger with their design and sample size; check the study name, since an alias can refer to a different formulation of the same molecule."
+      "question": "How many syringe units are in a Vyleesi dose?",
+      "answer": "Vyleesi has no syringe-unit setting. Its single-use pen delivers 1.75 mg in 0.3 mL. The <a href=\"#calculator\">general calculator</a> uses a fictional vial for practice. See the <a href=\"#reconstitution\">pen checks</a> for the actual device. {{cite:vyleesi}}{{cite:pen-ifu}}"
     },
     {
-      "question": "What kind of evidence exists for Bremelanotide?",
-      "answer": "The strongest tier is approved label: an approved medicine with a regulator-reviewed label. Every claim on this page carries its own tier, because a compound with one human trial and forty animal studies is described by both facts, not the better one."
+      "question": "Why do some sources mention 12 doses a month?",
+      "answer": "The current label advises against more than eight doses in a month. Twelve was the trial ceiling. The median was 10 injections across all 24 weeks. See the <a href=\"#dosage\">current dose limits</a>. {{cite:vyleesi}}"
     },
     {
-      "question": "Is Bremelanotide an approved medicine?",
-      "answer": "ChEMBL records CHEMBL4297533 at maximum clinical phase 4, first approved 2019. Approval status differs by jurisdiction and is pending human review on this record."
+      "question": "Is there a lower starting dose based on body weight?",
+      "answer": "No. The U.S. Vyleesi label gives one fixed dose and no weight-based ladder. The lower amounts in the <a href=\"#dosage\">phase 2 trial</a> belonged to separate study groups. {{cite:vyleesi}}{{cite:pmid-27181790}}"
     },
     {
-      "question": "Which species has Bremelanotide been studied in?",
-      "answer": "Studies in this record's ledger report work in: Dogs, Humans, Swine. Findings in one species do not transfer to another, and weight-normalized doses in particular do not scale linearly between them."
+      "question": "Can an uncapped Vyleesi pen go back in the fridge?",
+      "answer": "No. Removing the cap activates the pen. The instructions specify immediate use or disposal. See <a href=\"#storage\">storage by product and state</a>. {{cite:pen-ifu}}"
+    },
+    {
+      "question": "Does a second click mean the injection is complete?",
+      "answer": "No. The instructions specify holding the pen in place for about five seconds after the second click. The window should then look purple with a little gray still visible. See <a href=\"#troubleshooting\">what to do if delivery is uncertain</a>. {{cite:pen-ifu}}"
     }
   ],
   "sources": [
     {
+      "id": "vyleesi",
+      "title": "FDA · Vyleesi U.S. prescribing information, revised October 2026. Sections 1–8, 12, 14 and 16, Tables 1–4",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/210557s005lbl.pdf",
+      "published": "2026-10-22",
+      "kind": "regulatory"
+    },
+    {
+      "id": "pen-ifu",
+      "title": "DailyMed · Vyleesi Instructions for Use, supplies, storage and steps 1–6, figures A–F. Listing updated November 5, 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1d0c1b5-2f39-4bad-a6a4-0066e3ad5dcf",
+      "published": "2026-11-05",
+      "kind": "regulatory"
+    },
+    {
+      "id": "pmid-31599840",
+      "title": "Bremelanotide for the Treatment of Hypoactive Sexual Desire Disorder: Two Randomized Phase 3 Trials.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6819021/",
+      "published": "2019-11-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "poison-help",
+      "title": "National Capital Poison Center · When to call Poison Control or 911 (checked December 24, 2026)",
+      "url": "https://www.poison.org/need-immediate-assistance",
+      "published": "2026-12-24",
+      "kind": "other",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "fda-pt141",
+      "title": "FDA · Warning letter to NuScience Peptides LLC identifying its PT-141 product as an unapproved new drug",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nuscience-peptides-llc-733652-08242026",
+      "published": "2026-08-24",
+      "kind": "regulatory"
+    },
+    {
+      "id": "pmid-15833522",
+      "title": "Co-administration of low doses of intranasal PT-141, a melanocortin receptor agonist, and sildenafil to men with erectile dysfunction results in an enhanced erectile response.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15833522/",
+      "published": "2005-04-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-14999221",
+      "title": "Evaluation of the safety, pharmacokinetics and pharmacodynamic effects of subcutaneously administered PT-141, a melanocortin receptor agonist, in healthy male subjects and in patients with an inadequate response to Viagra.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14999221/",
+      "published": "2004-04-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-16839319",
+      "title": "Diamond et al. · Intranasal bremelanotide in premenopausal women with female sexual arousal disorder. July 2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16839319/",
+      "published": "2006-07-01",
+      "kind": "peer-reviewed",
+      "date_precision": "month"
+    },
+    {
+      "id": "report-vial",
+      "title": "Community self-report · One injection from a reconstituted PT-141 vial, flushing and allergy medicine",
+      "url": "https://www.reddit.com/r/pt141info/comments/1mwcbgm/pt_141_experience/",
+      "published": "2025-08-21",
+      "kind": "community"
+    },
+    {
+      "id": "report-nasal",
+      "title": "Community self-report · First experience with a PT-141 nasal spray and an estimated amount",
+      "url": "https://www.reddit.com/r/pt141info/comments/1jxqlwm/interesting_experience_with_pt_141_nasal_spray/",
+      "published": "2025-04-12",
+      "kind": "community"
+    },
+    {
+      "id": "addyi",
+      "title": "FDA · Addyi U.S. prescribing information, revised December 2026. Boxed warning and sections 1–5 (checked December 24, 2026)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/022526s014lbl.pdf",
+      "published": "2026-12-24",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "viagra",
+      "title": "DailyMed · Viagra tablets, U.S. prescribing information, sections 1, 2, 4 and 5. Listing updated December 23, 2019",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8d046c9-d9e9-4660-8ff1-a6c23b16eb3f",
+      "published": "2019-12-23",
+      "kind": "regulatory"
+    },
+    {
+      "id": "nct02333071",
+      "title": "ClinicalTrials.gov · RECONNECT 301 (NCT02333071), treatment arms, extension and eligibility",
+      "url": "https://clinicaltrials.gov/study/NCT02333071",
+      "published": "2021-04-09",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "nct02338960",
+      "title": "ClinicalTrials.gov · RECONNECT 302 (NCT02338960), treatment arms, extension and eligibility",
+      "url": "https://clinicaltrials.gov/study/NCT02338960",
+      "published": "2021-01-28",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "pmid-31599847",
+      "title": "Long-Term Safety and Efficacy of Bremelanotide for Hypoactive Sexual Desire Disorder.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6819023/",
+      "published": "2019-11-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-27181790",
+      "title": "Bremelanotide for female sexual dysfunctions in premenopausal women: a randomized, placebo-controlled dose-finding trial.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5384512/",
+      "published": "2016-05-16",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-14963471",
+      "title": "Double-blind, placebo-controlled evaluation of the safety, pharmacokinetic properties and pharmacodynamic effects of intranasal PT-141, a melanocortin receptor agonist, in healthy males and patients with mild-to-moderate erectile dysfunction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14963471/",
+      "published": "2004-02-01",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-28189361",
+      "title": "Phase I Randomized Placebo-controlled, Double-blind Study of the Safety and Tolerability of Bremelanotide Coadministered With Ethanol in Healthy Male and Female Participants.",
+      "url": "https://europepmc.org/article/MED/28189361",
+      "published": "2017-02-09",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "water-usp",
+      "title": "DailyMed · Bacteriostatic Water for Injection, USP. Indications and Precautions. Listing updated May 22, 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=87d6e9dc-fe3b-4593-ac9a-d7493d1959c7",
+      "published": "2026-05-22",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-compound",
+      "title": "FDA · Compounding and approval status (checked December 24, 2026)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
+      "published": "2026-12-24",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "fda-q7",
+      "title": "FDA · Q7, active ingredient certificates of analysis, sections 11.40–11.43",
+      "url": "https://www.fda.gov/files/drugs/published/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf#page=35",
+      "published": "2016-09-30",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-q6a",
+      "title": "FDA · Q6A, finished drug tests, sections 3.2.2 and 3.3.2.3(c–d)",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q6a-specifications-test-procedures-and-acceptance-criteria-new-drug-substances-and-new-drug-products",
+      "published": "2000-12-29",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-stability",
+      "title": "FDA · Expiration dating and stability testing of human drug products, Inspection Guide 41, section C on reconstitution (checked December 24, 2026)",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/expiration-dating-and-stability-testing-human-drug-products",
+      "published": "2026-12-24",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
       "id": "pmid-42485063",
       "title": "Comprehensive characterization of bremelanotide acetate and its degradants by LC-HRMS/MS and predicting epimerization through computational modelling.",
-      "url": "https://europepmc.org/article/MED/42485063",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42485063/",
       "published": "2026-08-20",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-40513668",
+      "title": "A biodegradable suction patch for sustainable transbuccal peptide delivery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40513668/",
+      "published": "2025-06-11",
       "kind": "peer-reviewed"
     },
     {
@@ -944,13 +1383,6 @@
       "title": "Goldilocks-Inspired Design of Mid-Size Macrocycles for Selective Targeting of Human Melanocortin Receptors.",
       "url": "https://europepmc.org/article/MED/42340853",
       "published": "2026-08-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-40513668",
-      "title": "A biodegradable suction patch for sustainable transbuccal peptide delivery.",
-      "url": "https://europepmc.org/article/MED/40513668",
-      "published": "2025-06-11",
       "kind": "peer-reviewed"
     },
     {
@@ -1024,20 +1456,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-31599840",
-      "title": "Bremelanotide for the Treatment of Hypoactive Sexual Desire Disorder: Two Randomized Phase 3 Trials.",
-      "url": "https://europepmc.org/article/MED/31599840",
-      "published": "2019-11-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-31599847",
-      "title": "Long-Term Safety and Efficacy of Bremelanotide for Hypoactive Sexual Desire Disorder.",
-      "url": "https://europepmc.org/article/MED/31599847",
-      "published": "2019-11-01",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-31429064",
       "title": "Bremelanotide: First Approval.",
       "url": "https://europepmc.org/article/MED/31429064",
@@ -1056,20 +1474,6 @@
       "title": "Usefulness of ambulatory blood pressure monitoring to assess the melanocortin receptor agonist bremelanotide.",
       "url": "https://europepmc.org/article/MED/27977473",
       "published": "2017-04-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-28189361",
-      "title": "Phase I Randomized Placebo-controlled, Double-blind Study of the Safety and Tolerability of Bremelanotide Coadministered With Ethanol in Healthy Male and Female Participants.",
-      "url": "https://europepmc.org/article/MED/28189361",
-      "published": "2017-02-09",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-27181790",
-      "title": "Bremelanotide for female sexual dysfunctions in premenopausal women: a randomized, placebo-controlled dose-finding trial.",
-      "url": "https://europepmc.org/article/MED/27181790",
-      "published": "2016-05-16",
       "kind": "peer-reviewed"
     },
     {
@@ -1094,27 +1498,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-15833522",
-      "title": "Co-administration of low doses of intranasal PT-141, a melanocortin receptor agonist, and sildenafil to men with erectile dysfunction results in an enhanced erectile response.",
-      "url": "https://europepmc.org/article/MED/15833522",
-      "published": "2005-04-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-14999221",
-      "title": "Evaluation of the safety, pharmacokinetics and pharmacodynamic effects of subcutaneously administered PT-141, a melanocortin receptor agonist, in healthy male subjects and in patients with an inadequate response to Viagra.",
-      "url": "https://europepmc.org/article/MED/14999221",
-      "published": "2004-04-01",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-14963471",
-      "title": "Double-blind, placebo-controlled evaluation of the safety, pharmacokinetic properties and pharmacodynamic effects of intranasal PT-141, a melanocortin receptor agonist, in healthy males and patients with mild-to-moderate erectile dysfunction.",
-      "url": "https://europepmc.org/article/MED/14963471",
-      "published": "2004-02-01",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-12851303",
       "title": "PT-141: a melanocortin agonist for the treatment of sexual dysfunction.",
       "url": "https://europepmc.org/article/MED/12851303",
@@ -1123,7 +1506,7 @@
     }
   ],
   "related": [],
-  "uniqueness_pct": 76.6,
+  "uniqueness_pct": 94.0,
   "review": {
     "author": "",
     "reviewer": "",
@@ -1166,6 +1549,174 @@
     {
       "date": "2026-11-12",
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
+    },
+    {
+      "date": "2026-12-24",
+      "change": "Rebuilt the PT-141 guide around the October 2026 Vyleesi label and illustrated device instructions. Corrected the RECONNECT enrollment count and the nasal PT-141 amount in the sildenafil study. Separated the approved limits, research doses and two personal reports. Added placebo comparisons, a blank conversion tool, storage by product and a comparison with Addyi and Viagra. Editorial review pending for revision 2026-12-24.1."
+    }
+  ],
+  "guide_revision": "2026-12-24.1",
+  "guide_version": 2,
+  "evidence_assessment": {
+    "availability": "U.S. label and randomized trials",
+    "strength": "Indication-specific",
+    "efficacy_label": "Desire and distress scores improved versus placebo",
+    "efficacy_summary": "Two trials in premenopausal women with acquired, generalized HSDD found no significant difference in the change in satisfying sexual event counts.",
+    "limitations": [
+      "How long does an individual dose improve desire?",
+      "How do benefits and risks compare with placebo beyond 24 weeks?",
+      "Which data verify the contents, delivery and storage limits of a specific spray or mixed vial?"
+    ]
+  },
+  "dose_chart": {
+    "title": "Vyleesi (bremelanotide) · one prefilled pen",
+    "caption": "One fixed dose in 0.3 mL. The label has no dose increases."
+  },
+  "guide": [
+    {
+      "id": "quick-answer",
+      "heading": "Quick Answer",
+      "lede": "PT-141 is bremelanotide, the peptide in Vyleesi. The FDA approved this prescription injection for premenopausal women with acquired, generalized <abbr title=\"hypoactive sexual desire disorder\">HSDD</abbr> (hypoactive sexual desire disorder). {{cite:vyleesi}}",
+      "html": "<dl class=\"quick-facts\"><div><dt>Does it work?</dt> <dd>In two trials, women reported more desire and less distress than with placebo. The groups had similar changes in the number of satisfying sexual events. {{cite:vyleesi}}</dd></div><div><dt>How often?</dt> <dd>The label calls for one 1.75 mg pen as needed, at least 45 minutes before sex. It limits dosing to once per 24 hours and advises against more than eight doses a month. {{cite:vyleesi}}</dd></div><div><dt>What are the main risks?</dt> <dd>Nausea affected 40% on Vyleesi versus 1.3% on placebo. Uncontrolled high blood pressure or known cardiovascular disease rules out Vyleesi. {{cite:vyleesi}}</dd></div><div><dt>Have a vial?</dt> <dd>Vyleesi comes ready to inject. Leave unknown powder sealed and check the <a href=\"#reconstitution\">product guide</a>. {{cite:pen-ifu}}{{cite:fda-pt141}}</dd></div></dl>",
+      "legacy_anchors": [
+        "glance",
+        "what",
+        "card",
+        "reference-card"
+      ]
+    },
+    {
+      "id": "safety",
+      "heading": "Side Effects & Safety",
+      "lede": "<b>Nausea was the most common side effect.</b> Vyleesi also briefly raises blood pressure and slows the pulse. The label rules it out with uncontrolled hypertension or known cardiovascular disease. {{cite:vyleesi}}",
+      "html": "<table class=\"numeric-table\"><caption>Vyleesi injections in premenopausal women with HSDD · two pooled 24-week trials, FDA section 6.1 and Table 1 {{cite:vyleesi}}</caption><thead><tr><th scope=\"col\">Reaction or outcome</th><th scope=\"col\">Vyleesi (627 women)</th><th scope=\"col\">Placebo (620 women)</th></tr></thead><tbody><tr><th scope=\"row\">Nausea</th><td>40.0%</td><td>1.3%</td></tr><tr><th scope=\"row\">Flushing</th><td>20.3%</td><td>0.3%</td></tr><tr><th scope=\"row\">Injection site reaction</th><td>13.2%</td><td>8.4%</td></tr><tr><th scope=\"row\">Headache</th><td>11.3%</td><td>1.9%</td></tr><tr><th scope=\"row\">Vomiting</th><td>4.8%</td><td>0.2%</td></tr><tr><th scope=\"row\">Serious reaction</th><td>1.1%</td><td>0.5%</td></tr><tr><th scope=\"row\">Stopped because of a reaction</th><td>18%</td><td>2%</td></tr></tbody></table><p><b>Nausea</b> often began within an hour and lasted about two hours. It was most common after the first dose. Nausea alone led 8% on Vyleesi to stop, compared with none on placebo. {{cite:vyleesi}}</p><p>In a separate study of 228 healthy women, oral ondansetron 30 minutes before a single injection failed to prevent nausea better than placebo. The label advises against this pretreatment. The study did not test treatment after nausea began. {{cite:vyleesi}}</p><h3 id=\"exposure\">When to get help</h3><ul class=\"checklist\"><li><b>Collapse, a seizure, trouble breathing or inability to wake.</b> Call 911 in the U.S. or the local emergency number immediately. {{cite:poison-help}}</li><li><b>Extra dose or exposure to an unknown product.</b> Call U.S. Poison Control at 1-800-222-1222 right away, even without symptoms. Elsewhere, contact the local poison center. Keep the packaging, amount and time handy. {{cite:poison-help}}</li><li><b>Severe or persistent nausea, or new dark patches.</b> Contact the prescriber. Skin on the face or breasts and the gums can darken. People with darker skin are at greater risk. The patches may persist after treatment stops. {{cite:vyleesi}}</li></ul><h3 id=\"interactions-stacking\">Interactions &amp; Stacking</h3><p>Vyleesi can slow stomach emptying, so some pills may act later or less reliably. Ask the pharmacist to check the medication list before treatment. {{cite:vyleesi}}</p><ul class=\"checklist\"><li><strong>Oral naltrexone.</strong> The label advises avoiding Vyleesi with oral naltrexone for alcohol or opioid addiction. Lower naltrexone exposure could cause treatment failure. {{cite:vyleesi}}</li><li><strong>Antibiotics and pain relief.</strong> The label also advises avoiding Vyleesi with oral drugs that need a minimum blood level to work, including some antibiotics. Report delayed pain relief from medicines such as indomethacin. {{cite:vyleesi}}</li><li><strong>Alcohol.</strong> A study in 24 healthy adults used nasal bremelanotide. Headache was more common with the combination than with the spray alone. This study cannot establish a safe drinking interval for the pen. {{cite:vyleesi}}{{cite:pmid-28189361}}</li><li><strong>Sildenafil, tadalafil and Melanotan II.</strong> One <a href=\"#nasal-study\">nasal study with sildenafil</a> measured erections in men. It cannot establish safe use of the pen with sildenafil. The studies reviewed here give no validated pairing with tadalafil or <a href=\"/compounds/melanotan-ii\">Melanotan II</a>. {{cite:pmid-15833522}}{{cite:vyleesi}}</li></ul>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions"
+      ]
+    },
+    {
+      "id": "approval",
+      "heading": "Approval & Product Quality",
+      "lede": "As of <time datetime=\"2026-12-24\">December 24, 2026</time>, the U.S. approval covers the <b>Vyleesi single-dose pen</b>. It does not extend to PT-141 research powder or nasal sprays. {{cite:vyleesi}}{{cite:fda-pt141}}",
+      "html": "<h3>Can a pharmacy compound it?</h3><p>Some patients have a medical need an approved product cannot meet. U.S. compounding rules depend on the situation. The FDA does not approve compounded drugs or check them for safety, effectiveness and quality before marketing. Ask the dispensing pharmacist to verify the exact formula, route and instructions. {{cite:fda-compound}}</p><p>In August 2026 the FDA identified the PT-141 sold by NuScience Peptides as an unapproved new drug. A research label alone cannot establish that a product is suitable for injection. {{cite:fda-pt141}}</p><h3 id=\"purity-coa\">Purity, Gray-Market Products &amp; COAs</h3><p>A <a href=\"/glossary#certificate-of-analysis\">certificate of analysis</a> (COA) covers the tested sample and the methods listed. <b>A purity percentage alone cannot verify a vial.</b> {{cite:fda-q7}}{{cite:fda-q6a}}</p><table class=\"case-table\"><caption>What to look for on a PT-141 laboratory report</caption><thead><tr><th scope=\"col\">Check</th><th scope=\"col\">What the result can establish</th></tr></thead><tbody><tr><th scope=\"row\">Batch match</th><td>Match the product, manufacturer and lot to the dated report. A generic report cannot identify this batch. {{cite:fda-q7}}</td></tr><tr><th scope=\"row\">Identity, amount and purity</th><td>These tests answer different questions. Which substance was found? How much was present? Which impurities did the method detect? {{cite:fda-q6a}}</td></tr><tr><th scope=\"row\">Sterility and endotoxins</th><td>Look for separate results on the finished injectable. An ingredient report cannot establish either result for a filled vial. {{cite:fda-q7}}{{cite:fda-q6a}}</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "lede": "In both RECONNECT trials, premenopausal women with HSDD on Vyleesi reported modest gains in desire and less distress compared with placebo. <b>More desire did not translate into significantly more satisfying sexual events.</b> {{cite:vyleesi}}{{cite:pmid-31599840}}",
+      "html": "<table class=\"numeric-table\"><caption>RECONNECT · premenopausal women with acquired, generalized HSDD. Mean change from baseline to last blinded visit, modified intent-to-treat analysis, FDA Tables 2–4 {{cite:vyleesi}}</caption><thead><tr><th scope=\"col\">Study and outcome</th><th scope=\"col\">Vyleesi 1.75 mg</th><th scope=\"col\">Placebo</th></tr></thead><tbody><tr><th scope=\"row\">301 · desire score</th><td>+0.5</td><td>+0.2</td></tr><tr><th scope=\"row\">301 · distress score</th><td>−0.7</td><td>−0.4</td></tr><tr><th scope=\"row\">301 · satisfying events</th><td>0.0</td><td>−0.1</td></tr><tr><th scope=\"row\">302 · desire score</th><td>+0.6</td><td>+0.2</td></tr><tr><th scope=\"row\">302 · distress score</th><td>−0.7</td><td>−0.4</td></tr><tr><th scope=\"row\">302 · satisfying events</th><td>0.0</td><td>0.0</td></tr></tbody></table><p>A higher desire score (1.2 to 6) and a lower distress score (0 to 4) mean improvement. Both score differences favored Vyleesi in each trial. The difference in satisfying event counts, a secondary outcome, was statistically inconclusive in both. {{cite:vyleesi}}</p><h3>Did everyone finish 24 weeks?</h3><p>No. Researchers randomized 1,267 women. Of these, 1,247 contributed safety data and 1,202 entered the main efficacy analysis. Each row includes only those with the measurements needed to calculate change. {{cite:pmid-31599840}}{{cite:vyleesi}}</p><p><b>The last visit could come early.</b> In the efficacy group, 40% on Vyleesi and 13% on placebo stopped treatment early in Study 301. In Study 302 the figures were 39% and 25%. These counts include all reasons for stopping. {{cite:vyleesi}}</p><h3 id=\"research-gaps\">What we still don’t know</h3><ul class=\"checklist\"><li>How long an individual dose improves desire remains unknown. {{cite:vyleesi}}</li><li>The 52-week extension included 684 women and had no placebo group. It cannot show how much benefit persisted beyond 24 weeks compared with placebo. {{cite:vyleesi}}{{cite:pmid-31599847}}</li><li>Earlier <a href=\"#nasal-study\">studies in men</a> measured erectile response. They cannot establish treatment for low desire in men, or a reliable dose from an unfamiliar spray. {{cite:pmid-14999221}}{{cite:pmid-14963471}}</li></ul>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "evidence",
+        "evmix-note",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution Calculator",
+      "lede": "<b>Vyleesi comes prefilled and needs no calculator.</b> This general tool converts known amounts into concentration, volume and syringe markings. It cannot choose a dose or a mixing volume. {{cite:pen-ifu}}",
+      "html": "<p>Try the <a href=\"#calculator-example\">fictional vial example</a> for practice. For questions about a specific package, see <a href=\"#reconstitution\">which format you have</a>. For a change between mg and mcg alone, see the <a href=\"/tools/unit-converter\">unit converter</a>.</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "lede": "The U.S. dose applies only to the prescribed Vyleesi pen for premenopausal women with acquired, generalized HSDD. The pen delivers a single fixed dose as needed. There is no gradual increase. {{cite:vyleesi}}",
+      "html": "<table class=\"case-table\"><caption>U.S. Vyleesi pen for acquired, generalized HSDD before menopause · label sections 2.1–2.2 and 3 {{cite:vyleesi}}</caption><thead><tr><th scope=\"col\">When</th><th scope=\"col\">What the label says</th></tr></thead><tbody><tr><th scope=\"row\">Before sex</th><td>The 1.75 mg dose comes in 0.3 mL for injection under the skin of the abdomen or thigh at least 45 minutes beforehand. This timing does not guarantee an effect at 45 minutes.</td></tr><tr><th scope=\"row\">Within 24 hours</th><td>No more than one dose, even if plans change or there is no apparent effect. Closely spaced doses may raise blood pressure further.</td></tr><tr><th scope=\"row\">In one month</th><td>More than eight doses are discouraged. More frequent dosing increases the risk of skin darkening and time with raised blood pressure.</td></tr><tr><th scope=\"row\">After 8 weeks</th><td>The label calls for stopping if symptoms have not improved. Review the response with the prescriber.</td></tr></tbody></table><h3>Why do trial reports mention 12 doses a month?</h3><p><b>Twelve was the trial ceiling.</b> RECONNECT assigned 635 women to 1.75 mg under the skin as needed and 632 to placebo. The protocol allowed one dose per 24 hours and up to 12 per month. {{cite:vyleesi}}{{cite:nct02333071}}{{cite:nct02338960}}</p><p><b>Actual use was lower.</b> The median was 10 Vyleesi injections over the entire 24 weeks. Most participants used two or three per month. The current label advises against more than eight per month. {{cite:vyleesi}}</p><h3>Doses studied in humans</h3><p>The following studies used different products and populations. <b>Vyleesi has no FDA-approved dose for men.</b> These studies give no home dosing schedule for men or instructions for a retail spray. {{cite:vyleesi}}</p><table class=\"case-table\"><caption>PT-141 by injection · research doses, separate from the current Vyleesi label</caption><thead><tr><th scope=\"col\">Study group</th><th scope=\"col\">Dose and schedule studied</th></tr></thead><tbody><tr><th scope=\"row\">Phase 2b · premenopausal women with low desire or arousal disorder</th><td>Researchers assigned 0.75, 1.25 or 1.75 mg under the skin as needed, or placebo, for 12 weeks. Each group had a fixed dose. {{cite:pmid-27181790}}</td></tr><tr><th scope=\"row\">RECONNECT extension · premenopausal women with HSDD</th><td>Women could continue or switch from placebo to 1.75 mg under the skin as needed for up to 52 weeks. The median was 12 injections over the extension. {{cite:nct02333071}}{{cite:nct02338960}}{{cite:vyleesi}}</td></tr><tr><th scope=\"row\">Rosen · men with poor response to sildenafil</th><td>Men received 4 mg, 6 mg or placebo under the skin in separate test sessions. Both drug doses increased measured erectile response during visual stimulation. {{cite:pmid-14999221}}</td></tr></tbody></table><h3 id=\"nasal-study\">What did the nasal spray trials test?</h3><table class=\"case-table\"><caption>Intranasal PT-141 · separate crossover studies with placebo comparisons</caption><thead><tr><th scope=\"col\">Study group</th><th scope=\"col\">What happened in the clinic</th></tr></thead><tbody><tr><th scope=\"row\">19 men with erectile dysfunction who reported responding to Viagra or Levitra</th><td>The combination of 7.5 mg nasal PT-141 and 25 mg oral sildenafil produced a greater erectile response than sildenafil alone. Researchers monitored erections over six hours. {{cite:pmid-15833522}}</td></tr><tr><th scope=\"row\">18 premenopausal women with arousal disorder</th><td>Researchers assigned a single 20 mg nasal dose at one visit and placebo at the other. More women reported moderate or high desire after bremelanotide. {{cite:pmid-16839319}}</td></tr></tbody></table><aside class=\"next-step\" aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p><strong>These unverified accounts cannot establish a safe or effective dose.</strong> Each describes one occasion. Neither confirms the product’s strength. No label or study reviewed here verifies the contents of these products. {{cite:vyleesi}}{{cite:pmid-15833522}}</p><table class=\"comparison-table\"><caption>Personal accounts of PT-141 from a vial or spray · amounts as described by each author</caption><thead><tr><th scope=\"col\">Report and route</th><th scope=\"col\">Reported amount and timing</th><th scope=\"col\">Context and original post</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · injection</th><td>A man aged 48 described drawing 500 mcg from a mixed vial and injecting at 8:30 p.m.</td><td>He reported flushing within minutes and took an unnamed allergy pill. Injection depth and pill timing were unclear. August 21, 2025. {{cite:report-vial}}</td></tr><tr><th scope=\"row\">Community self-report · nasal spray</th><td>On first use, the author reported three sprays in each nostril and estimated 1.25 mg in total.</td><td>They reported flushing within 10 minutes. Spray volume, exact time and other medicines were unspecified. April 12, 2025. {{cite:report-nasal}}</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "protocol",
+        "dosage-chart",
+        "doses",
+        "weight",
+        "reported-use",
+        "escalation"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "lede": "<b>The Vyleesi pen comes filled with liquid.</b> It needs no mixing, separate syringe or dose conversion. A research vial or spray requires its own verified instructions. {{cite:vyleesi}}{{cite:pen-ifu}}",
+      "html": "<table class=\"case-table\"><caption>Which PT-141 product do you have?</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">What to do now</th></tr></thead><tbody><tr><th scope=\"row\">Vyleesi pen</th><td>Check the name, strength and printed expiry. A healthcare professional should demonstrate the device before first use. {{cite:pen-ifu}}</td></tr><tr><th scope=\"row\">Unopened research powder</th><td>Leave it sealed and unused. Keep the packaging and ask a pharmacist about identification or disposal. {{cite:fda-pt141}}</td></tr><tr><th scope=\"row\">An already mixed vial</th><td>Set it aside. Record the liquid, amount and time added. Ask a pharmacist about disposal. For possible exposure, <a href=\"#exposure\">get help right away</a>. {{cite:fda-stability}}{{cite:poison-help}}</td></tr><tr><th scope=\"row\">A nasal spray or trial kit</th><td>Check the exact kit with the pharmacist or study team. Neither Vyleesi instructions nor published nasal doses establish how to prime, clean or measure a different device. {{cite:pen-ifu}}{{cite:pmid-16839319}}</td></tr></tbody></table><h3>How much bacteriostatic water does PT-141 need?</h3><p><b>Vyleesi needs none.</b> The reviewed sources establish no water volume for PT-141 research powder. The <a href=\"/glossary#bacteriostatic-water\">bacteriostatic water</a> label defers to the drug manufacturer for the choice of liquid and volume. A vial’s mass cannot answer either question. {{cite:water-usp}}{{cite:vyleesi}}</p><h3>How does the Vyleesi pen signal a complete injection?</h3><p>The illustrated instructions list one prescribed pen, an alcohol wipe, cotton or gauze, an adhesive bandage and a sharps container. The following checks summarize steps 1–6 for trained users. {{cite:pen-ifu}}</p><ol class=\"checklist\"><li><strong>Inspect the pen.</strong> Check the expiry and the clear cap. The cap must fit tightly and be intact. A new window shows half gray tip and half clear liquid. Reject a purple window, particles, cloudy liquid or discoloration. {{cite:pen-ifu}}</li><li><strong>Check the site.</strong> The instructions specify handwashing and a different site each time on the abdomen or front of the thigh. Avoid the two inches around the navel and sore, bruised, red, hard or scarred skin. The alcohol-cleaned site air-dries before injection. {{cite:pen-ifu}}</li><li><strong>Check the cap.</strong> Removing it activates the pen. The instructions call for immediate use or disposal, with no recapping. The purple tip sits flat on the clean skin with the window visible. {{cite:pen-ifu}}</li><li><strong>Listen for two clicks.</strong> The first signals the start. The second follows about two seconds later. The device instructions specify firm pressure for about <b>five more seconds after the second click</b>. {{cite:pen-ifu}}</li><li><strong>Look at the window.</strong> Purple with a small part of the gray tip visible signals completion. The pen lifts straight off. If the window looks wrong, see <a href=\"#troubleshooting\">uncertain delivery</a>. {{cite:pen-ifu}}</li><li><strong>Dispose of the pen.</strong> The used device goes straight into a sharps container. If there is bleeding, the instructions call for light pressure with cotton or gauze without rubbing. {{cite:pen-ifu}}</li></ol>",
+      "legacy_anchors": [
+        "routes",
+        "method",
+        "method-recon",
+        "method-equipment"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage & Handling",
+      "lede": "The Vyleesi pen requires storage <b>at or below 25°C (77°F)</b>, away from light and without freezing. The label does not require refrigeration. Removing the cap activates the pen. {{cite:vyleesi}}{{cite:pen-ifu}}",
+      "html": "<table class=\"comparison-table\"><caption>Storage and discard limits for Vyleesi and other PT-141 formats</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and time limit</th><th scope=\"col\">Next step</th></tr></thead><tbody><tr><th scope=\"row\">Capped Vyleesi pen</th><td>At or below 25°C (77°F), protected from light. Never freeze. The printed EXP date applies.</td><td>Check the date, window and intact cap before use. {{cite:vyleesi}}{{cite:pen-ifu}}</td></tr><tr><th scope=\"row\">Pen arrived hot or froze</th><td>No verified grace period above 25°C (77°F) or after freezing in the U.S. label.</td><td>Set it aside. Give the pharmacist or manufacturer the lot number, temperatures and time in transit. {{cite:vyleesi}}{{cite:pen-ifu}}</td></tr><tr><th scope=\"row\">Cap removed</th><td>Removal activates the device. The instructions call for immediate use or disposal.</td><td>No recapping or storage for later. Each used pen goes in a sharps container. {{cite:pen-ifu}}</td></tr><tr><th scope=\"row\">Research powder, unopened</th><td>No verified human-use temperature or expiry for an unidentified vial.</td><td>Keep sealed and unused. Identification and stability data must match the exact product and container. {{cite:fda-pt141}}{{cite:fda-stability}}</td></tr><tr><th scope=\"row\">Vial after mixing</th><td>No verified temperature or discard time from mixing. The diluent’s expiry cannot supply one.</td><td>Set aside. Ask a pharmacist about disposal. Record the liquid and mixing time. {{cite:water-usp}}{{cite:fda-stability}}</td></tr><tr><th scope=\"row\">Nasal spray, sealed or opened</th><td>No verified temperature, unopened expiry or discard interval after first spray for an unknown device.</td><td>Check the dispensed label and device with the pharmacy or study team. {{cite:pmid-16839319}}{{cite:pmid-14963471}}</td></tr><tr><th scope=\"row\">Oral or cheek product</th><td>No verified patient storage or opening limit here. A cheek patch experiment involved dogs.</td><td>Ask for data on the exact finished product and packaging. {{cite:pmid-40513668}}{{cite:fda-stability}}</td></tr></tbody></table><p>Laboratory researchers found that heat and light can break down bremelanotide. Their forced degradation experiment cannot tell a patient how many days a mixed vial will last. {{cite:pmid-42485063}}</p>",
+      "legacy_anchors": []
+    },
+    {
+      "id": "eligibility",
+      "heading": "Indications & Who Should Avoid It",
+      "lede": "Vyleesi treats acquired, generalized HSDD in premenopausal women. Low desire must cause marked distress or difficulty with relationships. {{cite:vyleesi}}",
+      "html": "<h3>What do acquired and generalized mean?</h3><p><b>Acquired</b> means the problem began after a period without low desire. <b>Generalized</b> means the problem occurs across situations, partners and types of stimulation. The indication excludes symptoms explained by a medical or psychiatric condition, relationship problems, a medicine or another substance. {{cite:vyleesi}}</p><h3>Who should avoid Vyleesi?</h3><ul class=\"checklist\"><li><strong>Label contraindications.</strong> Uncontrolled high blood pressure and known cardiovascular disease each rule out Vyleesi. The label also advises against treatment for people at high cardiovascular risk. {{cite:vyleesi}}</li><li><strong>Outside the indication.</strong> Vyleesi lacks a U.S. indication for men, postmenopausal women or sexual performance enhancement. {{cite:vyleesi}}</li><li><strong>Trial exclusions.</strong> RECONNECT required at least six months of HSDD. Researchers excluded pregnancy, nursing and other female sexual disorders, among other criteria. Trial enrollment rules differ from label contraindications. {{cite:vyleesi}}{{cite:pmid-31599840}}</li></ul><h3>Pregnancy and breastfeeding</h3><p>The label advises effective contraception during treatment. It calls for stopping Vyleesi and contacting the prescriber right away if pregnancy is suspected. Animal studies suggest potential fetal harm. Human pregnancy data remain limited. {{cite:vyleesi}}</p><p>After a single dose in 10 lactating women, the estimated relative infant dose was 0.132% of the mother’s weight-adjusted dose. The label describes milk transfer as clinically insignificant. Researchers did not assess infant outcomes, and effects on milk production remain unknown. Discuss feeding plans with the prescriber. {{cite:vyleesi}}</p>",
+      "legacy_anchors": [
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What It Is & How It Works",
+      "lede": "Bremelanotide is a <a href=\"/glossary#melanocortin-receptor-agonist\">melanocortin receptor agonist</a>. It turns on several cell signals. Exactly how it improves low desire remains unknown. {{cite:vyleesi}}",
+      "html": "<p>Two receptors matter most at the prescribed dose. Nerve cells in the central nervous system carry MC4 receptors. Pigment cells carry MC1 receptors, which can increase melanin production. This helps explain the warning about dark patches. {{cite:vyleesi}}</p><p>Desire and erectile response are different outcomes. The <a href=\"#comparisons\">comparison with sildenafil</a> shows which question each medicine addresses. {{cite:vyleesi}}{{cite:viagra}}</p>",
+      "legacy_anchors": []
+    },
+    {
+      "id": "timeline",
+      "heading": "Timeline & Monitoring",
+      "lede": "<b>How long does PT-141 last?</b> The Vyleesi label gives no established duration of benefit. The 45 minutes refer to how far ahead of sex the label schedules the injection. They do not predict when someone will notice a change. {{cite:vyleesi}}",
+      "html": "<table class=\"timeline-table\"><caption>Vyleesi · observations after a subcutaneous dose and follow-up in women with HSDD</caption><thead><tr><th scope=\"col\">Time</th><th scope=\"col\">What was measured</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><th scope=\"row\">About 1 hour</th><td>Median time to peak plasma concentration.</td><td>The blood level cannot predict the start of an effect on desire. {{cite:vyleesi}}</td></tr><tr><th scope=\"row\">2–4 hours</th><td>Blood pressure peaked up to 6 mmHg higher systolic and 3 mmHg higher diastolic.</td><td>Pulse fell by up to 5 beats per minute. Both pulse and pressure usually returned to baseline within 12 hours. {{cite:vyleesi}}</td></tr><tr><th scope=\"row\">About 2.7 hours</th><td>Mean terminal <a href=\"/glossary#half-life\">half-life</a> in plasma.</td><td>This describes the drug’s decline in blood. It cannot determine when to repeat a dose. {{cite:vyleesi}}</td></tr><tr><th scope=\"row\">Week 4</th><td>First assessment of the main RECONNECT outcomes during treatment.</td><td>Changes in desire and distress were detectable by this visit. The questionnaires covered several weeks. {{cite:pmid-31599840}}{{cite:vyleesi}}</td></tr><tr><th scope=\"row\">Week 8</th><td>Label checkpoint for symptom improvement.</td><td>The label calls for stopping if symptoms have not improved. {{cite:vyleesi}}</td></tr><tr><th scope=\"row\">Week 24</th><td>End of the blinded phase for participants who finished.</td><td>The <a href=\"#clinical-evidence\">trial results</a> also include earlier final visits. The optional extension lasted up to 52 more weeks. {{cite:vyleesi}}{{cite:pmid-31599847}}</td></tr></tbody></table><h3>Are blood tests required?</h3><p>The label calls for a cardiovascular risk assessment and blood pressure check before treatment and periodically afterward. It gives no routine blood test schedule or fixed treatment cycle. See <a href=\"/cycles\">how to interpret study durations</a>. {{cite:vyleesi}}</p>",
+      "legacy_anchors": [
+        "timelines",
+        "durations",
+        "biomarkers"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "lede": "A missed opportunity needs no catch-up dose. If a Vyleesi pen may have delivered only part of a dose, contact the prescriber or pharmacist before any further injection. {{cite:vyleesi}}{{cite:pen-ifu}}",
+      "html": "<table class=\"comparison-table\"><caption>Vyleesi and PT-141 problems · immediate steps</caption><thead><tr><th scope=\"col\">What happened</th><th scope=\"col\">Next action</th><th scope=\"col\">What to have ready</th></tr></thead><tbody><tr><th scope=\"row\">Plans changed or a dose was missed</th><td>Vyleesi is taken as needed. There is no daily dose to make up. The one-dose limit still applies for 24 hours.</td><td>Time of the last injection and doses this month. {{cite:vyleesi}}</td></tr><tr><th scope=\"row\">Loose or damaged cap</th><td>Leave the device unused. The U.S. insert directs callers to Cosette at 1-800-922-1038.</td><td>Pen carton, lot and expiry. {{cite:pen-ifu}}</td></tr><tr><th scope=\"row\">Purple window before use</th><td>The pen will not work. Ask the pharmacy about replacement.</td><td>Window color and cap condition. {{cite:pen-ifu}}</td></tr><tr><th scope=\"row\">Uncertain delivery after the clicks</th><td>Do not repeat the dose to compensate. Contact the pharmacist or prescriber about the device.</td><td>Time, number of clicks and window color. {{cite:pen-ifu}}{{cite:vyleesi}}</td></tr><tr><th scope=\"row\">Possible extra dose or wrong product</th><td>Call Poison Control immediately. See <a href=\"#exposure\">emergency signs and phone numbers</a>.</td><td>Product, amount, time and symptoms, if known. {{cite:poison-help}}</td></tr><tr><th scope=\"row\">Warm or frozen delivery</th><td>Set it aside and check the <a href=\"#storage\">temperature limits</a> with the pharmacy.</td><td>Delivery time, temperature history and lot. {{cite:vyleesi}}</td></tr></tbody></table>",
+      "legacy_anchors": []
+    },
+    {
+      "id": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "lede": "Vyleesi is an as-needed injection for low desire before menopause. Addyi is a daily tablet for eligible women under 65, including after menopause. Viagra treats erectile dysfunction. {{cite:vyleesi}}{{cite:addyi}}{{cite:viagra}}",
+      "html": "<h3>Vyleesi vs Addyi vs Viagra</h3><table class=\"comparison-table\"><caption>U.S. prescribing information · indications, routes and selected warnings as of December 24, 2026</caption><thead><tr><th scope=\"col\">Medicine</th><th scope=\"col\">Who and how</th><th scope=\"col\">Key warning</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"#vyleesi\">Vyleesi</a> (bremelanotide)</th><td>Premenopausal women with acquired, generalized HSDD. Injection under the skin as needed.</td><td>Contraindicated with uncontrolled hypertension or known cardiovascular disease. {{cite:vyleesi}}</td></tr><tr><th scope=\"row\"><a href=\"#addyi\">Addyi</a> (flibanserin)</th><td>Women under 65, including after menopause, with acquired, generalized HSDD causing marked distress. A tablet each night at bedtime.</td><td>Alcohol close to dosing can cause severe low blood pressure and fainting. Liver impairment and moderate or strong CYP3A4 inhibitors are contraindications. {{cite:addyi}}</td></tr><tr><th scope=\"row\"><a href=\"#viagra\">Viagra</a> (sildenafil)</th><td>Erectile dysfunction. Oral tablet as needed.</td><td>Nitrates are contraindicated because blood pressure can drop dangerously. {{cite:viagra}}</td></tr></tbody></table><p>Both HSDD labels call for stopping after eight weeks without improvement. These separate studies cannot show which drug works better. For combinations, see <a href=\"#interactions-stacking\">what the sildenafil trial tested</a>. {{cite:vyleesi}}{{cite:addyi}}{{cite:pmid-15833522}}</p>",
+      "legacy_anchors": [
+        "compare",
+        "related"
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "lede": "The package and route matter when interpreting a PT-141 dose. The U.S. instructions below apply to the Vyleesi pen. {{cite:vyleesi}}",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources & Updates",
+      "lede": "We checked the U.S. labels, Vyleesi device instructions, trial records and original community posts on <time datetime=\"2026-12-24\">December 24, 2026</time>. Entries marked as checked show the access date.",
+      "html": "",
+      "legacy_anchors": []
     }
   ]
 }
