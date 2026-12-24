@@ -2,9 +2,9 @@
   "slug": "bremelanotide-pt-141",
   "type": "compound",
   "generated": "2026-12-24",
-  "guide_revision": "2026-12-24.1",
-  "h1": "PT-141 (Bremelanotide) Dosage, Timing & Side Effects",
-  "dek": "Check Vyleesi dosing limits, PT-141 side effects and trial results versus placebo. See what the pen label says about timing, mixing and storage.",
+  "guide_revision": "2026-12-24.2",
+  "h1": "PT-141 Dosage, Timing & Side Effects",
+  "dek": "Check PT-141 (bremelanotide) dosing limits, Vyleesi pen timing and side effects. Compare trial results with placebo and see how to store the pen.",
   "scope": "Refresh of an unsigned U.S. medicine reference for readers comparing Vyleesi with products called PT-141. Informational questions only.",
   "stage0_note": "Live page https://www.dashnaiv.com/compounds/bremelanotide-pt-141 checked 2026-12-24. The November 12 draft had 27 ledger sources and an evidence table. Preserve its links and original citations, replace the inaccurate trial count and distinguish the nasal drug from oral sildenafil.",
   "sources": {
@@ -218,7 +218,7 @@
       "heading": "Dosage Chart & Schedule",
       "reader_task": "Check strength, frequency limits and the stopping rule.",
       "answer_format": "One cited labeled dose, then timing and decision table.",
-      "boundary": "The U.S. dose applies only to the prescribed Vyleesi pen for premenopausal women with acquired, generalized HSDD."
+      "boundary": "The U.S. Vyleesi pen delivers 1.75 mg as needed for premenopausal women with acquired, generalized HSDD."
     },
     {
       "query": "PT-141 dosage for men",
@@ -551,7 +551,7 @@
       "source": "Opened 2026-12-24 · ratings out of ten each. Numeric rank unavailable."
     }
   ],
-  "information_gain": "This guide reconciles three easy-to-confuse RECONNECT numbers in one place. Readers can compare the trial ceiling of 12 injections per month, the median of 10 across 24 weeks and the current U.S. advice against more than eight per month, then check the two trials separately for desire, distress, satisfying events and early withdrawal.",
+  "information_gain": "This guide reconciles three easy-to-confuse RECONNECT numbers in one place. Readers can compare the RECONNECT ceiling of 12 injections per four weeks (described as 12 per month in FDA section 14), the median of 10 across 24 weeks and the current U.S. patient limit of eight per month, then check the two trials separately for desire, distress, satisfying events and early withdrawal.",
   "outline": [
     "quick-answer",
     "safety",
@@ -591,10 +591,14 @@
     "/tools/unit-converter": "Mass conversion",
     "/glossary": "Half-life, receptor and COA definitions",
     "/blog/subcutaneous-injection-sites": "Meaning of a subcutaneous site",
-    "/cycles": "Study duration and follow-up"
+    "/cycles": "Study duration and follow-up",
+    "/compounds/kisspeptin": "Separate HSDD studies of response to sexual cues",
+    "/about#tiers": "How types of evidence differ",
+    "/about#review": "How review works"
   },
   "open_actions": [
     "Obtain an editorial decision on this exact revision before crediting a reviewer.",
+    "Leave the pen instructions marked as awaiting pharmacist review until the protocol has been signed separately.",
     "Before any future standalone calculator release, verify that study amounts never prefill a syringe conversion. The unsigned guide has no separate calculator route."
   ],
   "refresh_research": {
@@ -610,7 +614,7 @@
       "https://pubmed.ncbi.nlm.nih.gov/16839319/"
     ],
     "dose_display": "Single-value card for one approved 1.75 mg pen dose. The clinicaltrials.gov v2 arms for both trials confirm fixed, as-needed assignment over 24 weeks followed by an optional 52-week extension. FDA section 14 distinguishes study permissions from actual use. Earlier parallel arms and crossover encounters are separate experiments, with no published titration weeks for this label. No SVG or weekly ladder.",
-    "verification": "FDA supplement 005, October 22, 2026, sections 1–8, 12, 14 and 16, Tables 1–4. Verify formulation, comparator and evaluable denominators. The 25 mg in PMID 15833522 belongs to oral sildenafil. Keep scores and events separate. Check current Addyi label supplement 014 for postmenopause.",
+    "verification": "FDA supplement 005, October 22, 2026, sections 1–8, 12, 14 and 16, Tables 1–4. Verify formulation, comparator and evaluable denominators. The 25 mg in PMID 15833522 belongs to oral sildenafil. Keep scores and events separate. Check current Addyi label supplement 014 for postmenopause. The FDA patient leaflet caps use at eight doses a month. Section 2.1 advises against exceeding eight per month. The device summary and six practical protocol rows follow the DailyMed Instructions for Use, steps 1–6. The phase 2b design began with two clinic doses about a week apart before 12 weeks at home. RECONNECT Methods specifies a four-week period for the 12-dose cap. The FDA trial summary uses a month. Neither sets the current pen limit.",
     "metadata": "Search-result and competitor pages inform wording and format only. The benchmark count of 6,028 is an approximate HTML text count including navigation."
   },
   "storage_research": {
