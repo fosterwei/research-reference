@@ -217,6 +217,16 @@ if (fs.existsSync(CALC_DIR)) {
       check(slug + ': dedicated tool resets to the empty state', html, 'data-empty-start');
       checkAbsent(slug + ': reset cannot reintroduce example values', html, 'Reset example');
       checkAbsent(slug + ': no drug-specific preparation schema', html, '"HowTo"');
+      // The SS-31 table includes fixed amounts and one weight-based case.
+      if (slug === 'ss-31') {
+        const studyText = html.split('id="studied"')[1]?.split('id="howlong"')[0].replace(/\s+/g, ' ') ?? '';
+        check(slug + ': explain weight-based amounts', studyText, 'per kilogram');
+        checkAbsent(slug + ': no reference to an absent chart', studyText, 'chart above');
+        checkAbsent(slug + ': human evidence only', studyText, 'the rest are animal');
+        const cases = studyText.split(record.attributes.weight_normalized_doses[0].plain).length - 1;
+        if (cases === 1) pass++;
+        else fails.push(slug + ': expected one copy of the weight-based case, found ' + cases);
+      }
       checkAbsent(slug + ': no schedule translated to syringe units', html, 'id="schedule"');
       checkAbsent(slug + ': no study-dose units chart', html, 'id="chart"');
       const blank = mount(m[1], { 'r-mass': '', 'r-vol': '', 'r-want': '', 'r-scale': 100 }, true);

@@ -125,3 +125,13 @@ The current U.S. check moved Sermorelin ahead of the five candidates with active
 **Next release.** Integrate the confirmed SS-31 revision in PR #173.
 
 **Separate status correction to schedule.** The December 2 Cagrilintide guide still describes the combination as investigational. [FDA's December 17, 2026 approval](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026) and [Glemway label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf) cover the semaglutide and cagrilintide injection, NDA 220573. Standalone cagrilintide has no separate entry in the December 21 file. Revisit combination claims separately and keep the December 2 signature tied to that edition.
+
+## December 25 · SS-31 release
+
+**Editorial review confirmed** for SS-31 `2026-12-23.2` · [PR #173](https://github.com/fosterwei/research-reference/pull/173) · [Corrected build](https://research-reference-bxkhjr71k-samyings-8318.vercel.app/compounds/ss-31) · [Local preview](http://127.0.0.1:4333/compounds/ss-31/) · [Audit and checks](../audits/ss-31-2026-12-23.md)
+
+The [Drugs@FDA search](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:elamipretide) dated December 22 lists prescription Forzinity solution, NDA 215244. [Sermorelin #172](https://github.com/fosterwei/research-reference/pull/172) was published first. The historical research queue remains intact.
+
+The author and independent auditor completed the [corrected draft](https://github.com/fosterwei/research-reference/commit/139d8032651e150dacddc0c6b0d5d6d6a22cff8b). On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed SS-31 revision `2026-12-23.2` in December 2026 and authorized publication. The public byline shows the review month only. The earlier September credit belongs to the previous edition. Separate pharmacist sign-off remains pending. See PR #173 for deployment and live checks.
+
+**Next product check.** PT-141 and Sermorelin were released on December 25. Resume the remaining semaglutide, tesamorelin and tirzepatide checks.
