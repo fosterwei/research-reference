@@ -206,7 +206,7 @@ if (fs.existsSync(CALC_DIR)) {
     if (!m) { fails.push(`calculators/${slug}: no inline module script`); continue; }
     const record = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'data', 'compounds', slug + '.json'), 'utf8'));
     const attributed = (record.attributes.study_doses ?? []).some((claim) => claim.calculator_doses?.length);
-    if (record.guide_version === 2 && !attributed) {
+    if (record.calculator_context || (record.guide_version === 2 && !attributed)) {
       const fields = ['r-mass', 'r-vol', 'r-want'];
       for (const id of fields) {
         const tag = html.match(new RegExp('<input\\b[^>]*\\bid="' + id + '"[^>]*>'))?.[0];
@@ -276,17 +276,29 @@ if (fs.existsSync(CALC_DIR)) {
 }
 
 const cagrilintide = fs.readFileSync(path.join(CALC_DIR, 'cagrilintide', 'index.html'), 'utf8');
-const chart = cagrilintide.split('id="chart"')[1]?.split('<h2')[0] ?? '';
-const chartMasses = [...chart.matchAll(/<th scope="row">([^<]+)/g)].map(([, mass]) => mass);
-if (JSON.stringify(chartMasses) !== JSON.stringify(['1 mg', '2.4 mg', '1 mg', '2.4 mg', '1 mg', '2.4 mg'])) {
-  fails.push(`cagrilintide: only explicitly attributed masses expected in the chart, got ${JSON.stringify(chartMasses)}`);
-} else { pass++; }
-check('cagrilintide: correctly attributed liver trial links to the source', chart, 'pmid-42456707');
+check('cagrilintide: preset product identified', cagrilintide, 'Glemway');
+check('cagrilintide: label linked', cagrilintide, '220573');
+check('cagrilintide: original liver trial retained in study table', cagrilintide.split('id="studied"')[1] ?? '', 'pmid-42456707');
+checkAbsent('cagrilintide: no trial conversions', cagrilintide, 'id="chart"');
+checkAbsent('cagrilintide: no reconstitution instructions', cagrilintide, '"HowTo"');
+
+// Continue testing chart attribution and both capacity limits on a charted record.
+const charted = fs.readFileSync(path.join(CALC_DIR, 'retatrutide', 'index.html'), 'utf8');
+const chart = charted.split('id="chart"')[1]?.split('<h2')[0] ?? '';
 const twoMgVial = chart.split('</table>')[0];
+const chartMasses = [...twoMgVial.matchAll(/<th scope="row">([^<]+)/g)].map(([, mass]) => mass);
+const expectedMasses = ['500 mcg', '1 mg', '2 mg', '4 mg', '8 mg', '9 mg', '12 mg'];
+if (JSON.stringify(chartMasses) !== JSON.stringify(expectedMasses)) {
+  fails.push(`retatrutide: unexpected attributed masses ${JSON.stringify(chartMasses)}`);
+} else { pass++; }
+check('retatrutide: obesity trial linked', twoMgVial, 'pmid-42135195');
 const cells = [...twoMgVial.matchAll(/<td class="num">([^<]*)<\/td>/g)].map(([, value]) => value);
-const expectedCells = ['50', '100', 'Exceeds 1 mL syringe', 'Exceeds vial mass', 'Exceeds vial mass', 'Exceeds vial mass'];
+const expectedCells = [
+  '25', '50', '75', '50', '100', 'Exceeds 1 mL syringe', '100', 'Exceeds 1 mL syringe', 'Exceeds 1 mL syringe',
+  ...Array(12).fill('Exceeds vial mass'),
+];
 if (JSON.stringify(cells) !== JSON.stringify(expectedCells)) {
-  fails.push(`cagrilintide: incorrect results for the 2 mg vial, got ${JSON.stringify(cells)}`);
+  fails.push(`retatrutide: incorrect results for the 2 mg vial, got ${JSON.stringify(cells)}`);
 } else { pass++; }
 
 if (fails.length) {

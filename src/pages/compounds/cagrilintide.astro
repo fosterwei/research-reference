@@ -2,12 +2,11 @@
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import DoseFigure from '../../components/v2/DoseFigure.astro';
-import type { PClaim } from '../../lib/protocol';
+import { splitProtocol, type PClaim } from '../../lib/protocol';
 import Calculators from '../../components/Calculators.astro';
 import CalculatorExample from '../../components/shared/CalculatorExample.astro';
 import EditorialByline from '../../components/EditorialByline.astro';
 import { confirmedEditorialReview } from '../../lib/editorialReview';
-import { fmtDate } from '../../lib/format';
 import { SITE_NAME, description, imageObjects, isIndexable, lastmod, title } from '../../lib/site';
 import '../../styles/cagrilintide.css';
 
@@ -15,60 +14,18 @@ const entry = await getEntry('compounds', 'cagrilintide');
 if (!entry) throw new Error('Missing Cagrilintide compound record');
 const path = '/compounds/cagrilintide';
 const credit = confirmedEditorialReview(entry.data.review, entry.data.guide_revision, lastmod(entry));
-const faq = [
-  {
-    "question": "Is cagrilintide a GLP-1 drug?",
-    "answer": "Cagrilintide acts on amylin receptors. Semaglutide is the GLP-1 component of CagriSema. <a href=\"#mechanism\">How it works</a>"
-  },
-  {
-    "question": "Is there an oral version with human weight-loss evidence?",
-    "answer": "The human weight-loss results on this page come from injections under the skin. <a href=\"#other-formats\">See what is known about other formats.</a>"
-  },
-  {
-    "question": "What is the starting dose of cagrilintide?",
-    "answer": "There’s no FDA-approved starting dose. The 2.4 mg figure from REDEFINE 1 was the trial’s weekly target. <a href=\"#dosage\">See the dosage chart.</a>"
-  },
-  {
-    "question": "What is the highest weekly dose in the dosage chart?",
-    "answer": "4.5 mg was the highest target tested in the 26-week phase 2 study. REDEFINE 1 tested a 2.4 mg target for cagrilintide alone. <a href=\"#dosage\">See the studied-dose table.</a> <a class=\"ref\" href=\"#source-1\" aria-label=\"Source 1\">[1]</a> <a class=\"ref\" href=\"#source-2\" aria-label=\"Source 2\">[2]</a>"
-  },
-  {
-    "question": "Can I use bacteriostatic water to mix a cagrilintide vial?",
-    "answer": "Leave the powder unmixed. The reviewed sources give no verified liquid or amount for an online cagrilintide vial. <a href=\"#bac-water\">See what the bacteriostatic water instructions say.</a>"
-  },
-  {
-    "question": "Can I calculate syringe units for cagrilintide powder?",
-    "answer": "The reviewed sources establish no concentration or syringe scale for cagrilintide powder sold online. The <a href=\"#calculator\">general calculator</a> converts values you already know."
-  },
-  {
-    "question": "Can I refrigerate a vial after mixing it?",
-    "answer": "Set the vial aside. The sources reviewed give no verified refrigerated shelf life for mixed research powder. <a href=\"#storage\">See the storage guidance.</a>"
-  },
-  {
-    "question": "What if I miss a dose in a clinical trial?",
-    "answer": "Contact your study team. They can tell you what to do under your trial’s protocol. <a href=\"#troubleshooting\">See more common situations.</a>"
-  },
-  {
-    "question": "How long is a cagrilintide cycle?",
-    "answer": "There’s no FDA-approved cagrilintide treatment duration. The 26-, 32-, and 68-week figures are measurements from separate trials. <a href=\"#timeline\">See who was studied at each time point.</a>"
-  },
-  {
-    "question": "How much weight did people lose with cagrilintide alone?",
-    "answer": "In REDEFINE 1, adults without diabetes lost an estimated 11.5% at 68 weeks, versus 3.0% with placebo. <a href=\"#clinical-evidence\">See the weight-loss comparisons.</a>"
-  },
-  {
-    "question": "Does a “pharmacy-grade” label mean the vial is approved?",
-    "answer": "No. A seller’s claim doesn’t establish FDA approval or show that the vial matches the product tested in people. <a href=\"#approval\">U.S. approval and compounding status</a>"
-  },
-  {
-    "question": "Does a third-party COA prove a cagrilintide vial is sterile?",
-    "answer": "A purity result alone doesn’t establish sterility. <a href=\"#purity-coa\">See how to read batch numbers and separate test results.</a>"
-  },
-  {
-    "question": "Can I stack cagrilintide with a GLP-1 drug?",
-    "answer": "The CagriSema trial studied one specific combination product. The evidence reviewed does not establish safety for products obtained separately. <a href=\"#interactions-stacking\">See interactions and stacking.</a>"
-  }
-];
+const { faq, sources } = entry.data;
+const { label, studied } = splitProtocol(entry.data.attributes.protocol as PClaim[]);
+const glemway = label.filter((c) => c.source_ids?.includes('fda-glemway-220573-label'));
+const fdaReferences = [
+  'fda-cagrilintide-drugsfda', 'fda-glemway-220573-label', 'fda-novel-drugs-2026',
+  'fda-compounding-qa', 'fda-glemway-220573-letter',
+].map((id) => {
+  const source = sources.find((item) => item.id === id);
+  if (!source) throw new Error('Missing Cagrilintide source ' + id);
+  return source;
+});
+if (glemway.length !== 5) throw new Error('Glemway label Table 1 requires five rows');
 const organization = { '@type': 'Organization', name: SITE_NAME, url: Astro.site?.href };
 const images = imageObjects(Astro.site);
 const article = {
@@ -90,7 +47,7 @@ const questions = {
   })),
 };
 ---
-<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={[article, breadcrumbs, questions]} fullWidth>
+<Base title={title(entry)} description={description(entry)} path={path} indexable={isIndexable(entry)} jsonld={[article, breadcrumbs, questions]} siteSuffix={`${title(entry)} | ${SITE_NAME}`.length <= 60} fullWidth>
   <div class="compound-guide">
     <div class="hero-band">
       <div class="wrap">
@@ -103,12 +60,16 @@ const questions = {
         </nav>
         <div class="hero">
           <section id="quick-answer" aria-labelledby="page-title">
-            <p class="status">Not FDA-approved</p>
+            <p class="status">U.S. approval · Glemway only</p>
             <h1 id="page-title">Cagrilintide <span class="title-topics">Dosage, Reconstitution &amp; Safety</span></h1>
-            <p class="lead">An investigational drug that mimics amylin, a fullness hormone.</p>
+            <p class="lead">Cagrilintide mimics amylin, a hormone that helps you feel full. The FDA approved it with semaglutide in Glemway. Cagrilintide alone remains investigational. <a class="ref" href="#source-33" aria-label="Source 33">[33]</a> <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
             {credit && <EditorialByline credit={credit} />}
             <h2 class="quick-heading">Quick Answer</h2>
             <dl class="quick-facts">
+              <div>
+                <dt>Which dose chart?</dt>
+                <dd><a href="#glemway-dosage">Glemway’s two-drug schedule</a> or <a href="#doses-as-studied">cagrilintide alone in trials</a>. The prescription pen needs no mixing. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></dd>
+              </div>
               <div>
                 <dt>Weight loss in humans?</dt>
                 <dd> In REDEFINE 1, adults without diabetes lost 11.5% on average with cagrilintide alone vs 3.0% with placebo at 68 weeks. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></dd>
@@ -119,7 +80,7 @@ const questions = {
               </div>
               <div>
                 <dt>Have a research vial?</dt>
-                <dd> Leave the powder unmixed. <a href="#reconstitution">Check what to do with your vial or pen.</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></dd>
+                <dd> Leave the powder unmixed. <a href="#reconstitution">Check what to do with your vial or pen.</a> <a class="ref" href="#source-10" aria-label="Source 10">[10]</a></dd>
               </div>
             </dl>
           </section>
@@ -131,7 +92,7 @@ const questions = {
               <li><a href="#clinical-evidence">Does it work? <span aria-hidden="true">↓</span></a></li>
               <li><a href="#calculator">Calculator <span aria-hidden="true">↓</span></a></li>
               <li><a href="#dosage">Dosage chart <span aria-hidden="true">↓</span></a></li>
-              <li><a href="#reconstitution">Vial mixing <span aria-hidden="true">↓</span></a></li>
+              <li><a href="#reconstitution">Pens &amp; vials <span aria-hidden="true">↓</span></a></li>
               <li><a href="#storage">Storage <span aria-hidden="true">↓</span></a></li>
             </ul>
           </nav>
@@ -184,9 +145,17 @@ const questions = {
       </details>
 
       <article class="content" aria-label="Cagrilintide reference">
-        <section aria-labelledby="safety">
-          <h2 id="safety">Side Effects &amp; Safety</h2>
+        <section id="safety" aria-labelledby="safety-title">
+          <h2 id="safety-title">Side Effects &amp; Safety</h2>
           <p class="section-answer"><strong>In REDEFINE 1, 54.0% of people on cagrilintide alone reported digestive side effects, versus 39.9% on placebo.</strong> Nausea was the most common individual digestive complaint. Constipation, diarrhea, and vomiting were also reported. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-4" aria-label="Source 4">[4]</a></p>
+          <h3>Glemway side effects and warning signs</h3>
+          <p>In Trial 1 of the FDA label, 2,106 people received Glemway and 705 received placebo. Nausea occurred in 55% vs 13%, constipation in 31% vs 12% and vomiting in 26% vs 4%, respectively. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
+          <ul class="checklist">
+            <li><strong>Severe stomach pain that persists.</strong> Stop Glemway and call your prescriber right away. The pain may spread to the back. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
+            <li><strong>Throat swelling or trouble breathing.</strong> Stop Glemway and seek emergency help immediately. In the U.S., call 911. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-11" aria-label="Source 11">[11]</a></li>
+            <li><strong>Boxed warning.</strong> Semaglutide caused thyroid C-cell tumors in rodents. The risk to humans is unknown. <a href="#eligibility">Check who must avoid Glemway.</a> <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
+          </ul>
+          <h3>Cagrilintide alone in REDEFINE 1</h3>
           <div class="table-wrap">
             <table class="numeric-table" aria-describedby="safety-note">
               <caption>How often side effects occurred in REDEFINE 1 <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-4" aria-label="Source 4">[4]</a></caption>
@@ -205,7 +174,8 @@ const questions = {
           </div>
           <p class="table-note" id="safety-note">The first seven rows count events during treatment. Serious adverse events were counted over the full trial period. Long-term risks remain uncertain. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
           <h3 id="interactions-stacking">Interactions &amp; Stacking</h3>
-          <p><strong>Can I add cagrilintide to semaglutide or tirzepatide?</strong> REDEFINE 1 studied CagriSema, a single trial product containing cagrilintide and semaglutide. The sources reviewed do not establish the safety of adding separately purchased cagrilintide to either medicine. If you already take a weight-loss medicine, discuss the exact product and any other medicines or supplements with your prescriber before making changes. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <p><strong>Can I add cagrilintide to semaglutide or tirzepatide?</strong> Glemway already contains semaglutide. Its label advises against combining it with other semaglutide products or GLP-1 receptor agonists. REDEFINE 1 did not test adding a research vial to either medication. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <p>Insulin and medicines such as sulfonylureas can increase the risk of low blood sugar. Glemway also slows stomach emptying, which can affect how oral medicines are absorbed. Review your medication list with your prescriber. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
           <h3 id="already-injected">What if I already injected a product sold online?</h3>
           <div class="next-step">
             <ul class="checklist">
@@ -215,9 +185,10 @@ const questions = {
           </div>
         </section>
 
-        <section aria-labelledby="approval">
-          <h2 id="approval">Approval &amp; Product Quality</h2>
-          <p class="section-answer"><strong>You can’t get an FDA-approved cagrilintide prescription in the U.S.</strong> The FDA also says cagrilintide can’t be used in compounding under federal law. A seller’s “research use only” label doesn’t make the product suitable for use in people. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-10" aria-label="Source 10">[10]</a></p>
+        <section id="approval" aria-labelledby="approval-title">
+          <h2 id="approval-title">Approval &amp; Product Quality</h2>
+          <p class="section-answer"><strong>The FDA approved Glemway on December 17, 2026.</strong> The U.S. approval covers a prescription pen containing semaglutide and cagrilintide for weight management in <a href="#eligibility">eligible adults</a>. A Drugs@FDA search returned only this combination, in five strengths. <a class="ref" href="#source-33" aria-label="Source 33">[33]</a> <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-35" aria-label="Source 35">[35]</a></p>
+          <p><strong>Standalone cagrilintide and research vials.</strong> No separate U.S. approval was found for either. A “research use only” label does not establish that a vial is safe for people. A compounded preparation does not carry Glemway’s FDA approval. <a class="ref" href="#source-10" aria-label="Source 10">[10]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a> <a class="ref" href="#source-36" aria-label="Source 36">[36]</a></p>
           <h3 id="purity-coa">Purity, Gray-Market Products &amp; COAs</h3>
           <p><strong>A certificate of analysis (COA) reports the tests run on a sample.</strong> Even independent testing covers only the samples and tests listed. A COA alone can’t establish FDA approval or that a vial is suitable for injection. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-25" aria-label="Source 25">[25]</a></p>
           <div class="table-wrap">
@@ -231,12 +202,12 @@ const questions = {
               </tbody>
             </table>
           </div>
-          <h3>What about the CagriSema application?</h3>
-          <p>Novo Nordisk filed the U.S. application for CagriSema, its cagrilintide and semaglutide combination, in December 2025. The November 2026 sponsor update reported the application under review. <a class="ref" href="#source-7" aria-label="Source 7">[7]</a> <a class="ref" href="#source-16" aria-label="Source 16">[16]</a></p>
+          <h3>Are CagriSema and Glemway the same?</h3>
+          <p>CagriSema was the name used for the combination in trials and the U.S. application. Sponsor updates through November 2026 predate the decision. The approved U.S. pen is called Glemway. Its instructions apply to that pen. <a class="ref" href="#source-16" aria-label="Source 16">[16]</a> <a class="ref" href="#source-7" aria-label="Source 7">[7]</a> <a class="ref" href="#source-22" aria-label="Source 22">[22]</a> <a class="ref" href="#source-35" aria-label="Source 35">[35]</a> <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
         </section>
 
-        <section aria-labelledby="clinical-evidence">
-          <h2 id="clinical-evidence">Clinical Evidence &amp; Research Gaps</h2>
+        <section id="clinical-evidence" aria-labelledby="clinical-evidence-title">
+          <h2 id="clinical-evidence-title">Clinical Evidence &amp; Research Gaps</h2>
           <p class="section-answer"><strong>Cagrilintide alone helped adults lose more weight than placebo.</strong> Here are the 68-week averages from the same REDEFINE 1 analysis. The trial enrolled adults without diabetes, and all groups received support with diet and physical activity. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
           <dl class="facts-grid">
             <div><dt>Cagrilintide alone</dt><dd>11.5% weight loss</dd></div>
@@ -244,10 +215,12 @@ const questions = {
             <div><dt>CagriSema</dt><dd>20.4% weight loss</dd></div>
           </dl>
           <p class="table-note">At 68 weeks, the calculated gap between cagrilintide alone and placebo was <strong>8.5 percentage points</strong> (11.5% − 3.0%), using the rounded estimates above. <a rel="nofollow noopener" class="ref" href="https://mediacenteratypon.nejmgroup-production.org/NEJMoa2502081.pdf#page=9">[Figure 1A]</a></p>
+          <p class="table-note"><strong>Why does the FDA label say 11.3%?</strong> Table 3 uses a different method to estimate missing week 68 weights, drawing on people who stopped treatment but returned for measurement. It reports 11.3% loss with cagrilintide alone vs 2.8% with placebo. The figures above come from the journal analysis. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
           <div class="next-step">
             <h3 id="research-gaps">What we don’t know yet</h3>
             <ul class="checklist">
               <li><strong>Longer-term safety.</strong> REDEFINE 1 assessed outcomes at week 68. Safety beyond the follow-up in the reviewed studies remains uncertain. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></li>
+              <li><strong>Heart outcomes.</strong> Researchers have not established whether Glemway lowers the risk of major cardiovascular events in adults with heart disease and overweight or obesity. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
               <li><strong>Products sold online.</strong> The trial results apply to the product supplied by the study. The reviewed sources do not establish whether powder sold online matches it. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></li>
             </ul>
           </div>
@@ -266,14 +239,15 @@ const questions = {
               <h4>REDEFINE 9 · Combination studied in adults with overweight or obesity</h4>
               <p>This November 2026 publication reported greater weight loss with two doses of CagriSema than with placebo at 68 weeks. Both tested doses combined cagrilintide and semaglutide. <a class="ref" href="#source-14" aria-label="Source 14">[14]</a></p>
               <h3>Which trials are still testing cagrilintide?</h3>
-              <p>The RENEW 1 and 2 trials are designed to measure weight change at week 64, in adults without and with type 2 diabetes respectively. A separate study is testing tolerability in people who stopped a GLP-1 drug because of digestive side effects. These registry entries describe planned measurements. None showed posted results at the time of review. <a class="ref" href="#source-5" aria-label="Source 5">[5]</a> <a class="ref" href="#source-6" aria-label="Source 6">[6]</a> <a class="ref" href="#source-13" aria-label="Source 13">[13]</a></p>
+              <p>RENEW 1 and 2 study weight change with cagrilintide alone at week 64 in adults without and with type 2 diabetes, respectively. Both trials were active, closed to new participants and had no posted results on December 25, 2026. A separate study examines tolerability after people stopped a GLP-1 drug because of digestive side effects. <a class="ref" href="#source-5" aria-label="Source 5">[5]</a> <a class="ref" href="#source-6" aria-label="Source 6">[6]</a> <a class="ref" href="#source-13" aria-label="Source 13">[13]</a></p>
             </div>
           </details>
         </section>
 
         <section id="calculator">
           <h2>Reconstitution Calculator</h2>
-          <p class="section-answer"><strong>Use this calculator for general conversions from known values.</strong> REDEFINE 1 used a prefilled cagrilintide study pen. The reviewed sources give no verified mixing instructions for powder sold online. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></p>
+          <p class="section-answer"><strong>Glemway needs no conversion.</strong> Each pen delivers one preset dose. REDEFINE 1 also used a prefilled study pen. Neither product provides a mixing formula for research powder. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></p>
+          <p>For general arithmetic, enter known quantities below or <a href="#calculator-example">follow the fictional vial example</a>. The calculator cannot identify a safe dose or diluent.</p>
           <Calculators slug="reconstitution-calculator" id="calculator-tool" heading="Calculate concentration, volume and syringe units" headingLevel={3} startWithExample={false} />
           <noscript><p>Enable JavaScript to calculate, or follow the <a href="#calculator-example">worked example</a>.</p></noscript>
           <p><a href="/calculators/cagrilintide">Open the standalone Cagrilintide calculator</a></p>
@@ -281,11 +255,25 @@ const questions = {
 
         <section id="protocol" aria-labelledby="dosage">
           <h2 id="dosage">Dosage Chart &amp; Schedule</h2>
-          <p class="section-answer"><strong>Cagrilintide has no FDA-approved starting dose.</strong> The chart describes study doses and is not individual medical advice. In REDEFINE 1, the assigned target for cagrilintide alone was 2.4 mg once a week by injection under the skin. The earlier 26-week study compared five separate weekly dose groups. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></p>
-          <h3 id="doses-as-studied">As studied in human trials</h3>
+          <p class="section-answer"><strong>Only Glemway has a U.S. label schedule.</strong> Each pair below gives the amount of each ingredient in one weekly injection under the skin. This is a reference and is not individual medical advice. <a class="ref" href="#source-33" aria-label="Source 33">[33]</a> <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
+          <h3 id="glemway-dosage">Approved label · Glemway</h3>
+          <div class="table-wrap">
+            <table class="case-table" aria-describedby="glemway-note">
+              <caption>Glemway once weekly · U.S. prescribing information, Table 1 <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></caption>
+              <thead><tr><th scope="col">Weeks</th><th scope="col">Semaglutide / cagrilintide per pen</th></tr></thead>
+              <tbody>
+                {glemway.map(({ fields }) => (
+                  <tr><th scope="row">{fields?.weeks}</th><td>{fields?.dose}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p id="glemway-note" class="table-note">The prescriber can delay an increase if side effects are hard to tolerate. The maintenance dose depends on response and tolerability. <a href="#troubleshooting">Missed an injection?</a> <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
+          <h3 id="doses-as-studied">As studied · Cagrilintide alone</h3>
+          <p>There is no FDA-approved starting dose for cagrilintide alone. REDEFINE 1 assigned a weekly target of 2.4 mg under the skin. The earlier 26-week trial shown below tested five separate groups. <a class="ref" href="#source-33" aria-label="Source 33">[33]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></p>
           <h4>When did doses change in the 26-week trial?</h4>
           <p>The trial schedule kept two groups at their starting doses. It assigned the other three groups to reach their targets at weeks 2, 4 or 6. Week 0 was the start of treatment. <a class="ref" href="#source-17" aria-label="Source 17">[17]</a></p>
-          <DoseFigure claims={entry.data.attributes.protocol as PClaim[]} sources={entry.data.sources}
+          <DoseFigure claims={studied} sources={entry.data.sources}
             name={entry.data.preferred_name} slug={entry.data.slug} chart={entry.data.dose_chart}
             imagePath="/images/cagrilintide-dosage-chart.svg">
             <Fragment slot="citations">{' '}<a class="ref" href="#source-17" aria-label="Source 17">[17]</a> <a class="ref" href="#source-1" aria-label="Source 1">[1]</a></Fragment>
@@ -316,26 +304,27 @@ const questions = {
             <li><strong>The first 16 weeks</strong> were planned for gradual dose increases. Investigators could delay increases or reduce the dose for tolerability. <a class="ref" href="#source-4" aria-label="Source 4">[4]</a> <a class="ref" href="#source-19" aria-label="Source 19">[19]</a></li>
             <li><strong>The next 52 weeks</strong> were planned for maintenance. At week 68, 249 of 302 people assigned to cagrilintide alone were receiving the target dose (82.5%). <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-4" aria-label="Source 4">[4]</a></li>
           </ul>
-          <p><a href="/blog/cagrilintide-dosage">See the full study-by-study cagrilintide dosage guide.</a></p>
+          <p><a href="/blog/cagrilintide-dosage">Read the study-by-study dosage guide.</a> Older guides may predate Glemway’s approval. Check the <a href="#glemway-dosage">current U.S. pen schedule</a> above.</p>
           <div class="next-step">
             <h3 id="community-reported">Community-reported claims</h3>
-            <p><strong>Online starting doses and cycles are unverified.</strong> The trial figures above apply to the products and monitoring used in each study. They don’t establish a starting dose or cycle for powder sold online. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></p>
+            <p><strong>No verified route-specific schedule emerged from the posts reviewed.</strong> Vial strength or injection volume alone cannot tell you how much cagrilintide someone took. We also found no usable oral, nasal or topical account. The trial chart does not establish doses for these products. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></p>
           </div>
         </section>
 
-        <section aria-labelledby="reconstitution">
-          <h2 id="reconstitution" tabindex="-1">Reconstitution &amp; Product Formats</h2>
-          <p class="section-answer"><strong>Leave cagrilintide powder sold online unmixed.</strong> In REDEFINE 1, cagrilintide came as a liquid in a prefilled study pen, so it required no mixing. The FDA says cagrilintide cannot be used in compounding under U.S. federal law. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></p>
+        <section id="reconstitution" tabindex="-1" aria-labelledby="reconstitution-title">
+          <h2 id="reconstitution-title">Reconstitution &amp; Product Formats</h2>
+          <p class="section-answer"><strong>Glemway comes ready to use.</strong> The single-dose pen holds two liquids in separate chambers. There is no powder to dissolve, water to add or syringe to fill. Leave research powder unmixed. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-10" aria-label="Source 10">[10]</a></p>
           <h3 id="other-formats">Injectable, oral, nasal &amp; topical formats</h3>
-          <p>The human weight-loss trials summarized here used injections under the skin. The table shows what those trials can tell you about each route. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+          <p>The human weight-loss trials summarized here used injections under the skin. The FDA listing includes no cagrilintide tablets, sprays, creams or vials. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></p>
           <div class="table-wrap">
             <table class="case-table">
               <caption>Cagrilintide by product and route</caption>
               <thead><tr><th scope="col">Product or route</th><th scope="col">What to know</th></tr></thead>
               <tbody>
+                <tr><th scope="row">Glemway prescription pen</th><td>Check the prescribed strength and expiry. Both solutions should be clear, colorless and free of particles. Do not use a pen with a missing cap or one that was removed and replaced. Ask the pharmacist for help if anything looks wrong. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></td></tr>
                 <tr><th scope="row">Injectable study pen</th><td>REDEFINE 1 used a prefilled liquid pen. If you’re in a trial, follow your study team’s product-specific instructions. <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></td></tr>
-                <tr><th scope="row">Unmixed powder bought online</th><td><strong>Keep it sealed and unused.</strong> If you need help identifying it or deciding how to dispose of it, show a pharmacist the vial label and packaging. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
-                <tr><th scope="row">Vial already mixed</th><td><strong>Set it aside and leave it unused.</strong> Keep a photo of the label and note what liquid you added and when. See <a href="#storage">storage and handling after mixing</a> and <a href="#troubleshooting">safe disposal of used sharps</a>.</td></tr>
+                <tr><th scope="row">Unmixed powder bought online</th><td><strong>Keep it sealed and unused.</strong> For help with identification or disposal, show the vial and packaging to a pharmacist. <a class="ref" href="#source-10" aria-label="Source 10">[10]</a></td></tr>
+                <tr><th scope="row">Vial already mixed</th><td><strong>Set it aside and leave it unused.</strong> Keep a photo of the label and note what liquid you added and when. See <a href="#storage">storage and handling after mixing</a> and <a href="#troubleshooting">safe disposal of used sharps</a>. <a class="ref" href="#source-10" aria-label="Source 10">[10]</a> <a class="ref" href="#source-15" aria-label="Source 15">[15]</a></td></tr>
                 <tr><th scope="row">Already injected a vial bought online</th><td><strong>Get advice now.</strong> See <a href="#already-injected">when to call Poison Control or emergency services</a>. Have the label, injection time, and amount ready if you know them. <a class="ref" href="#source-11" aria-label="Source 11">[11]</a></td></tr>
                 <tr><th scope="row">Oral<br><small>Pill, capsule or drops</small></th><td>The reviewed human trials did not establish weight loss from taking cagrilintide by mouth. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></td></tr>
                 <tr><th scope="row">Nasal<br><small>Spray</small></th><td>The reviewed trials did not measure absorption through the nose or weight loss from a cagrilintide spray. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></td></tr>
@@ -349,42 +338,52 @@ const questions = {
           <CalculatorExample><a class="ref" href="#source-27" aria-label="Source 27">[27]</a></CalculatorExample>
         </section>
 
-        <section aria-labelledby="storage">
-          <h2 id="storage">Storage &amp; Handling</h2>
-          <p class="section-answer"><strong>For a study pen, ask the trial team for its storage instructions.</strong> Our review of public regulator records, trial records and published studies found no product label or stability data that establish a storage temperature or shelf life for cagrilintide tablets, capsules, drops, nasal sprays, creams or gels. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-12" aria-label="Source 12">[12]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></p>
+        <section id="storage" aria-labelledby="storage-title">
+          <h2 id="storage-title">Storage &amp; Handling</h2>
+          <p class="section-answer"><strong>Refrigerate unopened Glemway pens at 2–8°C (36–46°F).</strong> Keep them in the original carton, away from heat, light and freezing. Other formats need their own stability data. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-28" aria-label="Source 28">[28]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></p>
           <h3 id="storage-by-format">Storage before and after opening, by format</h3>
           <div class="table-wrap">
             <table class="case-table">
               <caption>Cagrilintide storage by product and condition</caption>
               <thead><tr><th scope="col">Product or condition</th><th scope="col">Storage and shelf life</th></tr></thead>
               <tbody>
+                <tr><th scope="row">Glemway · unopened and refrigerated</th><td><strong>2–8°C (36–46°F).</strong> The FDA dating period is 36 months from manufacture. Use the printed expiry date on the pen. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-37" aria-label="Source 37">[37]</a></td></tr>
+                <tr><th scope="row">Glemway · out of the fridge, cap still on</th><td><strong>8–30°C (46–86°F) for up to 7 days</strong> in the carton. Record when it left the fridge. The instructions say to discard at 7 days or longer, or sooner if expired. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></td></tr>
+                <tr><th scope="row">Glemway · frozen, exposed to light or above 30°C (86°F)</th><td>Discard the pen. If the temperature or time is uncertain, leave it unused and ask the pharmacist. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></td></tr>
+                <tr><th scope="row">Glemway · after use</th><td>Place the single-use pen in a sharps container immediately. There is no second dose to store. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-15" aria-label="Source 15">[15]</a></td></tr>
                 <tr><th scope="row">Study pen arrived warm, froze, or was left out</th><td>Set it aside. Tell your study team how long the pen was out and the highest or lowest temperature if known. Ask whether your specific pen can still be used and when it should be discarded after first use. <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></td></tr>
-                <tr><th scope="row">Unopened research powder</th><td>Leave the vial unused. A seller’s temperature range or ship date does not establish how long the contents are stable for human use. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
-                <tr><th scope="row">Research vial already mixed</th><td>Set it aside. Refrigeration and a clear appearance cannot establish that the mixture is sterile or provide a discard date. <a href="#troubleshooting">See what to do with used sharps or after an injection.</a></td></tr>
-                <tr><th scope="row">Oral<br><small>Tablet, capsule or drops</small></th><td><strong>No verified temperature or shelf life.</strong> EMA calls for testing bottled tablets or capsules after opening if existing data suggest they can degrade during use. Any discard date for a multidose liquid should come from tests of that liquid in its own bottle. <a class="ref" href="#source-29" aria-label="Source 29">[29]</a> <a class="ref" href="#source-30" aria-label="Source 30">[30]</a></td></tr>
-                <tr><th scope="row">Nasal<br><small>Spray</small></th><td><strong>No verified temperature or after-opening discard date.</strong> FDA guidance calls for testing how well the formula holds up in its bottle and whether the pump still delivers a consistent spray after storage. <a class="ref" href="#source-31" aria-label="Source 31">[31]</a></td></tr>
-                <tr><th scope="row">Topical<br><small>Cream or gel</small></th><td><strong>No verified temperature or after-opening discard date.</strong> EMA calls for testing the finished cream or gel in its own packaging, including after opening when applicable. <a class="ref" href="#source-32" aria-label="Source 32">[32]</a></td></tr>
+                <tr><th scope="row">Unopened research powder</th><td>Leave the vial unused. A seller’s temperature range or ship date does not establish how long the contents are stable for human use. <a class="ref" href="#source-10" aria-label="Source 10">[10]</a> <a class="ref" href="#source-28" aria-label="Source 28">[28]</a></td></tr>
+                <tr><th scope="row">Research vial already mixed</th><td>Set it aside. Refrigeration and a clear appearance cannot establish that the mixture is sterile or provide a discard date. <a href="#troubleshooting">See what to do with used sharps or after an injection.</a> <a class="ref" href="#source-30" aria-label="Source 30">[30]</a> <a class="ref" href="#source-10" aria-label="Source 10">[10]</a></td></tr>
+                <tr><th scope="row">Oral<br><small>Tablet, capsule or drops</small></th><td><strong>No verified temperature or shelf life.</strong> EMA calls for testing bottled tablets or capsules after opening if existing data suggest they can degrade during use. Any discard date for a multidose liquid should come from tests of that liquid in its own bottle. <a class="ref" href="#source-29" aria-label="Source 29">[29]</a> <a class="ref" href="#source-30" aria-label="Source 30">[30]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></td></tr>
+                <tr><th scope="row">Nasal<br><small>Spray</small></th><td><strong>No verified temperature or after-opening discard date.</strong> FDA guidance calls for testing how well the formula holds up in its bottle and whether the pump still delivers a consistent spray after storage. <a class="ref" href="#source-31" aria-label="Source 31">[31]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></td></tr>
+                <tr><th scope="row">Topical<br><small>Cream or gel</small></th><td><strong>No verified temperature or after-opening discard date.</strong> EMA calls for testing the finished cream or gel in its own packaging, including after opening when applicable. <a class="ref" href="#source-32" aria-label="Source 32">[32]</a> <a class="ref" href="#source-33" aria-label="Source 33">[33]</a></td></tr>
               </tbody>
             </table>
           </div>
           <p class="table-note"><strong>What would verify a shelf life?</strong> Look for a product label backed by stability tests for the exact formulation and packaging. An unopened expiry and a discard date after opening may differ. The latter depends on how the product holds up during normal use. <a class="ref" href="#source-28" aria-label="Source 28">[28]</a> <a class="ref" href="#source-30" aria-label="Source 30">[30]</a></p>
         </section>
 
-        <section aria-labelledby="eligibility">
-          <h2 id="eligibility">Indications &amp; Who Should Avoid It</h2>
-          <p class="section-answer"><strong>There is no FDA-approved indication for cagrilintide.</strong> In REDEFINE 1, participants were adults without diabetes who had a BMI of at least 30, or at least 27 with a weight-related health condition. These were enrollment criteria for that trial. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></p>
+        <section id="eligibility" aria-labelledby="eligibility-title">
+          <h2 id="eligibility-title">Indications &amp; Who Should Avoid It</h2>
+          <p class="section-answer"><strong>Glemway is approved for adults with obesity, or overweight and at least one weight-related condition.</strong> Its indication is to reduce excess weight and maintain weight loss long term alongside a reduced-calorie diet and increased physical activity. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
+          <h3>Who should avoid Glemway?</h3>
+          <ul class="checklist">
+            <li><strong>Do not use</strong> with a personal or family history of medullary thyroid cancer, multiple endocrine neoplasia syndrome type 2 (MEN 2) or a prior serious allergic reaction to any ingredient. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
+            <li><strong>Severe gastroparesis.</strong> The label advises against use when the stomach empties very slowly. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
+            <li><strong>Pregnancy.</strong> Stop Glemway if you become pregnant and tell your prescriber. The label calls for stopping at least 2 months before a planned pregnancy. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
+          </ul>
           <h3>Does the main weight-loss result apply to me?</h3>
-          <p>If you have type 2 diabetes, the 11.5% headline comes from a different population. RENEW 2 is designed to test cagrilintide alone in adults with type 2 diabetes. If you’re pregnant, planning a pregnancy, or taking other medications, mention that when discussing weight-management options with a clinician. <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-6" aria-label="Source 6">[6]</a> <a class="ref" href="#source-9" aria-label="Source 9">[9]</a></p>
+          <p>REDEFINE 1 enrolled adults without diabetes. Its 11.5% estimate for cagrilintide alone does not predict weight loss for someone with type 2 diabetes. <a href="#timeline">Compare results by population.</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-6" aria-label="Source 6">[6]</a></p>
         </section>
 
-        <section aria-labelledby="mechanism">
-          <h2 id="mechanism">What It Is &amp; How It Works</h2>
-          <p class="section-answer">Cagrilintide mimics amylin, a hormone that helps you feel full after eating. Researchers designed it to act for longer than natural amylin. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a></p>
+        <section id="mechanism" aria-labelledby="mechanism-title">
+          <h2 id="mechanism-title">What It Is &amp; How It Works</h2>
+          <p class="section-answer">Cagrilintide is a long-acting peptide that mimics amylin, a hormone involved in feeling full. It acts on amylin receptors. In Glemway, semaglutide activates GLP-1 receptors. Neither ingredient is an anabolic steroid. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
         </section>
 
         <section id="durations" aria-labelledby="timeline">
           <h2 id="timeline">Timeline &amp; Monitoring</h2>
-          <p class="section-answer"><strong>Human studies reported weight change at 26, 32, and 68 weeks.</strong> Those were measurement points in three different studies. An individual’s results may differ, and there’s no FDA-approved treatment duration for cagrilintide. <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-18" aria-label="Source 18">[18]</a></p>
+          <p class="section-answer"><strong>Human studies reported weight change at 26, 32, and 68 weeks.</strong> Those were measurement points in three different studies. They do not establish a cycle for standalone cagrilintide. Glemway is approved for long-term weight management. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-1" aria-label="Source 1">[1]</a> <a class="ref" href="#source-2" aria-label="Source 2">[2]</a> <a class="ref" href="#source-18" aria-label="Source 18">[18]</a></p>
           <div class="table-wrap">
             <table class="timeline-table" aria-describedby="timeline-note">
               <caption>What the cagrilintide trials reported by week</caption>
@@ -398,23 +397,27 @@ const questions = {
           </div>
           <p class="table-note" id="timeline-note">Compare numbers within each row. The phase 2 estimates assume participants stayed on treatment. The REDEFINE 1 estimates account for treatment discontinuation.</p>
           <p><a href="/cycles">Compare study durations across compounds.</a></p>
-          <h3>How should I track progress on an approved treatment?</h3>
+          <h3>What should I monitor with Glemway?</h3>
           <ul class="checklist">
-            <li><strong>Progress.</strong> Ask which changes count as progress and when to check in.</li>
-            <li><strong>Side effects.</strong> Ask which symptoms mean you should call sooner.</li>
-            <li><strong>Other medicines.</strong> Bring a list of prescriptions and supplements and ask whether blood sugar or any other tests need closer follow-up. <a class="ref" href="#source-9" aria-label="Source 9">[9]</a></li>
+            <li><strong>Weight and side effects.</strong> Discuss changes and digestive symptoms before each planned increase. Severe or persistent symptoms need prompt medical advice. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
+            <li><strong>Blood sugar.</strong> If you have diabetes, plan glucose checks with your clinician before and during treatment. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
+            <li><strong>Vision.</strong> Report vision changes promptly. Seek urgent care for a sudden decrease or loss of vision. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></li>
           </ul>
         </section>
 
-        <section aria-labelledby="troubleshooting">
-          <h2 id="troubleshooting">Troubleshooting</h2>
-          <p class="section-answer">The next step depends on what happened and whether the product came from a clinical trial.</p>
+        <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+          <h2 id="troubleshooting-title">Troubleshooting</h2>
+          <p class="section-answer"><strong>For a missed Glemway dose, count the hours until the next scheduled injection.</strong> The pen instructions apply only to Glemway. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></p>
           <div class="table-wrap">
             <table class="case-table">
               <caption>Missed injection, mixed vial, or possible exposure</caption>
               <thead><tr><th scope="col">What happened?</th><th scope="col">What to do</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Missed a study injection</th><td>Contact your trial team before changing the schedule. Give them your last injection date and the date you missed. Cagrilintide has no FDA-approved missed-dose instructions. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
+                <tr><th scope="row">One Glemway dose missed · more than 48 hours until the next one</th><td>The label says to take the missed dose as soon as possible, then resume the usual weekly schedule. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></td></tr>
+                <tr><th scope="row">One Glemway dose missed · less than 48 hours until the next one</th><td>Skip the missed dose and resume on the regular day. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></td></tr>
+                <tr><th scope="row">Exactly 48 hours until the next Glemway dose</th><td>The label does not specify this boundary. Confirm with the prescriber or pharmacist. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></td></tr>
+                <tr><th scope="row">Two or more Glemway doses missed in a row</th><td>Contact the prescriber before restarting. A lower restart dose may help reduce digestive side effects. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a></td></tr>
+                <tr><th scope="row">Missed a study injection</th><td>Contact your trial team before changing the schedule. Give them your last injection date and the date you missed. <a class="ref" href="#source-12" aria-label="Source 12">[12]</a></td></tr>
                 <tr><th scope="row">Vial is cloudy, changed color, or has no clear label</th><td>Leave it unused. For medication supplied by a study, tell the study team what changed or show them the label. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a></td></tr>
                 <tr><th scope="row">Mixed a research vial or added the wrong liquid</th><td>Set it aside and leave it unused. Put used needles and syringes into a sharps disposal container and follow local disposal rules. <a class="ref" href="#source-15" aria-label="Source 15">[15]</a></td></tr>
                 <tr><th scope="row">Already injected a vial sold online</th><td><a href="#already-injected">Contact Poison Control or get emergency help as appropriate.</a> Keep the product label and time of injection handy. <a class="ref" href="#source-11" aria-label="Source 11">[11]</a></td></tr>
@@ -423,23 +426,24 @@ const questions = {
           </div>
         </section>
 
-        <section aria-labelledby="comparisons">
-          <h2 id="comparisons">Comparisons &amp; Related Reading</h2>
-          <p class="section-answer"><strong>Wegovy and Zepbound are FDA-approved for weight management in eligible patients.</strong> Cagrilintide alone and CagriSema are investigational in the U.S. <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-20" aria-label="Source 20">[20]</a> <a class="ref" href="#source-21" aria-label="Source 21">[21]</a> <a class="ref" href="#source-22" aria-label="Source 22">[22]</a></p>
+        <section id="comparisons" aria-labelledby="comparisons-title">
+          <h2 id="comparisons-title">Comparisons &amp; Related Reading</h2>
+          <p class="section-answer"><strong>Glemway contains both semaglutide and cagrilintide.</strong> Wegovy contains semaglutide alone. Zepbound contains tirzepatide. All three have U.S. weight-management indications for eligible patients. <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-20" aria-label="Source 20">[20]</a> <a class="ref" href="#source-21" aria-label="Source 21">[21]</a></p>
           <h3>Cagrilintide vs. semaglutide, tirzepatide, and retatrutide</h3>
           <div class="table-wrap">
             <table class="comparison-table comparison-options">
               <caption>How cagrilintide and related drugs work and where they stand in the U.S.</caption>
               <thead><tr><th scope="col">Drug</th><th scope="col">What it targets</th><th scope="col">U.S. weight-management status</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Cagrilintide alone</th><td>Amylin receptors</td><td>Investigational <a class="ref" href="#source-3" aria-label="Source 3">[3]</a> <a class="ref" href="#source-22" aria-label="Source 22">[22]</a></td></tr>
+                <tr><th scope="row">Cagrilintide alone</th><td>Amylin receptors</td><td>Investigational <a class="ref" href="#source-33" aria-label="Source 33">[33]</a> <a class="ref" href="#source-5" aria-label="Source 5">[5]</a></td></tr>
                 <tr><th scope="row"><a href="/compounds/semaglutide">Semaglutide</a></th><td>GLP-1 receptors</td><td>FDA-approved as Wegovy <a class="ref" href="#source-20" aria-label="Source 20">[20]</a></td></tr>
                 <tr><th scope="row"><a href="/compounds/tirzepatide">Tirzepatide</a></th><td>GIP and GLP-1 receptors</td><td>FDA-approved as Zepbound <a class="ref" href="#source-21" aria-label="Source 21">[21]</a></td></tr>
                 <tr><th scope="row"><a href="/compounds/retatrutide">Retatrutide</a></th><td>GIP, GLP-1, and glucagon receptors</td><td>Investigational <a class="ref" href="#source-23" aria-label="Source 23">[23]</a></td></tr>
-                <tr><th scope="row"><a href="/stacks/cagrisema">CagriSema</a></th><td>Amylin and GLP-1 receptors</td><td>Investigational combination <a class="ref" href="#source-22" aria-label="Source 22">[22]</a></td></tr>
+                <tr><th scope="row">Glemway<br><small>Studied as <a href="/stacks/cagrisema">CagriSema</a></small></th><td>Amylin and GLP-1 receptors</td><td>FDA-approved combination for eligible adults <a class="ref" href="#source-34" aria-label="Source 34">[34]</a> <a class="ref" href="#source-35" aria-label="Source 35">[35]</a></td></tr>
               </tbody>
             </table>
           </div>
+          <p class="table-note">The linked CagriSema background guide may predate the December 2026 decision. See the <a href="#approval">current U.S. approval</a> for product details.</p>
           <h3>How much weight did people lose in the same trial?</h3>
           <div class="table-wrap">
             <table class="comparison-table" aria-describedby="comparison-analysis">
@@ -457,7 +461,7 @@ const questions = {
           <h3>Has cagrilintide been compared with tirzepatide?</h3>
           <p>REDEFINE 4 compared tirzepatide with <strong>CagriSema</strong>, the combination. In sponsor-reported results at 84 weeks, CagriSema fell short of the trial’s goal of showing weight loss within a prespecified margin of tirzepatide. Direct evidence for cagrilintide alone versus tirzepatide remains unavailable in the sources reviewed. <a class="ref" href="#source-24" aria-label="Source 24">[24]</a></p>
           <p><a href="#interactions-stacking">See what the trials can tell us about combining cagrilintide with other weight-loss medicines.</a></p>
-          <h3>Three questions to take to an appointment</h3>
+          <h3>Three questions to take to an appointment <a class="ref" href="#source-9" aria-label="Source 9">[9]</a></h3>
           <ol class="checklist">
             <li>Do I qualify for a weight-management medication?</li>
             <li>How do my health history and current medicines affect my options?</li>
@@ -465,24 +469,33 @@ const questions = {
           </ol>
         </section>
 
-        <section aria-labelledby="faq">
-          <h2 id="faq">Frequently Asked Questions</h2>
+        <section id="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Frequently Asked Questions</h2>
           <div class="faq">
-            {faq.map(({ question, answer }) => <Fragment><h3>{question}</h3><p set:html={answer} /></Fragment>)}
+            {faq.map(({ question, answer, target, link, refs }) => (
+              <Fragment>
+                <h3>{question}</h3>
+                <p>{answer} <a href={'#' + target}>{link}</a>{(refs as number[]).map((id) => (
+                  <Fragment>{' '}<a class="ref" href={'#source-' + id} aria-label={'Source ' + id}>[{id}]</a></Fragment>
+                ))}</p>
+              </Fragment>
+            ))}
           </div>
         </section>
 
-        <section aria-labelledby="sources">
-          <h2 id="sources">Sources &amp; Updates</h2>
+        <section id="sources" aria-labelledby="sources-title">
+          <h2 id="sources-title">Sources &amp; Updates</h2>
           <p class="source-meta" id="review-details">
-            {credit && <>Editorial review confirmed on <time datetime={credit.date}>{fmtDate(credit.date)}</time>. </>}
+            {credit
+              ? <>Editorial review confirmed {credit.monthOnly ? 'in' : 'on'} <time datetime={credit.date}>{credit.dateLabel}</time>. </>
+              : <>Editorial review of this revision is pending. </>}
             Clinical review of this revised guide is pending.
           </p>
-          <p class="source-meta">Trial and regulatory sources checked <time datetime="2026-11-30">November 30, 2026</time>. Storage sources checked <time datetime="2026-12-01">December 1, 2026</time>. Phase 2 dose changes verified <time datetime="2026-12-02">December 2, 2026</time>. Trial results come from the original papers and registries. U.S. approval and compounding status come from the FDA.</p>
+          <p class="source-meta">U.S. approval, pen instructions, storage and trial records checked <time datetime="2026-12-25">December 25, 2026</time>. FDA prescribing information covers the Glemway combination. The standalone dose graph comes from the phase 2 registry.</p>
           <ol class="sources">
             <li id="source-1"><a rel="nofollow noopener" href="https://pubmed.ncbi.nlm.nih.gov/34798060/">Lau et al., phase 2 cagrilintide dose-finding trial</a>. <cite>The Lancet</cite>, 2021.</li>
             <li id="source-2"><a rel="nofollow noopener" href="https://mediacenteratypon.nejmgroup-production.org/NEJMoa2502081.pdf">Garvey et al., REDEFINE 1 randomized trial (PDF)</a>. <cite>New England Journal of Medicine</cite>, 2025.</li>
-            <li id="source-3"><a rel="nofollow noopener" href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss">FDA, concerns with unapproved weight-loss drugs</a>. Includes the U.S. compounding status of cagrilintide.</li>
+            <li id="source-3"><a rel="nofollow noopener" href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss">FDA, concerns with unapproved weight-loss drugs</a>. General safety information about unapproved products.</li>
             <li id="source-4"><a rel="nofollow noopener" href="https://sciencehub.novonordisk.com/content/dam/sciencehub/global/en/congresses-and-scientific-publications/congresses/easd2025/garvey1/documents/Garvey_EASD25_REDEFINE_1_Cagrilintide_Short_oral_with_disclosures.pdf">Garvey et al., cagrilintide arm of REDEFINE 1</a>. Sponsor-hosted EASD congress presentation, 2025 (PDF).</li>
             <li id="source-5"><a rel="nofollow noopener" href="https://clinicaltrials.gov/study/NCT07220642">RENEW 1 trial registration</a>. ClinicalTrials.gov.</li>
             <li id="source-6"><a rel="nofollow noopener" href="https://clinicaltrials.gov/study/NCT07220759">RENEW 2 trial registration</a>. ClinicalTrials.gov.</li>
@@ -501,7 +514,7 @@ const questions = {
             <li id="source-19"><a rel="nofollow noopener" href="https://sciencehub.novonordisk.com/content/dam/sciencehub/global/en/congresses-and-scientific-publications/congresses/easd2025/garvey/documents/EASD25_Garvey_Submission_13Sep25_with-disclosures-slide.pdf">REDEFINE 1 investigator presentation on dose flexibility</a>. EASD, 2025 (PDF).</li>
             <li id="source-20"><a rel="nofollow noopener" href="https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b">Wegovy U.S. prescribing information</a>. DailyMed.</li>
             <li id="source-21"><a rel="nofollow noopener" href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b">Zepbound U.S. prescribing information</a>. DailyMed.</li>
-            <li id="source-22"><a rel="nofollow noopener" href="https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920645">Novo Nordisk, CagriSema mechanism and U.S. application status</a>. November 2026.</li>
+            <li id="source-22"><a rel="nofollow noopener" href="https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=920645">Novo Nordisk, CagriSema mechanism and U.S. filing history</a>. November 2026.</li>
             <li id="source-23"><a rel="nofollow noopener" href="https://www.lilly.com/news/stories/what-to-know-about-retatrutide">Eli Lilly, retatrutide mechanism and investigational status</a>.</li>
             <li id="source-24"><a rel="nofollow noopener" href="https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=916501">Novo Nordisk, REDEFINE 4 topline results</a>. February 2026.</li>
             <li id="source-25"><a rel="nofollow noopener" href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q6a-specifications-test-procedures-and-acceptance-criteria-new-drug-substances-and-new-drug-products">FDA Q6A guidance on drug specifications and testing</a>. See sections 3.2 and 3.3.2 for identity, assay, impurities and distinct parenteral tests.</li>
@@ -512,7 +525,9 @@ const questions = {
             <li id="source-30"><a rel="nofollow noopener" href="https://www.ema.europa.eu/en/documents/scientific-guideline/note-guidance-use-stability-testing-human-medicinal-products_en.pdf#page=2">EMA, in-use stability testing for multidose medicines</a>. Describes how testing after opening supports a discard date and any additional storage conditions.</li>
             <li id="source-31"><a rel="nofollow noopener" href="https://www.fda.gov/media/70857/download#page=32">FDA, nasal spray stability testing</a>. Section III.H covers storage studies on the formulation, bottle and spray device.</li>
             <li id="source-32"><a rel="nofollow noopener" href="https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-quality-equivalence-locally-applied-locally-acting-cutaneous-products_en.pdf#page=13">EMA, quality of topical medicines</a>. Section 4.4 covers the stability of finished topical products and shelf life during use.</li>
-            <li id="source-33"><a rel="nofollow noopener" href="https://www.accessdata.fda.gov/scripts/cder/daf/">Drugs@FDA, U.S. approved products and labels</a>. Checked for cagrilintide and CagriSema on December 1, 2026.</li>
+            {fdaReferences.map(({ url, title }, index) => (
+              <li id={'source-' + (33 + index)}><a rel="nofollow noopener" href={url}>{title}</a>.</li>
+            ))}
           </ol>
         </section>
       </article>

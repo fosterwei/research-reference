@@ -45,9 +45,14 @@ const hasManufacturerDoseReport = rows.some((row) => sources.get(row.sourceIds[0
 
 const doses = chartDoses(entry);
 // Migrated guides retain the source's route when no injectable mass is attributed.
-const neutralExample = d.guide_version === 2 && doses.length === 0;
+const productContext = entry.data.calculator_context;
+const productLabel = productContext && sources.get(productContext.source_id);
+if (productContext && productLabel?.kind !== 'regulatory') {
+  throw new Error(`${d.slug}: calculator_context must cite the product label`);
+}
+const neutralExample = !!productContext || (d.guide_version === 2 && doses.length === 0);
 // A guide without a calculator may cover a different route from the general tool.
-const routeContext = neutralExample && !d.guide?.some((section: { id: string }) => section.id === 'calculator')
+const routeContext = !productContext && neutralExample && !d.guide?.some((section: { id: string }) => section.id === 'calculator')
   ? routes[0]
   : undefined;
 // Keep route-specific introductions and the animal-only scaling warning intact.
@@ -141,7 +146,13 @@ const description = neutralExample
   <article class="prose-page compound-calculator">
     <p class="eyebrow"><a href="/calculators">Calculators</a></p>
     <h1>{pageHeading}</h1>
-    {weightOnly ? (
+    {productContext ? (
+      <p class="dek">
+        {productContext.note} <a href={productLabel.url} rel="nofollow noopener">Prescribing information</a>.
+        Try the <a href="#calculator-example">fictional example</a> for unit conversions or
+        compare the <a href={`/compounds/${d.slug}#dosage`}>label and trial doses</a>.
+      </p>
+    ) : weightOnly ? (
       <p class="dek">
         The <a href="#studied">{name} studies</a> report amounts per kilogram.
         This calculator converts a known mass to volume and syringe markings.
@@ -223,12 +234,18 @@ const description = neutralExample
     {doses.length === 0 && (
       <Fragment>
         <h2 id="nochart">Why there is no units chart for {name}</h2>
-        <p class="prose">
+        {productContext ? (
+          <p class="prose">
+            A <a href="#studied">trial dose</a> tells you the amount studied. It cannot establish
+            the concentration of a research vial. Check the
+            <a href={`/compounds/${d.slug}#reconstitution`}>product formats</a> before interpreting a vial label.
+          </p>
+        ) : (<p class="prose">
           A syringe-units chart needs a source that gives the amount of {name} per injection for
           the same route and formulation. A study may report a total infused into a vein or a dose
           per kilogram. Neither figure tells you how much to draw for an injection under the skin.
           The table below gives the original study amounts and routes.
-        </p>
+        </p>)}
       </Fragment>
     )}
 
@@ -262,7 +279,9 @@ const description = neutralExample
     )}
 
     <h2 id="studied">Doses in published studies of {name}</h2>
-    {hasManufacturerDoseReport ? (
+    {productContext ? (
+      <p class="prose">Read each amount alongside the route, study group and formulation in its row. See the <a href={`/compounds/${d.slug}#dosage`}>separate label schedule</a> for the approved product.</p>
+    ) : hasManufacturerDoseReport ? (
       <p class="prose">Each row identifies what researchers administered. The source column includes original study papers and manufacturer reports.</p>
     ) : weightCasesInTable ? (
       <p class="prose">

@@ -84,6 +84,9 @@ export interface ChartDose {
 
 /** Chart only explicitly attributed masses. Abstracts can list multiple drugs and routes. */
 export function chartDoses(entry: CollectionEntry<'compounds'>): ChartDose[] {
+  // Keep attributed masses in the study ledger when the product has a preset dose.
+  // This also keeps the home page's calculator link consistent with the tool.
+  if (entry.data.calculator_context) return [];
   const claims = entry.data.attributes.study_doses ?? [];
   const linkedSources = new Set(entry.data.sources.map((source) => source.id));
   const byMass = new Map<number, ChartDose>();
