@@ -1,6 +1,8 @@
 # Sermorelin audit, December 22, 2026
 
-**Awaiting human editorial review of `2026-12-22.2`** · [Draft PR #172](https://github.com/fosterwei/research-reference/pull/172)
+**Editorial review confirmed for `2026-12-22.2`** · [PR #172](https://github.com/fosterwei/research-reference/pull/172)
+
+On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Sermorelin revision `2026-12-22.2` in December 2026 and authorized publication. The public byline shows the review month only. The reviewed guide text is unchanged. The publication check flagged a legacy ChEMBL placeholder with no citation in the regulatory metadata. The field now uses the reviewed approval section’s withdrawal wording and the [FDA notice](https://www.govinfo.gov/content/pkg/FR-2013-03-04/html/2013-04827.htm) already cited there. See PR #172 for the deployment and live checks. The preview notes below describe the earlier review stages.
 
 [Local guide](http://127.0.0.1:4332/compounds/sermorelin/) · [Safety](http://127.0.0.1:4332/compounds/sermorelin/#safety) · [FDA and quality](http://127.0.0.1:4332/compounds/sermorelin/#approval) · [Human studies](http://127.0.0.1:4332/compounds/sermorelin/#clinical-evidence) · [Calculator example](http://127.0.0.1:4332/compounds/sermorelin/#calculator-example) · [Study doses](http://127.0.0.1:4332/compounds/sermorelin/#dosage) · [Community account](http://127.0.0.1:4332/compounds/sermorelin/#community-reported-doses) · [Storage](http://127.0.0.1:4332/compounds/sermorelin/#storage) · [Comparisons](http://127.0.0.1:4332/compounds/sermorelin/#comparisons)
 
