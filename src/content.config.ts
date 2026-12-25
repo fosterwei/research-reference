@@ -87,6 +87,11 @@ const compounds = defineCollection({
     aliases: z.array(z.string()).default([]),
     evidence_tier: evidenceLabel,
     comparison_peers: z.array(z.string()).default([]),
+    // A preset product may have verified study masses but no vial conversions.
+    calculator_context: z.object({
+      note: z.string().trim().min(1),
+      source_id: z.string().trim().min(1),
+    }).optional(),
     dose_chart: z.object({
       title: z.string().trim().max(60).optional(),
       caption: z.string().trim().optional(),
