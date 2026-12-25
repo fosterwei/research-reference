@@ -9,6 +9,7 @@ interface Props {
 const { timeline, name } = Astro.props;
 const { arms, endWeek, unit } = timeline;
 const { columns, rows } = trialDoseLookup(timeline);
+const singleGroup = rows.length === 1;
 const ticks = [...columns.map(({ week }) => week), endWeek];
 const largest = Math.max(...arms.flatMap(({ steps }) => steps.map(({ amount }) => amount)));
 const doses = [0, largest / 3, largest * 2 / 3, largest];
@@ -18,6 +19,17 @@ const top = 34;
 const bottom = 192;
 const x = (week: number) => left + (week / endWeek) * (right - left);
 const y = (dose: number) => bottom - (dose / largest) * (bottom - top);
+// Adjacent study weeks can be very close on the same axis. Move overlapping
+// labels to the next free row without shifting the plotted study events.
+const rowEnds: number[] = [];
+const tickLabels = ticks.map(week => {
+  const half = String(week).length * 5 + 2;
+  const free = rowEnds.findIndex(end => end <= x(week) - half);
+  const row = free < 0 ? rowEnds.length : free;
+  rowEnds[row] = x(week) + half;
+  return { week, labelY: bottom + 19 + row * 18 };
+});
+const axisY = 234 + (rowEnds.length - 1) * 18;
 const format = new Intl.NumberFormat('en-US', { maximumSignificantDigits: 5 });
 const lines = arms.map(({ steps }) => {
   const [first, ...changes] = steps;
@@ -33,7 +45,7 @@ const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.va
 });
 ---
 <div class="dose-timeline">
-  <svg viewBox="0 0 482 242" role="img" aria-label={`${name} planned trial doses over ${endWeek} weeks. Exact values are in the table below.`}>
+  <svg viewBox={`0 0 482 ${axisY + 8}`} role="img" aria-label={`${name} planned trial doses over ${endWeek} weeks. Exact values are in the table below.`}>
     <text x={left} y="20" class="dose-timeline-axis">Dose per administration ({unit})</text>
     {doses.map((dose) => (
       <g>
@@ -41,10 +53,10 @@ const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.va
         <text x={left - 8} y={y(dose)} dominant-baseline="middle" text-anchor="end">{format.format(dose)}</text>
       </g>
     ))}
-    {ticks.map((week) => (
+    {tickLabels.map(({ week, labelY }) => (
       <g>
         <line x1={x(week)} x2={x(week)} y1={top} y2={bottom} class="dose-timeline-grid" />
-        <text x={x(week)} y={bottom + 19} text-anchor="middle">{week}</text>
+        <text x={x(week)} y={labelY} text-anchor="middle">{week}</text>
       </g>
     ))}
     {lines.map((line) => <path d={line} class="dose-timeline-line" />)}
@@ -55,15 +67,17 @@ const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.va
         <text x={right + 14} y={labelY} dominant-baseline="middle" class="dose-timeline-axis">{amount} {unit}</text>
       </g>
     ))}
-    <text x={(left + right) / 2} y="234" text-anchor="middle" class="dose-timeline-axis">Study week</text>
+    <text x={(left + right) / 2} y={axisY} text-anchor="middle" class="dose-timeline-axis">Study week</text>
   </svg>
-  <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>
+  {!singleGroup && <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>}
   <table class="dose-timeline-table">
     <caption>Planned doses by study week ({unit})</caption>
     <thead>
       <tr>
-        <th scope="col">Assigned target</th>
-        {columns.map(({ label }) => <th scope="col">{label}</th>)}
+        <th scope="col">{singleGroup ? 'Target' : 'Assigned target'}</th>
+        {columns.map(({ label }) => (
+          <th scope="col" aria-label={singleGroup ? label : undefined}>{singleGroup ? label.replace(/^Weeks? /, '') : label}</th>
+        ))}
       </tr>
     </thead>
     <tbody>
@@ -78,7 +92,7 @@ const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.va
 </div>
 
 <style is:global>
-  .dose-timeline { margin-block-start: 16px; }
+  .dose-timeline { margin-block-start: 16px; overflow-x: auto; }
   .dose-timeline svg { display: block; width: min(100%, 650px); height: auto; margin-inline: auto; }
   .dose-timeline svg text { font-size: 16px; fill: var(--ink-2, #526477); }
   .dose-timeline svg .dose-timeline-axis { font-weight: 650; }

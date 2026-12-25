@@ -40,6 +40,12 @@ Ten revised guides passed independent content audits, the site build and the dep
 
 Combined preview verified at 23:03 Shanghai time on December 2. All ten guides matched their independently audited HTML byte for byte. Browser checks passed at 360, 390 and 1280 pixels. The build passed 138 calculator checks, verified reviewer attribution on 34 compound pages and validated all 102 sitemap dates. Internal links and same-page anchors resolved. The related Retatrutide/MOTS-c stack has a one-pixel badge overflow at 360 pixels. Its text and table columns remain accessible.
 
+## December 15 · ARA-290 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, completed editorial review of ARA-290 (cibinetide) revision 2026-12-14.2 in December 2026 and authorized publication. December 15 is the confirmation date. Display December 2026. The September 25 credit covers the earlier edition.
+
+[PR #163](https://github.com/fosterwei/research-reference/pull/163) tracks the merge and deployment. The [independent audit](../audits/ara-290-2026-12-14.md) identifies the [reviewed content](https://github.com/fosterwei/research-reference/commit/b3007d0ff7f4935e3508f3da3fbc72ecab6865e6) and both rendered pages. Verify the [guide](https://www.dashnaiv.com/compounds/ara-290) and [calculator](https://www.dashnaiv.com/calculators/ara-290) after production deployment. Resume any confirmed handoffs first. Otherwise check Survodutide’s current US status before beginning the next refresh.
+
 ## December 4 release
 
 The owner confirmed that Adam Mirando, PharmD, reviewed all ten guides on December 3 and 4 and authorized production release. The batch confirmation date is December 4. Each guide credits Adam with the public review date December 2026. [Reviewed pages in PR #146](https://github.com/fosterwei/research-reference/pull/146) at commit `b907387948f5b82b83da2208c2f9aeb3c12a9034` identify the exact content. Retatrutide carries revision `2026-12-02.1`. The other nine guides carry revision `2026-12-04.1`. Each record links the confirmed reviewer and preserves its earlier dated review.
@@ -66,3 +72,66 @@ The owner confirmed on December 9 that Adam Mirando, PharmD, had completed his r
 | CJC-1295 | `2026-12-04.5` | [#152](https://github.com/fosterwei/research-reference/pull/152) |
 | IGF-1 LR3 | `2026-12-07.3` | [#153](https://github.com/fosterwei/research-reference/pull/153) |
 | DSIP | `2026-12-08.3` | [#154](https://github.com/fosterwei/research-reference/pull/154) |
+
+## December 19 · LL-37 release
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed LL-37 revision `2026-12-18.3` in December 2026 and authorized publication. December 19 is the confirmation date. Both review notices show the month only.
+
+The [audit](../audits/ll-37-2026-12-18.md) verifies the signed build against the [reviewed preview](https://github.com/fosterwei/research-reference/commit/064a3bf47404574997ff19a1fefd9a9e7a52a9f2). [PR #168](https://github.com/fosterwei/research-reference/pull/168) tracks the merge and deployment. Check the [guide](https://www.dashnaiv.com/compounds/ll-37) and [unit calculator](https://www.dashnaiv.com/calculators/ll-37) after deployment.
+
+Count LL-37 once. Resume confirmed editorial handoffs or unfinished work first. Otherwise check Humanin next against current US regulator records.
+
+## December 19 · Batch of eight confirmed reviews
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed each listed revision in December 2026 and authorized publication. December 19 is the confirmation date. Public credits show the month only. Each pull request tracks deployment and live verification. Count each guide once.
+
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Epitalon](https://www.dashnaiv.com/compounds/epitalon) | `2026-12-09.2` | [#156](https://github.com/fosterwei/research-reference/pull/156) | [Verification](../audits/epitalon-2026-12-09.md) |
+| [Kisspeptin](https://www.dashnaiv.com/compounds/kisspeptin) | `2026-12-10.2` | [#157](https://github.com/fosterwei/research-reference/pull/157) | [Verification](../audits/kisspeptin-2026-12-10.md) |
+| [Tesofensine](https://www.dashnaiv.com/compounds/tesofensine) | `2026-12-11.2` | [#158](https://github.com/fosterwei/research-reference/pull/158) | [Verification](../audits/tesofensine-2026-12-11.md) |
+| [Cartalax](https://www.dashnaiv.com/compounds/cartalax) | `2026-12-12.3` | [#160](https://github.com/fosterwei/research-reference/pull/160) | [Verification](../audits/cartalax-2026-12-12.md) |
+| [AOD-9604](https://www.dashnaiv.com/compounds/aod-9604) | `2026-12-13.3` | [#161](https://github.com/fosterwei/research-reference/pull/161) | [Verification](../audits/aod-9604-2026-12-13.md) |
+| [Survodutide](https://www.dashnaiv.com/compounds/survodutide) | `2026-12-15.4` | [#164](https://github.com/fosterwei/research-reference/pull/164) | [Verification](../audits/survodutide-2026-12-15.md) |
+| [GHRP-6](https://www.dashnaiv.com/compounds/ghrp-6) | `2026-12-16.2` | [#165](https://github.com/fosterwei/research-reference/pull/165) | [Verification](../audits/ghrp-6-2026-12-16.md) |
+| [Thymosin alpha-1](https://www.dashnaiv.com/compounds/thymosin-alpha-1) | `2026-12-17.3` | [#167](https://github.com/fosterwei/research-reference/pull/167) | [Verification](../audits/thymosin-alpha-1-2026-12-17.md) |
+
+## December 22 · Batch of three confirmed reviews
+
+The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed each listed revision in December 2026 and authorized publication. December 22 is the confirmation date. Public credits show the month only. [PR #171](https://github.com/fosterwei/research-reference/pull/171) includes the confirmed credits for all three guides. Each pull request tracks deployment and live verification. Count each guide once.
+
+| Guide | Reviewed revision | Release | Audit |
+| --- | --- | --- | --- |
+| [Humanin](https://www.dashnaiv.com/compounds/humanin) | `2026-12-19.2` | [#169](https://github.com/fosterwei/research-reference/pull/169) | [Verification](../audits/humanin-2026-12-19.md) |
+| [Melanotan II](https://www.dashnaiv.com/compounds/melanotan-ii) | `2026-12-20.2` | [#170](https://github.com/fosterwei/research-reference/pull/170) | [Verification](../audits/melanotan-ii-2026-12-20.md) |
+| [FOXO4-DRI](https://www.dashnaiv.com/compounds/foxo4-dri) | `2026-12-21.2` | [#171](https://github.com/fosterwei/research-reference/pull/171) | [Verification](../audits/foxo4-dri-2026-12-21.md) |
+
+## December 25 · Bremelanotide (PT-141) release
+
+**Editorial review confirmed** for bremelanotide (PT-141) `2026-12-24.2` · [PR #174](https://github.com/fosterwei/research-reference/pull/174) · [Corrected build](https://research-reference-thbs0zgsd-samyings-8318.vercel.app/compounds/bremelanotide-pt-141) · [Local preview](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/) · [Audit and checks](../audits/bremelanotide-pt-141-2026-12-24.md)
+
+The December 24 [FDA check](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:bremelanotide) found prescription Vyleesi autoinjector, NDA 210557. This guide separates its instructions from nasal research and unverified powder reports. [Sermorelin #172](https://github.com/fosterwei/research-reference/pull/172) and [SS-31 #173](https://github.com/fosterwei/research-reference/pull/173) still have separate editorial handoffs.
+
+Drafting and independent verification are complete for the [corrected content](https://github.com/fosterwei/research-reference/commit/6537daa96d601a1a49a2a51da3d4a177187cca85). On December 25 the owner confirmed that Adam Mirando, PharmD, reviewed this revision in December 2026 and authorized publication. The byline shows the month only. Track deployment and live verification on PR #174. The pen instructions still await separate pharmacist review.
+
+**Next check.** Resume any confirmed reviews, then verify the exact semaglutide products and routes ahead of tesamorelin and tirzepatide.
+
+## December 25 · Sermorelin release
+
+**Editorial review confirmed** for Sermorelin `2026-12-22.2` · [PR #172](https://github.com/fosterwei/research-reference/pull/172) · [Corrected build](https://research-reference-8yy3xku2r-samyings-8318.vercel.app/compounds/sermorelin) · [Local preview](http://127.0.0.1:4332/compounds/sermorelin/) · [Audit and checks](../audits/sermorelin-2026-12-22.md)
+
+The current U.S. check moved Sermorelin ahead of the five candidates with active prescription products. [FDA records](https://www.govinfo.gov/content/pkg/FR-2013-03-04/html/2013-04827.htm) document withdrawal of both Geref approvals in 2009. The archived demand queue stays intact. Research, drafting, independent audit, corrections and verification are complete on [the corrected commit](https://github.com/fosterwei/research-reference/commit/b34932cd89bb88932841aa2cc9cd30608660cfcf). On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Sermorelin revision `2026-12-22.2` in December 2026 and authorized publication. The public byline shows the review month only. See PR #172 for deployment and live checks.
+
+**Next release.** Integrate the confirmed SS-31 revision in PR #173.
+
+**Separate status correction to schedule.** The December 2 Cagrilintide guide still describes the combination as investigational. [FDA's December 17, 2026 approval](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026) and [Glemway label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf) cover the semaglutide and cagrilintide injection, NDA 220573. Standalone cagrilintide has no separate entry in the December 21 file. Revisit combination claims separately and keep the December 2 signature tied to that edition.
+
+## December 25 · SS-31 release
+
+**Editorial review confirmed** for SS-31 `2026-12-23.2` · [PR #173](https://github.com/fosterwei/research-reference/pull/173) · [Corrected build](https://research-reference-bxkhjr71k-samyings-8318.vercel.app/compounds/ss-31) · [Local preview](http://127.0.0.1:4333/compounds/ss-31/) · [Audit and checks](../audits/ss-31-2026-12-23.md)
+
+The [Drugs@FDA search](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:elamipretide) dated December 22 lists prescription Forzinity solution, NDA 215244. [Sermorelin #172](https://github.com/fosterwei/research-reference/pull/172) was published first. The historical research queue remains intact.
+
+The author and independent auditor completed the [corrected draft](https://github.com/fosterwei/research-reference/commit/139d8032651e150dacddc0c6b0d5d6d6a22cff8b). On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed SS-31 revision `2026-12-23.2` in December 2026 and authorized publication. The public byline shows the review month only. The earlier September credit belongs to the previous edition. Separate pharmacist sign-off remains pending. See PR #173 for deployment and live checks.
+
+**Next product check.** PT-141 and Sermorelin were released on December 25. Resume the remaining semaglutide, tesamorelin and tirzepatide checks.

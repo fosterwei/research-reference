@@ -5,24 +5,24 @@
     "humanin peptide"
   ],
   "slug": "humanin",
-  "status": "draft",
-  "evidence_tier": "human-clinical-trial",
-  "summary": "Humanin is a peptide in the mitochondrial peptides class (mitochondria-derived cytoprotective peptide). Europe PMC indexes 589 publications naming it or a listed alias in a title or abstract, including 5 randomized controlled trials and 3 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is human clinical trials. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "status": "published",
+  "evidence_tier": "animal-preclinical",
+  "summary": "Humanin is a peptide the body makes. Researchers measured it in exercise studies and tested it in animals. The studies reviewed have yet to establish a human treatment dose or a longevity benefit.",
   "seo": {
-    "title": "Humanin (HNG): Studies, Doses, Side Effects, Status",
-    "description": "Humanin (HNG) explained: what mouse and cell studies show, why every human study only measured it, the 2020 tumour-promotion finding, animal doses, and status."
+    "title": "Humanin Peptide Benefits, Side Effects and Dosage",
+    "description": "See what exercise studies measured, how Humanin differs from HNG and why mouse studies cannot establish a safe human dose. Check vial storage evidence."
   },
   "attributes": {
     "routes_studied": [
       {
-        "value": "Animal study, rats, n=10, 2026: administration by oral, subcutaneous route reported. In Phase 1, fifty rats were randomized into control, sham, paroxetine (20 mg/kg/day via oral gavage), humanin (1 mg/kg/day via subcutaneous infusion), and paroxetine + humanin groups (n = 10/group) to evaluate sexual behavior, sperm quality, serum hormones, and dopaminergic activity within the nucleus accumbens (NAc) and medial preoptic area (MPOA).",
+        "value": "Humanin was infused under the skin in male rats. Paroxetine was given orally.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
           "pmid-42480246"
         ],
         "source_excerpt": "In Phase 1, fifty rats were randomized into control, sham, paroxetine (20 mg/kg/day via oral gavage), humanin (1 mg/kg/day via subcutaneous infusion), and paroxetine + humanin groups (n = 10/group) to evaluate sexual behavior, sperm quality, serum hormones, and dopaminergic activity within the nucleus accumbens (NAc) and medial preoptic area (MPOA).",
         "drafting": "extractive",
-        "plain": "In a 2026 study of fifty male rats (10 per group), paroxetine was given by mouth at 20 mg/kg/day and humanin by continuous infusion under the skin at 1 mg/kg/day, alone or together."
+        "plain": "Male rats received Humanin by infusion under the skin. The oral drug in the same experiment was paroxetine."
       },
       {
         "value": "Animal study, mice, n=10, 2026: administration by intraperitoneal route reported. Humanin (4 mg/kg) was administered intraperitoneally for 15 days following diabetes induction.",
@@ -47,14 +47,14 @@
     ],
     "study_doses": [
       {
-        "value": "Rats received humanin at 1 mg/kg a day by subcutaneous infusion alongside paroxetine.",
+        "value": "Male rats received Humanin alone or with paroxetine. Humanin was infused under the skin at 1 mg/kg/day.",
         "evidence_label": "animal-preclinical",
         "source_ids": [
           "pmid-42480246"
         ],
         "source_excerpt": "In Phase 1, fifty rats were randomized into control, sham, paroxetine (20 mg/kg/day via oral gavage), humanin (1 mg/kg/day via subcutaneous infusion), and paroxetine + humanin groups (n = 10/group)",
         "drafting": "extractive",
-        "plain": "In a 2026 study in male rats (10 per group), humanin was given at 1 mg/kg/day by infusion under the skin, alone or with the antidepressant paroxetine (20 mg/kg/day by mouth)."
+        "plain": "In the rat experiment, researchers infused Humanin under the skin at 1 mg/kg/day. Separate groups received Humanin alone or alongside oral paroxetine."
       },
       {
         "value": "Diabetic mice received humanin 4 mg/kg intraperitoneally for 15 days.",
@@ -64,7 +64,7 @@
         ],
         "source_excerpt": "Humanin (4 mg/kg) was administered intraperitoneally for 15 days following diabetes induction.",
         "drafting": "extractive",
-        "plain": "In a 2026 study in diabetic mice, humanin was given at 4 mg/kg by injection into the belly cavity for 15 days."
+        "plain": "Mice with experimentally induced diabetes received Humanin at 4 mg/kg by injection into the abdominal cavity for 15 days."
       },
       {
         "value": "Rats with retinal degeneration received the analogue HNG at 0.4 or 4 mg/kg intraperitoneally twice a week for one or four weeks.",
@@ -74,17 +74,7 @@
         ],
         "source_excerpt": "Starting at postnatal day 21, RCS rats received twice a week intraperitoneal injection of either Low Dose HNG (0.4 mg/kg), High Dose HNG (4 mg/kg), or sham-saline for 1 or 4 weeks.",
         "drafting": "extractive",
-        "plain": "In a 2026 study in rats with inherited retinal degeneration, the humanin analogue HNG was injected into the belly cavity twice a week at 0.4 mg/kg or 4 mg/kg, or saline, for 1 or 4 weeks, starting at day 21 after birth."
-      },
-      {
-        "value": "Human muscle cells in culture were treated with 10 micromolar HNG or MOTS-c against dexamethasone.",
-        "evidence_label": "mechanistic-in-vitro",
-        "source_ids": [
-          "pmid-41732124"
-        ],
-        "source_excerpt": "Fully differentiated primary human myotubes were exposed to 10 μM DEXA ±10 μM HNG or 10 μM MOTS-c.",
-        "drafting": "extractive",
-        "plain": "In a 2026 study of human muscle cells grown in a lab, the cells were exposed to the steroid dexamethasone (10 μM) with or without 10 μM of the humanin analogue HNG or 10 μM MOTS-c."
+        "plain": "Rats with retinal degeneration received HNG, a modified form of Humanin, at 0.4 or 4 mg/kg, or saline. Researchers injected it into the abdominal cavity twice weekly for one or four weeks."
       }
     ],
     "escalation_schedules": [],
@@ -103,31 +93,15 @@
     "exclusion_criteria": [],
     "adverse_events": [
       {
-        "value": "No human has received humanin or HNG in a study, so no side effect has ever been recorded in a person. The one safety signal in the literature comes from mice: a 2020 study of triple-negative breast cancer found humanin and its receptors expressed in human tumours, that added humanin protected cancer cells from apoptosis, and that systemic humanin in tumour-bearing mice reduced tumour cell death, blunted chemotherapy's anti-tumour and anti-metastatic effect, and accelerated tumour growth and lung metastasis. That is what an anti-apoptotic peptide would be expected to do to a tumour, and it is not in the ledger yet; it ranks second on Google for the compound's name.",
+        "value": "Human side-effect rates remain unknown. In different mouse cancer models, native Humanin impaired the effect of liposomal doxorubicin and HNG enhanced suppression of lung tumors with cyclophosphamide.",
+        "source_ids": [
+          "hn-ct",
+          "pmid-32444831",
+          "hng-melanoma"
+        ],
         "evidence_label": "editorial",
-        "source_ids": [],
         "drafting": "editorial",
-        "pending_source": true
-      },
-      {
-        "value": "Humanin levels are raised in breast-cancer patients' serum, which the authors propose as a diagnostic marker; it is also consistent with the tumour-protection biology.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-41518474"
-        ],
-        "source_excerpt": "Serum humanin concentrations were significantly elevated in breast cancer patien",
-        "drafting": "extractive",
-        "plain": "In a 2026 study in Egypt, blood humanin levels were significantly higher in breast cancer patients than in healthy controls; humanin was measured, not given."
-      },
-      {
-        "value": "In dialysis patients, both low and high humanin levels predicted cardiovascular events, a U-shaped relationship.",
-        "evidence_label": "observational-human",
-        "source_ids": [
-          "pmid-41849628"
-        ],
-        "source_excerpt": "Humanin displayed a curvilinear association with CVMM, with both low ( 778 pg/mL",
-        "drafting": "extractive",
-        "plain": "In a 2026 study of people on long-term dialysis, blood humanin levels had a curved relationship with heart and death outcomes, with low levels (and, per the authors, high levels) linked to higher risk; humanin was measured, not given."
+        "plain": "Human side-effect rates remain unknown. In different mouse cancer models, native Humanin impaired the effect of liposomal doxorubicin and HNG enhanced suppression of lung tumors with cyclophosphamide."
       }
     ],
     "biomarkers_monitored": [
@@ -214,7 +188,27 @@
         "plain": "In a 2026 study in rats with retinal degeneration, high-dose HNG (a humanin analogue) at 4 weeks after the first injection produced the largest gene changes in the retina, affecting cell death, oxidative stress and inflammation genes."
       }
     ],
-    "storage": [],
+    "storage": [
+      {
+        "value": "The −20 °C specification and stability of at least four years apply to the freeze-dried laboratory powder 24150. The insert gives no expiry after mixing.",
+        "source_ids": [
+          "hn-cayman"
+        ],
+        "evidence_label": "editorial",
+        "drafting": "editorial",
+        "plain": "The −20 °C specification and stability of at least four years apply to the freeze-dried laboratory powder 24150. The insert gives no expiry after mixing."
+      },
+      {
+        "value": "In laboratory tests of HNG, the fraction remaining intact depended on the solution. These measurements cannot establish a sterile use period for a vial.",
+        "source_ids": [
+          "hng-stability",
+          "hn-expiry"
+        ],
+        "evidence_label": "editorial",
+        "drafting": "editorial",
+        "plain": "In laboratory tests of HNG, the fraction remaining intact depended on the solution. These measurements cannot establish a sterile use period for a vial."
+      }
+    ],
     "study_durations": [
       {
         "value": "Fifteen days of daily injection in diabetic mice; one or four weeks of twice-weekly HNG in rats.",
@@ -224,28 +218,19 @@
         ],
         "source_excerpt": "Humanin (4 mg/kg) was administered intraperitoneally for 15 days following diabetes induction.",
         "drafting": "extractive",
-        "plain": "In a 2026 study in diabetic mice, humanin (4 mg/kg) was injected into the belly cavity for 15 days after diabetes was induced."
+        "plain": "The 15 days of injections into the abdominal cavity refer to mice with diabetes. This study provides no human treatment duration."
       }
     ],
-    "weight_normalized_doses": [
-      {
-        "value": "4 mg/kg intraperitoneal in mice and rats; 0.4 mg/kg as the low dose in rats; 1 mg/kg/day by subcutaneous infusion in rats.",
-        "evidence_label": "animal-preclinical",
-        "source_ids": [
-          "pmid-42438323"
-        ],
-        "source_excerpt": "Humanin (4 mg/kg) was administered intraperitoneally for 15 days following diabetes induction.",
-        "drafting": "extractive",
-        "plain": "In a 2026 study in diabetic mice, the humanin dose was 4 mg/kg, injected into the belly cavity for 15 days."
-      }
-    ],
+    "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "Not approved anywhere and not in clinical development: no company has registered a trial of humanin or HNG in people, and it has no drug-development code. It is sold as a research reagent by peptide-synthesis companies and as a research chemical for injection by others. Not named on the WADA Prohibited List; as an unapproved substance it falls under S0. Not known to have been nominated to FDA's compounding lists.",
+        "value": "A December 19, 2026 search of Drugs@FDA found no approved U.S. Humanin or HNG product.",
+        "source_ids": [
+          "hn-fda"
+        ],
         "evidence_label": "editorial",
-        "source_ids": [],
         "drafting": "editorial",
-        "pending_source": true
+        "plain": "A December 19, 2026 search of Drugs@FDA found no approved U.S. Humanin or HNG product."
       }
     ],
     "evidence_table": [
@@ -263,10 +248,11 @@
           "design": "Randomized controlled trial (humanin measured, not given)",
           "n": 12,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "The WBRT group showed significant increases in gray matter, subcortical gray matter, cerebellar gray matter volume, and cerebrum white matter compared to the CON group (p < 0.05)."
+          "outcome": "The WBRT group showed significant increases in gray matter, subcortical gray matter, cerebellar gray matter volume, and cerebrum white matter compared to the CON group (p < 0.05).",
+          "administered": false
         },
         "plain": "In a 2026 randomized trial of 12 older adults (Hosseini), water-based resistance training increased gray and white matter brain volumes compared with controls; humanin was measured in blood, not given."
       },
@@ -284,10 +270,11 @@
           "design": "Clinical trial (humanin measured, not given)",
           "n": 49,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Patients with high adherence exhibited higher plasma levels of SHMOOSE ( p = 0.046) and Humanin ( p = 0.045)."
+          "outcome": "Patients with high adherence exhibited higher plasma levels of SHMOOSE ( p = 0.046) and Humanin ( p = 0.045).",
+          "administered": false
         },
         "plain": "In a 2025 study of 49 people (Vicinanza), those who closely followed a Mediterranean diet had higher blood levels of SHMOOSE and humanin; humanin was measured, not given."
       },
@@ -305,10 +292,11 @@
           "design": "Randomized controlled trial (humanin measured, not given)",
           "n": 15,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Both CT and AST enhanced antioxidant defenses and reduced IF, with CT + S showing the best effects."
+          "outcome": "Both CT and AST enhanced antioxidant defenses and reduced IF, with CT + S showing the best effects.",
+          "administered": false
         },
         "plain": "In a 2025 randomized trial in type 2 diabetes (Basereh), both combined exercise training and astaxanthin supplements raised antioxidant defenses and lowered inflammation, with the two together working best; humanin was measured, not given."
       },
@@ -324,12 +312,13 @@
           "study": "Delgado-Peraza 2023",
           "year": "2023",
           "design": "Randomized controlled trial (humanin measured, not given)",
-          "n": null,
+          "n": 95,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
-          "duration": "not stated in abstract",
-          "outcome": "NDEV levels of proBDNF, BDNF, and humanin increased in the exercise group, especially in APOE ε4 carriers, but remained unchanged in the control group."
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
+          "duration": "16 weeks of exercise or control",
+          "outcome": "NDEV levels of proBDNF, BDNF, and humanin increased in the exercise group, especially in APOE ε4 carriers, but remained unchanged in the control group.",
+          "administered": false
         },
         "plain": "In a 2023 randomized trial in Alzheimer's disease (Delgado-Peraza), humanin and BDNF in nerve-derived blood particles rose in the exercise group, especially in APOE ε4 carriers, but not in controls; humanin was measured, not given."
       },
@@ -347,10 +336,11 @@
           "design": "Randomized controlled trial (humanin measured, not given)",
           "n": 10,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Circulating levels of HN were significantly elevated by acute EE but not RE."
+          "outcome": "Circulating levels of HN were significantly elevated by acute EE but not RE.",
+          "administered": false
         },
         "plain": "In a 2021 randomized study of 10 people (von), blood humanin rose significantly after a single bout of endurance exercise but not resistance exercise; humanin was measured, not given."
       },
@@ -368,16 +358,17 @@
           "design": "Clinical trial (humanin measured, not given)",
           "n": 158,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "5 days; 12 weeks",
-          "outcome": "There was no significant difference in MMSE scores and serum Humanin levels between the two groups before treatment ( p > 0.05)."
+          "outcome": "There was no significant difference in MMSE scores and serum Humanin levels between the two groups before treatment ( p > 0.05).",
+          "administered": false
         },
         "plain": "In a 2019 trial of 158 people with vascular dementia (Xu), memory test (MMSE) scores and blood humanin did not differ between groups before hyperbaric oxygen treatment; humanin was measured, not given."
       },
       {
         "value": "Clinical trial, humans, 2019: Results- In the screening stage, 1012 differentially methylated CpG sites annotated in 672 genes were found to be significantly associated with large-artery atherosclerotic stroke (mean methylation difference >5%, P -14 ).",
-        "evidence_label": "human-clinical-trial",
+        "evidence_label": "observational-human",
         "source_ids": [
           "pmid-31084332"
         ],
@@ -386,13 +377,14 @@
         "fields": {
           "study": "Shen 2019",
           "year": "2019",
-          "design": "Clinical trial (humanin measured, not given)",
+          "design": "Genetic association study of a Humanin-like gene",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Results- In the screening stage, 1012 differentially methylated CpG sites annotated in 672 genes were found to be significantly associated with large-artery atherosclerotic stroke (mean methylation difference >5%, P -14 )."
+          "outcome": "Results- In the screening stage, 1012 differentially methylated CpG sites annotated in 672 genes were found to be significantly associated with large-artery atherosclerotic stroke (mean methylation difference >5%, P -14 ).",
+          "administered": false
         },
         "plain": "In a 2019 genetic study of stroke (Shen), 1012 DNA methylation sites in 672 genes were linked to large-artery stroke at screening; the title highlights lower methylation of MTRNR2L8, a humanin-like gene. Humanin was not given."
       },
@@ -431,10 +423,11 @@
           "design": "Randomized controlled trial (humanin measured, not given)",
           "n": 55,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "12 weeks",
-          "outcome": "There was a significant correlation between humanin levels in serum and the improvements in the 2 h glucose loading test in the resistance training group."
+          "outcome": "There was a significant correlation between humanin levels in serum and the improvements in the 2 h glucose loading test in the resistance training group.",
+          "administered": false
         },
         "plain": "In a 2016 randomized study of 55 men with prediabetes (Gidlund), blood humanin levels correlated with improvements in a 2 h glucose test in the resistance training group; humanin was measured, not given."
       },
@@ -452,10 +445,11 @@
           "design": "Human study (humanin measured, not given)",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "DHQ adjunctive therapy reduced serum circulating mitochondrial DNA levels in patients with CLF, increased serum SOD2 and Humanin expression, inhibited activation of the NLRP3-mediated pyroptotic pathway, improved remission rates of decompensated complications, and showed favorable safety and tolerability in patients with end-stage liver diseases."
+          "outcome": "DHQ adjunctive therapy reduced serum circulating mitochondrial DNA levels in patients with CLF, increased serum SOD2 and Humanin expression, inhibited activation of the NLRP3-mediated pyroptotic pathway, improved remission rates of decompensated complications, and showed favorable safety and tolerability in patients with end-stage liver diseases.",
+          "administered": false
         },
         "plain": "In a 2026 study of patients with chronic liver failure (Shen), the add-on drug dihydroquercetin lowered blood mitochondrial DNA and raised blood SOD2 and humanin, with better remission of complications. Humanin was measured, not given."
       },
@@ -473,10 +467,11 @@
           "design": "Multicentre study (humanin measured, not given)",
           "n": 33,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Humanin displayed a curvilinear association with CVMM, with both low ( 778 pg/mL) levels linked to an increased risk."
+          "outcome": "Humanin displayed a curvilinear association with CVMM, with both low ( 778 pg/mL) levels linked to an increased risk.",
+          "administered": false
         },
         "plain": "In a 2026 multicenter study of people on dialysis (Bolignano), blood humanin had a curved relationship with heart illness and death, with low levels (and, per the authors, high levels) linked to higher risk. Humanin was measured, not given."
       },
@@ -515,10 +510,11 @@
           "design": "Human study (humanin measured, not given)",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Serum humanin concentrations were significantly elevated in breast cancer patients compared with healthy controls (p Conclusion These findings suggest that humanin could serve as a promising biomarker for breast cancer screening and early detection."
+          "outcome": "Serum humanin concentrations were significantly elevated in breast cancer patients compared with healthy controls (p Conclusion These findings suggest that humanin could serve as a promising biomarker for breast cancer screening and early detection.",
+          "administered": false
         },
         "plain": "In a 2026 study in Egypt (Mohamed), blood humanin was significantly higher in breast cancer patients than in healthy controls; the authors proposed it as a possible screening marker. Humanin was measured, not given."
       },
@@ -533,13 +529,14 @@
         "fields": {
           "study": "Küçükali 2026",
           "year": "2026",
-          "design": "Human study (humanin measured, not given)",
+          "design": "Humanin-like 3 biomarker study",
           "n": null,
           "species": "Humans",
-          "dose": "6 ng",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Humanin-like 3 levels did not correlate with demographic and clinical variables of MS and NMOSD."
+          "outcome": "Humanin-like 3 levels did not correlate with demographic and clinical variables of MS and NMOSD.",
+          "administered": false
         },
         "plain": "In a 2026 preliminary study (Küçükali), blood humanin-like 3 levels did not correlate with patient characteristics or clinical features of multiple sclerosis or NMOSD; it was measured, not given."
       },
@@ -557,10 +554,11 @@
           "design": "Human study (humanin measured, not given)",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "HN and MOTS-c transcript levels differed significantly among study groups, whereas plasma protein concentrations did not discriminate between AD and MCI."
+          "outcome": "HN and MOTS-c transcript levels differed significantly among study groups, whereas plasma protein concentrations did not discriminate between AD and MCI.",
+          "administered": false
         },
         "plain": "In a 2025 study of Alzheimer's disease (Rodríguez-Esparragón), humanin and MOTS-c gene activity differed between groups, but their blood protein levels did not tell Alzheimer's apart from mild cognitive impairment. Humanin was measured, not given."
       },
@@ -578,10 +576,11 @@
           "design": "Human study (humanin measured, not given)",
           "n": null,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Results showed significant downregulation of Humanin and GAS5 in both PL and PCa compared to BPH, supporting their role in early disease transition."
+          "outcome": "Results showed significant downregulation of Humanin and GAS5 in both PL and PCa compared to BPH, supporting their role in early disease transition.",
+          "administered": false
         },
         "plain": "In a 2025 study of prostate disease (Coradduzza), humanin and GAS5 levels were significantly lower in precancerous lesions and prostate cancer than in benign prostate enlargement; humanin was measured, not given."
       },
@@ -599,10 +598,11 @@
           "design": "Human study (humanin measured, not given)",
           "n": 40,
           "species": "Humans",
-          "dose": "not stated in abstract",
-          "route": "not stated in abstract",
+          "dose": "No Humanin administered",
+          "route": "Not applicable",
           "duration": "not stated in abstract",
-          "outcome": "Serum humanin levels were significantly decreased in children with IBD compared to healthy controls."
+          "outcome": "Serum humanin levels were significantly decreased in children with IBD compared to healthy controls.",
+          "administered": false
         },
         "plain": "In a 2023 study of 40 children (Zhao), blood humanin levels were significantly lower in children with inflammatory bowel disease than in healthy controls; humanin was measured, not given."
       },
@@ -777,32 +777,17 @@
     ],
     "mechanism": [
       {
-        "value": "Humanin is a 24-amino-acid peptide (21 when made inside mitochondria) encoded in an unexpected place: within the mitochondrial 16S ribosomal RNA gene, MT-RNR2. It was found in 2001 by Hashimoto and colleagues screening a brain library from an Alzheimer's patient for sequences that kept neurons alive under amyloid attack, and named for the hope that it would restore 'humanity' to people with dementia. It is the founding member of the mitochondrial-derived peptides, a family that includes MOTS-c and the SHLPs, which are challenging the idea that mitochondrial DNA encodes only respiratory-chain machinery.",
+        "value": "The common 24-amino-acid Humanin sequence comes from the mitochondrial 16S RNA region. Experiments with the protein BAX suggest one way Humanin could affect cell survival.",
+        "source_ids": [
+          "pmid-35499074",
+          "pmid-31690630"
+        ],
         "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "It protects cells two ways. Inside the cell it binds the pro-apoptotic proteins BAX and BID and sequesters them into fibrils, stopping them from puncturing the mitochondrial membrane; outside, it signals through a receptor complex (CNTFR, WSX-1 and gp130) and through formyl-peptide receptors to activate survival pathways. The analogue HNG, with a single serine-to-glycine change, is about a thousand times more potent in these assays and is what most animal studies use. In animals the effect is broad: protection of neurons, heart, retina, kidney, testis and muscle under various insults.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      },
-      {
-        "value": "The human data are about levels, not treatment. Circulating humanin rises with age and is highest in centenarians; it rises after endurance exercise and with Mediterranean-diet adherence; it is altered in diabetes, kidney disease, heart failure and cancer. The field's reading is that humanin is a stress-response signal that mitochondria send when under pressure, so higher levels mark a body coping rather than a body thriving. Whether adding more from outside helps or harms a person has never been tested, and the tumour study is the reason 'helps' is not the default assumption.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
+        "drafting": "editorial",
+        "plain": "The common 24-amino-acid Humanin sequence comes from the mitochondrial 16S RNA region. Experiments with the protein BAX suggest one way Humanin could affect cell survival."
       }
     ],
-    "reported_use": [
-      {
-        "value": "Humanin, usually as HNG, circulates for longevity, energy, 'mitochondrial health' and neuroprotection, injected subcutaneously two or three times a week, often in a set with MOTS-c and SS-31 and sometimes with NAD+ precursors. Reports describe more energy and clearer thinking, or nothing, and few complaints; users scale their doses from the mouse studies by body weight. None of this comes from a human study, because none exists. Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table above holds every dose a study actually gave to an animal.",
-        "evidence_label": "editorial",
-        "source_ids": [],
-        "drafting": "editorial"
-      }
-    ]
+    "reported_use": []
   },
   "evidence_summary": {
     "retrieved_at": "2026-09-14",
@@ -836,9 +821,9 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No human has been given humanin or HNG in a study; every human row in the ledger measured endogenous levels.",
-    "The HNG healthspan mouse study is cited editorially and is not in the ledger. The 2020 tumour-progression study (Moreno Ayala, pmid-32444831) and the 2001 discovery paper (Hashimoto, pmid-11371646) were added to it on 29 September 2026.",
-    "No pharmacokinetic study of humanin or HNG in any species is indexed."
+    "Would giving Humanin or HNG to people improve memory, daily function or survival?",
+    "How would route and formulation affect human exposure, adverse effects and interactions?",
+    "Which stability and sterility tests support an in-use limit for the exact finished product?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -846,55 +831,216 @@
   },
   "faq": [
     {
-      "question": "Has humanin been tested in humans?",
-      "answer": "Not as a treatment. All seventeen human studies in the ledger measured the body's own humanin, in blood, muscle or neuron-derived vesicles, after exercise, diet or hyperbaric oxygen or as a disease marker. No person has been given humanin or HNG in a published study, and none is registered."
+      "question": "Can a blood test show whether I need Humanin?",
+      "answer": "No validated treatment threshold emerged from these studies. In one study, <a href=\"#timeline\">muscle and blood measurements</a> responded differently to the same training program. {{cite:pmid-27923980}}"
     },
     {
-      "question": "Is there a humanin dose?",
-      "answer": "Not for people. In animals, humanin was given at 1 mg/kg a day by subcutaneous infusion in rats and 4 mg/kg intraperitoneally in mice; HNG at 0.4 or 4 mg/kg twice a week in rats and, in a cited mouse study, 4 mg/kg twice weekly for six months. The figures that circulate are those doses scaled by body weight."
+      "question": "Does Humanin treat Alzheimer’s disease?",
+      "answer": "The human research reviewed does not establish that it does. The <a href=\"#clinical-evidence\">ADEX comparison</a> tested exercise, and the early discovery work used cells. {{cite:pmid-37730689}} {{cite:pmid-11371646}}"
     },
     {
-      "question": "What is the difference between humanin and HNG?",
-      "answer": "HNG is humanin with glycine in place of serine at position 14, about a thousand times more potent in cell-protection assays and more stable. Most animal studies use HNG, and so do most vendors. Neither has been given to a person in a study."
+      "question": "Does Humanin cause cancer?",
+      "answer": "The mouse study cannot tell us whether Humanin causes cancer in people. The mice already had breast tumors when researchers tested how Humanin affected growth and spread. {{cite:pmid-32444831}}"
     },
     {
-      "question": "Does humanin extend lifespan?",
-      "answer": "No study has shown that in any species. A cited mouse study gave old females HNG twice weekly for six months and found better cognition and metabolic markers, not a longer life. In people, humanin levels rise with age and peak in centenarians, which the field reads as a stress-response signal rather than a cause of longevity."
+      "question": "Can I convert a mouse dose to syringe units?",
+      "answer": "No. The <a href=\"#calculator\">reconstitution calculator</a> works with known amounts and volumes. It cannot turn a dose per kilogram in an animal experiment into a human dose. {{cite:pmid-42438323}}"
     },
     {
-      "question": "What are the side effects of humanin?",
-      "answer": "None recorded, because no human has received it in a study. The biological caution is that humanin blocks apoptosis: in a 2020 mouse study of triple-negative breast cancer, systemic humanin protected tumour cells, blunted chemotherapy and accelerated growth and lung metastasis, and its levels are raised in breast-cancer patients."
-    },
-    {
-      "question": "Is humanin FDA approved?",
-      "answer": "No. It is not approved anywhere, has no development programme or drug code, and is sold as a research reagent and, by other vendors, as a research chemical for injection."
-    },
-    {
-      "question": "Does humanin help Alzheimer's disease?",
-      "answer": "It was discovered in 2001 protecting neurons from Alzheimer's-type damage in culture and protects mouse models, which is where its name comes from. In people, exercise raised humanin in neuron-derived vesicles of Alzheimer's patients, and a dementia trial measured it as a marker. No one with Alzheimer's has been given humanin."
-    },
-    {
-      "question": "Why do centenarians have high humanin?",
-      "answer": "Levels rise with age and are highest in the oldest old, and within them correlate inversely with grip strength and insulin sensitivity, which points to humanin as a signal mitochondria send under stress rather than a marker of health. High levels also predicted cardiovascular events in dialysis patients. It is measured in these people, not given to them."
-    },
-    {
-      "question": "Does exercise increase humanin?",
-      "answer": "Yes. A single bout of endurance cycling raised circulating humanin within hours in healthy adults (resistance exercise did not), twelve weeks of resistance training raised muscle humanin in prediabetic men, and exercise raised humanin in neuron-derived vesicles in Alzheimer's patients. That is the body making its own; nothing was injected."
-    },
-    {
-      "question": "Is humanin the same as MOTS-c?",
-      "answer": "No. Both are mitochondrial-derived peptides, encoded in mitochondrial ribosomal-RNA genes, but humanin (16S rRNA) is anti-apoptotic and MOTS-c (12S rRNA) acts on metabolism through AMPK. MOTS-c has small human studies and mouse exercise data; humanin has no human treatment study. They are sold together on the strength of their shared origin."
-    },
-    {
-      "question": "Is humanin banned in sport?",
-      "answer": "It is not named on the WADA Prohibited List, but as a substance with no regulatory approval it falls under the list's S0 category, prohibited at all times."
-    },
-    {
-      "question": "Which species has humanin been studied in?",
-      "answer": "Given to mice and rats, in models of diabetes, retinal degeneration, kidney injury, SSRI side effects, atrial fibrillation and cancer; measured in humans, cattle and cells. No primate or human dosing study exists."
+      "question": "Does refrigerated Humanin last 28 days after mixing?",
+      "answer": "There is no verified 28-day rule. The <a href=\"#storage\">solution study</a> measured how much HNG remained intact in two laboratory liquids. It did not establish a safe period for using a mixed vial. {{cite:hng-stability}}"
     }
   ],
   "sources": [
+    {
+      "id": "pmid-37730689",
+      "title": "Delgado-Peraza et al. ADEX study of exercise in Alzheimer’s disease, Figure 1C and Table 2",
+      "url": "https://link.springer.com/article/10.1186/s13195-023-01303-9",
+      "published": "2023-09-20",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "adex-means",
+      "title": "ADEX Table 2. Adjusted Humanin means, available samples and within-group and between-group tests",
+      "url": "https://link.springer.com/article/10.1186/s13195-023-01303-9/tables/2",
+      "published": "2023-09-20",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "hn-ct",
+      "title": "ClinicalTrials.gov. Humanin search across all study types (checked December 19, 2026)",
+      "url": "https://clinicaltrials.gov/search?term=Humanin",
+      "published": "2026-12-19",
+      "kind": "clinical-registry"
+    },
+    {
+      "id": "hn-fda",
+      "title": "FDA. Drugs@FDA data files, Products table, December 18 release",
+      "url": "https://www.fda.gov/drugs/drug-approvals-and-databases/drugsfda-data-files",
+      "published": "2026-12-18",
+      "kind": "regulatory"
+    },
+    {
+      "id": "pmid-32444831",
+      "title": "Moreno Ayala et al. Humanin in experimental triple-negative breast cancer, Figure 4A–D",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7244539/",
+      "published": "2020-05-22",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "hng-melanoma",
+      "title": "Lue et al. HNG and cyclophosphamide in male mice with metastatic melanoma, Figure 1B",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4655208/",
+      "published": "2015-09-18",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "hn-yen",
+      "title": "Yen et al. Humanin and longevity, Figures 3C–F and 5C and mouse lifespan methods",
+      "url": "https://www.aging-us.com/article/103534/text",
+      "published": "2020-06-23",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-27923980",
+      "title": "Gidlund et al. Humanin in skeletal muscle and serum after resistance training, Figure 1A–B",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357820/",
+      "published": "2016-12-06",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "hng-pk",
+      "title": "Chin et al. Humanin analogues in male rodents, introduction, Figures 1–2 and discussion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3776863/",
+      "published": "2013-07-08",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "hn-cayman",
+      "title": "Cayman Chemical. Humanin trifluoroacetate 24150, warning, specifications and laboratory procedures",
+      "url": "https://cdn.caymanchem.com/cdn/insert/24150.pdf",
+      "published": "2022-12-06",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "hng-sigma",
+      "title": "Sigma-Aldrich. [Gly14]-Humanin G H6161, properties, shipping and storage (checked December 19, 2026)",
+      "url": "https://www.sigmaaldrich.com/US/en/product/sigma/h6161",
+      "published": "2026-12-19",
+      "kind": "manufacturer"
+    },
+    {
+      "id": "hng-stability",
+      "title": "Ozgul et al. Intact Humanin-G in laboratory solutions, sections 2.1, 2.3 and 3.1, Figure 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046509/",
+      "published": "2023-03-11",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "hn-nasal",
+      "title": "Kim. Intranasal Humanin in mice, administration methods and Figure 3",
+      "url": "https://www.thno.org/v13p3330.htm",
+      "published": "2023-05-29",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "hn-poison",
+      "title": "National Capital Poison Center. First aid and when to call 911 (checked December 19, 2026)",
+      "url": "https://www.poison.org/first-aid-for-poisonings",
+      "published": "2026-12-19",
+      "kind": "other"
+    },
+    {
+      "id": "hn-compounding",
+      "title": "FDA. Compounding questions and answers, approval and safety (checked December 19, 2026)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
+      "published": "2026-12-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-503a",
+      "title": "FDA. Bulk drug substances under section 503A (checked December 19, 2026)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503a-fdc-act",
+      "published": "2026-12-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-503b",
+      "title": "FDA. Bulk drug substances under section 503B (checked December 19, 2026)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-used-compounding-under-section-503b-fdc-act",
+      "published": "2026-12-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-tests",
+      "title": "FDA. Drug quality sampling and testing, identity, strength and purity (checked December 19, 2026)",
+      "url": "https://www.fda.gov/drugs/science-and-research-drugs/drug-quality-sampling-and-testing-programs",
+      "published": "2026-12-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-sterility",
+      "title": "21 CFR 211.167(a). Special tests for sterile and pyrogen-free batches (checked December 19, 2026)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/211.167",
+      "published": "2026-12-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-endotoxin",
+      "title": "FDA. Pyrogen and endotoxins testing, March 2026 guidance (checked December 19, 2026)",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pyrogen-and-endotoxins-testing-questions-and-answers",
+      "published": "2026-12-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-expiry",
+      "title": "21 CFR 211.166(a)(4)–(5). Package-specific stability and testing after reconstitution (checked December 19, 2026)",
+      "url": "https://www.law.cornell.edu/cfr/text/21/211.166",
+      "published": "2026-12-19",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-wada",
+      "title": "World Anti-Doping Agency. 2026 Prohibited List, S0, page 4",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf#page=4",
+      "published": "2026-01-01",
+      "kind": "regulatory"
+    },
+    {
+      "id": "hn-subq-s14g",
+      "title": "LongeCity. DareDevil on subcutaneous S14G use, Humanin discussion, post 8",
+      "url": "https://www.longecity.org/forum/viewtopic.php?p=1834319#p1834319",
+      "published": "2017-11-27",
+      "kind": "community"
+    },
+    {
+      "id": "hn-subq-report",
+      "title": "LongeCity. Repack Racing on a Humanin injection and swelling, post 19",
+      "url": "https://www.longecity.org/forum/viewtopic.php?p=1908913#p1908913",
+      "published": "2021-08-06",
+      "kind": "community"
+    },
+    {
+      "id": "hn-injection-report",
+      "title": "Reddit r/Peptides. Combined Humanin and MOTS-c injection, original comment",
+      "url": "https://www.reddit.com/r/Peptides/comments/etq4xz/comment/fw4kose/",
+      "published": "2020-06-27",
+      "kind": "community"
+    },
+    {
+      "id": "pmid-35499074",
+      "title": "Miller et al. Mitochondria-derived peptides in aging and healthspan, Humanin and MOTS-c origins",
+      "url": "https://www.jci.org/articles/view/158449",
+      "published": "2022-05-02",
+      "kind": "peer-reviewed"
+    },
+    {
+      "id": "pmid-11371646",
+      "title": "Hashimoto et al. Discovery of Humanin in neuronal cell experiments",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11371646/",
+      "published": "2001-05-22",
+      "kind": "peer-reviewed"
+    },
     {
       "id": "pmid-42672739",
       "title": "S14G-humanin attenuates renal ischaemia-reperfusion injury, potentially through activation of STAT3 and ERK1/2 signalling pathways in rats.",
@@ -1120,13 +1266,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-37730689",
-      "title": "Neuron-derived extracellular vesicles in blood reveal effects of exercise in Alzheimer's disease.",
-      "url": "https://europepmc.org/article/MED/37730689",
-      "published": "2023-09-20",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-34351816",
       "title": "Acute endurance exercise stimulates circulating levels of mitochondrial-derived peptides in humans.",
       "url": "https://europepmc.org/article/MED/34351816",
@@ -1145,13 +1284,6 @@
       "title": "Humanin selectively prevents the activation of pro-apoptotic protein BID by sequestering it into fibers.",
       "url": "https://europepmc.org/article/MED/33106313",
       "published": "2020-10-26",
-      "kind": "peer-reviewed"
-    },
-    {
-      "id": "pmid-32444831",
-      "title": "Humanin Promotes Tumor Progression in Experimental Triple Negative Breast Cancer.",
-      "url": "https://europepmc.org/article/MED/32444831",
-      "published": "2020-05-22",
       "kind": "peer-reviewed"
     },
     {
@@ -1190,13 +1322,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-27923980",
-      "title": "Humanin skeletal muscle protein levels increase after resistance training in men with impaired glucose metabolism.",
-      "url": "https://europepmc.org/article/MED/27923980",
-      "published": "2016-12-01",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "pmid-27216708",
       "title": "MOTS-c: A novel mitochondrial-derived peptide regulating muscle and fat metabolism.",
       "url": "https://europepmc.org/article/MED/27216708",
@@ -1232,13 +1357,6 @@
       "kind": "peer-reviewed"
     },
     {
-      "id": "pmid-11371646",
-      "title": "A rescue factor abolishing neuronal cell death by a wide spectrum of familial Alzheimer's disease genes and Abeta.",
-      "url": "https://europepmc.org/article/MED/11371646",
-      "published": "2001-05-01",
-      "kind": "peer-reviewed"
-    },
-    {
       "id": "usada-mots-c",
       "title": "What is the MOTS-c peptide? (U.S. Anti-Doping Agency, accessed 2026-09-24)",
       "url": "https://www.usada.org/spirit-of-sport/what-is-mots-c-peptide/",
@@ -1258,22 +1376,28 @@
       "kind": "peer-reviewed",
       "published": "2021-01-20",
       "url": "https://doi.org/10.1038/s41467-020-20790-0"
+    },
+    {
+      "id": "hn-conte",
+      "title": "Conte et al. Humanin levels across age groups, Figure 1B and 1D and discussion",
+      "url": "https://doi.org/10.1093/gerona/gly153",
+      "published": "2018-06-27",
+      "kind": "peer-reviewed"
     }
   ],
   "related": [],
-  "uniqueness_pct": 87.8,
+  "uniqueness_pct": 97.5,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
     "reviewer_credential": "PharmD",
-    "reviewed_at": "2026-09-29",
-    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
+    "reviewed_at": "2026-12-22",
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
+    "editorial_review_confirmed_at": "2026-12-22",
+    "review_date_precision": "month",
+    "editorial_review_revision": "2026-12-19.2"
   },
   "changelog": [
-    {
-      "date": "2026-11-20",
-      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
-    },
     {
       "date": "2026-09-14",
       "change": "Evidence fetched from Europe PMC and ChEMBL by scripts/fetch_evidence.py; claims not yet written."
@@ -1331,6 +1455,10 @@
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
     },
     {
+      "date": "2026-11-20",
+      "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
+    },
+    {
       "date": "2026-11-24",
       "change": "Added mg/mcg switching, selectable syringe capacity, and a volume-first result with a fill gauge to the calculator."
     },
@@ -1341,52 +1469,190 @@
     {
       "date": "2026-12-02",
       "change": "Corrected the MOTS-c comparison row to distinguish human exercise measurements and a native treatment registration with no posted results. This row awaits editorial review."
+    },
+    {
+      "date": "2026-12-19",
+      "change": "Guide revision 2026-12-19.1. Separated Humanin from HNG, added adjusted ADEX estimates and mouse oncology comparisons, and checked U.S. approvals, registry entries, product stability and original community reports. The unit calculator uses a fictional example. Editorial review pending."
+    },
+    {
+      "date": "2026-12-19",
+      "change": "Guide revision 2026-12-19.2. Added the age comparison from Conte and colleagues, dated each personal account and clarified the shared calculator example. Updated the H6161 storage wording, definitions and study links. Editorial review pending."
+    },
+    {
+      "date": "2026-12-22",
+      "change": "On December 22 the owner confirmed that Adam Mirando, PharmD, reviewed Humanin revision 2026-12-19.2 in December 2026 and authorized publication. The public credit shows the month only. The prior edition credited Adam on 2026-09-29."
     }
   ],
   "guide": [
     {
       "id": "quick-answer",
-      "heading": "Humanin in two minutes",
-      "html": "<p><strong>What it is.</strong> A small peptide encoded inside a mitochondrial ribosomal-RNA gene, found in 2001 in a search for what keeps neurons alive under Alzheimer's-type attack.{{cite:pmid-11371646}} It blocks the cell-death proteins BAX and BID and signals survival from outside the cell.{{cite:pmid-31690630}}{{cite:pmid-33106313}} The analogue HNG, a thousand times more potent, is what animal studies and vendors use.</p><p><strong>What the research actually shows.</strong> 589 indexed publications. In mice and rats, humanin or HNG at 0.4 to 4 mg/kg protects neurons, heart, retina, kidney and testis from chemical and metabolic injury.{{cite:pmid-42471450}}{{cite:pmid-42438323}}{{cite:pmid-42450608}}{{cite:pmid-42672739}} In people, <strong>every study measured the body's own humanin</strong>: it rises after endurance exercise and with a Mediterranean diet,{{cite:pmid-34351816}}{{cite:pmid-41883858}} is highest in centenarians, and shifts in diabetes, kidney disease, heart failure and cancer.{{cite:pmid-41849628}}{{cite:pmid-41518474}} <strong>No human has been given humanin in a study.</strong></p><p><strong>The finding vendors leave out.</strong> In a 2020 mouse study of triple-negative breast cancer, humanin protected the tumour cells, blunted chemotherapy and accelerated growth and lung metastasis.{{cite:pmid-32444831}} An anti-apoptotic peptide protects whatever cells it reaches.</p><p><strong>Status.</strong> Not approved, not in development; a research reagent. Caught by WADA's S0 rule.</p><p><strong>Where the evidence is thinnest.</strong> All of it in people: dose, effect, safety, and whether a peptide that peaks in the oldest old is a cause of their longevity or a sign of their stress.</p>"
+      "heading": "Humanin at a glance",
+      "lede": "Humanin is a peptide your body makes. Scientists study how it affects aging and memory. We found no study showing that taking it helps people live longer or think more clearly. {{cite:pmid-35499074}} {{cite:pmid-37730689}} {{cite:hn-yen}}",
+      "html": "<dl class=\"quick-facts\"><div><dt>Human evidence</dt> <dd>In an Alzheimer’s study, levels rose in the exercise group. At <b>week 16</b>, the two groups had similar levels. {{cite:adex-means}}</dd></div><div><dt>Safety</dt> <dd>Human side-effect rates are unknown. In mice with breast cancer, Humanin weakened a chemotherapy drug’s effect. {{cite:pmid-32444831}} {{cite:hn-ct}}</dd></div><div><dt>Dosage</dt> <dd>We found no <abbr title=\"U.S. Food and Drug Administration\">FDA</abbr>-approved drug or <b>verified human dose</b> for Humanin or its modified form, <abbr title=\"Humanin-G\">HNG</abbr>. {{cite:hn-fda}} {{cite:hn-ct}}</dd></div><div><dt>Have a vial?</dt> <dd><a href=\"#reconstitution\">Check the product and format</a> before interpreting a label. The lab powder below has no directions for use in people. {{cite:hn-cayman}}</dd></div></dl>",
+      "legacy_anchors": [
+        "glance",
+        "card",
+        "reference-card",
+        "evmix-note"
+      ]
     },
     {
-      "id": "trials",
-      "heading": "Human studies: what was measured, since nothing was given",
-      "lede": "Every human study in the ledger measured humanin. None administered it. This table says what each one measured and after what.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Human studies of humanin in the ledger, all observational with respect to the peptide.</caption><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Participants</th><th scope=\"col\">What changed or was compared</th><th scope=\"col\">Where humanin was measured</th><th scope=\"col\">What it showed</th></tr></thead><tbody><tr><td>von Walden 2021</td><td>30 healthy adults</td><td>One bout of endurance or resistance exercise</td><td>Plasma and muscle</td><td>Circulating humanin rose after endurance exercise, not resistance{{cite:pmid-34351816}}</td></tr><tr><td>Gidlund 2016</td><td>55 men with impaired glucose regulation</td><td>12 weeks of resistance training or Nordic walking</td><td>Muscle biopsies and serum</td><td>Muscle humanin protein rose after resistance training{{cite:pmid-27923980}}</td></tr><tr><td>Delgado-Peraza 2023</td><td>People with Alzheimer's disease</td><td>Exercise programme</td><td>Neuron-derived extracellular vesicles in blood</td><td>Vesicle humanin and BDNF rose with exercise{{cite:pmid-37730689}}</td></tr><tr><td>Xu 2019</td><td>158 people with vascular dementia</td><td>Hyperbaric oxygen, 12 weeks</td><td>Serum</td><td>Humanin measured as a marker alongside cognition scores{{cite:pmid-31134827}}</td></tr><tr><td>Vicinanza 2025</td><td>49 older adults with atrial fibrillation</td><td>Mediterranean-diet adherence</td><td>Plasma</td><td>Higher adherence, higher humanin and SHMOOSE{{cite:pmid-41883858}}</td></tr><tr><td>Bolignano 2026</td><td>83 haemodialysis patients, 24 months</td><td>Cardiovascular events</td><td>Plasma</td><td>U-shaped: low and high humanin both predicted events{{cite:pmid-41849628}}</td></tr><tr><td>Liao 2026</td><td>39 atrial-fibrillation patients, 39 controls</td><td>Disease vs health</td><td>Plasma and atrial tissue</td><td>Humanin and MOTS-c altered in AF; HNG then tested in mice{{cite:pmid-42193373}}</td></tr><tr><td>Mohamed 2026; Coradduzza 2025</td><td>Breast and prostate cancer patients</td><td>Disease vs health</td><td>Serum; tissue</td><td>Raised in breast cancer serum; down-regulated in prostate lesions{{cite:pmid-41518474}}{{cite:pmid-40768089}}</td></tr><tr><td>Zhao 2023; Küçükali 2026; Rodríguez-Esparragón 2025</td><td>Children with IBD; multiple sclerosis; other cohorts</td><td>Disease vs health</td><td>Serum; transcripts</td><td>Levels shift with chronic inflammation and disease{{cite:pmid-38322155}}{{cite:pmid-41777515}}{{cite:pmid-41303353}}</td></tr><tr><td>Nashine 2017; Nashine 2026</td><td>Cells carrying mitochondria from macular-degeneration patients</td><td>HNG or a humanin fragment added in culture</td><td>Cultured cybrid cells</td><td>Protected the AMD mitochondria and reduced pro-apoptotic gene expression: a cell study, counted as human by the fetcher{{cite:pmid-28726777}}{{cite:pmid-41827105}}</td></tr></tbody></table></div></div><div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Animal and cell studies that gave humanin or HNG.</caption><thead><tr><th scope=\"col\">Study</th><th scope=\"col\">Model</th><th scope=\"col\">Dose and route</th><th scope=\"col\">Duration</th><th scope=\"col\">Result</th></tr></thead><tbody><tr><td>Köm Akipek 2026</td><td>Rats given paroxetine</td><td>Humanin 1 mg/kg/day, subcutaneous infusion</td><td>Phase 1 dosing period</td><td>Reversed SSRI-induced sexual dysfunction and dopamine changes{{cite:pmid-42480246}}</td></tr><tr><td>Hekim 2026</td><td>Diabetic mice</td><td>Humanin 4 mg/kg intraperitoneal</td><td>15 days</td><td>Less testicular oxidative damage{{cite:pmid-42438323}}</td></tr><tr><td>Bulut 2026</td><td>Diabetic mice</td><td>Humanin intraperitoneal, repeated</td><td>Not stated</td><td>Lower oxidative stress, inflammation, apoptosis; hormone balance restored{{cite:pmid-42450608}}{{cite:pmid-42346352}}</td></tr><tr><td>Lin 2026</td><td>Rats with inherited retinal degeneration</td><td>HNG 0.4 or 4 mg/kg intraperitoneal, twice weekly</td><td>1 or 4 weeks</td><td>Gene-expression changes in retina; functional results in full text{{cite:pmid-42471450}}</td></tr><tr><td>Abueid 2026</td><td>Rats, renal ischaemia-reperfusion</td><td>S14G-humanin</td><td>Not stated</td><td>Antioxidant enzymes restored{{cite:pmid-42672739}}</td></tr><tr><td>Liao 2026</td><td>Mice with angiotensin-induced atrial fibrillation</td><td>HNG or MOTS-c</td><td>Not stated</td><td>Less fibrosis and mitochondrial dysfunction{{cite:pmid-42193373}}</td></tr><tr><td>Elhusseiny 2026</td><td>Human muscle cells</td><td>10 μM HNG or MOTS-c</td><td>Culture</td><td>MOTS-c preserved myotube size against dexamethasone; HNG partially{{cite:pmid-41732124}}</td></tr><tr><td>Moreno Ayala 2020</td><td>Mice with triple-negative breast cancer</td><td>Systemic humanin</td><td>Tumour growth period</td><td><strong>Tumour apoptosis reduced, chemotherapy blunted, growth and lung metastasis accelerated</strong>{{cite:pmid-32444831}}</td></tr></tbody></table></div></div>"
+      "id": "safety",
+      "heading": "Side effects and safety",
+      "lede": "We don’t know how often people have side effects from Humanin or HNG. The human exercise studies measured the peptide people make. They cannot tell us who would react to an injection or need to stop. {{cite:hn-ct}} {{cite:pmid-37730689}}",
+      "html": "<h3>What if someone has already used it?</h3><table class=\"comparison-table\"><caption>Possible Humanin exposure in the United States</caption><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">What to do</th><th scope=\"col\">Who to call</th></tr></thead><tbody><tr><th scope=\"row\">Collapse, seizure, trouble breathing or unable to wake</th><td>Get emergency help now.</td><td><strong>Call 911.</strong> {{cite:hn-poison}}</td></tr><tr><th scope=\"row\">Wrong amount or uncertain contents, even without symptoms</th><td>Keep the package and note the amount and time. Ask for advice now.</td><td>Call Poison Control at 1-800-222-1222. {{cite:hn-poison}}</td></tr></tbody></table><h3 id=\"interactions-stacking\">Interactions and stacking</h3><p>We found no human trial that establishes safe use with <a href=\"/compounds/mots-c#safety\">MOTS-c</a>, <a href=\"/compounds/ss-31\">SS-31</a> or prescription drugs. A <a href=\"#community-doses\">report of combined use</a> also cannot tell us if both peptides stay intact in one vial. {{cite:hn-ct}} {{cite:hng-stability}}</p><table class=\"comparison-table\"><caption>Humanin and HNG with cancer drugs in mice</caption><thead><tr><th scope=\"col\">Mouse model</th><th scope=\"col\">Treatment</th><th scope=\"col\">What happened</th></tr></thead><tbody><tr><th scope=\"row\">Triple-negative breast cancer (4T1)</th><td>Humanin alone or with liposomal doxorubicin</td><td>Tumors grew faster and spread more to the lungs with Humanin alone than in controls. Adding Humanin weakened the drug’s effect. {{cite:pmid-32444831}}</td></tr><tr><th scope=\"row\">Melanoma (B16) in male mice</th><td>HNG with cyclophosphamide</td><td>Mice given both had fewer lung tumors than those given chemotherapy alone. {{cite:hng-melanoma}}</td></tr></tbody></table><p>These <a href=\"/glossary#preclinical\">preclinical studies</a> tested different peptides, cancers and drugs. Neither tells us the risk in people. If you’re in cancer care, <b>show your team the label</b> and tell them what you used.</p>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions",
+        "more-findings"
+      ]
     },
     {
-      "id": "dosage-chart",
-      "heading": "Every humanin and HNG dose in the literature, in one table",
-      "lede": "Every figure here was given to a rodent or a culture. No human dose exists.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Doses of humanin and HNG administered in studies.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">Species</th><th scope=\"col\">Route</th><th scope=\"col\">Dose</th><th scope=\"col\">Schedule</th></tr></thead><tbody><tr><td>Humanin</td><td>Rat</td><td>Subcutaneous infusion</td><td>1 mg/kg/day</td><td>Continuous, study phase{{cite:pmid-42480246}}</td></tr><tr><td>Humanin</td><td>Mouse</td><td>Intraperitoneal</td><td>4 mg/kg</td><td>Daily, 15 days{{cite:pmid-42438323}}</td></tr><tr><td>HNG</td><td>Rat</td><td>Intraperitoneal</td><td>0.4 mg/kg (low) or 4 mg/kg (high)</td><td>Twice weekly, 1 to 4 weeks{{cite:pmid-42471450}}</td></tr><tr><td>HNG (cited, not in ledger)</td><td>Mouse, aged females</td><td>Intraperitoneal</td><td>4 mg/kg</td><td>Twice weekly, 6 months</td></tr><tr><td>HNG or MOTS-c</td><td>Human muscle cells</td><td>Culture</td><td>10 μM</td><td>Co-treatment with dexamethasone{{cite:pmid-41732124}}</td></tr><tr><td>HNG or humanin fragment</td><td>Human AMD cybrid cells</td><td>Culture</td><td>Not stated in the abstract</td><td>Culture{{cite:pmid-28726777}}{{cite:pmid-41827105}}</td></tr></tbody></table></div></div><p>Figures for this compound circulate on forums and vendor pages. None has been tested in a human study, so none is reproduced here; the table holds every dose a study actually gave. The community's figures are the mouse doses scaled by body weight, a conversion that ignores the fact that the mouse studies dosed for weeks in animals with an induced disease, not for years in healthy people.</p>"
+      "id": "approval",
+      "heading": "U.S. approval and product quality",
+      "lede": "We found <b>no FDA-approved drug</b> containing Humanin or HNG. We searched the <time datetime=\"2026-12-18\">December 18, 2026</time> Drugs@FDA product file. This U.S. search cannot rule out a pending application. A trial listing alone does not mean a drug has approval. {{cite:hn-fda}} {{cite:hn-ct}}",
+      "html": "<h3>Can a pharmacy compound Humanin?</h3><p>We could not confirm that a U.S. pharmacy can routinely compound Humanin. A prescription alone doesn’t settle this. Ask which rule allows the pharmacy to use this ingredient. Sections 503A and 503B set different rules for pharmacies and outsourcing facilities. FDA does not approve compounded drugs. {{cite:hn-503a}} {{cite:hn-503b}} {{cite:hn-compounding}}</p><h3 id=\"purity-coa\">Purity, gray-market vials and certificates of analysis</h3><p>Match the <a href=\"/glossary#certificate-of-analysis\">certificate of analysis</a> (<abbr title=\"certificate of analysis\">COA</abbr>) to the <b>lot on your vial</b>. A generic report lists the maker’s targets. A batch report covers only the sample and tests it lists. {{cite:hn-cayman}} {{cite:hn-tests}}</p><table class=\"case-table\"><caption>What a batch report can tell you</caption><thead><tr><th scope=\"col\">Test</th><th scope=\"col\">What to look for</th></tr></thead><tbody><tr><th scope=\"row\">Identity and amount</th><td>Does the test distinguish Humanin from HNG? Does a separate assay report the amount per vial? {{cite:hn-tests}} {{cite:hng-pk}}</td></tr><tr><th scope=\"row\">Purity</th><td>A purity percentage describes impurities detected by that method. It cannot verify the labeled mass or sterility. {{cite:hn-tests}} {{cite:hn-sterility}}</td></tr><tr><th scope=\"row\">Sterility and endotoxins</th><td>Look for separate results on the finished batch for living microbes and bacterial toxins. A test on bulk powder cannot clear a filled vial for injection. {{cite:hn-sterility}} {{cite:hn-endotoxin}}</td></tr></tbody></table><h3>Is Humanin banned in tested sport?</h3><p>The 2026 World Anti-Doping Agency list bans some drugs even if it does not name them. Section S0 applies at all times to drugs that no country has approved for human treatment and that no other section covers. A U.S. check alone cannot settle this. Ask your anti-doping body about the exact peptide. {{cite:hn-wada}} {{cite:hn-fda}}</p>",
+      "legacy_anchors": [
+        "regulatory",
+        "method-coa"
+      ]
     },
     {
-      "id": "who",
-      "heading": "Who humanin is discussed for, and the cautions that recur",
-      "html": "<p><strong>Studied:</strong> rodents with induced injury to brain, heart, retina, kidney or testis; cells from macular-degeneration patients. <strong>Measured in:</strong> healthy exercisers, prediabetic men, people with dementia, dialysis patients, cancer patients, centenarians. <strong>Given to:</strong> no human. <strong>Community:</strong> longevity enthusiasts, usually with MOTS-c and SS-31.</p><p>No human study exists, so the cautions come from the biology:</p><ul class=\"list\"><li><strong>Cancer, present or past.</strong> Humanin blocks apoptosis, the process the body uses to remove damaged and malignant cells; in mice it protected breast-cancer cells, blunted chemotherapy and accelerated metastasis,{{cite:pmid-32444831}} and its levels are raised in breast-cancer patients.{{cite:pmid-41518474}} This is the strongest caution on the page and the one vendors omit.</li><li><strong>Reading high levels as good.</strong> Humanin is highest in centenarians and in the sickest dialysis patients alike;{{cite:pmid-41849628}} the field reads it as a stress signal. Adding more to a healthy person is untested in every direction.</li><li><strong>Chemotherapy.</strong> The mouse study found humanin protected tumour cells from chemotherapy specifically.{{cite:pmid-32444831}}</li><li><strong>Pregnancy, children, interactions.</strong> No data of any kind.</li><li><strong>Product identity.</strong> Humanin and HNG are different molecules with a thousandfold potency difference; a vial's label decides which the buyer gets, and no study has checked.</li><li><strong>Tested athletes.</strong> Unapproved substances are prohibited under WADA S0 at all times.</li></ul>"
+      "id": "clinical-evidence",
+      "heading": "Human evidence and research gaps",
+      "lede": "The ADEX study tested <b>exercise</b> in people with mild to moderate Alzheimer’s disease. Nobody took Humanin. The exercise group started with lower levels. Those levels rose, but the groups did not differ significantly at week 16. {{cite:pmid-37730689}} {{cite:adex-means}}",
+      "html": "<table class=\"comparison-table\"><caption>ADEX Table 2. Adjusted mean Humanin in nerve cell particles from blood samples, in <abbr title=\"picograms per milliliter\">pg/mL</abbr>. {{cite:adex-means}}</caption><thead><tr><th scope=\"col\">Time</th><th scope=\"col\">Exercise</th><th scope=\"col\">Control</th></tr></thead><tbody><tr><th scope=\"row\">Baseline</th><td>91.88 (44 samples)</td><td>232.83 (38 samples)</td></tr><tr><th scope=\"row\">Week 16</th><td>183.97 (33 samples)</td><td>194.07 (40 samples)</td></tr></tbody></table><p>The team studied <b>95 people</b>. Some samples were missing or excluded. Researchers adjusted for age, sex, particle concentration and <abbr title=\"apolipoprotein E\">APOE</abbr> gene status. The groups differed at baseline (p = 0.020) and were similar at week 16 (p = 0.872). This rise cannot tell us whether taking Humanin helps memory. {{cite:adex-means}} {{cite:pmid-37730689}}</p><h3>Does Humanin help people live longer?</h3><p>No study we found tested whether taking Humanin extends life in people. A study of 693 people aged 21–113 found the highest levels in centenarians. The authors noted that earlier research found the opposite age trend with a different test. {{cite:hn-conte}}</p><p>Another team found higher levels in 18 children of centenarians than in 19 people of similar age. Both studies compared groups at one point in time. Neither tested whether increasing someone’s Humanin level would help them live longer. {{cite:hn-yen}} {{cite:hn-conte}}</p><h3>What happened in mice?</h3><p>Female mice began HNG or a control treatment at 18 months of age. At 28 months, scans of five mice per group showed less fat around the organs and more lean mass with HNG. After <b>14 months of treatment</b>, the team found no significant difference in lifespan. {{cite:hn-yen}}</p><h3 id=\"research-gaps\">What we still don’t know</h3><ul><li>Would taking Humanin improve memory, energy or survival in people? {{cite:pmid-37730689}} {{cite:hn-yen}}</li><li>How much reaches the blood after each route, and what are the long-term risks? {{cite:hng-pk}} {{cite:hn-ct}}</li><li>Do the mouse cancer findings have any bearing on people receiving chemotherapy? {{cite:pmid-32444831}} {{cite:hng-melanoma}}</li></ul>",
+      "legacy_anchors": [
+        "trials",
+        "evidence",
+        "assessment",
+        "assessment-title",
+        "open",
+        "human-trials"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution calculator",
+      "lede": "This tool converts known amounts to a volume and a syringe reading. We found no Humanin label that gives a dose or mixing volume for people. {{cite:hn-fda}} {{cite:hn-cayman}}",
+      "html": "<p>The <a href=\"#calculator-example\">worked example</a> uses a <b>fictional vial</b>. The same example appears across our guides. Any match with a personal account below is a coincidence.</p><p>Divide mass by final volume to get concentration. A syringe scale shows volume. It cannot tell you whether a <a href=\"#reconstitution\">particular product</a> is fit for injection.</p>",
+      "legacy_anchors": [
+        "calculator-tool"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Humanin dosage and schedule",
+      "lede": "We found <b>no verified starting dose</b>, dose increases or cycle length for Humanin or HNG in people. The FDA and trial records give no human schedule to chart. {{cite:hn-fda}} {{cite:hn-ct}}",
+      "html": "<h3>What do the study records show?</h3><p>On <time datetime=\"2026-12-19\">December 19, 2026</time>, ClinicalTrials.gov listed <b>seven studies</b> for Humanin. Six tracked people without assigning treatment. One assigned people to an exercise group or a control group. None of the seven assigned a Humanin dose. The <a href=\"#clinical-evidence\">16-week Alzheimer’s study</a> also tested exercise. {{cite:hn-ct}} {{cite:pmid-37730689}}</p><p>We found no clinical regimen for <a href=\"/glossary#subcutaneous\">injection under the skin</a>, oral supplements, nasal sprays or topical products. In mice, researchers used nasal drops. In rats, they infused Humanin under the skin. The <a href=\"/calculators/humanin#studied\">animal study table</a> keeps the amounts with their species and routes. Those experiments cannot set a human dose. {{cite:hn-nasal}} {{cite:pmid-42480246}} {{cite:hn-ct}}</p><h3 id=\"community-doses\">Community-reported doses</h3><p><strong>These personal reports are unverified.</strong> They cannot establish product identity, cause of symptoms or a safe or effective dose.</p><table class=\"comparison-table\"><caption>Firsthand accounts of Humanin or HNG injections</caption><thead><tr><th scope=\"col\">Source and route</th><th scope=\"col\">What the person reported</th><th scope=\"col\">What remains uncertain</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report, under the skin (LongeCity, <time datetime=\"2017-11-27\">November 2017</time>)</th><td>The poster said they had tried S14G (HNG) at 0.4 mg and 1 mg. {{cite:hn-subq-s14g}}</td><td>Timing, course length and use of other products are unknown. The poster gave no sequence.</td></tr><tr><th scope=\"row\">Community self-report, under the skin (LongeCity, <time datetime=\"2021-08-06\">August 2021</time>)</th><td>A second poster reported injecting 200 mcg of a product called Humanin, noticing swelling under the eyes the next morning and stopping. {{cite:hn-subq-report}}</td><td>The exact peptide, repeat schedule and use of other products were unclear. The cause is unknown.</td></tr><tr><th scope=\"row\">Community self-report, injection (Reddit, <time datetime=\"2020-06-27\">June 2020</time>)</th><td>The poster reported injecting 5 mg of Humanin every 4–5 days in a combination with MOTS-c. {{cite:hn-injection-report}}</td><td>They also mentioned Epitalon. The injection type, exact peptide and course length were unclear.</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "protocol",
+        "doses",
+        "dosage-chart",
+        "weight",
+        "reported-use",
+        "escalation"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution and product formats",
+      "lede": "We found no verified instructions for mixing Humanin with <a href=\"/glossary#bacteriostatic-water\">bacteriostatic water</a> for human use. A vial’s total mass cannot tell you which liquid to add or how much. {{cite:hn-cayman}} {{cite:hn-fda}} {{cite:hn-ct}}",
+      "html": "<table class=\"case-table\"><caption>What to check before opening or mixing a Humanin product</caption><thead><tr><th scope=\"col\">What you have</th><th scope=\"col\">What to do now</th></tr></thead><tbody><tr><th scope=\"row\">Unopened research powder</th><td><strong>Keep it sealed.</strong> Check the exact name, catalog number and lot. The 24150 insert describes laboratory work only. {{cite:hn-cayman}}</td></tr><tr><th scope=\"row\">Already mixed or punctured vial</th><td>Set it aside. Record what was added, when and how it was stored. Ask the dispensing pharmacist or study team to check the <a href=\"#storage\">stability evidence</a>. {{cite:hn-expiry}}</td></tr><tr><th scope=\"row\">Oral supplement</th><td>Check the exact capsule, tablet or liquid. We found no verified Humanin instructions for taking it with food. {{cite:hn-fda}} {{cite:hn-ct}}</td></tr><tr><th scope=\"row\">Nasal spray</th><td>Check the device instructions for priming and cleaning. The mouse study used drops and gives no instructions for a human spray. {{cite:hn-nasal}}</td></tr><tr><th scope=\"row\">Topical product</th><td>Check the concentration, base and intended skin site. The sources reviewed give no verified application or compatibility instructions. {{cite:hn-fda}} {{cite:hn-ct}}</td></tr></tbody></table><p>If someone has already used an uncertain product, follow the <a href=\"#safety\">exposure steps</a>. {{cite:hn-poison}}</p>",
+      "legacy_anchors": [
+        "routes",
+        "method-recon",
+        "method-equipment",
+        "method"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage and handling",
+      "lede": "There is no verified rule for how long a mixed Humanin vial lasts in the refrigerator. Published temperatures for dry laboratory powders apply only to the named materials. {{cite:hn-cayman}} {{cite:hng-sigma}} {{cite:hn-expiry}}",
+      "html": "<table class=\"comparison-table\"><caption>Laboratory powders and vials by condition</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and time</th><th scope=\"col\">Next step</th></tr></thead><tbody><tr><th scope=\"row\">Humanin trifluoroacetate 24150, <a href=\"/glossary#lyophilised\">freeze-dried</a></th><td>−20 °C, stable for at least four years as supplied. The insert gives no starting date or mixed shelf life. {{cite:hn-cayman}}</td><td>Check the lot date with the laboratory. Do not count four years from delivery.</td></tr><tr><th scope=\"row\">HNG H6161, powder</th><td>−20 °C. Ships on dry ice. No shelf life or permitted time warm is listed. {{cite:hng-sigma}}</td><td>Keep the container tightly closed in a dry, well-ventilated place.</td></tr><tr><th scope=\"row\">Warm shipment or unknown storage</th><td>No verified time outside the named conditions. {{cite:hn-cayman}} {{cite:hng-sigma}}</td><td>Isolate the package. Record the temperature, duration and lot for the supplier or pharmacist.</td></tr><tr><th scope=\"row\">Unknown vial, sealed, mixed or punctured</th><td>No verified temperature, unopened expiry or time limit from mixing or first puncture. {{cite:hn-expiry}} {{cite:hn-fda}}</td><td>Set it aside. Ask the dispensing pharmacist or study team for the exact package data.</td></tr></tbody></table><h3>What does the 28-day HNG study tell us?</h3><table class=\"comparison-table\"><caption>AnaSpec AS-60887 HNG at 4 °C, 28 days after preparation. Figure 3 measured intact peptide by liquid chromatography. {{cite:hng-stability}}</caption><thead><tr><th scope=\"col\">Laboratory solution</th><th scope=\"col\">Starting concentration</th><th scope=\"col\">Intact on day 28</th></tr></thead><tbody><tr><th scope=\"row\">Laboratory water (<abbr title=\"high-performance liquid chromatography\">HPLC</abbr> grade)</th><td>125 µg/mL</td><td>11% {{cite:hng-stability}}</td></tr><tr><th scope=\"row\">Proprietary acidic solution (MO)</th><td>112.5 µg/mL</td><td>About 95% {{cite:hng-stability}}</td></tr></tbody></table><p>The solutions and concentrations differed. The study did not test bacteriostatic water or establish sterility. The <b>day 28</b> result tells us how much peptide remained intact. It gives no safe discard date. {{cite:hng-stability}} {{cite:hn-sterility}}</p><h3>Other product formats</h3><table class=\"comparison-table\"><caption>Humanin products without verified storage instructions for people</caption><thead><tr><th scope=\"col\">Format and state</th><th scope=\"col\">What is missing</th><th scope=\"col\">What to verify</th></tr></thead><tbody><tr><th scope=\"row\">Oral solids or liquids, sealed or open</th><td>No verified temperature, moisture protection or time after opening a liquid. {{cite:hn-fda}} {{cite:hn-expiry}}</td><td>Check the original container and ask the pharmacist about the opening date.</td></tr><tr><th scope=\"row\">Nasal device, before and after first use</th><td>No verified spray temperature or discard date. The mouse study kept lab stock in <abbr title=\"dimethyl sulfoxide\">DMSO</abbr> solvent at −20 °C and used separate water-based drops. {{cite:hn-nasal}} {{cite:hn-ct}}</td><td>Look for storage and first-use limits for the exact device.</td></tr><tr><th scope=\"row\">Cream or serum, sealed or open</th><td>No verified temperature, light limits or expiry after opening for a specific formula. {{cite:hn-fda}} {{cite:hn-expiry}}</td><td>Confirm the exact base, package and opening date with the maker.</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "storage-guide"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Who was studied and who should avoid it?",
+      "lede": "We found no FDA-approved indication or list of <a href=\"/glossary#contraindication\">contraindications</a> for Humanin. A missing warning label cannot establish that a product is safe. {{cite:hn-fda}} {{cite:hn-ct}}",
+      "html": "<ul><li><b>Who took part?</b> The studies described here included people with mild to moderate Alzheimer’s disease and men with impaired glucose regulation. Both studies tested exercise. Their enrollment criteria cannot identify candidates for Humanin treatment. {{cite:pmid-37730689}} {{cite:pmid-27923980}}</li><li><b>Pregnancy, breastfeeding and children.</b> The records reviewed provide no treatment safety data for these groups. Ask a clinician about any exposure. {{cite:hn-ct}} {{cite:hn-fda}}</li><li><b>Cancer treatment.</b> Discuss any exposure with the oncology team. The <a href=\"#interactions-stacking\">mouse experiments</a> give no reliable prediction for an individual. {{cite:pmid-32444831}} {{cite:hng-melanoma}}</li></ul>",
+      "legacy_anchors": [
+        "who",
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What Humanin is and how it works",
+      "lede": "Humanin (<abbr title=\"Humanin\">HN</abbr>) is a short chain of amino acids. One widely studied form has 24 amino acids. Its code lies in the 16S ribosomal RNA region of mitochondrial DNA. {{cite:pmid-35499074}}",
+      "html": "<p>Researchers first identified Humanin in 2001 while looking for ways to protect nerve cells from damage linked to Alzheimer’s disease. In lab experiments, Humanin trapped a protein called BAX in fibers. This can keep BAX from triggering cell death. {{cite:pmid-11371646}} {{cite:pmid-31690630}}</p><p>Which cells survive matters. Protecting a nerve cell might help in one setting. Protecting a tumor cell could interfere with chemotherapy, as the breast cancer experiments illustrate. {{cite:pmid-32444831}}</p>",
+      "legacy_anchors": [
+        "what"
+      ]
     },
     {
       "id": "timeline",
-      "heading": "What is measured over time, and what is not",
-      "html": "<p>The human time course is the body's own peptide responding to stimuli: circulating humanin rose within <strong>30 minutes to 3 hours</strong> of a single endurance bout;{{cite:pmid-34351816}} muscle humanin rose over <strong>12 weeks</strong> of resistance training;{{cite:pmid-27923980}} blood levels predicted cardiovascular events over <strong>24 months</strong> of dialysis follow-up, at both extremes.{{cite:pmid-41849628}} The animal time course is weeks: <strong>15 days</strong> of daily injection in diabetic mice,{{cite:pmid-42438323}} <strong>4 weeks</strong> of twice-weekly HNG in rats,{{cite:pmid-42471450}} <strong>6 months</strong> in the cited aged-mouse study. Nothing has been measured after giving humanin to a person at any time point, so 'how long does it take to work' has no human answer and 'what does it do over years' has none in any species.</p>"
+      "heading": "Timeline, half-life and blood tests",
+      "lede": "We found no reliable time to benefit or blood test schedule for people taking Humanin. The time points below show when teams took samples in exercise studies. {{cite:pmid-27923980}} {{cite:pmid-37730689}}",
+      "html": "<table class=\"timeline-table\"><caption>When researchers measured Humanin in exercise studies</caption><thead><tr><th scope=\"col\">Time</th><th scope=\"col\">What the researchers measured</th><th scope=\"col\">What it means</th></tr></thead><tbody><tr><th scope=\"row\">12 weeks</th><td>In men with impaired glucose regulation, muscle Humanin rose 35% from baseline after resistance training. No significant change occurred with Nordic walking or in controls. {{cite:pmid-27923980}}</td><td>Serum levels did not change significantly in any group. Blood and muscle gave different answers.</td></tr><tr><th scope=\"row\">16 weeks</th><td>ADEX measured Humanin in blood particles from nerve cells in people with Alzheimer’s disease. {{cite:adex-means}}</td><td>The <a href=\"#clinical-evidence\">group comparison</a> shows why the starting values matter.</td></tr></tbody></table><h3>Is the half-life 30 minutes?</h3><p>The estimate of <b>about 30 minutes</b> was for HNG in male, wild-type mice. Researchers injected it into the abdominal cavity. We found no human <a href=\"/glossary#half-life\">half-life</a> that could guide timing. {{cite:hng-pk}} {{cite:hn-ct}}</p><p>The <a href=\"/cycles#humanin\">15-day Humanin study</a> involved mice with diabetes. It gives no treatment cycle for people. {{cite:pmid-42438323}} {{cite:hn-ct}}</p>",
+      "legacy_anchors": [
+        "biomarkers",
+        "durations",
+        "timelines",
+        "monitoring"
+      ]
     },
     {
-      "id": "storage-guide",
-      "heading": "Storage and handling",
-      "html": "<p>Humanin and HNG are laboratory reagents with supplier handling data: lyophilised, stored frozen, reconstituted fresh; both aggregate into fibrils in solution, a property the mechanism papers study on purpose.{{cite:pmid-40543583}} That is laboratory guidance; vials sold for injection carry unverified contents.</p>"
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "lede": "If the amount or identity is uncertain, <b>set the product aside</b>. If someone already used it, contact Poison Control promptly. {{cite:hn-poison}}",
+      "html": "<table class=\"comparison-table\"><caption>Handling an uncertain vial or amount</caption><thead><tr><th scope=\"col\">What happened</th><th scope=\"col\">Next action</th><th scope=\"col\">Have ready</th></tr></thead><tbody><tr><th scope=\"row\">Wrong amount or unknown product used</th><td>Follow the <a href=\"#safety\">urgent exposure steps</a>. {{cite:hn-poison}}</td><td>Package, amount, time, symptoms and other substances.</td></tr><tr><th scope=\"row\">Missed a planned dose</th><td>There is no verified catch-up schedule. Ask the study team or prescriber before making a change. {{cite:hn-fda}} {{cite:hn-ct}}</td><td>Product name, written directions and last use.</td></tr><tr><th scope=\"row\">Calculator reading looks wrong</th><td>Check <a href=\"/glossary#mcg-and-mg\">mg versus mcg</a> in the <a href=\"/tools/unit-converter\">unit converter</a>. Compare the scale with the <a href=\"#calculator-example\">fictional example</a>.</td><td>Mass, final volume and selected unit.</td></tr><tr><th scope=\"row\">Warm vial or missing date</th><td>Follow the <a href=\"#storage\">storage checks</a> for the exact package. {{cite:hn-expiry}}</td><td>Lot, shipping history and time since mixing.</td></tr></tbody></table>",
+      "legacy_anchors": [
+        "mistakes"
+      ]
     },
     {
-      "id": "mistakes",
-      "heading": "Common mistakes in how humanin is discussed",
-      "html": "<ol class=\"list\"><li><strong>Counting the human studies as trials of humanin.</strong> All seventeen in the ledger measured the body's own peptide. None gave it.</li><li><strong>Reading centenarians' high levels as the cause of their age.</strong> The field reads it as a mitochondrial stress signal; the dialysis data, where high levels predicted harm, fit that reading.{{cite:pmid-41849628}}</li><li><strong>Omitting the tumour study.</strong> An anti-apoptotic peptide protecting cancer cells in mice is the predictable result, and it ranks second on Google for the compound's name.</li><li><strong>Scaling mouse doses to people.</strong> The rodent studies dosed diseased animals for weeks; the conversion produces a number with no study behind it.</li><li><strong>Treating humanin and HNG as one product.</strong> HNG is a thousand times more potent in cell assays; which one a vial contains is unverified.</li><li><strong>Selling the mitochondrial trio as a set.</strong> SS-31 is an approved drug, MOTS-c has small human studies, humanin has none; no study has combined any two in a person.</li></ol>"
+      "id": "comparisons",
+      "heading": "Comparisons and related reading",
+      "lede": "HNG is a Humanin <a href=\"/glossary#analogue\">analogue</a> with one amino acid changed. MOTS-c is a different peptide. A result for one cannot predict the dose or benefit of another. {{cite:hng-pk}} {{cite:pmid-35499074}}",
+      "html": "<h3>Humanin vs HNG vs MOTS-c</h3><table class=\"comparison-table comparison-options\"><caption>Which molecule did the study examine?</caption><thead><tr><th scope=\"col\">Peptide</th><th scope=\"col\">How to identify it</th><th scope=\"col\">What the evidence covers</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"#clinical-evidence\">Humanin</a></th><td>HN, the naturally occurring peptide</td><td>ADEX measured it in blood samples after exercise. {{cite:pmid-37730689}}</td></tr><tr><th scope=\"row\"><a href=\"#hng-pk\">Humanin-G</a></th><td>HNG or S14G. Glycine replaces serine at position 14. {{cite:hng-pk}}</td><td>Researchers tested survival in mice and stability in lab solutions. {{cite:hn-yen}} {{cite:hng-stability}}</td></tr><tr><th scope=\"row\"><a href=\"/compounds/mots-c\">MOTS-c</a></th><td>Separate 16-amino-acid peptide from the mitochondrial 12S region. {{cite:pmid-35499074}}</td><td>A cycling study measured the body’s own MOTS-c. Its results cannot establish that taking Humanin works. {{cite:mots-reynolds}}</td></tr></tbody></table><p>For questions about combining products, see <a href=\"#interactions-stacking\">interactions and stacking</a>.</p>",
+      "legacy_anchors": [
+        "comparison-table",
+        "compare",
+        "combination",
+        "related"
+      ]
     },
     {
-      "id": "comparison-table",
-      "heading": "Humanin vs MOTS-c, SS-31 and the other mitochondrial peptides",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>Humanin beside the mitochondrial peptides it is sold with, from their own records.</caption><thead><tr><th scope=\"col\">Compound</th><th scope=\"col\">What it is</th><th scope=\"col\">Human evidence</th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td><strong>Humanin / HNG</strong></td><td>24-amino-acid peptide encoded in mitochondrial 16S rRNA; anti-apoptotic</td><td>None as a treatment; seventeen biomarker studies</td><td>Research reagent; not in development</td></tr><tr><td><a href=\"/compounds/mots-c\">MOTS-c</a></td><td>16-amino-acid mitochondrial peptide</td><td>Published exercise studies measured endogenous MOTS-c. A separate sponsor registration has no posted native-treatment results. {{cite:mots-reynolds}} {{cite:mots-registry}}</td><td>No FDA-approved medicine. Prohibited under WADA S4.4.1. {{cite:usada-mots-c}}</td></tr><tr><td><a href=\"/compounds/ss-31\">SS-31 (elamipretide)</a></td><td>Synthetic tetrapeptide binding cardiolipin; 493 indexed publications</td><td>16 randomized trials; approved for Barth syndrome 2025</td><td>Prescription medicine (Forzinity)</td></tr><tr><td>SHLP2, SHLP3, SHMOOSE</td><td>Other small peptides encoded in mitochondrial DNA</td><td>Biomarker studies only</td><td>Research reagents</td></tr><tr><td>NAD+ precursors (NMN, NR)</td><td>Oral supplements raising NAD+</td><td>Small trials of NAD+ levels</td><td>Dietary supplements; no record on this site</td></tr></tbody></table></div></div><p>The 'mitochondrial stack' sold online puts a research reagent with no human data beside a compound with small human studies and an approved orphan drug, and treats them as one class of evidence. They are one class of origin. Only SS-31 has been given to people in controlled trials, and no study has combined any two of the three.</p>",
-      "added_after_review": "2026-12-02"
+      "id": "faq",
+      "heading": "Frequently asked questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources and updates",
+      "lede": "We checked the evidence on <time datetime=\"2026-12-19\">December 19, 2026</time>. For U.S. approvals, we searched the Drugs@FDA product file for Humanin, HNG, S14G-HN, HNGF6A and Gly14-HN. For study designs, we checked the interventions in all seven Humanin results on ClinicalTrials.gov. {{cite:hn-fda}} {{cite:hn-ct}}",
+      "html": "<p>See <a href=\"/about#tiers\">how Dashnaiv labels the evidence</a> for the difference between an animal experiment, a human study and a personal report.</p>",
+      "legacy_anchors": []
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": false,
+  "guide_version": 2,
+  "guide_revision": "2026-12-19.2",
+  "evidence_assessment": {
+    "availability": "Human biomarker studies and animal experiments",
+    "strength": "No verified human treatment regimen",
+    "efficacy_label": "Human benefit unproven",
+    "efficacy_summary": "Researchers studied the effects of exercise on Humanin levels. The treatment experiments described here used animals or cultured cells.",
+    "limitations": [
+      "Would giving Humanin or HNG to people improve memory, daily function or survival?",
+      "How would route and formulation affect human exposure, adverse effects and interactions?"
+    ]
+  }
 }

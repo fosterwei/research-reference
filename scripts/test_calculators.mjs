@@ -217,6 +217,16 @@ if (fs.existsSync(CALC_DIR)) {
       check(slug + ': dedicated tool resets to the empty state', html, 'data-empty-start');
       checkAbsent(slug + ': reset cannot reintroduce example values', html, 'Reset example');
       checkAbsent(slug + ': no drug-specific preparation schema', html, '"HowTo"');
+      // The SS-31 table includes fixed amounts and one weight-based case.
+      if (slug === 'ss-31') {
+        const studyText = html.split('id="studied"')[1]?.split('id="howlong"')[0].replace(/\s+/g, ' ') ?? '';
+        check(slug + ': explain weight-based amounts', studyText, 'per kilogram');
+        checkAbsent(slug + ': no reference to an absent chart', studyText, 'chart above');
+        checkAbsent(slug + ': human evidence only', studyText, 'the rest are animal');
+        const cases = studyText.split(record.attributes.weight_normalized_doses[0].plain).length - 1;
+        if (cases === 1) pass++;
+        else fails.push(slug + ': expected one copy of the weight-based case, found ' + cases);
+      }
       checkAbsent(slug + ': no schedule translated to syringe units', html, 'id="schedule"');
       checkAbsent(slug + ': no study-dose units chart', html, 'id="chart"');
       const blank = mount(m[1], { 'r-mass': '', 'r-vol': '', 'r-want': '', 'r-scale': 100 }, true);
@@ -235,16 +245,26 @@ if (fs.existsSync(CALC_DIR)) {
   }
 }
 
-// Each compound that has a calculator page also embeds the calculator on its
-// own record and links to the page. The two must agree: a calculator page with
-// no inbound link from its compound is an orphan, and a compound page whose
-// embedded tool does not compute is the same defect as the empty tools were.
+// Every companion must be reachable from its compound. Test the guide's stated
+// format decision as well as the live widget wherever the guide includes one.
 if (fs.existsSync(CALC_DIR)) {
   for (const slug of fs.readdirSync(CALC_DIR, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)) {
     const file = path.join(DIST, 'compounds', slug, 'index.html');
     if (!fs.existsSync(file)) { fails.push(`compounds/${slug}: no compound page for calculator page`); continue; }
     const html = fs.readFileSync(file, 'utf8');
     if (!html.includes(`href="/calculators/${slug}"`)) fails.push(`compounds/${slug}: no link to /calculators/${slug}`);
+    const record = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'data', 'compounds', slug + '.json'), 'utf8'));
+    if (record.guide_version === 2 && !record.guide.some((section) => section.id === 'calculator')) {
+      const intent = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'research', 'intents', slug + '.json'), 'utf8'));
+      if (!intent.suppress?.includes('calculator')) fails.push(slug + ': calculator omission needs a documented format decision');
+      if (record.attributes.study_doses?.some((claim) => claim.calculator_doses?.length)) fails.push(slug + ': omitted calculator has attributed injectable masses');
+      // A bookmark from the old guide may still point into the product formats section.
+      if (/<section\b[^>]*\bid="calculator"/.test(html)) fails.push(slug + ': omitted calculator still has a guide section');
+      for (const fragment of ['href="#calculator"', 'id="calculator-example"', 'href="#calculator-example"', 'id="r-out"']) {
+        checkAbsent(slug + ': guide omits inapplicable calculator markup', html, fragment);
+      }
+      continue;
+    }
     if (!/<section\b[^>]*\bid="calculator"[^>]*>/.test(html)) { fails.push(`compounds/${slug}: no calculator section`); continue; }
     if (!/id="r-out"/.test(html)) { fails.push(`compounds/${slug}: calculator section has no output element`); continue; }
     const m = html.match(/<script type="module">([\s\S]*?)<\/script>/i);

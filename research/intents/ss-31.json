@@ -1,17 +1,21 @@
 {
   "slug": "ss-31",
   "type": "compound",
-  "generated": "2026-09-24",
+  "generated": "2026-12-23",
   "sources": [
     "dataforseo-keyword-overview-clickstream",
     "dataforseo-serp-organic-live",
     "people-also-ask",
     "competitor-h2",
-    "competitor-faq"
+    "competitor-faq",
+    "FDA and DailyMed checks 2026-12-23",
+    "ClinicalTrials.gov and primary papers",
+    "original community posts",
+    "live and benchmark page review"
   ],
-  "scope": "Informational intent only.",
+  "scope": "English informational guide. U.S. prescription labeling, human trial findings, unsupported vial claims and product checks. September demand figures are retained with their original date. No new paid volume estimate.",
   "thin_serp": false,
-  "approval_note": "Elamipretide received FDA accelerated approval as Forzinity on 2025-09-19, after research/queue.json was built from ChEMBL data that still show max phase 3. The queue rule defers approved medicines because their SERPs are held by clinical publishers; the 'ss-31 peptide' SERP is not (vendors, a scorecard, a forum post, a PDF), so the page is written under its research name and states the approval plainly. Record tier set to approved-label by hand; fetch_evidence --refresh-meta will need a source other than ChEMBL for first_approval.",
+  "approval_note": "FDA accelerated approval on September 19, 2025 for Forzinity injection to improve muscle strength in adults and children with Barth syndrome weighing at least 30 kg. Use the FDA label over older ChEMBL phase data. Product status checked December 23, 2026.",
   "serp_2026-09-24": {
     "query": "ss-31 peptide",
     "features": [
@@ -33,8 +37,8 @@
     "note": "The AI Overview cites PMC, PNAS and the ADDF PDF. No ranking page tabulates the trials; the Wikipedia article ranks only for the drug name."
   },
   "demand_findings": "Three spellings of the head carry 14,702 clickstream between them ('ss31 peptide' alone has KD 45, the rest KD 6 to 8); 'elamipretide' 1,831 and 'forzinity' 915 show the drug-name searcher exists but is a fifth of the peptide-name searcher. Dosage 1,526 across two phrasings; reddit 508; 'ss-31 vs mots-c' 407 is the only comparison with demand. Side effects has Ads volume (170) but no clickstream.",
-  "h1": "SS-31 (elamipretide) peptide: the trials behind the 2025 approval, the trials that missed, and what the gray-market use rests on",
-  "dek": "SS-31 is the research name of an approved medicine. This page lines up every trial with its dose and result, including the two large ones that missed their primary endpoints, explains what the Barth syndrome approval does and does not cover, and says what the longevity use has behind it: one trial in older adults with a transient effect.",
+  "h1": "SS-31 Peptide Dosage & Side Effects",
+  "dek": "SS-31 peptide is elamipretide. Check Forzinity doses for Barth syndrome, kidney adjustments, side effects versus placebo, study results and vial storage.",
   "queries": [
     {
       "query": "ss-31",
@@ -46,8 +50,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What SS-31 is, and why it is also called elamipretide and Forzinity"
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "format": "Names and direct answers",
+      "improvement": "State the FDA indication and what research powder claims leave open.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 peptide",
@@ -59,8 +66,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What SS-31 is, and why it is also called elamipretide and Forzinity"
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "format": "Names and direct answers",
+      "improvement": "State the FDA indication and what research powder claims leave open.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss31 peptide",
@@ -72,8 +82,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What SS-31 is, and why it is also called elamipretide and Forzinity"
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "format": "Names and direct answers",
+      "improvement": "State the FDA indication and what research powder claims leave open.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "elamipretide",
@@ -85,8 +98,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What SS-31 is, and why it is also called elamipretide and Forzinity"
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "format": "Names and direct answers",
+      "improvement": "State the FDA indication and what research powder claims leave open.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "forzinity",
@@ -98,8 +114,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: an approved medicine since September 2025"
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "format": "Dated approval and COA checks",
+      "improvement": "Show the exact indication, status of confirmation and product limits.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 dosage",
@@ -110,10 +129,13 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "SS-31 dosing guide: dose and schedule",
-      "boundary": "Every figure here is a dose a trial gave or the approved label states. The figures on vendor pages for research-chemical SS-31 were not taken from these trials and are not reproduced."
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "format": "Fixed-dose card and renal lookup",
+      "improvement": "Keep each population separate.",
+      "boundary": "Forzinity dosing covers its labeled Barth syndrome population. No human dose is established for retail powder.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 peptide dosage",
@@ -124,10 +146,13 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "SS-31 dosing guide: dose and schedule",
-      "boundary": "Every figure here is a dose a trial gave or the approved label states. The figures on vendor pages for research-chemical SS-31 were not taken from these trials and are not reproduced."
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "format": "Fixed-dose card and renal lookup",
+      "improvement": "Keep each population separate.",
+      "boundary": "Forzinity dosing covers its labeled Barth syndrome population. No human dose is established for retail powder.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 reddit",
@@ -139,9 +164,12 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe use for energy, longevity and recovery, none of which has been tested in a trial. The 2021 older-adult trial is the closest thing to that use, and it found a transient effect on muscle energetics and none on fatigue."
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "format": "Cited community table",
+      "improvement": "Separate the time taken from intended course length.",
+      "boundary": "These unverified accounts establish no safe or effective dose.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 vs mots-c",
@@ -153,9 +181,12 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "SS-31 vs MOTS-c, humanin, NAD+ precursors and CoQ10",
-      "boundary": "MOTS-c and humanin are mitochondrial-derived peptides made by the body; SS-31 is a synthetic drug that binds a mitochondrial lipid. No study has compared or combined them."
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "format": "Comparison table",
+      "improvement": "Distinguish an endogenous marker, an NAD+ precursor and a prescription product.",
+      "boundary": "Separate studies cannot show which works better.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "elamipretide fda approval",
@@ -167,8 +198,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: an approved medicine since September 2025"
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "format": "Dated approval and COA checks",
+      "improvement": "Show the exact indication, status of confirmation and product limits.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 benefits",
@@ -180,9 +214,12 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what elamipretide did and did not do",
-      "boundary": "Outcomes from randomized trials in mitochondrial disease and one in healthy older adults. Two of the three largest trials missed their primary endpoints; the approval rests on Barth syndrome data. Nothing here is a result for longevity or energy in healthy people."
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "format": "Matched outcomes and extension visits",
+      "improvement": "Show changing denominators, randomization and the older-adult evidence.",
+      "boundary": "The open-label extension had no placebo group.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 side effects",
@@ -193,10 +230,12 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what the placebo-controlled trials recorded",
-      "boundary": "From randomized trials with a placebo arm, so the frequencies mean something. Injection-site reactions dominate; nothing else has separated from placebo."
+      "policy": "evidence-only",
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "format": "Event counts with placebo",
+      "improvement": "Use the same 12 participants and include discontinuations and allergy actions.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 reconstitution",
@@ -207,107 +246,128 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "format": "Vial lookup and linked calculator",
+      "improvement": "Separate the prescription liquid from an unknown powder.",
+      "boundary": "Forzinity is ready to use. Its label gives no water volume for research powder.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "ss-31 half life",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is the half-life of SS-31?",
-      "answer": "Short, measured in hours. The 2021 trial in older adults found the effect of a single two-hour infusion on muscle energetics had gone by day 7 and called that consistent with elamipretide's half-life in human blood; the trials and the label therefore use once-daily subcutaneous injection. No abstract in the ledger states the figure, so this page does not."
+      "section": "timeline",
+      "heading": "Timeline & Monitoring",
+      "format": "Time and measurement table",
+      "improvement": "Separate peak, elimination and outcome assessment.",
+      "source": "September 2026 query inventory"
     },
     {
       "query": "ss-31 before and after",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Forum reports describe use for energy, longevity and recovery, none of which has been tested in a trial. The 2021 older-adult trial is the closest thing to that use, and it found a transient effect on muscle energetics and none on fatigue."
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "format": "Matched outcomes and extension visits",
+      "improvement": "Show changing denominators, randomization and the older-adult evidence.",
+      "boundary": "The open-label extension had no placebo group.",
+      "source": "September 2026 query inventory"
     },
     {
       "query": "ss-31 results",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what elamipretide did and did not do",
-      "boundary": "Outcomes from randomized trials in mitochondrial disease and one in healthy older adults. Two of the three largest trials missed their primary endpoints; the approval rests on Barth syndrome data. Nothing here is a result for longevity or energy in healthy people."
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "format": "Matched outcomes and extension visits",
+      "improvement": "Show changing denominators, randomization and the older-adult evidence.",
+      "boundary": "The open-label extension had no placebo group.",
+      "source": "September 2026 query inventory"
     },
     {
       "query": "ss-31 mitochondria",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How SS-31 works: cardiolipin, not antioxidant scavenging"
+      "heading": "What It Is & How It Works",
+      "format": "Short definition",
+      "improvement": "Explain the cardiolipin target in plain English.",
+      "source": "September 2026 query inventory"
     },
     {
       "query": "ss-31 vs nad",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "SS-31 vs MOTS-c, humanin, NAD+ precursors and CoQ10",
-      "boundary": "MOTS-c and humanin are mitochondrial-derived peptides made by the body; SS-31 is a synthetic drug that binds a mitochondrial lipid. No study has compared or combined them."
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "format": "Comparison table",
+      "improvement": "Distinguish an endogenous marker, an NAD+ precursor and a prescription product.",
+      "boundary": "Separate studies cannot show which works better.",
+      "source": "September 2026 query inventory"
     },
     {
       "query": "what is ss-31",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is SS-31?",
-      "answer": "SS-31 is the research name of elamipretide, a four-amino-acid synthetic peptide that concentrates in the inner mitochondrial membrane and binds cardiolipin. It was developed as Bendavia and MTP-131 by Stealth BioTherapeutics and, since 19 September 2025, is an FDA-approved medicine, Forzinity, for muscle strength in Barth syndrome. Vials sold as 'SS-31 peptide' are the same molecule from unregulated suppliers."
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "format": "Names and direct answers",
+      "improvement": "State the FDA indication and what research powder claims leave open.",
+      "source": "September 2026 query inventory"
     },
     {
       "query": "ss-31 eye drops",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does SS-31 work as eye drops?",
-      "answer": "A 1% topical solution was tested for 52 weeks in 12 people with Leber hereditary optic neuropathy. It was well tolerated but visual acuity did not differ from the vehicle-treated eyes; a post hoc visual-field measure favoured treatment. Company trials in dry macular degeneration (ReCLAIM-2) missed their primary endpoints, per public reports; those papers are not in the ledger."
+      "heading": "Frequently Asked Questions",
+      "format": "Question and direct answer",
+      "improvement": "Keep the clinical formulation and endpoint in view.",
+      "source": "September 2026 query inventory"
     },
     {
       "query": "elamipretide dosage",
@@ -318,10 +378,13 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "SS-31 dosing guide: dose and schedule",
-      "boundary": "Every figure here is a dose a trial gave or the approved label states. The figures on vendor pages for research-chemical SS-31 were not taken from these trials and are not reproduced."
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "format": "Fixed-dose card and renal lookup",
+      "improvement": "Keep each population separate.",
+      "boundary": "Forzinity dosing covers its labeled Barth syndrome population. No human dose is established for retail powder.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "elamipretide side effects",
@@ -332,10 +395,12 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what the placebo-controlled trials recorded",
-      "boundary": "From randomized trials with a placebo arm, so the frequencies mean something. Injection-site reactions dominate; nothing else has separated from placebo."
+      "policy": "evidence-only",
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "format": "Event counts with placebo",
+      "improvement": "Use the same 12 participants and include discontinuations and allergy actions.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "elamipretide barth syndrome",
@@ -347,69 +412,205 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what elamipretide did and did not do",
-      "boundary": "Outcomes from randomized trials in mitochondrial disease and one in healthy older adults. Two of the three largest trials missed their primary endpoints; the approval rests on Barth syndrome data. Nothing here is a result for longevity or energy in healthy people."
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "format": "Matched outcomes and extension visits",
+      "improvement": "Show changing denominators, randomization and the older-adult evidence.",
+      "boundary": "The open-label extension had no placebo group.",
+      "source": "dataforseo-keyword-overview-clickstream"
     },
     {
       "query": "what are the benefits of ss-31 peptide",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "trials",
-      "heading": "Trial by trial: what elamipretide did and did not do",
-      "boundary": "Outcomes from randomized trials in mitochondrial disease and one in healthy older adults. Two of the three largest trials missed their primary endpoints; the approval rests on Barth syndrome data. Nothing here is a result for longevity or energy in healthy people.",
-      "source": "people-also-ask"
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "people-also-ask",
+      "format": "Matched outcomes and extension visits",
+      "improvement": "Show changing denominators, randomization and the older-adult evidence.",
+      "boundary": "The open-label extension had no placebo group."
     },
     {
       "query": "can ss-31 help with weight loss",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Can SS-31 help with weight loss?",
-      "answer": "No trial has measured weight or fat as an outcome, and none was designed to. Elamipretide's trials measured walking distance, fatigue, muscle strength, heart volumes and mitochondrial ATP production. The metabolic reputation belongs to MOTS-c, a different peptide, and is untested for SS-31.",
-      "source": "people-also-ask"
+      "heading": "Frequently Asked Questions",
+      "source": "people-also-ask",
+      "format": "Question and direct answer",
+      "improvement": "Keep the clinical formulation and endpoint in view."
     },
     {
       "query": "where to inject ss-31 peptide",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "How was SS-31 given in the trials?",
-      "answer": "By subcutaneous injection once a day in every trial from MMPOWER-2 onward and on the approved label; by two-hour intravenous infusion in the first dose-finding trial and the older-adult trial; as 1% eye drops in the optic-neuropathy trial. Site selection and technique are on the Forzinity label, which this page does not reproduce.",
-      "source": "people-also-ask"
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "source": "people-also-ask",
+      "format": "Product-specific steps",
+      "improvement": "Give only labeled sites and handling for Forzinity."
     },
     {
       "query": "how long to take ss-31 before mots c",
       "volume": {
-        "clickstream": 0,
-        "google_ads": 0,
+        "clickstream": null,
+        "google_ads": null,
         "kd": null,
-        "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
+        "source": "No indexed measurement in the DataForSEO US/en snapshot on 2026-09-24."
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "faq",
-      "heading": "Should SS-31 be taken with MOTS-c?",
-      "answer": "No study has tested the pair, in any order or in any species. The sequencing advice on forums is invented. Each compound's own record is the whole of what is known: SS-31 has randomized trials in mitochondrial disease; MOTS-c has small human studies and mouse work.",
-      "source": "people-also-ask"
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "source": "people-also-ask",
+      "format": "Interactions and stacking",
+      "improvement": "Name tested medicines and the lack of evidence for sequencing."
+    },
+    {
+      "query": "SS-31 purity and COA",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "format": "Batch checks",
+      "improvement": "Separate identity, quantity, purity, sterility and endotoxins.",
+      "policy": "evidence-only",
+      "source": "Live COA heading and FDA quality guidance"
+    },
+    {
+      "query": "Forzinity prescription and cost",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "format": "Access and cost checks",
+      "improvement": "Direct readers to verify coverage for the actual prescription.",
+      "policy": "evidence-only",
+      "source": "FDA label and access review"
+    },
+    {
+      "query": "SS-31 calculator units",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "calculator",
+      "heading": "Reconstitution Calculator",
+      "format": "Blank conversion form",
+      "improvement": "Use fictional arithmetic separate from product guidance.",
+      "policy": "evidence-only",
+      "source": "SS-31 benchmark calculator"
+    },
+    {
+      "query": "SS-31 storage after mixing",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "storage",
+      "heading": "Storage & Handling",
+      "format": "Product and state table",
+      "improvement": "Keep expiry, use after opening and unknown powder stability separate.",
+      "policy": "evidence-only",
+      "source": "SS-31 benchmark storage heading and FDA IFU"
+    },
+    {
+      "query": "SS-31 cycle length and blood tests",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "timeline",
+      "heading": "Timeline & Monitoring",
+      "format": "Timing table",
+      "improvement": "Separate endpoint weeks from clinical monitoring.",
+      "policy": "evidence-only",
+      "source": "SS-31 benchmark timeline and blood tests"
+    },
+    {
+      "query": "Forzinity kidney disease",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "eligibility",
+      "heading": "Indications & Who Should Avoid It",
+      "format": "Population list",
+      "improvement": "Separate contraindications from insufficient dosing data.",
+      "policy": "evidence-only",
+      "source": "DailyMed §§2 and 8"
+    },
+    {
+      "query": "missed Forzinity dose",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "troubleshooting",
+      "heading": "Troubleshooting",
+      "format": "Scenario and next action",
+      "improvement": "Distinguish missed doses and possible extra doses.",
+      "policy": "evidence-only",
+      "source": "DailyMed §2.1 and §10"
+    },
+    {
+      "query": "SS-31 interactions and stacking",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured question from page and source review, 2026-12-23."
+      },
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "format": "Named combinations",
+      "improvement": "Distinguish IV interaction studies, lab evidence and untested pairings.",
+      "policy": "evidence-only",
+      "source": "PAA about timing with MOTS-c and original Reddit posts"
     }
   ],
   "competitors": [
@@ -471,54 +672,93 @@
       "source": "SERP result; not fetched"
     }
   ],
-  "information_gain": "The only page that tells the 'SS-31 peptide' searcher that the compound became a prescription medicine (Forzinity) on 19 September 2025 and what that approval rests on: a 12-patient crossover trial that missed its primary endpoints in the randomized phase, its open-label extension, and a natural-history comparison, granted as an accelerated approval; that tabulates all eleven human studies in the ledger with dose, route, duration and result, including MMPOWER-3 (218 patients, no effect on either primary endpoint) and the optic-neuropathy eye-drop trial (no effect on acuity); and that states the longevity use rests on one trial in 39 older adults in which a single infusion raised muscle ATP capacity for hours and did nothing for fatigue.",
+  "information_gain": "Two week-12 knee strength measurements are easy to confuse. The page puts the two randomized treatment medians on one row and the later uncontrolled visits in a separate table with their own denominators. It also separates the unopened expiry from the eight-day opening clock, the trial pen limit and the unknown stability of a powder after mixing.",
   "serp_format_rewarded": "Evidence explainer. The highest-ranking non-vendor results are a forum post promising 'what the trials really showed' and a researcher PDF, so a trial-by-trial table with plain verdicts is the format the SERP is asking for.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add the Forzinity prescribing information (DailyMed, December 2025) to the ledger: indication, weight gate, strength, dose, warnings; pending_source until then.",
-    "Add PROGRESS-HF (heart failure, 2020) and ReCLAIM-2 (dry AMD) to the ledger; both are cited editorially as trials that missed their primary endpoints.",
-    "fetch_evidence --refresh-meta derives approval from ChEMBL first_approval, which is null for elamipretide as of the last fetch; the tier was set by hand and will be reverted by a refresh unless the script gains a second source (FDA Drugs@FDA or DailyMed).",
-    "The drafter's interactions regex matched 'interacts with cardiolipin' and 'interactions of the lead compound' as drug interactions; three claims removed at triage, same regex item."
-  ]
+    "Check ClinicalTrials.gov NCT07531251 for confirmatory results on the next review.",
+    "Recheck the current FDA label before updating ChEMBL-derived approval metadata."
+  ],
+  "guide_revision": "2026-12-23.2",
+  "refresh_research": {
+    "checked": "2026-12-23",
+    "live": {
+      "url": "https://www.dashnaiv.com/compounds/ss-31",
+      "gap": "Earlier page lacked direct label support for the renal exception and storage. It gave no numeric half-life, trial reports and anecdotal use were hard to separate, and an unsupported equivalence to retail powder was implied."
+    },
+    "benchmarks": [
+      {
+        "url": "https://www.peptidedosingprotocols.com/protocol/ss-31",
+        "observed": "Quick jumps, question headings, calculator, storage and troubleshooting. Keep the lookups but do not treat powder protocols or cycles as clinical regimens."
+      },
+      {
+        "url": "https://www.peptidedosingprotocols.com/protocol/cagrilintide",
+        "observed": "Use the nearby worked example and direct access to the form. Forzinity has fixed labeled doses in different groups, with no stepped escalation."
+      }
+    ],
+    "research_basis": "September US/en DataForSEO clickstream and Ads snapshots, recorded PAA questions and competitor headings retained below. December checks used search results, clinical sources, live pages and original posts. These checks add questions, not volume estimates.",
+    "dose_figure": "Single-value card for the standard Forzinity population followed by a cited lookup. Adult severe renal impairment without dialysis is a different population. The alternate 20 mg amount is a renal adjustment. There is no dose escalation. Label sections 2.1–2.2 and Table 1. No trial timeline or standalone image qualifies.",
+    "study_doses": "TAZPOWER protocol v4.1 §8.1 and label §§6.1,14. Planned 12 weeks per arm, four-week washout, then crossover and optional open-label therapy up to 192 weeks. Ten entered, eight received 168 weeks, three reached 192 weeks per label. MMPOWER-2 four weeks per arm separated by four weeks, MMPOWER-3, PMID 37268435, Table 1 and participant disposition. Age ranges were 16–75 and 16–74. Of the 218 assigned to 24 weeks (109 per arm), 13 stopped treatment early. The planned duration does not establish completion. PROGRESS-HF parallel arms over 28 days. Older adults received a single two-hour IV infusion. NCT02693119 §§7.2.1–4 assigned drops for 52 weeks. Keep assignment separate from completion and outcome visit.",
+    "calculator": "Blank general conversion embedded after clinical evidence. Shared fictional example only, 4 mg, 1 mL, 200 mcg, U-100, 1 mL capacity. Result 4 mg/mL, 0.05 mL, 5 units. /tools/reconstitution-calculator owns generic arithmetic. /calculators/ss-31 retains original study doses and routes. Removed only the three optional 40 mg chart mappings because all exceed the 2, 5 and 10 mg preset vials and none supports a powder-specific draw. Neutral example and blank reset on both pages. No SS-31 powder HowTo.",
+    "related": "/compounds/mots-c owns the exercise study and native-treatment evidence. /cycles owns cross-compound follow-up. The product label supplies no SS-31 wellness cycle or interval before MOTS-c.",
+    "review": "Preserve the September 29 review in its historical record. December revision awaits separate human confirmation.",
+    "revision_2": "Corrected MMPOWER-3 assignment and discontinuation, recorded ReCLAIM-2 device storage, clarified the disease and renal limits in dosage answers, and added a COA test glossary. The shorter H1 preserves the original peptide query. The September 29 historical review does not apply to this revision."
+  },
+  "community_search": {
+    "checked": "2026-12-23",
+    "route": "Injection from a reconstituted vial sold as SS-31 for personal use. Neither account specified injection depth.",
+    "official_sources": [
+      "Forzinity §§2, 11 and IFU for ready-made injection",
+      "TAZPOWER §8 sterile trial injection",
+      "MMPOWER-3 §8 trial pen",
+      "LHON §7.2 ophthalmic study solution"
+    ],
+    "queries": [
+      "SS31 reconstituted daily injecting fatigue Reddit",
+      "SS-31 morning injection sleep reconstituted Reddit"
+    ],
+    "originals": [
+      {
+        "url": "https://www.reddit.com/r/Biohacking/comments/1xlljyq/ss31_fatigue/",
+        "date": "2026-11-02",
+        "type": "Firsthand injection report",
+        "finding": "Original text and PS. 2 mg each evening, duration unstated. Next-day fatigue. Reta, Tesa and GHK-Cu concurrent, MOTS-c only planned."
+      },
+      {
+        "url": "https://www.reddit.com/r/PeptideForum/comments/1px7s55/anyone_notice_sleep_improvement_on_ss31/",
+        "date": "2025-12-27",
+        "type": "Firsthand injection report",
+        "finding": "Original and edit. 3 mg each morning for one week so far. The 21-day course was a plan. Reported better sleep."
+      }
+    ],
+    "outcome": "Both opened and accepted for reported use only. The posts describe injections but do not establish vial contents, injection depth, cause of symptoms, safety or efficacy. Reply suggestions without a verified formulation or route, seller charts and reposts excluded. H3 below approved and studied material only, separate dated citations, no mixing recipe."
+  },
+  "storage_research": {
+    "checked": "2026-12-23",
+    "formats": [
+      "FDA approval letter NDA 215244 p. 2 and DailyMed §§11,16 and Instructions for Use. Forzinity 280 mg/3.5 mL unused at 2–8°C, dating from manufacture, follow EXP. After first dose 2–8°C or 20–25°C, discard eight days from opening, never freeze. No general shipping allowance.",
+      "NCT03323749 §8.2, p. 59. Unused MMPOWER-3 cartridge 2–8°C, specific short excursion with notification, in-use room-temperature pen up to five days. NCT03098797 §8.2 refers to a separate pharmacy manual. No transfer between trials.",
+      "ReCLAIM-2, NCT03891875, protocol v4.0, January 6, 2022, §§8.1.1–8.1.3, p. 44. Refrigerate unused cartridges at 2–8°C. Report temperature excursions. Keep the assembled pen at room temperature up to five doses. Do not refrigerate the pen. This study counts doses while MMPOWER-3 counts days. https://cdn.clinicaltrials.gov/large-docs/75/NCT03891875/Prot_000.pdf#page=44",
+      "NCT02693119 §§7.2.2–4, pp. 26–27. LHON eye solution at 2–8°C on site, refrigerator at home. Single-use ampoules, one-day bottles and multidose supply distinguished. No general opened-bottle expiry.",
+      "Older-adult IV formulation, PMID 34264994 Methods. No home use or shelf life in that report.",
+      "Dry and reconstituted retail SS-31. The approved label, trial packaging records and FDA Inspection Guide 41 section C do not establish temperatures, diluent, shelf life, sterility or transport limits for an unidentified powder or solution. Check the exact package, study pharmacy and formulation-specific stability testing."
+    ]
+  }
 }

@@ -1,5 +1,8 @@
 ---
 import { citer } from '../../lib/cite';
+import { readFile } from 'node:fs/promises';
+import { imageMetadata } from 'astro/assets/utils';
+import type { CollectionEntry } from 'astro:content';
 import { doseChartImageSize } from '../../lib/dose-chart-image';
 import { doseFigureGroup, doseFigureTimeline, type PClaim } from '../../lib/protocol';
 import DoseTimeline from './DoseTimeline.astro';
@@ -9,10 +12,12 @@ interface Props {
   sources: { id: string; kind?: string }[];
   name: string;
   slug: string;
+  chart?: CollectionEntry<'compounds'>['data']['dose_chart'];
+  imagePath?: string;
 }
 
-const { claims, sources, name, slug } = Astro.props;
-const group = doseFigureGroup(claims, sources);
+const { claims, sources, name, slug, chart = {}, imagePath } = Astro.props;
+const group = doseFigureGroup(claims, sources, slug);
 const timeline = doseFigureTimeline(group, sources);
 const doses = group?.doses ?? [];
 const largestDose = Math.max(...doses.map((dose) => dose.value));
@@ -21,15 +26,24 @@ const evidence = group?.claim.evidence_label;
 const scope = evidence === 'approved-label' ? 'Approved label' : evidence === 'observational-human' ? 'Human observational study' : 'Human clinical trial';
 const context = [fields.frequency, fields.route, fields.duration].filter((value) => value && !/^not stated/i.test(value));
 const cite = citer(sources);
+const heading = chart.title || `${name} ${timeline ? 'dose changes by study week' : doses.length > 1 ? 'dose groups' : 'dosage evidence'}`;
+const image = chart.image || (timeline && (imagePath || `/compounds/${slug}/dosage-chart.svg`));
+const size = chart.image ? await imageMetadata(await readFile('public' + chart.image))
+  : timeline ? doseChartImageSize(timeline) : undefined;
+const alt = chart.alt || (timeline ? `${name} dosage chart showing planned trial doses by group over ${timeline.endWeek} weeks` : heading);
+const width = chart.width ? `width:min(100%, ${chart.width}px)` : undefined;
 ---
-<figure class="dose-figure">
+{!chart.hidden && <figure class="dose-figure" style={!timeline ? width : undefined} aria-label={!image ? chart.alt : undefined}>
   <figcaption>
-    <strong>{name} {timeline ? 'dose changes by study week' : doses.length > 1 ? 'dose groups' : 'dosage evidence'}{group && <Fragment set:html={cite.marks(timeline ? [...new Set([timeline.sourceId, group.sourceId])] : [group.sourceId])} />}</strong>
-    {group && <span>{scope}{context.length > 0 && ` · ${context.join(' · ')}`}</span>}
-    {fields.population && !/^not stated/i.test(fields.population) && <span>{fields.population}</span>}
-    {timeline && <span>Planned doses for the trial groups. Individual doses could differ.</span>}
+    <strong>{heading}<slot name="citations">{group && <Fragment set:html={cite.marks(timeline ? [...new Set([timeline.sourceId, group.sourceId])] : [group.sourceId])} />}</slot></strong>
+    <slot name="context">
+      {group && <span>{scope}{context.length > 0 && ` · ${context.join(' · ')}`}</span>}
+      {fields.population && !/^not stated/i.test(fields.population) && <span>{fields.population}</span>}
+    </slot>
+    {timeline && <span>{timeline.arms.length === 1 ? 'The line shows the planned dose. Individual doses could differ.' : 'Planned doses for the trial groups. Individual doses could differ.'}</span>}
+    {!image && chart.caption && <span>{chart.caption}</span>}
   </figcaption>
-  {timeline ? <DoseTimeline timeline={timeline} name={name} /> : doses.length > 1 ? (
+  {timeline ? <DoseTimeline timeline={timeline} name={name} /> : chart.image ? null : doses.length > 1 ? (
     <Fragment>
       <ul role="list" class="dose-figure-bars">
         {doses.map((dose) => (
@@ -39,19 +53,17 @@ const cite = citer(sources);
           </li>
         ))}
       </ul>
-      <p>{evidence === 'approved-label' ? 'Each bar shows a dose listed in the label.' : 'Each bar shows a separate dose group in the cited study.'}</p>
+      {!chart.caption && <p>{evidence === 'approved-label' ? 'Each bar shows a dose listed in the label.' : 'Each bar shows a separate dose group in the cited study.'}</p>}
     </Fragment>
   ) : doses.length === 1 ? (
-    <p class="dose-figure-single"><strong>{doses[0].text}</strong> {evidence === 'approved-label' ? 'Dose in the cited label' : 'Dose in the cited study'}</p>
+    <p class="dose-figure-single"><strong>{doses[0].text}</strong>{' '}{evidence === 'approved-label' ? 'Dose in the cited label' : 'Dose in the cited study'}</p>
   ) : (
     <p>See the dosage table for the original dose wording and study context.</p>
   )}
-</figure>
-{timeline && <figure class="dose-chart-image" id="dosage-chart-image">
-  <img src={`/compounds/${slug}/dosage-chart.svg`} {...doseChartImageSize(timeline)}
-    alt={`${name} dosage chart showing planned trial doses by group over ${timeline.endWeek} weeks`}
-    loading="lazy" decoding="async" />
-  <figcaption>Planned trial doses by group<Fragment set:html={cite.marks([timeline.sourceId])} /> · <a href={`/compounds/${slug}/dosage-chart.svg`}>Open full-size dosage chart</a></figcaption>
+</figure>}
+{!chart.hidden && image && size && <figure class="dose-chart-image" id={timeline ? 'dosage-chart-image' : undefined} style={width}>
+  <img src={image} width={size.width} height={size.height} alt={alt} loading="lazy" decoding="async" />
+  <figcaption>{chart.caption || (timeline ? 'Planned trial doses by group' : heading)}<slot name="image-reference">{group && <Fragment set:html={cite.marks([timeline?.sourceId ?? group.sourceId])} />}</slot> · <a href={image}>Open full-size dosage chart</a></figcaption>
 </figure>}
 
 <style is:global>

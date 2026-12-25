@@ -1,15 +1,21 @@
 {
   "slug": "foxo4-dri",
   "type": "compound",
-  "generated": "2026-09-24",
+  "generated": "2026-12-21",
   "sources": [
     "dataforseo-keyword-overview-clickstream",
     "dataforseo-serp-organic-live",
     "people-also-ask",
     "competitor-h2",
-    "europepmc-search"
+    "europepmc-search",
+    "ClinicalTrials.gov",
+    "Drugs@FDA data files",
+    "Europe PMC",
+    "primary study figures and supplements",
+    "product safety and storage sheets",
+    "Reddit and LongeCity originals"
   ],
-  "scope": "Informational intent only. Vendor and price queries declined under the commercial-intent rule.",
+  "scope": "Informational U.S. guide to FOXO4-DRI, also called Proxofim. No sourcing, price or purchasing advice.",
   "thin_serp": false,
   "stage0_note": "The record's tier read observational-human although no human has received the peptide; the rows so labelled are human cells in culture and human autopsy lung tissue. Corrected to animal-preclinical at stage 0. The 2017 Cell paper that introduced the peptide was missing from the ledger and is added by hand.",
   "serp_2026-09-24": {
@@ -32,9 +38,9 @@
     ],
     "note": "A literature SERP: four of the ten results are primary papers or journals, one is Wikipedia, one a longevity blog, one a vendor and one a video reel. The AI Overview cites Wikipedia, Nature, PMC, Frontiers and two peptide directories. No dosing guide ranks."
   },
-  "demand_findings": "A small, low-difficulty head: foxo4-dri at 1,831 with KD 12, plus foxo4-dri peptide 457 and foxo4 dri 254, about 2,500 across spellings. What follows is telling: reddit at 254 and benefits at 203 outrank dosage and side effects at 50 each, and the vendor name proxofim draws 152 of its own. Fourteen of the thirty keywords measured are not in the index at all, including every versus-query and every commercial modifier. This is an audience reading about a compound, not one following a schedule.",
-  "h1": "FOXO4-DRI: the senolytic peptide that has never been given to a person, what it did in mice, and why it stalled",
-  "dek": "Nine years after the paper that designed it, FOXO4-DRI has no first-in-human study, no registered trial and no measured half-life. This page tables every study by species, sets the only dose ever tested beside the schedule that circulates, and records what became of the company formed to develop it.",
+  "demand_findings": "The September 24, 2026 U.S. English DataForSEO measurements are preserved unchanged. Clickstream searches put the entity at 1,831, peptide at 457, Reddit and the spaced spelling at 254 each, benefits at 203 and Proxofim at 152. Dosage, side effects, before and after and Cleara Biotech each had 50. No new volume estimate was made. Zeros from absent index entries remain distinguished in volume.source. New questions below have unknown demand.",
+  "h1": "FOXO4-DRI Benefits, Risks & Dosage",
+  "dek": "What did FOXO4-DRI (Proxofim) do in mice? Check the human trial search, a lung safety signal, dose claims and storage limits for two research products.",
   "queries": [
     {
       "query": "foxo4-dri",
@@ -46,21 +52,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What FOXO4-DRI is, and how far it has got"
-    },
-    {
-      "query": "foxo4 dri",
-      "volume": {
-        "clickstream": 254,
-        "google_ads": 1600,
-        "kd": 12,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "what",
-      "heading": "What FOXO4-DRI is, and how far it has got"
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
     },
     {
       "query": "foxo4-dri peptide",
@@ -72,8 +66,68 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What FOXO4-DRI is, and how far it has got"
+      "section": "mechanism",
+      "heading": "What It Is & How It Works",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
+    },
+    {
+      "query": "foxo4 dri",
+      "volume": {
+        "clickstream": 254,
+        "google_ads": 1600,
+        "kd": 12,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
+    },
+    {
+      "query": "foxo4-dri reddit",
+      "volume": {
+        "clickstream": 254,
+        "google_ads": 110,
+        "kd": 1,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Community-reported doses",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "These accounts are unverified. Neither establishes a safe or effective FOXO4-DRI dose."
+    },
+    {
+      "query": "foxo4-dri benefits",
+      "volume": {
+        "clickstream": 203,
+        "google_ads": 260,
+        "kd": 0,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "The search found no human trial showing that FOXO4-DRI extends life, regrows hair or treats kidney disease. On December 21, 2026, ClinicalTrials.gov returned zero matches for FOXO4-DRI or Proxofim and zero for FOXO4 as a treatment. The search could miss trials under other names or outside this registry."
+    },
+    {
+      "query": "proxofim",
+      "volume": {
+        "clickstream": 152,
+        "google_ads": 90,
+        "kd": 18,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "faq",
+      "heading": "Is Proxofim the same as FOXO4-DRI?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "Yes, on the FOX-023 safety sheet. Both names refer to the same lab powder. A name alone can’t tell you what’s in another vial."
     },
     {
       "query": "foxo4 peptide",
@@ -85,8 +139,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What FOXO4-DRI is, and how far it has got"
+      "section": "mechanism",
+      "heading": "What It Is & How It Works",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
     },
     {
       "query": "what is foxo4-dri",
@@ -100,21 +155,68 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "What is FOXO4-DRI?",
-      "answer": "FOXO4-DRI is a synthetic peptide designed in 2017 at the Erasmus University Medical Center to break the grip senescent cells keep on the protein p53. It is built from D-amino acids in reverse order, which is what D-retro-inverso means, so enzymes cannot easily degrade it. In mice it killed senescent cells selectively and restored fur density, fitness and kidney function in old animals. It has never been given to a person in a trial, and it is sold online under the vendor name Proxofim."
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "It’s a peptide that breaks the link between two proteins, FOXO4 and p53. In lab tests, some cells that had stopped dividing then died."
     },
     {
-      "query": "foxo4-dri benefits",
+      "query": "foxo4-dri before and after",
       "volume": {
-        "clickstream": 203,
+        "clickstream": 50,
+        "google_ads": 50,
+        "kd": 3,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "faq",
+      "heading": "Do the before-and-after pictures show human hair regrowth?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "No. The paired photos in Figure 5D show a fast-aging mouse. The study also reports fur changes in naturally aged male mice.",
+      "boundary": "No. The paired photos in Figure 5D show a fast-aging mouse. The study also reports fur changes in naturally aged male mice."
+    },
+    {
+      "query": "foxo4-dri dosage",
+      "volume": {
+        "clickstream": 50,
         "google_ads": 260,
         "kd": 0,
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "assessment",
-      "heading": "What the studies found, and in what",
-      "boundary": "No human trial of FOXO4-DRI has ever been run or registered. Every study here is a mouse, a rat or a dish of cells, including the ones labelled human, which are human cells in culture and human autopsy tissue."
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "The search found no U.S. label or human trial that sets a starting dose for FOXO4-DRI. No verified route, dose increase or repeat cycle is available to chart."
+    },
+    {
+      "query": "foxo4-dri side effects",
+      "volume": {
+        "clickstream": 50,
+        "google_ads": 110,
+        "kd": 0,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "We don’t know which side effects are common in people. We found no human data on how often serious harm occurs or how often people stop FOXO4-DRI due to side effects."
+    },
+    {
+      "query": "cleara biotech",
+      "volume": {
+        "clickstream": 50,
+        "google_ads": 30,
+        "kd": 0,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "mechanism",
+      "heading": "Is Cleara Biotech testing this peptide in people?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
     },
     {
       "query": "foxo4-dri senolytic",
@@ -127,7 +229,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How it works: a decoy that frees p53"
+      "heading": "What It Is & How It Works",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
     },
     {
       "query": "senolytic peptide",
@@ -140,35 +243,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How it works: a decoy that frees p53"
-    },
-    {
-      "query": "foxo4-dri reddit",
-      "volume": {
-        "clickstream": 254,
-        "google_ads": 110,
-        "kd": 1,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Community posts describe injecting a few hundred micrograms a day in cycles of a few weeks, sometimes under the vendor name Proxofim, with before-and-after photographs and self-reported energy and skin changes. None of it is measured, and the schedule is not the one the mouse studies used."
-    },
-    {
-      "query": "foxo4-dri before and after",
-      "volume": {
-        "clickstream": 50,
-        "google_ads": 50,
-        "kd": 3,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "reported_use",
-      "heading": "What people report outside the literature",
-      "boundary": "Community posts describe injecting a few hundred micrograms a day in cycles of a few weeks, sometimes under the vendor name Proxofim, with before-and-after photographs and self-reported energy and skin changes. None of it is measured, and the schedule is not the one the mouse studies used."
+      "heading": "What It Is & How It Works",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
     },
     {
       "query": "foxo4-dri results",
@@ -180,23 +256,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "assessment",
-      "heading": "What the studies found, and in what",
-      "boundary": "No human trial of FOXO4-DRI has ever been run or registered. Every study here is a mouse, a rat or a dish of cells, including the ones labelled human, which are human cells in culture and human autopsy tissue."
-    },
-    {
-      "query": "proxofim",
-      "volume": {
-        "clickstream": 152,
-        "google_ads": 90,
-        "kd": 18,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "faq",
-      "heading": "What is Proxofim?",
-      "answer": "Proxofim is a name several research-chemical vendors use for FOXO4-DRI. It is not the brand of an approved medicine, it denotes no particular purity or manufacturer, and no regulator has assessed anything sold under it. The name appears in vendor listings and search suggestions, not in the scientific literature."
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "The search found no human trial showing that FOXO4-DRI extends life, regrows hair or treats kidney disease. On December 21, 2026, ClinicalTrials.gov returned zero matches for FOXO4-DRI or Proxofim and zero for FOXO4 as a treatment. The search could miss trials under other names or outside this registry."
     },
     {
       "query": "foxo4-dri proxofim",
@@ -209,35 +272,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What is Proxofim?"
-    },
-    {
-      "query": "foxo4-dri dosage",
-      "volume": {
-        "clickstream": 50,
-        "google_ads": 260,
-        "kd": 0,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every dose in the studies, and the species that received it",
-      "boundary": "The only dosing figures that exist are the ones mice received, by intraperitoneal injection, in the studies below. The sixteen-week microgram ladders on vendor pages correspond to nothing that was ever tested."
-    },
-    {
-      "query": "foxo4-dri side effects",
-      "volume": {
-        "clickstream": 50,
-        "google_ads": 110,
-        "kd": 0,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-with-boundary",
-      "section": "adverse_events",
-      "heading": "Side effects: what is known, which is almost nothing",
-      "boundary": "There are no human safety data at all. What the mouse papers report is that the peptide was tolerated at the doses they used; what they did not do is look for harm systematically, in a species whose senescent cells also help wounds heal."
+      "heading": "Is Proxofim the same as FOXO4-DRI?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "Yes, on the FOX-023 safety sheet. Both names refer to the same lab powder. A name alone can’t tell you what’s in another vial."
     },
     {
       "query": "foxo4 dri human trial",
@@ -249,8 +286,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "human-gap",
-      "heading": "The human trial that does not exist"
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
     },
     {
       "query": "foxo4-dri fda",
@@ -262,8 +300,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Regulatory status: no approval, no registered trial, sold as a research chemical"
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24"
     },
     {
       "query": "foxo4-dri half life",
@@ -276,8 +315,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What is the half-life of FOXO4-DRI?",
-      "answer": "No published study gives one, and no abstract in this ledger states a figure. The D-retro-inverso design exists precisely to slow degradation, because a peptide of ordinary L-amino acids would be cleared quickly, but resistance to enzymes is not the same as a measured half-life. Nothing has been measured in a person at all."
+      "heading": "How long is the FOXO4-DRI half-life?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "The human half-life is unknown. The blood tests at 30 days measured kidney function in mice. They give no clear time for the peptide to leave the body."
     },
     {
       "query": "foxo4-dri cycle",
@@ -289,9 +329,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "dosage-chart",
-      "heading": "Every dose in the studies, and the species that received it",
-      "boundary": "The only dosing figures that exist are the ones mice received, by intraperitoneal injection, in the studies below. The sixteen-week microgram ladders on vendor pages correspond to nothing that was ever tested."
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "The search found no U.S. label or human trial that sets a starting dose for FOXO4-DRI. No verified route, dose increase or repeat cycle is available to chart."
     },
     {
       "query": "foxo4-dri reconstitution",
@@ -302,10 +343,11 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "method",
-      "target": "/tools/reconstitution-calculator",
-      "heading": "Reconstitution calculator"
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "No verified instructions specify a diluent or volume of bacteriostatic water for preparing FOXO4-DRI for human use. The buffered saline in the mouse paper was part of an animal experiment."
     },
     {
       "query": "foxo4-dri injection",
@@ -316,9 +358,11 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "routes_studied",
-      "heading": "Routes: intraperitoneal in the mouse studies"
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Where does the mouse dose come from?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "The search found no U.S. label or human trial that sets a starting dose for FOXO4-DRI. No verified route, dose increase or repeat cycle is available to chart."
     },
     {
       "query": "foxo4-dri mice",
@@ -329,9 +373,11 @@
         "source": "not in the DataForSEO keyword index on 2026-09-24; recorded as a measured zero"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "trials",
-      "heading": "Study by study: what FOXO4-DRI did, and in what"
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "The search found no human trial showing that FOXO4-DRI extends life, regrows hair or treats kidney disease. On December 21, 2026, ClinicalTrials.gov returned zero matches for FOXO4-DRI or Proxofim and zero for FOXO4 as a treatment. The search could miss trials under other names or outside this registry."
     },
     {
       "query": "foxo4-dri longevity",
@@ -343,9 +389,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "assessment",
-      "heading": "What the studies found, and in what",
-      "boundary": "No human trial of FOXO4-DRI has ever been run or registered. Every study here is a mouse, a rat or a dish of cells, including the ones labelled human, which are human cells in culture and human autopsy tissue."
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "The search found no human trial showing that FOXO4-DRI extends life, regrows hair or treats kidney disease. On December 21, 2026, ClinicalTrials.gov returned zero matches for FOXO4-DRI or Proxofim and zero for FOXO4 as a treatment. The search could miss trials under other names or outside this registry."
     },
     {
       "query": "foxo4-dri vs fisetin",
@@ -357,9 +404,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "FOXO4-DRI beside the senolytics that have reached human trials",
-      "boundary": "FOXO4-DRI is the least far along of the senolytics people discuss. Dasatinib with quercetin, fisetin and navitoclax have all reached human trials; this peptide has not reached a first-in-human study nine years after the paper that introduced it."
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "Human studies have tested fisetin and the combination of dasatinib and quercetin. The search found no human trial that compared either option with FOXO4-DRI. We can’t tell which, if any, helps people live longer."
     },
     {
       "query": "foxo4-dri vs dasatinib",
@@ -371,22 +419,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "FOXO4-DRI beside the senolytics that have reached human trials",
-      "boundary": "FOXO4-DRI is the least far along of the senolytics people discuss. Dasatinib with quercetin, fisetin and navitoclax have all reached human trials; this peptide has not reached a first-in-human study nine years after the paper that introduced it."
-    },
-    {
-      "query": "cleara biotech",
-      "volume": {
-        "clickstream": 50,
-        "google_ads": 30,
-        "kd": 0,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "company",
-      "heading": "Who owns it, and why it has not moved"
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "boundary": "Human studies have tested fisetin and the combination of dasatinib and quercetin. The search found no human trial that compared either option with FOXO4-DRI. We can’t tell which, if any, helps people live longer."
     },
     {
       "query": "foxo4-dri hair",
@@ -399,8 +435,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "Does FOXO4-DRI regrow hair?",
-      "answer": "The 2017 mouse paper reported restored fur density in old and in chemotherapy-treated mice, which is where the question comes from. Fur density in a mouse is not hair growth in a person, no trial has looked, and the mechanism proposed is the clearance of senescent cells in aged skin rather than anything acting on hair follicles."
+      "heading": "Do the before-and-after pictures show human hair regrowth?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "No. The paired photos in Figure 5D show a fast-aging mouse. The study also reports fur changes in naturally aged male mice."
     },
     {
       "query": "foxo4-dri kidney",
@@ -413,8 +450,9 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "faq",
-      "heading": "What did FOXO4-DRI do to kidney function in mice?",
-      "answer": "The 2017 paper reported that renal function improved in fast-ageing and in naturally aged mice after the peptide was given. Senescent-cell accumulation in the kidney is one of the better-studied targets for senolytics generally, and a 2018 review in this ledger argues the same for transplanted kidneys. No human kidney has been studied."
+      "heading": "Can FOXO4-DRI reverse kidney damage?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "There’s no proof of kidney repair in people. In two mouse studies, blood markers improved in older mice, but injured kidneys still showed scars and damage to the tubules."
     },
     {
       "query": "foxo4-dri testosterone",
@@ -426,8 +464,10 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "trials",
-      "heading": "Study by study: what FOXO4-DRI did, and in what"
+      "section": "faq",
+      "heading": "Does FOXO4-DRI increase testosterone or fertility in men?",
+      "source": "dataforseo-keyword-overview-clickstream, U.S./en, 2026-09-24",
+      "answer": "Neither effect is proven in men. One study found higher testosterone in older male mice. Another found better sperm quality in mice."
     },
     {
       "query": "what does foxo4 dri peptide do",
@@ -441,7 +481,8 @@
       "policy": "evidence-only",
       "section": "faq",
       "heading": "What is FOXO4-DRI?",
-      "source": "people-also-ask"
+      "source": "people-also-ask",
+      "answer": "It’s a peptide that breaks the link between two proteins, FOXO4 and p53. In lab tests, some cells that had stopped dividing then died."
     },
     {
       "query": "best supplement to get rid of senescent cells",
@@ -453,10 +494,10 @@
       },
       "intent": "informational",
       "policy": "evidence-with-boundary",
-      "section": "comparison-table",
-      "heading": "FOXO4-DRI beside the senolytics that have reached human trials",
-      "boundary": "FOXO4-DRI is the least far along of the senolytics people discuss. Dasatinib with quercetin, fisetin and navitoclax have all reached human trials; this peptide has not reached a first-in-human study nine years after the paper that introduced it.",
-      "source": "people-also-ask"
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "source": "people-also-ask",
+      "boundary": "Human studies have tested fisetin and the combination of dasatinib and quercetin. The search found no human trial that compared either option with FOXO4-DRI. We can’t tell which, if any, helps people live longer."
     }
   ],
   "competitors": [
@@ -469,7 +510,7 @@
       "sci_links": 4,
       "byline": "Garret Grant, B.S. Civil Engineering, no medical credential",
       "score": 24,
-      "gap": "States plainly that there is no human trial and that the mouse regimen was milligrams per kilogram intraperitoneally, then prints a sixteen-week ladder of a few hundred micrograms a day as a reported community schedule, with a reconstitution calculator; never notices that the ladder is orders of magnitude below the only dose that did anything. Not in the Google top 10 on 2026-09-24",
+      "gap": "The page acknowledges absent clinical data while offering a dosing ladder without a verified human label or trial. Its mouse route description does not separate experiments.",
       "source": "fetched 2026-09-24, metrics measured; scored D8 F7 S6 U3"
     },
     {
@@ -517,53 +558,279 @@
       "source": "SERP result; not fetched"
     }
   ],
-  "information_gain": "The only page that tables FOXO4-DRI's entire evidence base by species and shows the human column empty, including the studies whose records carry the word human, which used human cells in culture and human autopsy tissue. The only page to set the mouse regimen from the 2017 paper beside the microgram ladders that circulate, and show they differ by roughly two orders of magnitude, so the schedule people follow does not follow from the mouse work it cites. The only page that records what became of the development: a company formed on the Erasmus work that has moved towards the FOXO4-p53 interaction rather than the peptide, no registered trial, and a literature in which the peptide is mostly a laboratory probe for other diseases, pulmonary fibrosis, keloid scars, glioblastoma, bronchopulmonary dysplasia, Leydig-cell ageing and endothelial ageing, rather than a candidate being developed for ageing itself.",
-  "serp_format_rewarded": "A cited explainer, not a protocol. Four of the top ten results are primary papers; the SERP rewards pages that read the literature, and the one dosing guide in this space does not rank. A study-by-species table plus an explicit statement of what has not been done fits what is already winning.",
+  "information_gain": "The page separates the intravenous mouse experiment after doxorubicin from the intraperitoneal aged-mouse experiment, pairs better kidney blood markers with unchanged scarring after injury, and explains a pulmonary hypertension safety finding. Each laboratory storage limit stays with a named material. Two original accounts show the difference between personal use and a clinical regimen.",
+  "serp_format_rewarded": "The September search favored papers and explanations. Use a short answer with a species and outcome table, a written explanation of mouse routes, a separate community table and product-specific storage rows. Keep the scientific findings visible before the calculator.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "human-gap",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
     "mechanism",
-    "assessment",
-    "trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
     "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "company",
-    "combination",
-    "regulatory",
-    "open",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "open_actions": [
-    "Add the 2017 Cell paper (Baar et al., PMID 28340339) to the ledger by hand; the fetcher missed it and it is the paper the whole page rests on.",
-    "Add the 2024 spermatogenesis mouse study (PMID 39025385) and the 2023 extracellular-matrix study (PMID 37074394) found in the Europe PMC search but absent from the ledger.",
-    "The mouse dose is in the 2017 paper's methods, not its abstract; cited editorially with pending_source until the full text is in the ledger.",
-    "Registry: evidence_tier corrected from observational-human to animal-preclinical; the species field on human-cell rows still reads Humans, which is the standing accept-script item."
+    "Recheck if a trial administering the original peptide appears, if a label emerges, or if a manufacturer documents storage limits for a specific opening or shipping scenario."
+  ],
+  "guide_revision": "2026-12-21.2",
+  "refresh_research": {
+    "checked_at": "2026-12-21",
+    "locale": "United States, English",
+    "benchmarks": [
+      {
+        "url": "https://www.dashnaiv.com/compounds/foxo4-dri",
+        "finding": "Previous page grouped all mouse dosing under one route, made global claims about trials and reported no concrete storage conditions. Preserve all inbound fragments including the study, company, dosage and storage sections."
+      },
+      {
+        "url": "https://www.peptidedosingprotocols.com/protocol/foxo4-dri",
+        "finding": "The December check found 22 H2s, a calculator and schedule. The page groups chemotherapy and aged mice under an intraperitoneal route and gives an hours-to-days timeline and broad powder or solution storage limits. Link each experiment, measured endpoint and storage state to its own source."
+      },
+      {
+        "url": "https://www.peptidedosingprotocols.com/protocol/cagrilintide",
+        "finding": "Keep quick navigation and the calculator example link. Safety, approval and clinical evidence come before the calculator. No patient schedule or image is justified."
+      }
+    ],
+    "approval_and_trial_search": {
+      "as_of": "2026-12-21",
+      "sources": [
+        "drugs-fda",
+        "ct-fox",
+        "ct-pro",
+        "ct-intr",
+        "epmc",
+        "pmid-42510573",
+        "fda-bulk",
+        "list-a",
+        "list-b",
+        "wada"
+      ],
+      "findings": [
+        "Drugs@FDA December 18 Products.txt had 52,143 rows. No product or active ingredient matched FOXO4, FOX04 or Proxofim. OpenFDA and DailyMed name searches found no matching label. This U.S. check cannot identify confidential filings or establish global status.",
+        "ClinicalTrials.gov query.term FOXO4-DRI and Proxofim and query.intr FOXO4 each returned zero. NCT07494565 mentions FOXO4 as a protein measurement only. Europe PMC name searches restricted to clinical trials or case reports returned zero. Other names and private, unregistered or incompletely indexed work remain possible.",
+        "The 503A and 503B bulk lists did not name FOXO4 or Proxofim. Also checked nomination records https://www.fda.gov/media/94155/download and https://www.fda.gov/media/94164/download. No verified basis for U.S. compounding identified. WADA 2026 S0 is a conditional class rule."
+      ]
+    },
+    "dose_figure": {
+      "as_of": "2026-12-21",
+      "display": "text only",
+      "human_study_weeks": null,
+      "planned_or_received": "No applicable U.S. prescribing directions or registered human arms located. No verified planned or received human dose. No timeline, dose figure, chart image or protocol.",
+      "animal_context": "Baar Figure 4I reports intravenous mouse injections on days 1, 3 and 5 after doxorubicin. Figure 7J in the results refers to the intraperitoneal aged-mouse experiment with three alternate-day injections and a 30-day assessment. The last panel is mistyped G in the PMC legend. The 5 mg/kg amount is confined to mouse research."
+    },
+    "calculator": {
+      "mode": "blank general conversion",
+      "why": "Vial and reconstitution demand, the competing form and actual unit discrepancies make conversion material. No human product-specific inputs or separate calculator path. Shared fictional example only.",
+      "links": [
+        "#calculator",
+        "#calculator-example",
+        "#r-mass",
+        "/tools/reconstitution-calculator",
+        "/tools/unit-converter"
+      ]
+    },
+    "study_checks": [
+      "Baar Figures 5D–E and 7D distinguish the photographed mouse cohorts. Figures 7B and 7H–I cover platelets and kidney markers in naturally aged mice. Jin supplemental Figures 3 and 4 show reduced senescence without better scarring or tubular damage in a separate kidney injury model.",
+      "Born supplemental Figure S10 identifies the susceptible pulmonary hypertension mouse model. Zhang Figure 6B compares aged male mice with buffered saline at 30 days. Kong Figure 6a–c covers cell death after 3 days in senescent cultured fibroblasts. Figure 5 concerns senescence markers.",
+      "Cleara describes distinct cancer candidates. Fisetin and dasatinib with quercetin studies measured different human outcomes and never compared FOXO4-DRI head to head."
+    ],
+    "related_routes": [
+      "/compounds/epitalon",
+      "/cycles",
+      "/tools/reconstitution-calculator",
+      "/tools/unit-converter",
+      "/glossary"
+    ],
+    "omitted_modules": []
+  },
+  "community_search": {
+    "checked_at": "2026-12-21",
+    "routes": [
+      "subcutaneous injection",
+      "intramuscular injection",
+      "unspecified injection depth",
+      "topical scar application"
+    ],
+    "queries": [
+      "FOXO4-DRI Reddit subcutaneous injection dose",
+      "Proxofim IM dosage",
+      "FOXO4 D-Retro-Inverso LongeCity injections",
+      "FOXO4-DRI topical keloid cream experience"
+    ],
+    "official_sources_checked": [
+      "drugs-fda",
+      "ct-fox",
+      "ct-pro",
+      "ct-intr",
+      "epmc",
+      "pmid-39994346",
+      "fox-023"
+    ],
+    "outcome": "Two original accounts of injections under Dosage Chart & Schedule, separately labelled and cited. These accounts cannot establish a safe human dose. No numbers from them appear in the clinical material, calculator, metadata or structured answers. The topical post gives no concentration or amount per application. The dosage section explains the evidence gap before the injection accounts and cites Kong’s cell study.",
+    "included": [
+      {
+        "source_id": "red-2024",
+        "url": "https://www.reddit.com/r/Peptides/comments/18nimli/comment/l0702n7/",
+        "posted_at": "2024-04-18",
+        "type": "Community self-report",
+        "finding": "Original reply names subcutaneous use, amount per day and ten days per vial. Account unavailable, reply visible. No attribution of surrounding comments or co-use."
+      },
+      {
+        "source_id": "ger-2018",
+        "url": "https://www.longecity.org/forum/viewtopic.php?p=1846443#p1846443",
+        "posted_at": "2018-04-15",
+        "type": "Community self-report",
+        "finding": "The writer described a subcutaneous injection, an intramuscular injection and a shoulder injection of unstated depth, with individual amounts. Date of second injection and other drug use unclear. The writer reported soreness."
+      }
+    ],
+    "excluded": [
+      {
+        "url": "https://www.reddit.com/r/BodyHackGuide/comments/1r8ob1m/foxo4dri/",
+        "reason": "The writer proposed a schedule and a break from other peptides, without reporting use."
+      },
+      {
+        "url": "https://www.reddit.com/r/Biohack_Blueprint/comments/1uw87lv/i_did_foxo4dri_full_dose_25mg_x3/",
+        "reason": "Injection depth unspecified. The title conflicts with the body."
+      },
+      {
+        "url": "https://www.longecity.org/forum/viewtopic.php?p=1846316#p1846316",
+        "reason": "Plan only."
+      },
+      {
+        "url": "https://www.longecity.org/forum/viewtopic.php?p=1878876#p1878876",
+        "reason": "Topical anecdote from September 9, 2019. The amount referred to a package, with no reliable concentration or amount per application. Prior skin injury further limits interpretation. No clinical formulation or storage data."
+      }
+    ]
+  },
+  "storage_research": {
+    "checked_at": "2026-12-21",
+    "scope": "U.S. product and label searches, trial handling records, laboratory methods, manufacturer storage sheets and exact finished-package stability. No human product directions verified.",
+    "formats": [
+      {
+        "product": "UK Peptides FOX-023, 10 mg freeze-dried Proxofim",
+        "states": "Original container and after opening",
+        "sources": [
+          "fox-023"
+        ],
+        "answer": "Section 7.2 gives −20 °C away from light and moisture in the sealed container. No duration, mixed limit, puncture limit or warm excursion verified."
+      },
+      {
+        "product": "MedChemExpress HY-P4157",
+        "states": "Research powder and laboratory stock in solvent",
+        "sources": [
+          "mce"
+        ],
+        "answer": "MedChemExpress Storage gives two years at −80 °C and one year at −20 °C for sealed, dry powder, without a stated start date. Lab stock in solvent lasts six months at −80 °C or one month at −20 °C after preparation, sealed away from moisture. The guidance advises separate portions to prevent repeated freezing and thawing. No first-puncture limit, post-thaw limit or verified number of refreezes was found."
+      },
+      {
+        "product": "MedChemExpress HY-P4157",
+        "states": "Solid in transit",
+        "sources": [
+          "mce"
+        ],
+        "answer": "Shipping section gives room temperature for the solid in the continental U.S. and notes that conditions can differ elsewhere. It gives no maximum time in transit, out-of-storage duration or thawed-stock stability. This does not extend to other products or formulations."
+      },
+      {
+        "product": "Pepscan in Baar",
+        "states": "Powder and buffered saline stock",
+        "sources": [
+          "pmid-28340339"
+        ],
+        "answer": "STAR Methods, FOXO4 D-Retro-Inverso peptide development. Powder at −20 °C and animal stock on ice before warming. No shelf life for mixed stock."
+      },
+      {
+        "product": "NovoPro acetate in Kong",
+        "states": "Laboratory powder and cell medium, separate question about topical products",
+        "sources": [
+          "pmid-39994346"
+        ],
+        "answer": "Kong’s Methods report freeze-dried NovoPro acetate at −20 °C and caution against repeated freezing and thawing. No shelf life for powder, stock or an opened skin product was established."
+      },
+      {
+        "product": "Unidentified vial or other format",
+        "states": "Sealed, after first use or mixing, thawed or shipped warm",
+        "sources": [
+          "drugs-fda",
+          "ct-fox",
+          "ct-pro",
+          "stability"
+        ],
+        "answer": "No patient package or public handling instructions and no matching finished-product stability study located. Confirm the exact formulation, container and exposure. No material oral or nasal device question or product found."
+      }
+    ]
+  },
+  "additional_questions": [
+    {
+      "question": "How should sealed powder, mixed stock or warm shipments be handled?",
+      "volume": null,
+      "source": "Product instructions and competing storage section",
+      "section": "storage",
+      "format": "Cited table by product and state",
+      "improvement": "Separate shipping temperature from powder and stock shelf lives. Show missing start dates, thaw limits and freeze–thaw cautions."
+    },
+    {
+      "question": "What does a certificate prove?",
+      "volume": null,
+      "source": "Safety sheet and live page",
+      "section": "approval",
+      "format": "Definition list",
+      "improvement": "Separate identity, content, purity, sterility and endotoxin results."
+    },
+    {
+      "question": "Can this be combined with other peptides or testosterone?",
+      "volume": null,
+      "source": "Community posts and mouse studies",
+      "section": "safety",
+      "format": "Named examples",
+      "improvement": "Distinguish actual experiments from untested combinations."
+    },
+    {
+      "question": "What if the amount is uncertain or a planned dose was missed?",
+      "volume": null,
+      "source": "Exposure guidance and benchmark",
+      "section": "troubleshooting",
+      "format": "Situation table",
+      "improvement": "Identify appropriate contacts and information."
+    },
+    {
+      "question": "How does a syringe scale change the number of units?",
+      "volume": null,
+      "source": "Vial questions and competing calculator",
+      "section": "calculator",
+      "format": "Blank calculator and fictional worked example",
+      "improvement": "Avoid dose defaults or product-specific directions."
+    },
+    {
+      "question": "What do the animal dates mean?",
+      "volume": null,
+      "source": "Baar and Zhang full text",
+      "section": "timeline",
+      "format": "Time and endpoint table",
+      "improvement": "Separate measurements from duration of treatment."
+    },
+    {
+      "question": "Was a topical scar treatment tested?",
+      "volume": null,
+      "source": "Kong laboratory study",
+      "section": "clinical-evidence",
+      "format": "Model and result table",
+      "improvement": "Distinguish cultured skin cells from a cream study. The dosage section also explains the missing cream strength, amount and timing."
+    },
+    {
+      "question": "Which patients were excluded?",
+      "volume": null,
+      "source": "ClinicalTrials.gov",
+      "section": "eligibility",
+      "format": "Population bullets",
+      "improvement": "Separate absent human exclusions and contraindications."
+    }
   ]
 }

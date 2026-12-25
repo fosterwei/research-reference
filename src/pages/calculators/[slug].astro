@@ -21,6 +21,7 @@ import {
 } from '../../lib/calculators';
 import { isIndexable } from '../../lib/site';
 import SourceIds from '../../components/SourceIds.astro';
+import { citer } from '../../lib/cite';
 import { splitProtocol, whenLabel, type PClaim } from '../../lib/protocol';
 
 export async function getStaticPaths() {
@@ -40,10 +41,20 @@ const storage = claimRows(entry, 'storage');
 const durations = claimRows(entry, 'study_durations');
 const routes = claimRows(entry, 'routes_studied');
 const sources = new Map<string, any>((d.sources ?? []).map((s: any) => [s.id, s]));
+const hasManufacturerDoseReport = rows.some((row) => sources.get(row.sourceIds[0])?.kind === 'manufacturer');
 
 const doses = chartDoses(entry);
 // Migrated guides retain the source's route when no injectable mass is attributed.
 const neutralExample = d.guide_version === 2 && doses.length === 0;
+// A guide without a calculator may cover a different route from the general tool.
+const routeContext = neutralExample && !d.guide?.some((section: { id: string }) => section.id === 'calculator')
+  ? routes[0]
+  : undefined;
+// Keep route-specific introductions and the animal-only scaling warning intact.
+// A human study table can already contain the entire per-kilogram list.
+const weightOnly = neutralExample && !routeContext && human.length > 0 && perKg.length === rows.length
+  && perKg.every((r, i) => r.display === rows[i].display && r.sourceIds.join() === rows[i].sourceIds.join());
+const citations = citer(d.sources ?? []);
 const pageHeading = neutralExample ? `${name} unit calculator` : `${name} dosage calculator`;
 const hasFormats = Array.isArray(d.guide) && d.guide.some((section: { id: string }) => section.id === 'reconstitution');
 const formatsPath = `/compounds/${d.slug}` + (hasFormats ? '#reconstitution' : '');
@@ -99,6 +110,11 @@ const jsonld = [
 // dose converted to U-100 units at 2 mL of diluent. A range or a topical
 // concentration is shown as written and not converted.
 const proto = splitProtocol((((d.attributes ?? {}).protocol ?? []) as PClaim[]));
+// Keep weight-based observations in the research table, separate from the product label.
+const weightCasesInTable = neutralExample && proto.label.length > 0 && human.length === rows.length
+  && perKg.length > 0 && perKg.length < rows.length
+  && perKg.every(r => r.tier === 'observational-human' && human.some(h => (h.display ?? h.value) === (r.display ?? r.value)
+    && h.sourceIds.join() === r.sourceIds.join()));
 const signedAt = d.review?.protocol_reviewed_at;
 const SCHED_ML = DILUENT_ML[1];
 const singleMcg = (dose?: string): number | null => {
@@ -125,7 +141,22 @@ const description = neutralExample
   <article class="prose-page compound-calculator">
     <p class="eyebrow"><a href="/calculators">Calculators</a></p>
     <h1>{pageHeading}</h1>
-    {neutralExample ? (
+    {weightOnly ? (
+      <p class="dek">
+        The <a href="#studied">{name} studies</a> report amounts per kilogram.
+        This calculator converts a known mass to volume and syringe markings.
+        Try the <a href="#calculator-example">fictional example</a> or
+        check the <a href={formatsPath}>product formats</a>.
+      </p>
+    ) : routeContext ? (
+      <p class="dek">
+        {routeContext.display ?? routeContext.value}{routeContext.sourceIds.map((id) => (
+          <sup class="cite">[<a href={`/compounds/${d.slug}#${id}`} aria-label={`Source ${citations.number(id)}`}>{citations.number(id)}</a>]</sup>
+        ))}
+        {' '}See the <a href="#studied">study doses</a> and <a href={formatsPath}>product formats</a>.
+        The calculator opens blank. Its worked example uses a fictional vial.
+      </p>
+    ) : neutralExample ? (
       <p class="dek">Enter known amounts to calculate a concentration and volume. The worked example uses a fictional vial. The <a href="#studied">{name} study table</a> keeps each amount in its original context. Check the <a href={formatsPath}>product formats</a> for preparation details.</p>
     ) : (<p class="dek">
       Enter a vial and a dose and this returns the concentration, the volume and the syringe units.
@@ -231,21 +262,48 @@ const description = neutralExample
     )}
 
     <h2 id="studied">Doses in published studies of {name}</h2>
+    {hasManufacturerDoseReport ? (
+      <p class="prose">Each row identifies what researchers administered. The source column includes original study papers and manufacturer reports.</p>
+    ) : weightCasesInTable ? (
+      <p class="prose">
+        These rows describe human research. Check the route and population in each row.
+        See the <a href={`/compounds/${d.slug}#dosage`}>approved label doses</a> for prescription information.
+      </p>
+    ) : (
     <p class="prose">
       Each row is taken from a paper in this compound's source ledger and carries the kind of evidence
       it came from. {human.length === 0
         ? `None is a human dose: no study here administered ${name} to people at a stated dose.`
         : `${human.length} of ${rows.length} come from human studies; the rest are animal or laboratory work.`}
     </p>
+    )}
     <div class="card clip"><div class="tblwrap"><table class="tbl">
       <caption>What studies of {name} administered, as published. A record of what happened, not a menu.</caption>
-      <thead><tr><th scope="col">Evidence</th><th scope="col">Dose as the paper states it</th><th scope="col">Source</th></tr></thead>
+      <thead><tr><th scope="col">Evidence</th><th scope="col">{hasManufacturerDoseReport ? 'Dose reported in the source' : 'Dose as the paper states it'}</th><th scope="col">Source</th></tr></thead>
       <tbody>{rows.map((r) => (
-        <tr><td><Tier tier={r.tier} /></td><td>{r.display ?? r.value}</td><td><SourceIds ids={r.sourceIds} sources={sources} /></td></tr>
+        <tr><td><Tier tier={r.tier} /></td><td role="rowheader">{r.display ?? r.value}</td><td><SourceIds ids={r.sourceIds} sources={sources} /></td></tr>
       ))}</tbody>
     </table></div></div>
 
-    {perKg.length > 0 && (
+    {weightCasesInTable ? (
+      <Fragment>
+        <h2 id="perkg">Can I enter a dose per kilogram?</h2>
+        <p class="prose">
+          The calculator needs a fixed mass. A dose per kilogram in the <a href="#studied">study table</a>
+          describes what someone received in a case report. It cannot tell you how much to draw for yourself.
+        </p>
+      </Fragment>
+    ) : weightOnly ? (
+      <Fragment>
+        <h2 id="perkg">Why can’t I convert the study doses to syringe units?</h2>
+        <p class="prose">
+          Every amount in the <a href="#studied">study table</a> is per kilogram of body weight.
+          The <a href="#calculator-example">fictional example</a> starts with a fixed mass and
+          assumes the volume of diluent added equals the final volume. The calculator cannot
+          choose a dose from someone’s weight.
+        </p>
+      </Fragment>
+    ) : perKg.length > 0 && (
       <Fragment>
         <h2 id="perkg">Weight-normalised doses, and why they are not on the chart</h2>
         <p class="prose">
@@ -329,4 +387,5 @@ const description = neutralExample
 <style is:global>
   .compound-calculator .tblwrap { max-width: 100%; overflow-x: auto; }
   .compound-calculator .tbl a { overflow-wrap: anywhere; }
+  .compound-calculator .calculator-example-results { background: var(--sunk); }
 </style>

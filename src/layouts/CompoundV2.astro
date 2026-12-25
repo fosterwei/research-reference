@@ -329,7 +329,7 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
       {!d.guide_revision && d.review?.reviewer && (
         <p class="byline">Reviewed by <b>{d.review.reviewer_url ? <a href={d.review.reviewer_url} rel="nofollow noopener">{d.review.reviewer}</a> : d.review.reviewer}</b>, {d.review.reviewer_credential}<span class="sep">·</span>Last reviewed <Fragment set:html={timeTag(d.review.reviewed_at)} />{updated && updated !== d.review.reviewed_at && <><span class="sep">·</span>Updated <Fragment set:html={timeTag(updated)} /></>}</p>
       )}
-      {hasAnyEvidence && <EvidenceMix rows={fullRows} pubs={pubs} name={d.preferred_name} />}
+      {hasAnyEvidence && !d.evidence_chart?.hidden && <EvidenceMix rows={fullRows} pubs={pubs} name={d.preferred_name} chart={d.evidence_chart} />}
       <aside class="glance-panel" aria-label="At a glance">
         <p class="eyebrow">At a glance</p>
         <FactTiles record={d} reg={reg} />
@@ -381,7 +381,7 @@ const toc = [secs[0], secs[1], secs[2], ...tocBody, ...secs.filter((s) => ['sour
             );
             case 'protocol': return (
               <section id="protocol"><div><h2>{b.label}</h2>{dosingGlance.length > 0 && <p class="answer">{dosingGlance.map((f, i) => <>{i > 0 && ' · '}<b>{f.k}:</b> {f.v}</>)}</p>}<p class="lede">{boundaryFor(intent, 'protocol') ?? `See how ${d.preferred_name} was dosed in human studies or what an approved product label specifies, where available. Each table cites its source.`}</p></div>
-                <Protocol claims={protocolClaims} sources={d.sources} name={d.preferred_name} slug={slug} review={d.review ?? {}} />
+                <Protocol claims={protocolClaims} sources={d.sources} name={d.preferred_name} slug={slug} review={d.review ?? {}} chart={d.dose_chart} />
               </section>
             );
             case 'calculator': return (
