@@ -135,3 +135,13 @@ The [Drugs@FDA search](https://api.fda.gov/drug/drugsfda.json?search=products.ac
 The author and independent auditor completed the [corrected draft](https://github.com/fosterwei/research-reference/commit/139d8032651e150dacddc0c6b0d5d6d6a22cff8b). On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed SS-31 revision `2026-12-23.2` in December 2026 and authorized publication. The public byline shows the review month only. The earlier September credit belongs to the previous edition. Separate pharmacist sign-off remains pending. See PR #173 for deployment and live checks.
 
 **Next product check.** PT-141 and Sermorelin were released on December 25. Resume the remaining semaglutide, tesamorelin and tirzepatide checks.
+
+## December 25 · Cagrilintide regulatory correction
+
+**Awaiting the editor** · Revision 2026-12-25.2 · [Draft PR #175](https://github.com/fosterwei/research-reference/pull/175) · [Final guide](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/compounds/cagrilintide) · [Calculator](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/calculators/cagrilintide) · [Local preview](http://127.0.0.1:4335/compounds/cagrilintide/) · [Audit and checks](../audits/cagrilintide-2026-12-25.md)
+
+The December 17 [Glemway approval](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026) applies to the combination pen. The December 22 [Drugs@FDA file](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cagrilintide) showed no separate cagrilintide product. Research, drafting, independent audit, corrections and verification are complete at [825ac17](https://github.com/fosterwei/research-reference/commit/825ac178f58f61538f82f74fa43871fa5cd9829d). This is one correction to an existing page. Preserve the original December 2 batch and queue.
+
+Adam Mirando’s December 2 confirmation remains limited to 2026-12-02.1. Fresh editorial confirmation, separate clinical review, release authorization, merge and production verification are pending. Resume #175 for sign-off. Do not start another copy while it waits. The older CagriSema stack and approval timeline need their own updates.
+
+**Next routine checks** are Semaglutide, Tesamorelin and Tirzepatide in that order. Resume unfinished work or a confirmed release first and recheck U.S. status before drafting.
