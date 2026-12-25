@@ -115,3 +115,13 @@ The December 24 [FDA check](https://api.fda.gov/drug/drugsfda.json?search=produc
 Drafting and independent verification are complete for the [corrected content](https://github.com/fosterwei/research-reference/commit/6537daa96d601a1a49a2a51da3d4a177187cca85). On December 25 the owner confirmed that Adam Mirando, PharmD, reviewed this revision in December 2026 and authorized publication. The byline shows the month only. Track deployment and live verification on PR #174. The pen instructions still await separate pharmacist review.
 
 **Next check.** Resume any confirmed reviews, then verify the exact semaglutide products and routes ahead of tesamorelin and tirzepatide.
+
+## December 25 · Sermorelin release
+
+**Editorial review confirmed** for Sermorelin `2026-12-22.2` · [PR #172](https://github.com/fosterwei/research-reference/pull/172) · [Corrected build](https://research-reference-8yy3xku2r-samyings-8318.vercel.app/compounds/sermorelin) · [Local preview](http://127.0.0.1:4332/compounds/sermorelin/) · [Audit and checks](../audits/sermorelin-2026-12-22.md)
+
+The current U.S. check moved Sermorelin ahead of the five candidates with active prescription products. [FDA records](https://www.govinfo.gov/content/pkg/FR-2013-03-04/html/2013-04827.htm) document withdrawal of both Geref approvals in 2009. The archived demand queue stays intact. Research, drafting, independent audit, corrections and verification are complete on [the corrected commit](https://github.com/fosterwei/research-reference/commit/b34932cd89bb88932841aa2cc9cd30608660cfcf). On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Sermorelin revision `2026-12-22.2` in December 2026 and authorized publication. The public byline shows the review month only. See PR #172 for deployment and live checks.
+
+**Next release.** Integrate the confirmed SS-31 revision in PR #173.
+
+**Separate status correction to schedule.** The December 2 Cagrilintide guide still describes the combination as investigational. [FDA's December 17, 2026 approval](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026) and [Glemway label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf) cover the semaglutide and cagrilintide injection, NDA 220573. Standalone cagrilintide has no separate entry in the December 21 file. Revisit combination claims separately and keep the December 2 signature tied to that edition.
