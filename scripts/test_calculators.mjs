@@ -69,6 +69,18 @@ function check(label, got, want) {
   if (got.includes(want)) { pass++; return; }
   fails.push(`${label}\n     expected to contain: ${want}\n     got:                 ${got}`);
 }
+function checkBlankCalculator(slug, html) {
+  const fields = ['r-mass', 'r-vol', 'r-want'];
+  for (const id of fields) {
+    const tag = html.match(new RegExp('<input\\b[^>]*\\bid="' + id + '"[^>]*>'))?.[0];
+    if (!tag || /\bvalue=/.test(tag)) fails.push(slug + ': expected blank initial ' + id);
+    else pass++;
+  }
+  check(slug + ': worked example is explicitly fictional', html, 'Practice with a fictional vial');
+  check(slug + ': calculator resets to the empty state', html, 'data-empty-start');
+  return fields;
+}
+
 function checkAbsent(label, got, unwanted) {
   if (!got.includes(unwanted)) { pass++; return; }
   fails.push(`${label}\n     unexpected: ${unwanted}\n     got:        ${got}`);
@@ -207,14 +219,7 @@ if (fs.existsSync(CALC_DIR)) {
     const record = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'data', 'compounds', slug + '.json'), 'utf8'));
     const attributed = (record.attributes.study_doses ?? []).some((claim) => claim.calculator_doses?.length);
     if (record.calculator_context || (record.guide_version === 2 && !attributed)) {
-      const fields = ['r-mass', 'r-vol', 'r-want'];
-      for (const id of fields) {
-        const tag = html.match(new RegExp('<input\\b[^>]*\\bid="' + id + '"[^>]*>'))?.[0];
-        if (!tag || /\bvalue=/.test(tag)) fails.push(slug + ': expected blank initial ' + id);
-        else pass++;
-      }
-      check(slug + ': worked example is explicitly fictional', html, 'Practice with a fictional vial');
-      check(slug + ': dedicated tool resets to the empty state', html, 'data-empty-start');
+      const fields = checkBlankCalculator(slug, html);
       checkAbsent(slug + ': reset cannot reintroduce example values', html, 'Reset example');
       checkAbsent(slug + ': no drug-specific preparation schema', html, '"HowTo"');
       // The SS-31 table includes fixed amounts and one weight-based case.
@@ -269,6 +274,7 @@ if (fs.existsSync(CALC_DIR)) {
     if (!/id="r-out"/.test(html)) { fails.push(`compounds/${slug}: calculator section has no output element`); continue; }
     const m = html.match(/<script type="module">([\s\S]*?)<\/script>/i);
     if (!m) { fails.push(`compounds/${slug}: calculator present but no module script`); continue; }
+    if (record.calculator_context) checkBlankCalculator('compounds/' + slug, html);
     const els = mount(m[1], { 'r-mass': 5, 'r-vol': 2, 'r-want': 250, 'r-scale': 100 });
     if (!resultText(els, 'r-out').startsWith('0.1 mL = 10 units on a U-100')) fails.push(`compounds/${slug}: embedded calculator did not compute`);
     else pass++;
@@ -279,8 +285,8 @@ const cagrilintide = fs.readFileSync(path.join(CALC_DIR, 'cagrilintide', 'index.
 check('cagrilintide: preset product identified', cagrilintide, 'Glemway');
 check('cagrilintide: label linked', cagrilintide, '220573');
 check('cagrilintide: original liver trial retained in study table', cagrilintide.split('id="studied"')[1] ?? '', 'pmid-42456707');
-checkAbsent('cagrilintide: no trial conversions', cagrilintide, 'id="chart"');
-checkAbsent('cagrilintide: no reconstitution instructions', cagrilintide, '"HowTo"');
+check('cagrilintide: links to the separate label schedule', cagrilintide, 'href="/compounds/cagrilintide#dosage"');
+check('cagrilintide: links to formulation guidance', cagrilintide, 'href="/compounds/cagrilintide#reconstitution"');
 
 // Continue testing chart attribution and both capacity limits on a charted record.
 const charted = fs.readFileSync(path.join(CALC_DIR, 'retatrutide', 'index.html'), 'utf8');

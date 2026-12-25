@@ -61,7 +61,7 @@ const weightOnly = neutralExample && !routeContext && human.length > 0 && perKg.
   && perKg.every((r, i) => r.display === rows[i].display && r.sourceIds.join() === rows[i].sourceIds.join());
 const citations = citer(d.sources ?? []);
 const pageHeading = neutralExample ? `${name} unit calculator` : `${name} dosage calculator`;
-const hasFormats = Array.isArray(d.guide) && d.guide.some((section: { id: string }) => section.id === 'reconstitution');
+const hasFormats = !!productContext || (Array.isArray(d.guide) && d.guide.some((section: { id: string }) => section.id === 'reconstitution'));
 const formatsPath = `/compounds/${d.slug}` + (hasFormats ? '#reconstitution' : '');
 
 // A worked example in four steps, using a dose this compound's studies actually
@@ -238,7 +238,7 @@ const description = neutralExample
           <p class="prose">
             A <a href="#studied">trial dose</a> tells you the amount studied. It cannot establish
             the concentration of a research vial. Check the
-            <a href={`/compounds/${d.slug}#reconstitution`}>product formats</a> before interpreting a vial label.
+            <a href={formatsPath}>product formats</a> before interpreting a vial label.
           </p>
         ) : (<p class="prose">
           A syringe-units chart needs a source that gives the amount of {name} per injection for
@@ -338,11 +338,18 @@ const description = neutralExample
     {escalation.length > 0 && (
       <Fragment>
         <h2 id="escalation">Escalation schedules used in studies</h2>
-        <p class="prose">
-          Where a trial raised the dose over time rather than starting at the target, this is what it
-          did. The starting dose is often the part that decides tolerability, which is why it is
-          reported here and not only the dose the trial finished on.
-        </p>
+        {productContext ? (
+          <p class="prose">
+            Each schedule describes one study. For the prescription pen, see the
+            <a href={`/compounds/${d.slug}#dosage`}>approved label schedule</a>.
+          </p>
+        ) : (
+          <p class="prose">
+            Where a trial raised the dose over time rather than starting at the target, this is what it
+            did. The starting dose is often the part that decides tolerability, which is why it is
+            reported here and not only the dose the trial finished on.
+          </p>
+        )}
         <ul class="list">{escalation.map((r) => <li>{r.display ?? r.value} <small><SourceIds ids={r.sourceIds} sources={sources} /></small></li>)}</ul>
       </Fragment>
     )}
