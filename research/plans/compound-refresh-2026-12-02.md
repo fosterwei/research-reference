@@ -106,12 +106,12 @@ The owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando
 | [Melanotan II](https://www.dashnaiv.com/compounds/melanotan-ii) | `2026-12-20.2` | [#170](https://github.com/fosterwei/research-reference/pull/170) | [Verification](../audits/melanotan-ii-2026-12-20.md) |
 | [FOXO4-DRI](https://www.dashnaiv.com/compounds/foxo4-dri) | `2026-12-21.2` | [#171](https://github.com/fosterwei/research-reference/pull/171) | [Verification](../audits/foxo4-dri-2026-12-21.md) |
 
-## December 24 · Bremelanotide (PT-141) editorial preview
+## December 25 · Bremelanotide (PT-141) release
 
-**Awaiting human review** of bremelanotide (PT-141) `2026-12-24.2` · [Draft PR #174](https://github.com/fosterwei/research-reference/pull/174) · [Corrected build](https://research-reference-thbs0zgsd-samyings-8318.vercel.app/compounds/bremelanotide-pt-141) · [Local preview](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/) · [Audit and checks](../audits/bremelanotide-pt-141-2026-12-24.md)
+**Editorial review confirmed** for bremelanotide (PT-141) `2026-12-24.2` · [PR #174](https://github.com/fosterwei/research-reference/pull/174) · [Corrected build](https://research-reference-thbs0zgsd-samyings-8318.vercel.app/compounds/bremelanotide-pt-141) · [Local preview](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/) · [Audit and checks](../audits/bremelanotide-pt-141-2026-12-24.md)
 
 The December 24 [FDA check](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:bremelanotide) found prescription Vyleesi autoinjector, NDA 210557. This guide separates its instructions from nasal research and unverified powder reports. [Sermorelin #172](https://github.com/fosterwei/research-reference/pull/172) and [SS-31 #173](https://github.com/fosterwei/research-reference/pull/173) still have separate editorial handoffs.
 
-Drafting and independent verification are complete for the [corrected content](https://github.com/fosterwei/research-reference/commit/6537daa96d601a1a49a2a51da3d4a177187cca85). Editor confirmation, clinical sign-off, merge, deployment and live verification remain open. Keep the existing indexing rules.
+Drafting and independent verification are complete for the [corrected content](https://github.com/fosterwei/research-reference/commit/6537daa96d601a1a49a2a51da3d4a177187cca85). On December 25 the owner confirmed that Adam Mirando, PharmD, reviewed this revision in December 2026 and authorized publication. The byline shows the month only. Track deployment and live verification on PR #174. The pen instructions still await separate pharmacist review.
 
 **Next check.** Resume any confirmed reviews, then verify the exact semaglutide products and routes ahead of tesamorelin and tirzepatide.

@@ -1,6 +1,10 @@
 # Bremelanotide (PT-141) audit, December 24, 2026
 
-**Awaiting human editorial review of `2026-12-24.2`** · [Draft PR #174](https://github.com/fosterwei/research-reference/pull/174)
+**Editorial review confirmed for `2026-12-24.2`** · [PR #174](https://github.com/fosterwei/research-reference/pull/174)
+
+On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed this revision in December 2026 and authorized publication. The public credit shows the review month only. The six pen steps still await separate pharmacist sign-off.
+
+The release build preserved the audited guide text. The guide and standalone calculator both start with blank inputs and pass the example and reset checks on mobile and desktop. Validation, internal links, sitemap dates, 34 attribution checks, 44 unit tests and 291 calculator checks passed. See PR #174 for deployment and live verification. The preview notes below describe the earlier review stages.
 
 [Local guide](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/) · [Safety](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#safety) · [FDA and quality](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#approval) · [Human studies](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#clinical-evidence) · [Calculator example](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#calculator-example) · [Dosage chart](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#dosage) · [Community reports](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#community-reported-dosage) · [Storage](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#storage) · [Comparisons](http://127.0.0.1:4334/compounds/bremelanotide-pt-141/#comparisons)
 
