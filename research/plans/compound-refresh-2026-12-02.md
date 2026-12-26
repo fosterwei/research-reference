@@ -135,3 +135,11 @@ The [Drugs@FDA search](https://api.fda.gov/drug/drugsfda.json?search=products.ac
 The author and independent auditor completed the [corrected draft](https://github.com/fosterwei/research-reference/commit/139d8032651e150dacddc0c6b0d5d6d6a22cff8b). On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed SS-31 revision `2026-12-23.2` in December 2026 and authorized publication. The public byline shows the review month only. The earlier September credit belongs to the previous edition. Separate pharmacist sign-off remains pending. See PR #173 for deployment and live checks.
 
 **Next product check.** PT-141 and Sermorelin were released on December 25. Resume the remaining semaglutide, tesamorelin and tirzepatide checks.
+
+## December 26 · Semaglutide editorial handoff
+
+[Draft PR #176](https://github.com/fosterwei/research-reference/pull/176) · [2026-12-26.2](https://research-reference-m9oe9wiyw-samyings-8318.vercel.app/compounds/semaglutide) · [commit 5aa7a7c](https://github.com/fosterwei/research-reference/commit/5aa7a7cefd15bd4144b5a015a46ed30b6bae9c60) · [Audit](../audits/semaglutide-2026-12-26.md)
+
+Research, drafting, independent audit, corrections and the rebuilt preview are complete. The exact product checks covered Wegovy and Ozempic injections and tablets, Glemway and the limits of the compounded-vial evidence. The corrected guide separates STEP 1 treatment weeks from elapsed weeks and includes two original community reports. All 26 mapped questions have a destination. The reviewer and date are unconfirmed. Release authorization, merge and live verification are pending. The draft is excluded from indexing.
+
+The [Cagrilintide correction](https://github.com/fosterwei/research-reference/pull/175) remains with the editor. Resume confirmed sign-offs first. Otherwise recheck the U.S. products for Tesamorelin, then Tirzepatide. Keep both audited revisions parked until their own reviews are confirmed.
