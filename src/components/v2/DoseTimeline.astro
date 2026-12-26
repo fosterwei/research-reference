@@ -67,11 +67,11 @@ const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.va
         <text x={right + 14} y={labelY} dominant-baseline="middle" class="dose-timeline-axis">{amount} {unit}</text>
       </g>
     ))}
-    <text x={(left + right) / 2} y={axisY} text-anchor="middle" class="dose-timeline-axis">Study week</text>
+    <text x={(left + right) / 2} y={axisY} text-anchor="middle" class="dose-timeline-axis">{timeline.treatmentWeeks ? 'Weeks elapsed' : 'Study week'}</text>
   </svg>
   {!singleGroup && <p>Lines overlap when groups share a dose. Each row below is a separate study group.</p>}
   <table class="dose-timeline-table">
-    <caption>Planned doses by study week ({unit})</caption>
+    <caption>Planned doses by {timeline.treatmentWeeks ? 'treatment week' : 'study week'} ({unit})</caption>
     <thead>
       <tr>
         <th scope="col">{singleGroup ? 'Target' : 'Assigned target'}</th>
