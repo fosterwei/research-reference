@@ -1,0 +1,603 @@
+{
+  "slug": "semaglutide",
+  "type": "compound",
+  "generated": "2026-12-26",
+  "guide_revision": "2026-12-26.1",
+  "h1": "Semaglutide Dosage Chart, Side Effects & Storage",
+  "dek": "Compare Wegovy and Ozempic doses by week or day. Check side effects, missed doses, tablet timing, storage by device and what to do if a vial changes strength.",
+  "scope": "U.S. informational medicine guide by brand, formulation and indication. Distinguish combinations and compounded products.",
+  "stage0_note": "Live https://www.dashnaiv.com/compounds/semaglutide checked December 26, 2026. The November 19 draft summarized the database and EU Wegovy material. No signed editorial byline or U.S. device and tablet lookup. Keep the draft and existing indexing logic until human confirmation.",
+  "sources": {
+    "benchmark": "https://www.peptidedosingprotocols.com/protocol/semaglutide",
+    "live": "https://www.dashnaiv.com/compounds/semaglutide",
+    "drug_guide": "https://www.drugs.com/semaglutide.html",
+    "patient_questions": "https://www.medlineplus.gov/druginfo/meds/a619057.html",
+    "product_search": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:semaglutide&limit=100",
+    "vial": "https://www.reddit.com/r/SemaglutideCompound/comments/1io2vjv/pay_attention_to_the_concentration_of_the/",
+    "drops": "https://www.reddit.com/r/Semaglutide/comments/1gqixjh/positive_sublingual_story/"
+  },
+  "thin_serp": false,
+  "demand_findings": [
+    "The US/en September 24 research/queue.json deferred the approved compound without measuring its query volume. Unmeasured searches stay null. The separate semaglutide-vs-tirzepatide cluster has 12,770 clickstream searches and KD 21, not a volume for its head phrase or this compound.",
+    "Exact comparisons use matching DataForSEO queries from the two September maps. Other wording reflects observed headings, label questions and original reports.",
+    "The benchmark separates daily tablets and weekly injections but omits the oral Ozempic schedule. The most consequential gaps are missed-dose decisions, concentration changes and different room-temperature clocks."
+  ],
+  "queries": [
+    {
+      "query": "retatrutide vs semaglutide",
+      "volume": {
+        "clickstream": 661,
+        "google_ads": 0,
+        "kd": 0,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "source": "research/intents/semaglutide-vs-retatrutide.json",
+      "intent": "informational",
+      "policy": "redirect",
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "reader_task": "Separate approved products from investigational options.",
+      "answer_format": "Brief distinction and direct comparison link.",
+      "target": "/compare/semaglutide-vs-retatrutide"
+    },
+    {
+      "query": "semaglutide vs retatrutide",
+      "volume": {
+        "clickstream": 610,
+        "google_ads": 0,
+        "kd": 0,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "source": "research/intents/semaglutide-vs-retatrutide.json",
+      "intent": "informational",
+      "policy": "redirect",
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "reader_task": "Separate approved products from investigational options.",
+      "answer_format": "Brief distinction and direct comparison link.",
+      "target": "/compare/semaglutide-vs-retatrutide"
+    },
+    {
+      "query": "cagrilintide vs semaglutide",
+      "volume": {
+        "clickstream": 101,
+        "google_ads": 0,
+        "kd": 9,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "source": "research/intents/cagrilintide-vs-semaglutide.json",
+      "intent": "informational",
+      "policy": "redirect",
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "reader_task": "Separate approved products from investigational options.",
+      "answer_format": "Brief distinction and direct comparison link.",
+      "target": "/compare/cagrilintide-vs-semaglutide"
+    },
+    {
+      "query": "semaglutide",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.drugs.com/semaglutide.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "reader_task": "Identify the drug, route, benefit, main risk and first package check.",
+      "answer_format": "Four quick answers and seven jumps."
+    },
+    {
+      "query": "semaglutide side effects",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.drugs.com/semaglutide.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "reader_task": "Compare risks and identify urgent symptoms.",
+      "answer_format": "Pooled placebo table and immediate actions."
+    },
+    {
+      "query": "can I take Wegovy and Ozempic together",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "reader_task": "Check GLP-1 duplication and insulin risk.",
+      "answer_format": "Interactions and stacking list."
+    },
+    {
+      "query": "is compounded semaglutide FDA approved",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "reader_task": "Check a prescription product and a batch report.",
+      "answer_format": "U.S. label table and COA limits."
+    },
+    {
+      "query": "Rybelsus vs Ozempic tablets",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032%2C%20213051Orig1s035ltr.pdf",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "reader_task": "Understand changed branding and formulation.",
+      "answer_format": "Distribution letter and switching warning."
+    },
+    {
+      "query": "semaglutide weight loss results",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33567185/",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "reader_task": "Find adult trial outcomes at the right time point.",
+      "answer_format": "Matched placebo rates and separate FLOW outcome."
+    },
+    {
+      "query": "how many units of semaglutide",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "calculator",
+      "heading": "Reconstitution Calculator",
+      "reader_task": "Understand the effect of concentration on a syringe.",
+      "answer_format": "Blank form and reciprocal worked example.",
+      "boundary": "A unit count alone cannot identify the dose."
+    },
+    {
+      "query": "semaglutide dosage chart by week",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.peptidedosingprotocols.com/protocol/semaglutide",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "reader_task": "Read the planned STEP 1 increases and U.S. label alternatives.",
+      "answer_format": "Graph, HTML lookup and downloadable image, then label tables.",
+      "boundary": "A trial target cannot establish an individual dose."
+    },
+    {
+      "query": "Wegovy vs Ozempic dosage",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "reader_task": "Compare daily tablets with weekly injections.",
+      "answer_format": "Separate product schedules.",
+      "boundary": "Do not match milligrams across forms."
+    },
+    {
+      "query": "how to reconstitute semaglutide",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.peptidedosingprotocols.com/protocol/semaglutide",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "reader_task": "Identify the device or vial before attempting any conversion.",
+      "answer_format": "Package lookup, tablet routine and fictional example.",
+      "boundary": "U.S. prefilled products require no mixing."
+    },
+    {
+      "query": "oral semaglutide empty stomach",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.medlineplus.gov/druginfo/meds/a619057.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "reader_task": "Verify timing of coffee, meals and other medicines.",
+      "answer_format": "Three steps from both tablet labels."
+    },
+    {
+      "query": "semaglutide storage after opening",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.medlineplus.gov/druginfo/meds/a619057.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "storage",
+      "heading": "Storage & Handling",
+      "reader_task": "Distinguish first use from a temperature excursion.",
+      "answer_format": "Two tables keyed to device and formulation."
+    },
+    {
+      "query": "who should avoid semaglutide",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.medlineplus.gov/druginfo/meds/a619057.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "eligibility",
+      "heading": "Indications & Who Should Avoid It",
+      "reader_task": "Check contraindications, liver criteria and pregnancy.",
+      "answer_format": "Contraindications and additional diagnoses."
+    },
+    {
+      "query": "is semaglutide insulin",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.drugs.com/semaglutide.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "mechanism",
+      "heading": "What It Is & How It Works",
+      "reader_task": "Distinguish hormone signaling and oral absorption.",
+      "answer_format": "Plain-language mechanism."
+    },
+    {
+      "query": "semaglutide weight regain after stopping",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35441470/",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "timeline",
+      "heading": "Timeline & Monitoring",
+      "reader_task": "Check the follow-up population and what stopped.",
+      "answer_format": "Study milestones and monitoring checks."
+    },
+    {
+      "query": "missed semaglutide dose",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.medlineplus.gov/druginfo/meds/a619057.html",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "troubleshooting",
+      "heading": "Troubleshooting",
+      "reader_task": "Find the correct clock by brand and route.",
+      "answer_format": "Missed-dose table and exposure contact.",
+      "boundary": "Restart rules depend on the exact prescription."
+    },
+    {
+      "query": "semaglutide vs tirzepatide",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40353578/",
+      "intent": "informational",
+      "policy": "redirect",
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "reader_task": "Compare maximum tolerated trial doses.",
+      "answer_format": "Direct registry table and comparison link.",
+      "target": "/compare/semaglutide-vs-tirzepatide"
+    },
+    {
+      "query": "Wegovy 7.2 vs 2.4 mg",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "reader_task": "Identify a randomized comparison of weekly doses.",
+      "answer_format": "Study 8 only, separate from SURMOUNT-5."
+    },
+    {
+      "query": "Can I convert 0.25 mg of semaglutide to syringe units?",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "faq",
+      "heading": "Can I convert 0.25 mg of semaglutide to syringe units?",
+      "reader_task": "Resolve Can I convert 0.25 mg of semaglutide to syringe units?",
+      "answer_format": "Short answer plus relevant link or evidence."
+    },
+    {
+      "query": "Can I switch from a weekly injection to a daily tablet?",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "faq",
+      "heading": "Can I switch from a weekly injection to a daily tablet?",
+      "reader_task": "Resolve Can I switch from a weekly injection to a daily tablet?",
+      "answer_format": "Short answer plus relevant link or evidence."
+    },
+    {
+      "query": "Can I drink coffee with oral semaglutide?",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.medlineplus.gov/druginfo/meds/a619057.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "faq",
+      "heading": "Can I drink coffee with oral semaglutide?",
+      "reader_task": "Resolve Can I drink coffee with oral semaglutide?",
+      "answer_format": "Short answer plus relevant link or evidence."
+    },
+    {
+      "query": "How long can a pen stay at room temperature?",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "faq",
+      "heading": "How long can a pen stay at room temperature?",
+      "reader_task": "Resolve How long can a pen stay at room temperature?",
+      "answer_format": "Short answer plus relevant link or evidence."
+    },
+    {
+      "query": "How much does semaglutide cost per month?",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Approved compound deferred in research/queue.json. No US/en volume measured, December 26, 2026."
+      },
+      "source": "https://www.drugs.com/semaglutide.html",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "faq",
+      "heading": "How much does semaglutide cost per month?",
+      "reader_task": "Resolve How much does semaglutide cost per month?",
+      "answer_format": "Short answer plus relevant link or evidence."
+    }
+  ],
+  "competitors": [
+    {
+      "url": "https://www.peptidedosingprotocols.com/protocol/semaglutide",
+      "rank": null,
+      "words": 9454,
+      "score": 32,
+      "scores": {
+        "depth": 8,
+        "formatting": 9,
+        "seo": 8,
+        "ux": 7
+      },
+      "sections": [
+        "Semaglutide Quick Start",
+        "Semaglutide Reconstitution Calculator",
+        "Semaglutide Dosing Protocol & Schedule",
+        "Semaglutide Reconstitution Guide",
+        "Semaglutide Dosage Chart"
+      ],
+      "format": "Jump links, calculator, lookup tables and route tabs.",
+      "gap": "The tablet comparison explicitly omits oral Ozempic. Give both brands in one visible schedule.",
+      "source": "Checked December 26, 2026. Editorial ratings from 0 to 10. No numeric rank measured."
+    },
+    {
+      "url": "https://www.drugs.com/semaglutide.html",
+      "rank": null,
+      "words": null,
+      "score": 32,
+      "scores": {
+        "depth": 9,
+        "formatting": 7,
+        "seo": 9,
+        "ux": 7
+      },
+      "sections": [
+        "What is semaglutide?",
+        "Ozempic vs Wegovy vs Glemway: Key differences",
+        "What is the cost of semaglutide?",
+        "Semaglutide side effects"
+      ],
+      "format": "Long drug reference with indication and cost questions.",
+      "gap": "Add an elapsed-week trial plot, exact current label schedules and a device-first temperature comparison together.",
+      "source": "Checked December 26, 2026. Editorial ratings from 0 to 10. No numeric rank measured."
+    }
+  ],
+  "information_gain": "Two products share four tablet strengths but have different escalation rules. Separate the schedules side by side and explain why a change in vial concentration matters. Show both FlexTouch room-temperature statements with exact locators, clearly separate study weeks from dose timing and preserve the FDA tablet placebo estimate in its own analysis.",
+  "outline": [
+    "quick-answer",
+    "safety",
+    "approval",
+    "clinical-evidence",
+    "calculator",
+    "dosage",
+    "reconstitution",
+    "storage",
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
+    "faq",
+    "sources"
+  ],
+  "section_plan": {
+    "comparisons": "Separate approved products from investigational options. Brief distinction and direct comparison link.",
+    "quick-answer": "Identify the drug, route, benefit, main risk and first package check. Four quick answers and seven jumps.",
+    "safety": "Compare risks and identify urgent symptoms. Pooled placebo table and immediate actions.",
+    "approval": "Check a prescription product and a batch report. U.S. label table and COA limits.",
+    "clinical-evidence": "Find adult trial outcomes at the right time point. Matched placebo rates and separate FLOW outcome.",
+    "calculator": "Understand the effect of concentration on a syringe. Blank form and reciprocal worked example.",
+    "dosage": "Read the planned STEP 1 increases and U.S. label alternatives. Graph, HTML lookup and downloadable image, then label tables.",
+    "reconstitution": "Identify the device or vial before attempting any conversion. Package lookup, tablet routine and fictional example.",
+    "storage": "Distinguish first use from a temperature excursion. Two tables keyed to device and formulation.",
+    "eligibility": "Check contraindications, liver criteria and pregnancy. Contraindications and additional diagnoses.",
+    "mechanism": "Distinguish hormone signaling and oral absorption. Plain-language mechanism.",
+    "timeline": "Check the follow-up population and what stopped. Study milestones and monitoring checks.",
+    "troubleshooting": "Find the correct clock by brand and route. Missed-dose table and exposure contact.",
+    "faq": "Resolve Can I convert 0.25 mg of semaglutide to syringe units? Short answer plus relevant link or evidence.",
+    "sources": "Dated ledger with the supporting label, paper, registry or original post."
+  },
+  "related_pages": {
+    "/compare/semaglutide-vs-tirzepatide": "Full head-to-head comparison",
+    "/compare/semaglutide-vs-retatrutide": "Evidence across programs",
+    "/compare/cagrilintide-vs-semaglutide": "Comparison of single agents",
+    "/tools/reconstitution-calculator": "General arithmetic practice"
+  },
+  "open_actions": [
+    "Request confirmation of the reviewer and date for this revision. Preserve the separate clinical and protocol review status.",
+    "Verify label changes, device availability and the two FlexTouch room-temperature ranges again at release."
+  ],
+  "refresh_research": {
+    "checked": "2026-12-26",
+    "dose_sources": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+      "https://clinicaltrials.gov/study/NCT03548935#study-plan"
+    ],
+    "regulatory": "Drugs@FDA file dated December 22. Superseding December 18 Ozempic injection supplement 047 checked directly in place of older document 039. NDA 220573 covers the combination only. Tentative-approval listings do not establish final approval.",
+    "timeline": "STEP 1, Arms and Interventions. Planned weekly injections in treatment weeks 1–4, 5–8, 9–12, 13–16 and 17–68. In the record elapsed weeks 0/4/8/12/16, end 68. Dose graph generated only from this study. The label schedules are separate.",
+    "estimates": "For study 7 both arms are from FDA Table 11 with imputation based on retrieved participants. The published OASIS 4 abstract has a different placebo estimate. Study 8 uses only its own Table 12 columns. For SURMOUNT-5 distinguish 751 randomized and 318 per arm in the registry primary analysis.",
+    "calculator": "No U.S. approved powder vial or validated syringe preset. Embed generic conversions and default fictional example only. Main has no eligible companion until review."
+  },
+  "storage_research": {
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218316Orig1s000ltr.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220573Orig1s000ltr.pdf",
+      "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:semaglutide&limit=100",
+      "https://clinicaltrials.gov/study/NCT07465965#study-plan",
+      "https://clinicaltrials.gov/study/NCT07092605#study-plan",
+      "https://clinicaltrials.gov/study/NCT07673900#study-plan"
+    ],
+    "findings": [
+      "Wegovy 215256 section 16 and Medication Guide p. 56 separate single-dose devices from the 56-day FlexTouch. FlexTouch instructions p. 66 give 20–25°C rather than the wider 15–30°C. Include both and route excursion questions to the pharmacist.",
+      "Ozempic injection section 16 distinguishes multidose pen and single-dose syringe. Glemway section 16 allows seven days before cap removal at 8–30°C. Follow printed expiry for current packs. Original Ozempic and Wegovy injection dating cannot establish shelf lives for later devices.",
+      "Wegovy and Ozempic tablets section 16 require original dry bottles and give no separate after-opening clock. Wegovy tablet and Glemway letters p. 2 give 36 months from manufacture under different conditions.",
+      "FDA multidose guidance gives a first-use discard limit, no universal compounded storage temperature. No verified temperature or lifetime for research powders, home-mixed vials, WL1006, the registered sublingual liquid or VX-201. No published matching finished-package stability study identified."
+    ]
+  },
+  "community_search": {
+    "checked": "2026-12-26",
+    "official_sources": [
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209637s047lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+      "https://clinicaltrials.gov/study/NCT07465965#study-plan",
+      "https://clinicaltrials.gov/study/NCT07092605#study-plan",
+      "https://clinicaltrials.gov/study/NCT07673900#study-plan",
+      "https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded",
+      "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+    ],
+    "sources": [
+      "https://www.reddit.com/r/SemaglutideCompound/comments/1io2vjv/pay_attention_to_the_concentration_of_the/",
+      "https://www.reddit.com/r/Semaglutide/comments/1gqixjh/positive_sublingual_story/",
+      "https://www.reddit.com/r/SemaglutideFreeSpeech/comments/18ca6xx",
+      "https://www.reddit.com/r/PeptidesNootropics/comments/10nsdj6"
+    ],
+    "findings": [
+      "FDA products cover weekly prefilled injections and daily tablets. Vial refills remain a real source of errors. Original February 12, 2025 post reports changed injection concentration and syringe units without scale. Its proposed later dose was not reported as taken.",
+      "November 13, 2024 oral drops self-report preserved as reported volume at five weeks, outside the weekly trial protocol. Missing unit on initial amount, concentration and co-use.",
+      "Reddit searches for semaglutide nasal spray and transdermal patch amounts found no original dosing account matching WL1006 or VX-201. One spray question had no matching device or dose, another was corrected by its author to oral spray. Product amount, jokes, copied vendor charts and mixing guesses excluded."
+    ]
+  }
+}
