@@ -135,3 +135,13 @@ The [Drugs@FDA search](https://api.fda.gov/drug/drugsfda.json?search=products.ac
 The author and independent auditor completed the [corrected draft](https://github.com/fosterwei/research-reference/commit/139d8032651e150dacddc0c6b0d5d6d6a22cff8b). On December 25 the owner confirmed that [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed SS-31 revision `2026-12-23.2` in December 2026 and authorized publication. The public byline shows the review month only. The earlier September credit belongs to the previous edition. Separate pharmacist sign-off remains pending. See PR #173 for deployment and live checks.
 
 **Next product check.** PT-141 and Sermorelin were released on December 25. Resume the remaining semaglutide, tesamorelin and tirzepatide checks.
+
+## December 27 · Tesamorelin editorial handoff
+
+[Draft PR #177](https://github.com/fosterwei/research-reference/pull/177) · [2026-12-27.3](https://research-reference-qxc5a1wot-samyings-8318.vercel.app/compounds/tesamorelin) · [commit 675723e](https://github.com/fosterwei/research-reference/commit/675723e6f30edf475eb34a847e78376f959bdbd1) · [Calculator](https://research-reference-qxc5a1wot-samyings-8318.vercel.app/calculators/tesamorelin) · [Audit](../audits/tesamorelin-2026-12-27.md)
+
+Research, drafting, independent audit, corrections and recheck are complete. The revised page separates Egrifta WR and SV, historical trials and two community accounts. Both calculator routes keep kit instructions separate from fictional inputs. The study duration hub uses the cited evidence for each course. All 27 mapped questions have a destination.
+
+**Editorial review pending.** The September credit applies to the earlier edition. Release authorization, merge and live verification remain pending. Production and the original demand queue are unchanged.
+
+**Next in the queue.** Resume any confirmed sign-off first. The [Cagrilintide regulatory correction](https://github.com/fosterwei/research-reference/pull/175) and [Semaglutide](https://github.com/fosterwei/research-reference/pull/176) are awaiting their own reviews. Do not duplicate either revision. Otherwise recheck U.S. products for Tirzepatide next.
