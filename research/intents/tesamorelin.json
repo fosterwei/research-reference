@@ -14,7 +14,7 @@
     "tesamorelin dosage": "mayoclinic (1), riteaid (2), a dosage calculator (3), a bodybuilding blog (4), the FDA label PDF (5), drugs.com (6), then vendor and clinic pages."
   },
   "demand_findings": "September 30, 2026 US clickstream snapshot. Tesamorelin 42,127 (KD 3), dosage 4,935, Egrifta 1,170, benefits 1,017 and side effects 966. The original 13 query records retain their measured values. Additional tasks come from labels, competitor examples and public questions. Their volumes are unknown. The queue originally deferred this approved product.",
-  "h1": "Tesamorelin",
+  "h1": "Tesamorelin Dosage for Egrifta WR and SV",
   "dek": "Egrifta WR and SV both require daily injections. Learn which vial lasts a week and what happens to visceral fat after stopping.",
   "queries": [
     {
@@ -94,7 +94,7 @@
       "section": "safety",
       "heading": "Side Effects & Safety",
       "reader_task": "Judge common and urgent risks.",
-      "answer_format": "Action first and placebo rates.",
+      "answer_format": "Urgent actions and a pooled placebo comparison with a note on how the two injection site reaction rates differ in the label.",
       "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
@@ -306,8 +306,8 @@
       "section": "approval",
       "heading": "Approval & Product Quality",
       "reader_task": "Interpret a purity report.",
-      "answer_format": "Batch and sterility checklist.",
-      "source": "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=022505&event=productdetails",
+      "answer_format": "Batch certificate checks with separate sterility and endotoxin standards.",
+      "source": "https://www.fda.gov/files/drugs/published/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf#page=35",
       "policy": "evidence-with-boundary",
       "boundary": "A purity figure cannot establish sterility."
     },
@@ -324,7 +324,7 @@
       "heading": "Dosage Chart & Schedule",
       "reader_task": "Check online vial suggestions.",
       "answer_format": "Separate self-report from proposal.",
-      "source": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/post-3418940",
+      "source": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/#post-3418940",
       "policy": "evidence-with-boundary",
       "boundary": "The U.S. labels do not cover this vial."
     },
@@ -454,7 +454,7 @@
       "heading": "How much does a month of Egrifta cost?",
       "reader_task": "How much does a month of Egrifta cost?",
       "answer_format": "Direct answer and next step.",
-      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "source": "https://www.egriftawr.com/thera-patient-support",
       "policy": "evidence-only"
     }
   ],
@@ -523,7 +523,7 @@
     "Independent audit of this revision and fresh human editorial confirmation before release."
   ],
   "updated": "2026-12-27",
-  "guide_revision": "2026-12-27.1",
+  "guide_revision": "2026-12-27.2",
   "refresh_research": {
     "checked": "2026-12-27",
     "baseline": "https://www.dashnaiv.com/compounds/tesamorelin",
@@ -539,8 +539,17 @@
       "https://clinicaltrials.gov/study/NCT00123253",
       "https://clinicaltrials.gov/study/NCT00435136",
       "https://pubmed.ncbi.nlm.nih.gov/18690162/",
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3513535/"
-    ]
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3513535/",
+      "https://pubmed.ncbi.nlm.nih.gov/31611038/",
+      "https://cdn.clinicaltrials.gov/large-docs/31/NCT02196831/Prot_SAP_000.pdf#page=14"
+    ],
+    "quality_checks": {
+      "batch_certificate": "https://www.fda.gov/files/drugs/published/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf#page=35",
+      "sterility_endotoxins": "https://database.ich.org/sites/default/files/Q6A_Guideline.pdf#page=19",
+      "scope": "General manufacturing and quality principles only. No inference about a specific batch or kit."
+    },
+    "safety_check": "Both WR and SV labels, pooled first 26 weeks of original Egrifta trials. Separate §6.1 Table 1 rates from §5.6 narrative on injection site reactions. Neither label explains the difference.",
+    "tesla_follow_up": "TESLA enrolled adults with HIV and fatty liver. Randomized to daily 2 mg tesamorelin under the skin or placebo for 12 months, then 6 months of open-label tesamorelin in those continuing. Up to 18 months on active drug for the original tesamorelin arm only. The protocol allowed an IGF-1-triggered reduction to 1 mg with no common week. This is a separate study, not a dosing cycle for either licensed kit."
   },
   "storage_research": {
     "checked": "2026-12-27",
@@ -577,9 +586,9 @@
         "finding": "BengalCat-Dad, Reddit. First week injection report with concurrent retatrutide. Depth and brand unspecified."
       },
       {
-        "url": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/post-3418940",
+        "url": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/#post-3418940",
         "date": "2025-01-14",
-        "finding": "undersc0re, MESO-Rx #1. Proposed subcutaneous start with an unbranded 10 mg vial only. No confirmed use or clear subsequent schedule."
+        "finding": "undersc0re, MESO-Rx #1. Proposed subcutaneous start with an unbranded 10 mg vial. Later increases were tentative. The post confirms neither actual use nor a defined schedule for increases."
       }
     ],
     "outcome": "Keep both original accounts in the separate dosage aside. Reddit and public post searches for oral, sublingual, nasal and topical forms yielded no verified firsthand dose or attributable proposal for those routes. No extrapolation from injections."

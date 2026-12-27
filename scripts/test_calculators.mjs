@@ -241,6 +241,16 @@ if (fs.existsSync(CALC_DIR)) {
       check(slug + ': dedicated tool resets to the empty state', html, 'data-empty-start');
       checkAbsent(slug + ': reset cannot reintroduce example values', html, 'Reset example');
       checkAbsent(slug + ': no drug-specific preparation schema', html, '"HowTo"');
+        if (slug === 'tesamorelin') {
+          const limits = html.split('id="nochart"')[1]?.split('id="studied"')[0] ?? '';
+          check(slug + ': WR has a labeled concentration', limits, '8 mg/mL');
+          check(slug + ': SV is single use', limits, 'one injection');
+          check(slug + ': product-specific instructions', limits, '/compounds/tesamorelin#reconstitution');
+          for (const id of ['wr', 'sv']) {
+            check(slug + ': direct label for ' + id, limits, record.sources.find(s => s.id === id).url);
+          }
+          checkAbsent(slug + ': no irrelevant study type', html, 'the rest are animal');
+        }
       // The SS-31 table includes fixed amounts and one weight-based case.
       if (slug === 'ss-31') {
         const studyText = html.split('id="studied"')[1]?.split('id="howlong"')[0].replace(/\s+/g, ' ') ?? '';

@@ -46,6 +46,7 @@ const hasManufacturerDoseReport = rows.some((row) => sources.get(row.sourceIds[0
 const doses = chartDoses(entry);
 // Migrated guides retain the source's route when no injectable mass is attributed.
 const neutralExample = d.guide_version === 2 && doses.length === 0;
+const egrifta = neutralExample && d.slug === 'tesamorelin';
 // A guide without a calculator may cover a different route from the general tool.
 const routeContext = neutralExample && !d.guide?.some((section: { id: string }) => section.id === 'calculator')
   ? routes[0]
@@ -156,6 +157,12 @@ const description = neutralExample
         {' '}See the <a href="#studied">study doses</a> and <a href={formatsPath}>product formats</a>.
         The calculator opens blank. Its worked example uses a fictional vial.
       </p>
+    ) : egrifta ? (
+      <p class="dek">
+        Looking for the volume on your Egrifta syringe? Check the <a href={`/compounds/${d.slug}#dosage`}>WR and SV dose table</a>.
+        For conversion practice, try the <a href="#calculator-example">worked example</a> or see
+        the <a href="#nochart">limits of syringe charts</a>.
+      </p>
     ) : neutralExample ? (
       <p class="dek">Enter known amounts to calculate a concentration and volume. The worked example uses a fictional vial. The <a href="#studied">{name} study table</a> keeps each amount in its original context. Check the <a href={formatsPath}>product formats</a> for preparation details.</p>
     ) : (<p class="dek">
@@ -220,7 +227,21 @@ const description = neutralExample
       </Fragment>
     )}
 
-    {doses.length === 0 && (
+    {egrifta ? (
+      <Fragment>
+        <h2 id="nochart">Why there is no units chart for Egrifta WR or SV</h2>
+        <p class="prose">
+          <strong>Egrifta WR.</strong> The label gives a final concentration of 8 mg/mL.
+          The amount of water added is different from the final volume of the mixed medicine.
+          {' '}<a href={sources.get('wr')?.url} rel="nofollow noopener">WR prescribing information</a>
+        </p>
+        <p class="prose">
+          <strong>Egrifta SV.</strong> Each vial is for one injection. Discard the remainder after use.
+          {' '}<a href={sources.get('sv')?.url} rel="nofollow noopener">SV prescribing information</a>
+        </p>
+        <p class="prose">Check the <a href={formatsPath}>mixing instructions and syringe markings</a> for your kit.</p>
+      </Fragment>
+    ) : doses.length === 0 && (
       <Fragment>
         <h2 id="nochart">Why there is no units chart for {name}</h2>
         <p class="prose">
@@ -264,7 +285,7 @@ const description = neutralExample
     <h2 id="studied">Doses in published studies of {name}</h2>
     {hasManufacturerDoseReport ? (
       <p class="prose">Each row identifies what researchers administered. The source column includes original study papers and manufacturer reports.</p>
-    ) : weightCasesInTable ? (
+    ) : weightCasesInTable || egrifta ? (
       <p class="prose">
         These rows describe human research. Check the route and population in each row.
         See the <a href={`/compounds/${d.slug}#dosage`}>approved label doses</a> for prescription information.

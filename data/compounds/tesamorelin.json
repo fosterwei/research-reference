@@ -14,7 +14,7 @@
   "evidence_tier": "approved-label",
   "summary": "Tesamorelin treats excess abdominal fat in adults with HIV and lipodystrophy. Egrifta WR and Egrifta SV are daily injections. One mixed WR vial lasts a week, while SV needs a fresh vial for each dose.",
   "seo": {
-    "title": "Tesamorelin Dosage, Mixing & Storage for Egrifta WR and SV",
+    "title": "Tesamorelin Dosage for Egrifta WR and SV",
     "description": "Compare Egrifta WR and SV doses, mixing steps and discard dates. See tesamorelin side effects and how visceral fat changed after people stopped treatment."
   },
   "attributes": {
@@ -210,8 +210,8 @@
     ],
     "storage": [
       {
-        "value": "Keep mixed Egrifta WR in its box at 20–25°C, away from light. Discard it 7 days after mixing. Do not refrigerate or freeze it.",
-        "plain": "Keep mixed Egrifta WR in its box at 20–25°C, away from light. Discard it 7 days after mixing. Do not refrigerate or freeze it.",
+        "value": "Store mixed Egrifta WR in its box at 20–25°C, away from light. Discard after 7 daily injections or 7 days after mixing, whichever comes first. Do not refrigerate or freeze it.",
+        "plain": "Store mixed Egrifta WR in its box at 20–25°C, away from light. Discard after 7 daily injections or 7 days after mixing, whichever comes first. Do not refrigerate or freeze it.",
         "evidence_label": "approved-label",
         "source_ids": [
           "wr"
@@ -227,6 +227,56 @@
       }
     ],
     "study_durations": [
+      {
+        "value": "Clinical trial, humans, n=22, 2026: durations stated: 10 weeks. In a double-blind, placebo-controlled pilot trial, we assessed 22 subjects with baseline cognition ranging from normal cognition to mild cognitive impairment before and after 10 weeks of treatment with low-dose tesamorelin (1 mg; GHRH analog) or placebo.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-42382101"
+        ],
+        "source_excerpt": "In a double-blind, placebo-controlled pilot trial, we assessed 22 subjects with baseline cognition ranging from normal cognition to mild cognitive impairment before and after 10 weeks of treatment with low-dose tesamorelin (1 mg; GHRH analog) or placebo.",
+        "drafting": "extractive",
+        "plain": "The 2026 pilot trial in 22 adults gave low-dose tesamorelin or placebo for 10 weeks."
+      },
+      {
+        "value": "Randomized controlled trial, humans, n=61, 2019: durations stated: 12 months; 6 month. Participants were randomly assigned (1:1) to receive either tesamorelin 2 mg once daily or placebo once daily for 12 months, followed by a 6-month open-label phase during which all participants received tesamorelin 2 mg daily.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-31611038"
+        ],
+        "source_excerpt": "Participants were randomly assigned (1:1) to receive either tesamorelin 2 mg once daily or placebo once daily for 12 months, followed by a 6-month open-label phase during which all participants received tesamorelin 2 mg daily.",
+        "drafting": "extractive",
+        "plain": "The 2019 fatty liver trial in 61 people with HIV ran 12 months of tesamorelin or placebo, followed by a 6-month phase in which all took tesamorelin."
+      },
+      {
+        "value": "Randomized controlled trial, humans, n=193, 2019: durations stated: 26 weeks. Differences between muscle area and density before and after 26 weeks of tesamorelin or placebo treatment were compared and linear regression models were adjusted for baseline and treatment arm.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-31237318"
+        ],
+        "source_excerpt": "Differences between muscle area and density before and after 26 weeks of tesamorelin or placebo treatment were compared and linear regression models were adjusted for baseline and treatment arm.",
+        "drafting": "extractive",
+        "plain": "The 2019 muscle analysis compared tesamorelin with placebo over 26 weeks of treatment."
+      },
+      {
+        "value": "Randomized controlled trial, humans, n=53, 2017: durations stated: 12 week; 12 weeks. No significant differences were observed between groups in relative insulin response over the 12-week treatment period.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-28617838"
+        ],
+        "source_excerpt": "No significant differences were observed between groups in relative insulin response over the 12-week treatment period.",
+        "drafting": "extractive",
+        "plain": "In a 2017 trial of 53 people with type 2 diabetes, insulin response did not differ between tesamorelin and placebo over the 12-week treatment period."
+      },
+      {
+        "value": "Randomized controlled trial, humans, n=28, 2014: durations stated: 6 months; 2 weeks. Participants were randomized to receive tesamorelin, 2 mg (n=28), or placebo (n=22), subcutaneously daily for 6 months.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-25038357"
+        ],
+        "source_excerpt": "Participants were randomized to receive tesamorelin, 2 mg (n=28), or placebo (n=22), subcutaneously daily for 6 months.",
+        "drafting": "extractive",
+        "plain": "The 2014 randomized trial gave tesamorelin 2 mg or placebo daily for 6 months."
+      },
       {
         "value": "Randomized controlled trial, humans, n=152, 2012: durations stated: 20 weeks; 10 week. Participants self-administered daily subcutaneous injections of tesamorelin (Theratechnologies Inc),a stabilized analog of human GHRH (1 mg/d), or placebo 30 minutes before bedtime for 20 weeks.",
         "evidence_label": "human-clinical-trial",
@@ -789,6 +839,24 @@
           "population": "Adults with HIV and abdominal fat accumulation on antiretroviral therapy"
         },
         "source_excerpt": "At week 26, patients originally on tesamorelin were rerandomized to 2 mg tesamorelin (T-T group, n = 154) or placebo (T-P group, n = 50), whereas patients originally on placebo were switched to tesamorelin (P-T group, n = 111)."
+      },
+      {
+        "value": "TESLA randomized trial, adults with HIV and fatty liver, 2019: Participants were randomly assigned (1:1) to receive either tesamorelin 2 mg once daily or placebo once daily for 12 months, followed by a 6-month open-label phase during which all participants received tesamorelin 2 mg daily.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "pmid-31611038",
+          "tesla-protocol"
+        ],
+        "source_excerpt": "Participants were randomly assigned (1:1) to receive either tesamorelin 2 mg once daily or placebo once daily for 12 months, followed by a 6-month open-label phase during which all participants received tesamorelin 2 mg daily.",
+        "drafting": "extractive",
+        "fields": {
+          "phase": "cycle",
+          "dose": "2 mg or placebo during randomization, then 2 mg open label. Protocol allowed a reduction to 1 mg for high IGF-1",
+          "frequency": "once daily",
+          "route": "subcutaneous",
+          "duration": "up to 18 months for those originally assigned tesamorelin (12 months randomized against placebo, then 6 months of open-label tesamorelin for everyone who continued)",
+          "population": "Adults with HIV and fatty liver"
+        }
       }
     ]
   },
@@ -924,10 +992,18 @@
       "date_basis": "accessed"
     },
     {
-      "id": "fda-q6a",
-      "title": "FDA · Q6A, finished drug tests, sections 3.2.2 and 3.3.2.3(c–d)",
-      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q6a-specifications-test-procedures-and-acceptance-criteria-new-drug-substances-and-new-drug-products",
-      "published": "2000-12-29",
+      "id": "fda-q7",
+      "title": "FDA · Q7 guidance for active pharmaceutical ingredients, September 2016, §11.4, batch certificates of analysis, PDF p. 35",
+      "url": "https://www.fda.gov/files/drugs/published/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf#page=35",
+      "published": "2026-12-27",
+      "date_basis": "accessed",
+      "kind": "regulatory"
+    },
+    {
+      "id": "ich-q6a",
+      "title": "ICH · Q6A specifications for chemical drug products, §§3.2.2 and 3.3.2.3(c–d), sterility and endotoxins, PDF p. 19",
+      "url": "https://database.ich.org/sites/default/files/Q6A_Guideline.pdf#page=19",
+      "published": "1999-10-06",
       "kind": "regulatory"
     },
     {
@@ -962,7 +1038,7 @@
     {
       "id": "community-plan",
       "title": "MESO-Rx · undersc0re, “Tesamorelin BAC Ratio,” opening post proposing subcutaneous use",
-      "url": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/post-3418940",
+      "url": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/#post-3418940",
       "published": "2025-01-14",
       "kind": "community"
     },
@@ -1049,6 +1125,13 @@
       "url": "https://europepmc.org/article/MED/31611038",
       "published": "2019-10-11",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "tesla-protocol",
+      "title": "ClinicalTrials.gov · TESLA trial, NCT02196831, protocol v6.2, §9 study design, PDF p. 14",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/31/NCT02196831/Prot_SAP_000.pdf#page=14",
+      "published": "2019-06-17",
+      "kind": "clinical-registry"
     },
     {
       "id": "pmid-31237318",
@@ -1157,7 +1240,7 @@
     }
   ],
   "related": [],
-  "uniqueness_pct": 92.8,
+  "uniqueness_pct": 93.0,
   "review": {
     "author": "",
     "reviewer": "Adam Mirando",
@@ -1166,10 +1249,6 @@
     "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/"
   },
   "changelog": [
-    {
-      "date": "2026-12-27",
-      "change": "Separated WR and SV label instructions, daily doses and discard dates from historical trials and community accounts. Added comparative safety and withdrawal data, a general calculator and product-specific checks. The September editorial review and November protocol review apply only to earlier editions."
-    },
     {
       "date": "2026-11-20",
       "change": "Updated the embedded calculator to flag draws that exceed the vial mass or the 1 mL syringe capacity."
@@ -1257,6 +1336,14 @@
     {
       "date": "2026-11-30",
       "change": "Removed practical protocol rows that lacked an applicable approved product label. Cited human study regimens remain available. Also removed an uncited label row."
+    },
+    {
+      "date": "2026-12-27",
+      "change": "Separated WR and SV label instructions, daily doses and discard dates from historical trials and community accounts. Added comparative safety and withdrawal data, a general calculator and product-specific checks. The September editorial review and November protocol review apply only to earlier editions."
+    },
+    {
+      "date": "2026-12-27",
+      "change": "Explained the two injection-site reaction rates in each label, clarified when to discard WR, added sources for batch checks, condensed community reports and restored all six study-duration entries. Clarified the duration of the separate TESLA trial and its open-label extension."
     }
   ],
   "guide": [
@@ -1264,7 +1351,7 @@
       "id": "quick-answer",
       "heading": "Quick Answer",
       "lede": "Tesamorelin is a prescription injection for adults with HIV and lipodystrophy, a change in how the body stores fat. The FDA approved it to reduce excess abdominal fat. Both Egrifta products require <strong>daily injections</strong>. {{cite:wr}}{{cite:sv}}",
-      "html": "<dl class=\"quick-facts\"><div><dt>Which vial do I have?</dt> <dd><a href=\"#dosage\">Egrifta WR</a> comes in an 11.6 mg vial. Mix it once a week. For <a href=\"#reconstitution\">Egrifta SV</a>, mix a fresh 2 mg vial each day. The two products are not interchangeable. {{cite:wr}}{{cite:sv}}</dd></div><div><dt>Will I lose weight?</dt> <dd>In one trial, visceral fat around the organs fell 18% on tesamorelin and rose 2% on placebo at 26 weeks. Average body weight barely changed. {{cite:wr}}</dd></div><div><dt>What happens if I stop?</dt> <dd>People who switched to placebo regained visceral fat over the next 26 weeks. See <a href=\"#timeline\">how much returned</a>. {{cite:wr}}</dd></div><div><dt>What should I check first?</dt> <dd>Tesamorelin can raise blood sugar. Review <a href=\"#eligibility\">who should avoid it</a> and ask about glucose testing before starting. {{cite:wr}}{{cite:sv}}</dd></div></dl>",
+      "html": "<dl class=\"quick-facts\"><div><dt>Which vial do I have?</dt> <dd><a href=\"#dosage\">Egrifta WR</a> comes in an 11.6 mg vial. Mix it once a week. For <a href=\"#reconstitution\">Egrifta SV</a>, mix a fresh 2 mg vial each day. The two products are not interchangeable. {{cite:wr}}{{cite:sv}}</dd></div><div><dt>Will I lose weight?</dt> <dd>In one trial, visceral fat around the organs fell 18% on tesamorelin and rose 2% on <a href=\"/glossary#placebo\">placebo</a> at 26 weeks. Average body weight barely changed. {{cite:wr}}</dd></div><div><dt>What happens if I stop?</dt> <dd>People who switched to placebo regained visceral fat over the next 26 weeks. See <a href=\"#timeline\">how much returned</a>. {{cite:wr}}</dd></div><div><dt>What should I check first?</dt> <dd>Tesamorelin can raise blood sugar. Review <a href=\"#eligibility\">who should avoid it</a> and ask about glucose testing before starting. {{cite:wr}}{{cite:sv}}</dd></div></dl>",
       "legacy_anchors": [
         "glance",
         "card",
@@ -1275,7 +1362,7 @@
       "id": "safety",
       "heading": "Side Effects & Safety",
       "lede": "Tesamorelin can cause swelling, joint pain and higher blood sugar. By week 26, 5% on the original Egrifta formulation versus 1% on placebo reached an A1c of at least 6.5%. A1c reflects average blood sugar over time. {{cite:wr}}",
-      "html": "<h3>Which symptoms need attention?</h3><ul><li><strong>Hives or a widespread rash.</strong> Stop using Egrifta and seek medical help right away. Call 911 in the U.S. for trouble breathing or collapse. {{cite:wr}}{{cite:sv}} {{cite:med}}</li><li><strong>Swollen hands or feet, tingling or wrist pain.</strong> Tell the prescriber. Fluid retention can put pressure on nerves in the wrist. {{cite:wr}}{{cite:sv}}</li><li><strong>Critical illness after surgery or trauma, or respiratory failure.</strong> Tell the hospital team about Egrifta. The warning comes from growth hormone studies. The team should reassess treatment. {{cite:wr}}</li></ul><table class=\"comparison-table\"><caption>Side effects in adults with HIV lipodystrophy over 26 weeks · original Egrifta, 2 mg daily, pooled label Table 1 {{cite:wr}}</caption><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">Egrifta (543)</th><th scope=\"col\">Placebo (263)</th></tr></thead><tbody><tr><th scope=\"row\">Joint pain</th><td>13%</td><td>11%</td></tr><tr><th scope=\"row\">Muscle pain</th><td>6%</td><td>2%</td></tr><tr><th scope=\"row\">Swelling of limbs</th><td>6%</td><td>2%</td></tr><tr><th scope=\"row\">Rash</th><td>4%</td><td>2%</td></tr></tbody></table><h3 id=\"interactions-stacking\">Interactions &amp; Stacking</h3><p>Flag seizure medicines, sex hormones, cyclosporine and adrenal replacement steroids for your prescriber. Steroid needs can change. In healthy volunteers, tesamorelin had little effect on simvastatin levels. {{cite:wr}}{{cite:sv}}</p><p><strong>Can I add ipamorelin?</strong> Neither label gives a combination schedule. The FDA has raised concerns about immune reactions to injected ipamorelin. See the <a href=\"/stacks/tesamorelin-ipamorelin\">evidence on combining these peptides</a>. {{cite:wr}}{{cite:ipa-fda}}</p>",
+      "html": "<h3>Which symptoms need attention?</h3><ul><li><strong>Hives or a widespread rash.</strong> Stop using Egrifta and seek medical help right away. Call 911 in the U.S. for trouble breathing or collapse. {{cite:wr}}{{cite:sv}} {{cite:med}}</li><li><strong>Swollen hands or feet, tingling or wrist pain.</strong> Tell the prescriber. Fluid retention can put pressure on nerves in the wrist. {{cite:wr}}{{cite:sv}}</li><li><strong>Critical illness after surgery or trauma, or respiratory failure.</strong> Tell the hospital team about Egrifta. The warning comes from growth hormone studies. The team should reassess treatment. {{cite:wr}}</li></ul><h3>Common side effects</h3><table class=\"comparison-table\"><caption>Adults with HIV lipodystrophy · first 26 weeks on original Egrifta, 2 mg daily · pooled results in §6.1, Table 1 {{cite:wr}}{{cite:sv}}</caption><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">Egrifta (543)</th><th scope=\"col\">Placebo (263)</th></tr></thead><tbody><tr><th scope=\"row\">Injection site reactions</th><td>17%</td><td>6%</td></tr><tr><th scope=\"row\">Joint pain</th><td>13%</td><td>11%</td></tr><tr><th scope=\"row\">Muscle pain</th><td>6%</td><td>2%</td></tr><tr><th scope=\"row\">Swelling of limbs</th><td>6%</td><td>2%</td></tr><tr><th scope=\"row\">Rash</th><td>4%</td><td>2%</td></tr></tbody></table><p><strong>Why do the rates differ?</strong> Section 5.6 of both the WR and SV labels reports injection site reactions in 25% on Egrifta and 14% on placebo over the first 26 weeks. Neither label explains the difference from Table 1. Rotate sites on the abdomen with each injection to reduce irritation. {{cite:wr}}{{cite:sv}}</p><h3 id=\"interactions-stacking\">Interactions &amp; Stacking</h3><p>Flag seizure medicines, sex hormones, cyclosporine and adrenal replacement steroids for your prescriber. Steroid needs can change. In healthy volunteers, tesamorelin had little effect on simvastatin levels. {{cite:wr}}{{cite:sv}}</p><p><strong>Can I add ipamorelin?</strong> Neither label gives a combination schedule. The FDA has raised concerns about immune reactions to injected ipamorelin. See the <a href=\"/stacks/tesamorelin-ipamorelin\">evidence on combining these peptides</a>. {{cite:wr}}{{cite:ipa-fda}}</p>",
       "legacy_anchors": [
         "adverse",
         "interactions",
@@ -1286,7 +1373,7 @@
       "id": "approval",
       "heading": "Approval & Product Quality",
       "lede": "The U.S. FDA lists two prescription products, Egrifta SV (2 mg per vial) and Egrifta WR (11.6 mg). The original 1 mg vial, approved in 2010, is discontinued. The FDA approved WR on March 25, 2025. We checked the listings on December 27, 2026. {{cite:purple}}{{cite:wr-letter}}",
-      "html": "<h3>Can a pharmacy compound a substitute?</h3><p>Tesamorelin appears in the FDA’s Purple Book of biologics. In the U.S., biologics do not qualify for the usual 503A or 503B compounding exemptions. The FDA describes limited circumstances for handling an approved biologic separately. {{cite:purple}}{{cite:fda-compounding}}</p><h3 id=\"purity-coa\">Purity, gray-market vials and COAs</h3><ul><li><strong>Match the lot.</strong> Check that the certificate of analysis (COA) names the batch, sample, lab, methods and results. A generic report cannot verify the vial in hand.</li><li><strong>Read each test separately.</strong> Identity, amount and purity answer different questions. Sterility and bacterial endotoxins need their own tests. A purity percentage alone cannot establish either. {{cite:fda-q6a}}</li><li><strong>Check the product.</strong> A third-party result covers the tested sample. For a research vial, leave it unused and ask a pharmacist to verify the product and source against the FDA listing. {{cite:purple}}</li></ul><h3>Is tesamorelin allowed in tested sports?</h3><p>The 2026 World Anti-Doping Agency list prohibits tesamorelin both in and out of competition under S2.2.4. {{cite:wada}}</p>",
+      "html": "<h3>Can a pharmacy compound a substitute?</h3><p>Tesamorelin appears in the FDA’s Purple Book of biologics. In the U.S., biologics do not qualify for the usual 503A or 503B compounding exemptions. The FDA describes limited circumstances for handling an approved biologic separately. {{cite:purple}}{{cite:fda-compounding}}</p><h3 id=\"purity-coa\">Purity, gray-market vials and COAs</h3><ul><li><strong>Match the lot.</strong> For an ingredient certificate of analysis (COA), check the batch number, manufacturer, release date, tests, limits and results. A generic report cannot verify your batch. {{cite:fda-q7}}</li><li><strong>Read each test separately.</strong> General quality standards distinguish identity, amount and purity. For injections, sterility and bacterial endotoxins require separate checks. A purity figure alone establishes neither. {{cite:ich-q6a}}</li><li><strong>Check the product.</strong> A third-party result covers the tested sample. For a research vial, leave it unused and ask a pharmacist to verify the product and source against the FDA listing. {{cite:purple}}</li></ul><h3>Is tesamorelin allowed in tested sports?</h3><p>The 2026 World Anti-Doping Agency list prohibits tesamorelin both in and out of competition under S2.2.4. {{cite:wada}}</p>",
       "legacy_anchors": [
         "regulatory",
         "method-coa"
@@ -1310,8 +1397,8 @@
     {
       "id": "calculator",
       "heading": "Reconstitution Calculator",
-      "lede": "The Egrifta WR label gives a <strong>final concentration of 8 mg/mL</strong> after mixing. Egrifta SV contains 2 mg per 0.5 mL. For either kit, follow the <a href=\"#reconstitution\">product instructions</a>. {{cite:wr}}{{cite:sv}}",
-      "html": "<p>Use the general calculator to practice conversions with the <a href=\"#calculator-example\">fictional vial example</a>. It cannot select a dose or a diluent.</p>",
+      "lede": "The labeled concentration is <strong>8 mg/mL for WR</strong> and <strong>2 mg per 0.5 mL for SV</strong>. {{cite:wr}}{{cite:sv}}",
+      "html": "<p>Practice with the <a href=\"#calculator-example\">fictional vial example</a>.</p>",
       "legacy_anchors": [
         "calculator-tool"
       ]
@@ -1320,7 +1407,7 @@
       "id": "dosage",
       "heading": "Dosage Chart & Schedule",
       "lede": "Egrifta WR is <strong>1.28 mg once daily</strong>. Egrifta SV is <strong>1.4 mg once daily</strong>. Both go under the skin of the abdomen. Check the product name before reading the volume. {{cite:wr}}{{cite:sv}}",
-      "html": "<h3>How much is one injection?</h3><table class=\"comparison-table\"><caption>U.S. label doses for adults with HIV lipodystrophy and excess abdominal fat · sections 2.1–2.2</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">One daily injection</th><th scope=\"col\">When to mix</th></tr></thead><tbody><tr><th scope=\"row\">WR · 11.6 mg vial</th><td>1.28 mg in 0.16 mL</td><td>Once for 7 consecutive daily doses. {{cite:wr}}</td></tr><tr><th scope=\"row\">SV · 2 mg vial</th><td>1.4 mg in 0.35 mL</td><td>Fresh for each injection. Use immediately. {{cite:sv}}</td></tr></tbody></table><p>Neither label calls for gradual increases. If your box has changed, have the pharmacist check the prescription and demonstrate the new kit before you inject. {{cite:wr}}{{cite:sv}}</p><h3>Why did the original studies use 2 mg?</h3><p>The pivotal trials assigned the original formulation at 2 mg daily or placebo for 26 weeks. Researchers then reassigned people who finished on tesamorelin to continue or switch to placebo for another 26 weeks. These were study assignments. {{cite:pmid-18690162}} {{cite:wr}}</p><p>At their labeled doses, WR and SV each gave similar drug exposure to the original 2 mg dose in separate studies. For SV, “2 mg” on the vial describes all the powder inside. {{cite:wr}}{{cite:sv}}</p><h3>Is there a dose for pills, sprays or creams?</h3><p>We found no verified oral, under-the-tongue, nasal or topical schedule in the U.S. listings, human studies or original community posts checked. Both current labels cover injections. {{cite:purple}} {{cite:wr}}{{cite:sv}}</p><aside class=\"next-step\" aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses and suggestions</h3><p><strong>Unverified accounts.</strong> Neither post identifies an approved Egrifta kit. These accounts do not establish a safe or effective dose.</p><table class=\"comparison-table\"><caption>Online reports about other injectable products</caption><thead><tr><th scope=\"col\">Original account</th><th scope=\"col\">What the author described</th><th scope=\"col\">What else matters</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · March 20, 2026</th><td>First week of abdominal injections. The author reported 2 mg at night, 1–2 hours after the last meal, with five nights on and two off.</td><td>Also reported retatrutide every sixth day. Brand, concentration and injection depth unclear. {{cite:community-injection}}</td></tr><tr><th scope=\"row\">Community suggestion · January 14, 2025</th><td>The author proposed 1 mg under the skin once a day until finishing a first 10 mg vial.</td><td>A plan only. No confirmed use, clear later schedule or information about other drugs. {{cite:community-plan}}</td></tr></tbody></table></aside>",
+      "html": "<h3>How much is one injection?</h3><table class=\"comparison-table\"><caption>U.S. label doses for adults with HIV lipodystrophy and excess abdominal fat · sections 2.1–2.2</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">One daily injection</th><th scope=\"col\">When to mix</th></tr></thead><tbody><tr><th scope=\"row\">WR · 11.6 mg vial</th><td>1.28 mg in 0.16 mL</td><td>Once for 7 consecutive daily doses. {{cite:wr}}</td></tr><tr><th scope=\"row\">SV · 2 mg vial</th><td>1.4 mg in 0.35 mL</td><td>Fresh for each injection. Use immediately. {{cite:sv}}</td></tr></tbody></table><p>Neither label calls for gradual increases. If your box has changed, have the pharmacist check the prescription and demonstrate the new kit before you inject. {{cite:wr}}{{cite:sv}}</p><h3>Why did the original studies use 2 mg?</h3><p>The pivotal trials assigned the original formulation at 2 mg daily or placebo for 26 weeks. Researchers then reassigned people who finished on tesamorelin to continue or switch to placebo for another 26 weeks. These were study assignments. {{cite:pmid-18690162}} {{cite:wr}}</p><p>At their labeled doses, WR and SV each gave similar drug exposure to the original 2 mg dose in separate studies. For SV, “2 mg” on the vial describes all the powder inside. {{cite:wr}}{{cite:sv}}</p><h3>Is there a dose for pills, sprays or creams?</h3><p>We found no verified oral, under-the-tongue, nasal or topical schedule in the U.S. listings, human studies or original community posts checked. Both current labels cover injections. {{cite:purple}} {{cite:wr}}{{cite:sv}}</p><aside class=\"next-step\" aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses and suggestions</h3><p><strong>Unverified accounts.</strong> Neither post identifies an approved Egrifta kit. These accounts do not establish a safe or effective dose.</p><table class=\"case-table\"><caption>Unverified injectable tesamorelin accounts</caption><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">What the author described</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report<br>March 20, 2026</th><td>First week of abdominal injections. Reported 2 mg at night, 1–2 hours after eating, five nights on and two off. Also used retatrutide every sixth day. Brand, concentration and injection depth unclear. {{cite:community-injection}}</td></tr><tr><th scope=\"row\">Community suggestion<br>January 14, 2025</th><td>Proposed 1 mg under the skin daily until finishing the first 10 mg vial. Later increases were tentative. No confirmed use, schedule for increases or co-use details. {{cite:community-plan}}</td></tr></tbody></table></aside>",
       "legacy_anchors": [
         "protocol",
         "dosage-chart",
@@ -1345,8 +1432,8 @@
     {
       "id": "storage",
       "heading": "Storage & Handling",
-      "lede": "Keep both unopened products at <strong>20–25°C (68–77°F)</strong>. After mixing, WR lasts 7 days at room temperature. Use SV immediately. Neither mixture belongs in the refrigerator or freezer. {{cite:wr}}{{cite:sv}}",
-      "html": "<table class=\"comparison-table\"><caption>U.S. Egrifta storage · §16 and patient instructions for each kit</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and time</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><th scope=\"row\">WR or SV · unopened drug</th><td>20–25°C through the printed expiration date.</td><td>Keep the vial in its original box, away from light. {{cite:wr}}{{cite:sv}}</td></tr><tr><th scope=\"row\">WR or SV · unopened supplies</th><td>20–25°C. Check each expiration date.</td><td>Keep the injection box with the matching kit. {{cite:wr}}{{cite:sv}}</td></tr><tr><th scope=\"row\">WR · mixed vial</th><td>20–25°C for 7 days from mixing.</td><td>Write down the mixing date. Return the vial to its box between doses. Discard any remainder on day 7 after mixing. {{cite:wr}}</td></tr><tr><th scope=\"row\">WR · opened water bottle</th><td>20–25°C for 28 days after first use.</td><td>Mark the opening date separately. The 28 days apply only to this bottle of bacteriostatic water. {{cite:wr}}</td></tr><tr><th scope=\"row\">SV · mixed vial and opened water</th><td>Use immediately. No storage period.</td><td>Discard leftover medicine and sterile water. If you waited to use the mixture, discard it. {{cite:sv}}</td></tr><tr><th scope=\"row\">Research powder or mixture</th><td>No verified human-use temperature or shelf life for either state.</td><td>Keep it unused. Ask a pharmacist to identify it. The U.S. kit instructions cover different products. {{cite:purple}}</td></tr><tr><th scope=\"row\">Oral, nasal or topical forms</th><td>No verified temperature or shelf life in the records checked.</td><td>Ask for stability data for the exact product, route and container. {{cite:purple}}</td></tr></tbody></table><h3>What if a shipment arrived warm?</h3><p>Section 16 permits excursions to 15–30°C (59–86°F) for unopened medication vials. It gives no hour limit. If time, temperature or product condition is uncertain, set it aside and call the dispensing pharmacy with the shipping and temperature details. {{cite:wr}}{{cite:sv}}</p>",
+      "lede": "Keep both unopened products at <strong>20–25°C (68–77°F)</strong>. After mixing, WR keeps for up to 7 days at room temperature. Use SV immediately. Neither mixture belongs in the refrigerator or freezer. {{cite:wr}}{{cite:sv}}",
+      "html": "<table class=\"comparison-table\"><caption>U.S. Egrifta storage · §16 and patient instructions for each kit</caption><thead><tr><th scope=\"col\">Product and state</th><th scope=\"col\">Temperature and time</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><th scope=\"row\">WR or SV · unopened drug</th><td>20–25°C through the printed expiration date.</td><td>Keep the vial in its original box, away from light. {{cite:wr}}{{cite:sv}}</td></tr><tr><th scope=\"row\">WR or SV · unopened supplies</th><td>20–25°C. Check each expiration date.</td><td>Keep the injection box with the matching kit. {{cite:wr}}{{cite:sv}}</td></tr><tr><th scope=\"row\">WR · mixed vial</th><td>20–25°C for 7 days from mixing.</td><td>Record the mixing date. Keep the vial in its box. Discard after 7 daily injections or 7 days after mixing, whichever comes first. {{cite:wr}}</td></tr><tr><th scope=\"row\">WR · opened water bottle</th><td>20–25°C for 28 days after first use.</td><td>Mark the opening date separately. The 28 days apply only to this bottle of bacteriostatic water. {{cite:wr}}</td></tr><tr><th scope=\"row\">SV · mixed vial and opened water</th><td>Use immediately. No storage period.</td><td>Discard leftover medicine and sterile water. If you waited to use the mixture, discard it. {{cite:sv}}</td></tr><tr><th scope=\"row\">Research powder or mixture</th><td>No verified human-use temperature or shelf life for either state.</td><td>Keep it unused. Ask a pharmacist to identify it. The U.S. kit instructions cover different products. {{cite:purple}}</td></tr><tr><th scope=\"row\">Oral, nasal or topical forms</th><td>No verified temperature or shelf life in the records checked.</td><td>Ask for stability data for the exact product, route and container. {{cite:purple}}</td></tr></tbody></table><h3>What if a shipment arrived warm?</h3><p>Section 16 permits excursions to 15–30°C (59–86°F) for unopened medication vials. It gives no hour limit. If time, temperature or product condition is uncertain, set it aside and call the dispensing pharmacy with the shipping and temperature details. {{cite:wr}}{{cite:sv}}</p>",
       "legacy_anchors": [
         "storage-guide"
       ]
@@ -1365,7 +1452,7 @@
       "id": "mechanism",
       "heading": "What It Is & How It Works",
       "lede": "Tesamorelin mimics the hormone that signals the pituitary gland to release growth hormone. It is a peptide. It works through a different pathway from anabolic steroids. {{cite:wr}}",
-      "html": "<p>Growth hormone raises a second signal called insulin-like growth factor 1 (IGF-1). The prescriber monitors IGF-1 because levels can stay high during treatment. {{cite:wr}}{{cite:sv}}</p><h3>How long does tesamorelin stay in the blood?</h3><p>After a single injection in healthy volunteers, the average time for blood levels to fall by half was 11 minutes for WR and 8 minutes for SV. This half-life describes drug clearance. Both products still use one injection each day. {{cite:wr}}{{cite:sv}}</p>",
+      "html": "<p>Growth hormone raises a second signal called insulin-like growth factor 1 (<a href=\"/glossary#igf-1\">IGF-1</a>). The prescriber monitors IGF-1 because levels can stay high during treatment. {{cite:wr}}{{cite:sv}}</p><h3>How long does tesamorelin stay in the blood?</h3><p>After a single injection in healthy volunteers, the average time for blood levels to fall by half was 11 minutes for WR and 8 minutes for SV. This <a href=\"/glossary#half-life\">half-life</a> describes drug clearance. Both products still use one injection each day. {{cite:wr}}{{cite:sv}}</p>",
       "legacy_anchors": [
         "what"
       ]
@@ -1373,8 +1460,8 @@
     {
       "id": "timeline",
       "heading": "Timeline & Monitoring",
-      "lede": "Visceral fat increased when participants switched to placebo after 26 weeks. The studies measured change over months and give no standard on-and-off cycle. {{cite:wr}}{{cite:pmid-18690162}}",
-      "html": "<table class=\"comparison-table\"><caption>Adults with HIV lipodystrophy · adjusted mean change in visceral fat area from week 26 to week 52, label Table 4 {{cite:wr}}</caption><thead><tr><th scope=\"col\">Extension</th><th scope=\"col\">Continued original Egrifta</th><th scope=\"col\">Switched to placebo</th></tr></thead><tbody><tr><th scope=\"row\">Study 1</th><td>0%</td><td>+22%</td></tr><tr><th scope=\"row\">Study 2</th><td>−5%</td><td>+16%</td></tr></tbody></table><p>The starting point here is the week 26 scan. The percentages show how much fat changed during the next six months. Do not add them to the <a href=\"#clinical-evidence\">first 26 weeks</a>. {{cite:wr}}</p><h3>What should my clinician monitor?</h3><ul><li><strong>Before treatment.</strong> Check blood glucose and review cancer history, pituitary problems and other medicines. {{cite:wr}}{{cite:sv}}</li><li><strong>During treatment.</strong> Check glucose periodically and monitor IGF-1. Ask whether persistently elevated IGF-1 warrants stopping. {{cite:wr}}{{cite:sv}}</li><li><strong>At follow-up.</strong> Discuss how the clinician will assess abdominal fat. If it has not fallen, weigh ongoing risks against benefit. Body weight alone can miss a change. {{cite:wr}}{{cite:sv}}</li></ul>",
+      "lede": "Visceral fat increased when participants switched to placebo after 26 weeks. The <a href=\"/cycles#tesamorelin\">different study lengths</a> do not establish a standard on-and-off cycle. {{cite:wr}}{{cite:pmid-18690162}}",
+      "html": "<table class=\"comparison-table\"><caption>Adults with HIV lipodystrophy · adjusted mean change in visceral fat area from week 26 to week 52, label Table 4 {{cite:wr}}</caption><thead><tr><th scope=\"col\">Extension</th><th scope=\"col\">Continued original Egrifta</th><th scope=\"col\">Switched to placebo</th></tr></thead><tbody><tr><th scope=\"row\">Study 1</th><td>0%</td><td>+22%</td></tr><tr><th scope=\"row\">Study 2</th><td>−5%</td><td>+16%</td></tr></tbody></table><p>The starting point here is the week 26 scan. The percentages show how much fat changed during the next six months. Do not add them to the <a href=\"#clinical-evidence\">first 26 weeks</a>. {{cite:wr}}</p><p><strong>Why do some studies run longer?</strong> In TESLA, adults with HIV and fatty liver received tesamorelin or placebo for 12 months. Everyone who continued then received tesamorelin for 6 months. Only the original tesamorelin group could receive up to 18 months of treatment. {{cite:pmid-31611038}}{{cite:tesla-protocol}}</p><h3>What should my clinician monitor?</h3><ul><li><strong>Before treatment.</strong> Check blood glucose and review cancer history, pituitary problems and other medicines. {{cite:wr}}{{cite:sv}}</li><li><strong>During treatment.</strong> Check glucose periodically and monitor IGF-1. Ask whether persistently elevated IGF-1 warrants stopping. {{cite:wr}}{{cite:sv}}</li><li><strong>At follow-up.</strong> Discuss how the clinician will assess abdominal fat. If it has not fallen, weigh ongoing risks against benefit. Body weight alone can miss a change. {{cite:wr}}{{cite:sv}}</li></ul>",
       "legacy_anchors": [
         "timelines",
         "durations",
@@ -1414,12 +1501,12 @@
       "id": "sources",
       "heading": "Sources & Updates",
       "lede": "We checked U.S. product listings, prescribing information, kit instructions, human studies and original community posts on <time datetime=\"2026-12-27\">December 27, 2026</time>.",
-      "html": "<p>For the exact kit, see sections 2 and 16 and the illustrated instructions in the WR or SV listing. Entries marked as checked show the date we accessed them. {{cite:wr}}{{cite:sv}} See <a href=\"/about#tiers\">how we classify evidence</a>.</p>",
+      "html": "<p>For the exact kit, see sections 2 and 16 and the illustrated instructions in the WR or SV listing. {{cite:wr}}{{cite:sv}} The December 27 dates for the Purple Book, FDA compounding guidance, Q7 and patient support show when we checked those sources. See <a href=\"/about#tiers\">how we classify evidence</a>.</p>",
       "legacy_anchors": []
     }
   ],
   "guide_version": 2,
-  "guide_revision": "2026-12-27.1",
+  "guide_revision": "2026-12-27.2",
   "dose_chart": {
     "title": "Egrifta WR · daily tesamorelin dose",
     "caption": "The WR vial supplies seven daily doses of 0.16 mL. The label sets one fixed dose with no planned increases."
