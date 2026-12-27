@@ -21,10 +21,12 @@ interface Props {
 }
 const { slug, id = 'calc-recon', heading = 'Work out concentration and what to draw', headingLevel = 2, startWithExample = true } = Astro.props;
 const H = headingLevel === 3 ? 'h3' : 'h2';
+const egrifta = Astro.params.slug === 'tesamorelin';
 ---
 {slug === 'reconstitution-calculator' && (
   <section id={id}>
-    <H>{heading}</H>
+    <H>{egrifta ? 'Practice with a fictional vial' : heading}</H>
+    {egrifta && <p class="prose"><strong>For Egrifta WR or SV, check the <a href="/compounds/tesamorelin#reconstitution">product instructions in mL</a>.</strong> This example assumes the added liquid equals the final volume. That shortcut gives the wrong concentration for WR.</p>}
     <p class="prose">Two divisions, both shown. <b>Concentration</b> = mass in the vial &divide; diluent volume. <b>Volume to draw</b> = mass you want &divide; that concentration. Syringe capacity sets how much fits, and the scale sets how many units each millilitre represents.</p>
     <form class="calc" onsubmit="return false">
       <div class="draw-example">
@@ -58,7 +60,7 @@ const H = headingLevel === 3 ? 'h3' : 'h2';
           <option value={capacity} selected={capacity === DEFAULT_SYRINGE_ML}>{capacity} mL</option>
         ))}
       </select>
-      <output id="r-out" class="draw-result" aria-live="polite" aria-atomic="true" data-empty-start={!startWithExample ? '' : undefined} hidden>
+      <output id="r-out" class="draw-result" aria-live="polite" aria-atomic="true" data-empty-start={!startWithExample ? '' : undefined} data-egrifta={egrifta ? '' : undefined} hidden>
         <span id="r-message" hidden></span>
         <span id="r-summary" hidden>
           <span class="draw-kicker">Volume to draw</span>
@@ -204,8 +206,18 @@ const H = headingLevel === 3 ? 'h3' : 'h2';
       const capacity = num('r-capacity');
       const scale = num('r-scale');
       const mcg = isMg ? shift(amount.value, 3) : num('r-want');
-      const result = calculateDraw(num('r-mass'), num('r-vol'), mcg, scale, capacity);
+      const mass = num('r-mass');
+      const liquid = num('r-vol');
       out.hidden = false;
+      // WR's final volume differs from the diluent added. SV is single-use.
+      // Neither kit's instructions use generic syringe units or whole-draw counts.
+      if (out.hasAttribute('data-egrifta') && (mass === 11.6 || (mass === 2 && liquid === 0.5))) {
+        summary.hidden = true;
+        message.hidden = false;
+        message.textContent = 'For Egrifta, check the mL markings in the instructions for your kit.';
+        return;
+      }
+      const result = calculateDraw(mass, liquid, mcg, scale, capacity);
       summary.hidden = result.status !== 'ok';
       message.hidden = result.status === 'ok';
 

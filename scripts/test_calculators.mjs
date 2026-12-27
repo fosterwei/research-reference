@@ -22,7 +22,7 @@ const read = (slug) => {
   return m[1];
 };
 
-function mount(script, values, emptyStart = false) {
+function mount(script, values, emptyStart = false, egrifta = false) {
   const fields = {
     'r-reset': {},
     'r-unit-mcg': { checked: true },
@@ -37,7 +37,8 @@ function mount(script, values, emptyStart = false) {
     'gauge-max', 'concentration', 'count', 'small-draw']) {
     els[`r-${id}`] = { textContent: '', style: {} };
   }
-  els['r-out'].hasAttribute = (attribute) => emptyStart && attribute === 'data-empty-start';
+  els['r-out'].hasAttribute = (attribute) => (emptyStart && attribute === 'data-empty-start')
+    || (egrifta && attribute === 'data-egrifta');
   els['r-reset'].form = { reset() {
     for (const [id, value] of Object.entries(values)) els[id].value = String(value);
   } };
@@ -75,6 +76,29 @@ function checkAbsent(label, got, unwanted) {
 }
 
 const R = 'reconstitution-calculator', C = 'unit-converter', V = 'vial-planner';
+
+// Both Tesamorelin routes should keep kit instructions separate from practice math.
+for (const section of ['compounds', 'calculators']) {
+  const html = fs.readFileSync(path.join(DIST, section, 'tesamorelin', 'index.html'), 'utf8');
+  const script = html.match(/<script type="module">([\s\S]*?)<\/script>/i)?.[1];
+  if (!script) { fails.push(section + '/tesamorelin: missing calculator script'); continue; }
+  const guarded = /<output\b[^>]*\bdata-egrifta\b/.test(html);
+  const els = mount(script, { 'r-mass': '', 'r-vol': '', 'r-want': '', 'r-scale': 100 }, true, guarded);
+  els['r-want'].value = '200';
+  for (const [mass, liquid] of [[11.6, 1.3], [2, 0.5]]) {
+    els['r-mass'].value = String(mass);
+    els['r-vol'].value = String(liquid);
+    els['r-vol'].input();
+    check(section + ': kit redirects to product instructions', resultText(els, 'r-out'), 'For Egrifta');
+    checkAbsent(section + ': kit suppresses syringe readings', resultText(els, 'r-out'), 'units on');
+    els['r-mass'].value = '4';
+    els['r-vol'].value = '1';
+    els['r-vol'].input();
+    check(section + ': fictional values still calculate', resultText(els, 'r-out'), '0.05 mL = 5 units');
+  }
+  els['r-reset'].click();
+  check(section + ': reset clears result', resultText(els, 'r-out'), 'The conversion will appear here.');
+}
 
 // 5 mg in 2 mL is 2500 mcg/mL, so 250 mcg is 0.1 mL.
 check('recon: concentration',
