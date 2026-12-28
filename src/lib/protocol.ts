@@ -99,7 +99,10 @@ export function doseFigureGroup(claims: PClaim[], sources: DoseSource[], slug?: 
   }
 
   const candidates = [...groups.values()];
-  return candidates.find((group) => group.claim.evidence_label === 'approved-label')
+  // A documented trial timeline drives the graph, lookup and SVG together.
+  // A separate product label may supply exact doses for the same compound.
+  return candidates.find((group) => doseFigureTimeline(group, sources))
+    ?? candidates.find((group) => group.claim.evidence_label === 'approved-label')
     ?? candidates.find((group) => group.claim.fields?.phase === 'maintenance' && group.doses.length > 1)
     ?? candidates.find((group) => group.doses.length > 1)
     ?? candidates[0] ?? firstCited;
