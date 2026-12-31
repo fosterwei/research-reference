@@ -1,6 +1,6 @@
 # Cagrilintide audit, December 25, 2026
 
-**Ready for human review** · [Draft PR #175](https://github.com/fosterwei/research-reference/pull/175) · [Guide](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/compounds/cagrilintide) · [Calculator](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/calculators/cagrilintide) · [Local preview](http://127.0.0.1:4335/compounds/cagrilintide/)
+**Editorial review confirmed** · [PR #175](https://github.com/fosterwei/research-reference/pull/175) · [Guide](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/compounds/cagrilintide) · [Calculator](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/calculators/cagrilintide) · [Local preview](http://127.0.0.1:4335/compounds/cagrilintide/)
 
 | Stage | Revision | Record |
 |---|---|---|
@@ -8,9 +8,9 @@
 | Initial draft | 2026-12-25.1 | [146ce19](https://github.com/fosterwei/research-reference/commit/146ce1981503bf68b6624a5685c48d6b241a8463) · [First preview](https://research-reference-lp5s8384a-samyings-8318.vercel.app/compounds/cagrilintide) |
 | Independent audit and corrections | 2026-12-25.2 | [4828cff](https://github.com/fosterwei/research-reference/commit/4828cff7ae80c1696db22c4d1d845c577582069f) · [Corrected preview](https://research-reference-f4o8jsq2g-samyings-8318.vercel.app/compounds/cagrilintide) |
 | Final display check | 2026-12-25.2 | [825ac17](https://github.com/fosterwei/research-reference/commit/825ac178f58f61538f82f74fa43871fa5cd9829d) · [Editor preview](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/compounds/cagrilintide) · only the mobile safety table layout changed after corrections |
-| Human editorial confirmation | Pending | Adam Mirando, PharmD, reviewed 2026-12-02.1 on December 2. That credit remains in the record for that edition only. |
+| Human editorial confirmation | Confirmed December 31 for 2026-12-25.2 | Adam Mirando, PharmD, reviewed 2026-12-02.1 on December 2. That credit remains in the record for that edition only. |
 | Clinical and protocol sign-off | Pending | A separate decision from editorial review. |
-| Release, merge, live verification | All pending | Confirm the reviewer and review date for this revision, then obtain release authorization. |
+| Release, merge, live verification | Authorized December 31 | See PR #175 for merge and deployment status. |
 
 The researcher checked [Drugs@FDA](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cagrilintide) and the [FDA approval list](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026). The December 22 file lists one application, NDA 220573, approved December 17. All five strengths are combination pens. The [label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf) covers Glemway for eligible adults. The [approval letter, page 2](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220573Orig1s000ltr.pdf#page=2) gives the dating period from manufacture. The pen instructions on page 32 of the label give the separate discard rule. No standalone product, research vial or other route inherited that approval.
 
@@ -189,3 +189,9 @@ SHA-256 of the local editor build
 | Sitemap | 0f27a6972306faf8038ec8d4c056345cef57abecbb9ffb14c459dc0b8256a6f9 |
 
 **Separate follow-up.** The CagriSema stack, approval timeline, older dosing guide and comparison still contain pre-approval text. Review those URLs as separate editorial revisions. This handoff covers the compound guide and companion only.
+
+## December 31, 2026 · Editorial confirmation and release
+
+On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Cagrilintide revision 2026-12-25.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. The December 2 review applies to revision 2026-12-02.1 only. Clinical and protocol sign-off remain separate.
+
+The audit above records the preview before sign-off. The approved content is preserved at [the reviewed commit](https://github.com/fosterwei/research-reference/commit/a00b973ab6bee778ac7fcba0f27b66eb16f962d7). The approval covers this guide only. The [pull request](https://github.com/fosterwei/research-reference/pull/175) tracks merge and deployment separately.

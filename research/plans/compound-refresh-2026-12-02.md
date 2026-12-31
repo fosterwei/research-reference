@@ -145,3 +145,5 @@ The December 17 [Glemway approval](https://www.fda.gov/drugs/novel-drug-approval
 Adam Mirando’s December 2 confirmation remains limited to 2026-12-02.1. Fresh editorial confirmation, separate clinical review, release authorization, merge and production verification are pending. Resume #175 for sign-off. Do not start another copy while it waits. The older CagriSema stack and approval timeline need their own updates.
 
 **Next routine checks** are Semaglutide, Tesamorelin and Tirzepatide in that order. Resume unfinished work or a confirmed release first and recheck U.S. status before drafting.
+
+**December 31 release handoff for Cagrilintide.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Cagrilintide revision 2026-12-25.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. The December 2 review applies to revision 2026-12-02.1 only. Clinical and protocol sign-off remain separate. See [PR #175](https://github.com/fosterwei/research-reference/pull/175) for merge and deployment status.

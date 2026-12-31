@@ -490,9 +490,9 @@ const questions = {
 
         <section id="sources" aria-labelledby="sources-title">
           <h2 id="sources-title">Sources &amp; Updates</h2>
-          <p class="source-meta" id="review-details">
+          <p id="review-details" class="source-meta">
             {credit
-              ? <>Editorial review confirmed {credit.monthOnly ? 'in' : 'on'} <time datetime={credit.date}>{credit.dateLabel}</time>. </>
+              ? <>{credit.monthOnly ? 'Editorial review confirmed in ' : 'Editorial review confirmed on '}<time datetime={credit.date}>{credit.dateLabel}</time>. </>
               : <>Editorial review of this revision is pending. </>}
             Clinical review of this revised guide is pending.
           </p>
