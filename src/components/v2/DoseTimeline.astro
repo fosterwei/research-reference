@@ -10,6 +10,9 @@ const { timeline, name } = Astro.props;
 const { arms, endWeek, unit } = timeline;
 const { columns, rows } = trialDoseLookup(timeline);
 const singleGroup = rows.length === 1;
+// The caption supplies the week unit. Keep narrow columns from splitting
+// "Week" across lines while retaining the full name for assistive technology.
+const compactHeaders = singleGroup || columns.length >= 6;
 const ticks = [...columns.map(({ week }) => week), endWeek];
 const largest = Math.max(...arms.flatMap(({ steps }) => steps.map(({ amount }) => amount)));
 const doses = [0, largest / 3, largest * 2 / 3, largest];
@@ -74,9 +77,9 @@ const endpoints = arms.map(({ target }) => target).sort((a, b) => b.value - a.va
     <caption>Planned doses by {timeline.treatmentWeeks ? 'treatment week' : 'study week'} ({unit})</caption>
     <thead>
       <tr>
-        <th scope="col">{singleGroup ? 'Target' : 'Assigned target'}</th>
+        <th scope="col">{compactHeaders ? 'Target' : 'Assigned target'}</th>
         {columns.map(({ label }) => (
-          <th scope="col" aria-label={singleGroup ? label : undefined}>{singleGroup ? label.replace(/^Weeks? /, '') : label}</th>
+          <th scope="col" aria-label={compactHeaders ? label : undefined}>{compactHeaders ? label.replace(/^Weeks? /, '') : label}</th>
         ))}
       </tr>
     </thead>

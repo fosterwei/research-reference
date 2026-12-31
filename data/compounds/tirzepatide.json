@@ -14,12 +14,12 @@
     "Zepbound (autoinjector)"
   ],
   "slug": "tirzepatide",
-  "status": "draft",
+  "status": "published",
   "evidence_tier": "approved-label",
-  "summary": "Tirzepatide is a peptide in the incretin & amylin analogs class (GIP and GLP-1 receptor dual agonist). Europe PMC indexes 2,756 publications naming it or a listed alias in a title or abstract, including 131 randomized controlled trials and 109 clinical trials of any design, as of 2026-09-14. The strongest evidence tier in that literature is an approved medicine with a regulator-reviewed label. This page reports what those studies state, sentence by sentence, with each statement tied to its source and labeled by the kind of evidence it is. It does not recommend use, and it does not translate study doses into anything personal.",
+  "summary": "Tirzepatide is the active ingredient in Mounjaro and Zepbound. Compare U.S. prescribing information for diabetes, weight management and sleep apnea, including missed doses, side effects and storage for each pen or vial.",
   "seo": {
-    "title": "Tirzepatide: what the research shows",
-    "description": "Tirzepatide research, cited: 2,756 indexed publications, 131 randomized trials. Evidence tier on every claim; nothing is advice."
+    "title": "Tirzepatide Dosage Chart, Side Effects & Storage",
+    "description": "Compare Mounjaro and Zepbound doses for diabetes, weight loss and sleep apnea. Check missed doses, vial and pen storage, and 72-week weight loss results."
   },
   "attributes": {
     "routes_studied": [
@@ -435,9 +435,13 @@
     "weight_normalized_doses": [],
     "regulatory_status": [
       {
-        "value": "ChEMBL CHEMBL4297839: maximum clinical phase 4, first approval 2022, ATC A10BX16. Jurisdiction-level status pending human review.",
+        "value": "The FDA has approved prescription tirzepatide injections under the brand names Mounjaro and Zepbound for distinct indications.",
         "evidence_label": "approved-label",
-        "source_ids": []
+        "source_ids": [
+          "mounjaro",
+          "zepbound",
+          "products"
+        ]
       }
     ],
     "evidence_table": [
@@ -924,6 +928,205 @@
         },
         "plain": "Background from a 2026 protocol (Al) for a trial in 60 people with type 1 diabetes, not a cell or lab study: earlier trials of drugs such as tirzepatide reported mild side effects and about 22% weight loss maintenance."
       }
+    ],
+    "protocol": [
+      {
+        "value": "Mounjaro starts at 2.5 mg once weekly for type 2 diabetes.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "mounjaro"
+        ],
+        "source_excerpt": "The recommended starting dosage of MOUNJARO is 2.5 mg injected subcutaneously once weekly [see Dosage and Administration (2.2)].",
+        "fields": {
+          "phase": "start",
+          "dose": "2.5 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "At least 4 weeks before an increase",
+          "population": "Mounjaro for type 2 diabetes, ages 10 and older"
+        }
+      },
+      {
+        "value": "Mounjaro increases depend on the need for more glucose control. Maximum weekly doses are 15 mg in adults and 10 mg in children aged 10 and older.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "mounjaro"
+        ],
+        "source_excerpt": "If additional glycemic control is needed, increase the dosage in 2.5 mg increments after at least 4 weeks on the current dose. • The maximum dosage of MOUNJARO is: • 15 mg injected subcutaneously once weekly in adults. • 10 mg injected subcutaneously once weekly in pediatric patients.",
+        "fields": {
+          "phase": "step",
+          "dose": "2.5 mg increments",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "After at least 4 weeks at the current dose",
+          "population": "Mounjaro for type 2 diabetes, ages 10 and older"
+        }
+      },
+      {
+        "value": "Zepbound starts at 2.5 mg once weekly for either indication.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "zepbound"
+        ],
+        "source_excerpt": "The recommended starting dosage of ZEPBOUND is 2.5 mg injected subcutaneously once weekly.",
+        "fields": {
+          "phase": "start",
+          "dose": "2.5 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "At least 4 weeks before an increase",
+          "population": "Zepbound for adults with obesity or overweight with a related condition, or adults with obesity and moderate to severe obstructive sleep apnea"
+        }
+      },
+      {
+        "value": "For weight management, the Zepbound label recommends 5 mg after at least 4 weeks on 2.5 mg. Later increases depend on response and tolerability.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "zepbound"
+        ],
+        "source_excerpt": "After a minimum of 4 weeks of treatment with the 2.5 mg dosage, recommend increasing the dosage of ZEPBOUND to 5 mg injected subcutaneously once weekly. • The dosage may be increased in 2.5 mg increments, after a minimum 4 weeks on each dosage, based on treatment response and tolerability.",
+        "fields": {
+          "phase": "step",
+          "dose": "5 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "After at least 4 weeks on 2.5 mg",
+          "population": "Zepbound for adult weight management"
+        }
+      },
+      {
+        "value": "For sleep apnea the recommended Zepbound doses are 10 mg, 12.5 mg or 15 mg once weekly after gradual increases.",
+        "evidence_label": "approved-label",
+        "source_ids": [
+          "zepbound"
+        ],
+        "source_excerpt": "The dosage may be increased in 2.5 mg increments to the recommended dosage, after a minimum of 4 weeks on each dosage based on treatment response and tolerability. • The recommended dosages of ZEPBOUND for the treatment of OSA are 10 mg, 12.5 mg, and 15 mg injected subcutaneously once weekly.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "10 mg, 12.5 mg or 15 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "At least 4 weeks per dose before an increase",
+          "population": "Zepbound for adults with obesity and moderate to severe obstructive sleep apnea"
+        }
+      },
+      {
+        "value": "SURMOUNT-1 assigned this group a weekly target of 5 mg, reached by planned increases of 2.5 mg every 4 weeks from a starting dose of 2.5 mg.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "trial",
+          "surmount1-protocol"
+        ],
+        "source_excerpt": "* Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 milligrams (mg) and increasing by 2.5 mg every 4 weeks until reaching a dose of 5 mg, which was then maintained up to week 72.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "5 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "72 weeks",
+          "population": "SURMOUNT-1 adults without diabetes with obesity or overweight and a related condition"
+        },
+        "dose_timeline": {
+          "source_id": "trial",
+          "end_week": 72,
+          "steps": [
+            {
+              "week": 0,
+              "amount": 2.5
+            },
+            {
+              "week": 4,
+              "amount": 5.0
+            }
+          ]
+        }
+      },
+      {
+        "value": "SURMOUNT-1 assigned this group a weekly target of 10 mg, reached by planned increases of 2.5 mg every 4 weeks from a starting dose of 2.5 mg.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "trial",
+          "surmount1-protocol"
+        ],
+        "source_excerpt": "* Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 10 mg, which was then maintained up to week 72.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "10 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "72 weeks",
+          "population": "SURMOUNT-1 adults without diabetes with obesity or overweight and a related condition"
+        },
+        "dose_timeline": {
+          "source_id": "trial",
+          "end_week": 72,
+          "steps": [
+            {
+              "week": 0,
+              "amount": 2.5
+            },
+            {
+              "week": 4,
+              "amount": 5.0
+            },
+            {
+              "week": 8,
+              "amount": 7.5
+            },
+            {
+              "week": 12,
+              "amount": 10.0
+            }
+          ]
+        }
+      },
+      {
+        "value": "SURMOUNT-1 assigned this group a weekly target of 15 mg, reached by planned increases of 2.5 mg every 4 weeks from a starting dose of 2.5 mg.",
+        "evidence_label": "human-clinical-trial",
+        "source_ids": [
+          "trial",
+          "surmount1-protocol"
+        ],
+        "source_excerpt": "* Primary Treatment Period (Week 0-Week 72): Participants with normoglycemia or prediabetes at the time of randomization received QW SC doses of tirzepatide, starting at 2.5 mg and increasing by 2.5 mg every 4 weeks until reaching a dose of 15 mg, which was then maintained up to week 72.",
+        "fields": {
+          "phase": "maintenance",
+          "dose": "15 mg",
+          "frequency": "once weekly",
+          "route": "subcutaneous injection",
+          "duration": "72 weeks",
+          "population": "SURMOUNT-1 adults without diabetes with obesity or overweight and a related condition"
+        },
+        "dose_timeline": {
+          "source_id": "trial",
+          "end_week": 72,
+          "steps": [
+            {
+              "week": 0,
+              "amount": 2.5
+            },
+            {
+              "week": 4,
+              "amount": 5.0
+            },
+            {
+              "week": 8,
+              "amount": 7.5
+            },
+            {
+              "week": 12,
+              "amount": 10.0
+            },
+            {
+              "week": 16,
+              "amount": 12.5
+            },
+            {
+              "week": 20,
+              "amount": 15.0
+            }
+          ]
+        }
+      }
     ]
   },
   "evidence_summary": {
@@ -980,8 +1183,8 @@
   },
   "comparison_peers": [],
   "open_questions": [
-    "No study in this record's ledger reports weight-normalized doses for Tirzepatide.",
-    "No study in this record's ledger reports storage or stability for Tirzepatide."
+    "How much tirzepatide reaches the bloodstream from each sublingual formulation?",
+    "Does tirzepatide cause the optic nerve injury described in postmarketing reports?"
   ],
   "media": {
     "walkthrough_video": "",
@@ -989,23 +1192,158 @@
   },
   "faq": [
     {
-      "question": "Has Tirzepatide been tested in humans?",
-      "answer": "Yes. Europe PMC indexes 109 clinical trials and 131 randomized controlled trials naming Tirzepatide or a listed alias in the title or abstract. The evidence table above lists the ones in this record's ledger with their design and sample size; check the study name, since an alias can refer to a different formulation of the same molecule."
+      "question": "How many units is 2.5 mg of tirzepatide?",
+      "answer": "There is no universal mark. The same 2.5 mg dose comes in 0.5 mL or 0.6 mL depending on the container. Ask the pharmacist to verify the device and strength. See the <a href=\"#calculator-example\">fictional example</a> and <a href=\"#calculator\">calculator</a>. {{cite:mounjaro}}{{cite:zepbound}}"
     },
     {
-      "question": "What kind of evidence exists for Tirzepatide?",
-      "answer": "The strongest tier is approved label: an approved medicine with a regulator-reviewed label. Every claim on this page carries its own tier, because a compound with one human trial and forty animal studies is described by both facts, not the better one."
+      "question": "Do I have to go up to 5 mg after four weeks?",
+      "answer": "Mounjaro increases depend on whether you need better glucose control. For weight management, Zepbound recommends 5 mg after at least four weeks at 2.5 mg. Confirm your <a href=\"#label-doses\">next dose</a> with your prescriber. {{cite:mounjaro}}{{cite:zepbound}}"
     },
     {
-      "question": "Is Tirzepatide an approved medicine?",
-      "answer": "ChEMBL records CHEMBL4297839 at maximum clinical phase 4, first approved 2022. Approval status differs by jurisdiction and is pending human review on this record."
+      "question": "Is 12.5 mg a recommended Zepbound dose for sleep apnea?",
+      "answer": "Yes. The December 2026 U.S. label includes 12.5 mg weekly for OSA. The two pivotal sleep trials targeted 10 or 15 mg. {{cite:zepbound}}"
     },
     {
-      "question": "Which species has Tirzepatide been studied in?",
-      "answer": "Studies in this record's ledger report work in: Humans. Findings in one species do not transfer to another, and weight-normalized doses in particular do not scale linearly between them."
+      "question": "Can I save the remaining liquid in my KwikPen?",
+      "answer": "Discard the pen after four weekly doses or sooner if a <a href=\"#storage\">storage limit</a> is reached. Leftover liquid cannot be counted as a fifth dose. {{cite:mounjaro}}{{cite:zepbound}}"
+    },
+    {
+      "question": "Can I take tirzepatide with food?",
+      "answer": "Yes. Both injection labels allow any time of day, with or without food. Keep to your weekly schedule. {{cite:mounjaro}}{{cite:zepbound}}"
     }
   ],
   "sources": [
+    {
+      "id": "mounjaro",
+      "title": "FDA. Mounjaro injection, NDA 215866, supplement 065. §§1–5, 7–8, 12, 14, 16 and Instructions for Use.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s065lbl.pdf",
+      "kind": "regulatory",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "zepbound",
+      "title": "FDA. Zepbound injection, NDA 217806, supplements 048 and 066. §§1–8, 12, 14, 16 and Instructions for Use.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+      "kind": "regulatory",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "products",
+      "title": "Drugs@FDA via openFDA. U.S. drug products with tirzepatide as an active ingredient. Checked December 28, 2026.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:tirzepatide&limit=100",
+      "kind": "regulatory",
+      "published": "2026-12-28",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "fda",
+      "title": "FDA. Concerns about unapproved GLP-1 products for weight loss, including shipping, dosing errors and research products.",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss",
+      "kind": "regulatory",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "copies",
+      "title": "FDA. GLP-1 supply and the rules for compounding copies of approved medicines. Sections 503A and 503B.",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-policies-compounders-national-glp-1-supply-begins-stabilize",
+      "kind": "regulatory",
+      "published": "2026-04-01"
+    },
+    {
+      "id": "coa",
+      "title": "FDA. Q7 good manufacturing practice guidance for active pharmaceutical ingredients. §11.4, certificates of analysis (page 35). Checked December 28, 2026.",
+      "url": "https://www.fda.gov/files/drugs/published/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf#page=35",
+      "kind": "regulatory",
+      "published": "2026-12-28",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "sterility",
+      "title": "21 CFR §211.167(a). Special testing requirements for sterile and pyrogen-free drug products, via Cornell LII. Checked December 28, 2026.",
+      "url": "https://www.law.cornell.edu/cfr/text/21/211.167",
+      "kind": "regulatory",
+      "published": "2026-12-28",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "wada",
+      "title": "World Anti-Doping Agency. 2026 Monitoring Program, item 6. Checked December 28, 2026.",
+      "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026_list_monitoring_program_en_final_clean_september_2025.pdf",
+      "kind": "regulatory",
+      "published": "2026-12-28",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "trial",
+      "title": "ClinicalTrials.gov. SURMOUNT-1, NCT04184622. Treatment groups, eligibility and primary 72-week period.",
+      "url": "https://clinicaltrials.gov/study/NCT04184622",
+      "kind": "clinical-registry",
+      "published": "2025-07-24"
+    },
+    {
+      "id": "surmount1-protocol",
+      "title": "SURMOUNT-1 protocol, NCT04184622. Planned dose increases on page 40, storage in §6.2 and adjustments in §6.6.1.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/22/NCT04184622/Prot_000.pdf#page=40",
+      "kind": "clinical-registry",
+      "published": "2021-10-04"
+    },
+    {
+      "id": "surmount5",
+      "title": "Aronne et al. Tirzepatide as compared with semaglutide for the treatment of obesity. New England Journal of Medicine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40353578/",
+      "kind": "peer-reviewed",
+      "published": "2025-05-11"
+    },
+    {
+      "id": "direct",
+      "title": "ClinicalTrials.gov. SURMOUNT-5, NCT05822830. Weight change at week 72 by randomized treatment.",
+      "url": "https://clinicaltrials.gov/study/NCT05822830?tab=results#outcome-measures",
+      "kind": "clinical-registry",
+      "published": "2025-11-26"
+    },
+    {
+      "id": "glemway",
+      "title": "FDA. Glemway injection, NDA 220573. Active ingredients and indications.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+      "kind": "regulatory",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "oral",
+      "title": "Pharmaceutics. Experimental oral delivery of tirzepatide with sodium caprate in animals.",
+      "url": "https://doi.org/10.3390/pharmaceutics18070826",
+      "kind": "peer-reviewed",
+      "published": "2026-07-05"
+    },
+    {
+      "id": "review",
+      "title": "Annals of Pharmacotherapy. Compounded semaglutide and tirzepatide products, formulations and evidence gaps. PMID 41689811.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41689811/",
+      "kind": "peer-reviewed",
+      "published": "2026-02-14"
+    },
+    {
+      "id": "tablet",
+      "title": "Community self-report on Reddit. Four days on a sublingual tablet.",
+      "url": "https://www.reddit.com/r/GLP1microdosing/comments/1pcdxcr/4_days_on_sublingualoral_tirzepatide/",
+      "kind": "community",
+      "published": "2025-12-02"
+    },
+    {
+      "id": "sublingual",
+      "title": "Community self-report on Reddit. First week using compounded sublingual tirzepatide.",
+      "url": "https://www.reddit.com/user/yellowladybird311/comments/1do8qtx/sublingual_tirzepatide_week_1/",
+      "kind": "community",
+      "published": "2024-06-25"
+    },
+    {
+      "id": "poison",
+      "title": "Poison Control. Emergency help in the United States. Checked December 28, 2026.",
+      "url": "https://www.poison.org/need-immediate-assistance",
+      "kind": "other",
+      "published": "2026-12-28",
+      "date_basis": "accessed"
+    },
     {
       "id": "pmid-42576670",
       "title": "Liver Fat Changes in Patients With Type 2 Diabetes by Presence of Genetic Hepatic Steatosis: A Post Hoc Analysis of SURPASS-3 MRI.",
@@ -1211,12 +1549,16 @@
     }
   ],
   "related": [],
-  "uniqueness_pct": 80.6,
+  "uniqueness_pct": 93.4,
   "review": {
     "author": "",
-    "reviewer": "",
-    "reviewer_credential": "",
-    "reviewed_at": ""
+    "reviewer": "Adam Mirando",
+    "reviewer_credential": "PharmD",
+    "reviewed_at": "2026-12-31",
+    "reviewer_url": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
+    "editorial_review_confirmed_at": "2026-12-31",
+    "review_date_precision": "month",
+    "editorial_review_revision": "2026-12-28.2"
   },
   "changelog": [
     {
@@ -1254,6 +1596,177 @@
     {
       "date": "2026-11-12",
       "change": "Page layout adopted after the BPC-157 trial: written sections with lead-in points render as labelled cards; dose, route and duration sections open with a one-line cited digest and fold their rows; evidence figure beside the glance panel; FAQ as a question list; method notes and older changes open on demand."
+    },
+    {
+      "date": "2026-12-28",
+      "change": "Updated the U.S. dose and missed-dose tables, warnings and device storage using both December labels. Added a SURMOUNT-1 dose chart, trial comparisons and a separate account of sublingual reports."
+    },
+    {
+      "date": "2026-12-28",
+      "change": "Clarified the SURMOUNT trial comparisons and KwikPen assistance instructions. Added constipation to a narrower safety table and updated the links to the FDA manufacturing guidance and compounded product study."
+    },
+    {
+      "date": "2026-12-31",
+      "change": "On December 31 the owner confirmed that Adam Mirando, PharmD, reviewed revision 2026-12-28.2 in December 2026 and authorized publication. The public byline shows the month only."
     }
-  ]
+  ],
+  "guide_revision": "2026-12-28.2",
+  "dose_chart": {
+    "title": "Tirzepatide in SURMOUNT-1",
+    "caption": "The trial planned a weekly injection for adults with obesity or overweight and a related condition, without diabetes. Each group stopped increasing at its assigned dose and continued through week 72.",
+    "alt": "Weekly tirzepatide in SURMOUNT-1 started at 2.5 mg at week 0. Planned doses rose by 2.5 mg every four weeks until 5 mg at week 4, 10 mg at week 12 or 15 mg at week 20. Each group then stayed at its target through week 72."
+  },
+  "guide": [
+    {
+      "id": "quick-answer",
+      "heading": "Quick Answer",
+      "lede": "Tirzepatide is a <strong>once-weekly prescription injection</strong>. Mounjaro treats type 2 diabetes. Zepbound treats adults with obesity or overweight with a related condition. It also treats moderate to severe obstructive sleep apnea in adults with obesity. {{cite:mounjaro}}{{cite:zepbound}} Check <a href=\"#safety\">safety</a>, the <a href=\"#dosage\">dose chart</a>, <a href=\"#troubleshooting\">missed doses</a> or <a href=\"#storage\">storage</a>.",
+      "html": "<dl class=\"quick-facts\"><div><dt>Starting dose</dt> <dd>Both brands start at <b>2.5 mg weekly</b>. The next dose depends on the goal. {{cite:mounjaro}}{{cite:zepbound}}</dd></div><div><dt>Weight loss</dt> <dd>At 72 weeks, adults without diabetes lost an average of <b>15.0% to 20.9%</b> across three doses versus <b>3.1%</b> on placebo. {{cite:zepbound}}</dd></div><div><dt>Most common side effect</dt> <dd>In two weight trials, nausea affected 25% to 29% on Zepbound versus 8% on placebo. {{cite:zepbound}}</dd></div><div><dt>Mixing a vial?</dt> <dd>Both brands come as liquid. <b>Do not add water.</b> <a href=\"#reconstitution\">Check the container</a> before using it. {{cite:mounjaro}}{{cite:zepbound}}</dd></div></dl>",
+      "legacy_anchors": [
+        "glance",
+        "what",
+        "card",
+        "reference-card"
+      ]
+    },
+    {
+      "id": "safety",
+      "heading": "Side Effects & Safety",
+      "lede": "Nausea, vomiting and diarrhea were most common as the dose went up and usually eased over time. Contact your clinician if vomiting or diarrhea persists. Fluid loss can damage the kidneys. {{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<table class=\"numeric-table\"><caption>Digestive side effects by weekly Zepbound dose in two adult weight trials (up to 72 weeks of treatment and 4 weeks of follow-up, Table 1) {{cite:zepbound}}</caption><thead><tr><th scope=\"col\">Side effect</th><th scope=\"col\">5 mg</th><th scope=\"col\">10 mg</th><th scope=\"col\">15 mg</th></tr></thead><tbody><tr><th scope=\"row\">Nausea<br><small>Placebo 8%</small></th><td>25%</td><td>29%</td><td>28%</td></tr><tr><th scope=\"row\">Diarrhea<br><small>Placebo 8%</small></th><td>19%</td><td>21%</td><td>23%</td></tr><tr><th scope=\"row\">Vomiting<br><small>Placebo 2%</small></th><td>8%</td><td>11%</td><td>13%</td></tr><tr><th scope=\"row\">Constipation<br><small>Placebo 5%</small></th><td>17%</td><td>14%</td><td>11%</td></tr></tbody></table><p>Digestive problems led 1.9% of adults taking 5 mg, 3.3% taking 10 mg and 4.3% taking 15 mg to stop treatment, compared with 0.5% on placebo. {{cite:zepbound}}</p><h3>Which symptoms need help now?</h3><ul><li><strong>Trouble breathing or swelling of the tongue or throat.</strong> Stop using the medicine and call 911 for a possible severe allergic reaction. {{cite:mounjaro}}{{cite:zepbound}}</li><li><strong>Severe, persistent abdominal pain</strong> that may reach your back can signal pancreatitis. Stop treatment and seek medical help immediately. {{cite:mounjaro}}{{cite:zepbound}}</li><li><strong>Sudden dimming or loss of vision in one eye</strong> can be painless. Contact a clinician immediately for prompt evaluation by an eye specialist. Both labels describe reports of optic nerve injury (NAION). Whether tirzepatide causes it remains unclear. {{cite:mounjaro}}{{cite:zepbound}}</li></ul><h3 id=\"interactions-stacking\">Interactions &amp; stacking</h3><ul><li><b>Semaglutide or another tirzepatide product?</b> Zepbound’s label advises against combining it with either or with other GLP-1 medicines. {{cite:zepbound}}</li><li><b>Insulin or a sulfonylurea?</b> Ask about low blood sugar and whether your prescriber should adjust that medicine. Give insulin and tirzepatide as separate injections. {{cite:mounjaro}}{{cite:zepbound}}</li><li><b>Birth control pills?</b> Tirzepatide slows stomach emptying and can change absorption of oral drugs. Switch to nonoral contraception or add a barrier method for four weeks after starting and after each dose increase. {{cite:mounjaro}}{{cite:zepbound}}</li><li><b>Upcoming surgery?</b> Tell the anesthesia team about tirzepatide before a procedure. Stomach contents can enter the lungs during anesthesia or deep sedation. {{cite:mounjaro}}{{cite:zepbound}}</li></ul>",
+      "legacy_anchors": [
+        "adverse",
+        "interactions"
+      ]
+    },
+    {
+      "id": "approval",
+      "heading": "Approval & Product Quality",
+      "lede": "As of <time datetime=\"2026-12-28\">December 28, 2026</time>, the U.S. Drugs@FDA records for tirzepatide list Mounjaro and Zepbound prescription injections. FDA approval covers specific products and uses. {{cite:products}}{{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<p>Compounded drugs lack FDA approval. After the shortage resolved, restrictions on making copies generally applied again. A patient-specific clinical difference can matter under section 503A. Outsourcing facilities face separate limits under 503B. Ask why an approved presentation cannot meet your need. {{cite:copies}}{{cite:fda}}</p><h3 id=\"purity-coa\">Purity, gray-market vials and a certificate of analysis (COA)</h3><ol><li>Use a licensed pharmacy. Avoid vials sold for “research only” or without a prescription. {{cite:fda}}</li><li>Match the batch number, lab and test results to the package. Identity, amount and purity answer different questions. A generic purity percentage cannot confirm the strength of your vial. {{cite:coa}}</li><li>Look for separate tests for sterility and bacterial endotoxins. A chemical purity result alone cannot establish either or show the vial is fit to inject. {{cite:sterility}}{{cite:coa}}</li></ol><p><b>Competitive sport.</b> WADA’s 2026 program monitors markers of tirzepatide in and out of competition. Monitoring alone does not prohibit a medicine. Check the current rules with your sport’s anti-doping authority. {{cite:wada}}</p>",
+      "legacy_anchors": [
+        "method-coa",
+        "regulatory"
+      ]
+    },
+    {
+      "id": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "lede": "In SURMOUNT-1, 2,539 adults without diabetes had obesity or overweight with a related condition. All groups received support with diet and physical activity. Average weight loss was greatest in the 15 mg group. {{cite:zepbound}}{{cite:trial}}",
+      "html": "<table class=\"case-table\"><caption>SURMOUNT-1. Adjusted mean weight change from baseline at week 72 with tirzepatide or placebo in adults without diabetes who had obesity or overweight with a related condition (Zepbound Table 2). {{cite:zepbound}}</caption><thead><tr><th scope=\"col\">Weekly group</th><th scope=\"col\">Weight change</th></tr></thead><tbody><tr><th scope=\"row\">Placebo</th><td>−3.1%</td></tr><tr><th scope=\"row\">5 mg</th><td>−15.0%</td></tr><tr><th scope=\"row\">10 mg</th><td>−19.5%</td></tr><tr><th scope=\"row\">15 mg</th><td>−20.9%</td></tr></tbody></table><p>The analysis included estimates for missing measurements. Individual results varied. {{cite:zepbound}}</p><h3>What changed for people with diabetes?</h3><p>In SURPASS-1, 478 adults with type 2 diabetes entered a 40-week trial. Average A1c, a measure of blood sugar over time, fell by 1.8, 1.7 and 1.7 percentage points with 5, 10 and 15 mg of Mounjaro respectively, versus 0.1 with placebo (Table 4). {{cite:mounjaro}}</p><p>In a separate study of adults with type 2 diabetes and cardiovascular disease, 12.1% on Mounjaro and 13.0% on dulaglutide had a cardiovascular death, nonfatal heart attack or nonfatal stroke over a median 210.1 weeks. The trial met its noninferiority goal. It did not establish superiority (Table 10). {{cite:mounjaro}} Learn <a href=\"/blog/type-2-diabetes-treatments\">how clinicians choose type 2 diabetes treatments</a>.</p><h3>How much did sleep apnea improve?</h3><table class=\"case-table\"><caption>Moderate to severe obstructive sleep apnea (OSA) in adults with obesity, week 52 (Zepbound Table 9) {{cite:zepbound}}</caption><thead><tr><th scope=\"col\">Positive airway pressure (PAP) use</th><th scope=\"col\">Average reduction in breathing interruptions per hour of sleep</th></tr></thead><tbody><tr><th scope=\"row\">No PAP</th><td>25.3 with Zepbound versus 5.3 with placebo.</td></tr><tr><th scope=\"row\">Regular PAP users</th><td>29.3 with Zepbound versus 5.5 with placebo. Participants paused PAP for seven days before testing.</td></tr></tbody></table><p>The OSA trials tested maximum tolerated doses of 10 or 15 mg. Continue prescribed PAP until your sleep clinician reassesses it. {{cite:zepbound}}</p><h3 id=\"research-gaps\">What we still don’t know</h3><p>The sleep studies cannot tell you when to stop PAP. Injection trials also cannot predict how much medicine reaches your blood from a tablet dissolved under the tongue. {{cite:zepbound}}{{cite:review}}</p>",
+      "legacy_anchors": [
+        "assessment",
+        "assessment-title",
+        "evidence",
+        "evmix-note",
+        "open"
+      ]
+    },
+    {
+      "id": "calculator",
+      "heading": "Reconstitution Calculator",
+      "lede": "<strong>Neither Mounjaro nor Zepbound needs reconstitution.</strong> The calculator converts measurements. It cannot choose a dose or establish that a vial is safe. {{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<p>A syringe mark measures volume. Ask the pharmacist to verify the concentration, prescribed amount and syringe scale before relying on a conversion. {{cite:fda}} <a href=\"#reconstitution\">Check the package first</a>. For mass or volume alone, use the <a href=\"/tools/unit-converter\">unit converter</a>.</p>",
+      "legacy_anchors": [
+        "method-equipment"
+      ]
+    },
+    {
+      "id": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "lede": "Both U.S. brands start at <strong>2.5 mg under the skin once weekly</strong>. See the <a href=\"#label-doses\">approved doses by treatment goal</a>. The graph shows the planned schedule in one weight trial. {{cite:mounjaro}}{{cite:zepbound}}{{cite:trial}}",
+      "html": "<p>In SURMOUNT-1, week 0 was the first dose. The study planned increases of 2.5 mg every four weeks up to the assigned dose. The protocol allowed adjustments for digestive symptoms. {{cite:trial}}{{cite:surmount1-protocol}}</p><h3 id=\"label-doses\">Approved label doses by treatment goal</h3><table class=\"case-table\"><caption>U.S. prescribing information, section 2.1 of each label</caption><thead><tr><th scope=\"col\">Product and purpose</th><th scope=\"col\">What happens after the starting dose?</th></tr></thead><tbody><tr><th scope=\"row\">Mounjaro for blood sugar control</th><td>Increase by 2.5 mg only if more glucose control is needed, after at least four weeks on the current dose. Weekly maximums are 15 mg for adults and 10 mg for ages 10–17. {{cite:mounjaro}}</td></tr><tr><th scope=\"row\">Zepbound for weight management</th><td>The label recommends 5 mg after at least four weeks at 2.5 mg. Further 2.5 mg increases depend on response and side effects, with at least four weeks at each dose. Maximum 15 mg weekly. {{cite:zepbound}}</td></tr><tr><th scope=\"row\">Zepbound for OSA</th><td>Increase by 2.5 mg as appropriate after at least four weeks per dose. Recommended weekly doses are <strong>10, 12.5 or 15 mg</strong>, depending on response and tolerability. {{cite:zepbound}}</td></tr></tbody></table><p>Confirm changes with the prescriber. <a href=\"#troubleshooting\">Missed a dose or two?</a> The restart rules differ by product. {{cite:mounjaro}}{{cite:zepbound}}</p><h3>What about oral, nasal or topical tirzepatide?</h3><p>We found no verified human dose for the products below, a nasal spray, a patch, a skin cream or an unidentified powder vial. The experimental swallowed tablet study tested animals. {{cite:products}}{{cite:oral}}{{cite:review}}{{cite:fda}}</p><aside class=\"next-step\" aria-labelledby=\"community-reported-dosage\"><h3 id=\"community-reported-dosage\">Community-reported doses</h3><p><strong>These unverified accounts cannot establish a safe or effective dose.</strong> Neither author verified product content or absorption. Other medicines were unspecified.</p><table class=\"case-table\"><caption>Individual accounts of sublingual use</caption><thead><tr><th scope=\"col\">Original report</th><th scope=\"col\">What the author described</th></tr></thead><tbody><tr><th scope=\"row\">Community self-report · <time datetime=\"2025-12-02\">December 2, 2025</time></th><td>On day four, the writer reported taking one 1.25 mg tablet daily under the tongue while practicing intermittent fasting. They had ordered injections for later. {{cite:tablet}}</td></tr><tr><th scope=\"row\">Community self-report · <time datetime=\"2024-06-25\">June 25, 2024</time></th><td>At week one, the writer described a compounded sublingual 3 mg dose for the first 30 days, taken in the morning. Frequency was unclear. Activity also increased. {{cite:sublingual}}</td></tr></tbody></table></aside>",
+      "legacy_anchors": [
+        "doses",
+        "protocol",
+        "escalation"
+      ]
+    },
+    {
+      "id": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "lede": "<strong>How much water goes into a tirzepatide vial?</strong> None for U.S. Mounjaro or Zepbound. Both contain ready-to-use liquid. Check how many doses the package contains before comparing the numbers. {{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<table class=\"case-table\"><caption>Finding the same 2.5 mg strength on different packages</caption><thead><tr><th scope=\"col\">U.S. product format</th><th scope=\"col\">What the label means</th></tr></thead><tbody><tr><th scope=\"row\">Single-dose pen or vial</th><td>2.5 mg/0.5 mL means one dose. Discard after use. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">Multi-dose vial or KwikPen</th><td>10 mg/2.4 mL is the total contents for four doses of 2.5 mg/0.6 mL each. Do not use leftover medicine as a fifth dose or draw it out of a pen. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">Powder or unfamiliar liquid</th><td>Do not guess a mixing volume. Set it aside and contact the dispensing pharmacy to confirm the product, concentration and directions. Avoid research vials. {{cite:fda}}</td></tr></tbody></table><p>Follow the device instructions. Rotate <a href=\"/blog/subcutaneous-injection-sites\">injection sites</a> on the abdomen or thigh. Another person can inject the back of your upper arm. Never share a pen. {{cite:mounjaro}}{{cite:zepbound}}</p><p><strong>Who needs help using a KwikPen?</strong> Both labels advise against self-injection with a KwikPen for people with visual impairment. Mounjaro also advises against it for children and teens. Ask the care team to train a caregiver (Mounjaro §2.2, Zepbound §2.3). {{cite:mounjaro}}{{cite:zepbound}}</p><p>For a calculation with fictional values, see the example below. <a href=\"#calculator\">Return to the calculator</a>.</p>",
+      "legacy_anchors": [
+        "routes",
+        "method-recon"
+      ]
+    },
+    {
+      "id": "storage",
+      "heading": "Storage & Handling",
+      "lede": "<strong>Single-dose containers have a 21-day room-temperature limit.</strong> The four-dose versions have a different clock. Keep both brands in the original carton away from heat and light. Never freeze them or use them after freezing. {{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<table class=\"case-table\"><caption>Mounjaro and Zepbound storage in the U.S. (section 16.2)</caption><thead><tr><th scope=\"col\">Container and state</th><th scope=\"col\">Temperature and discard date</th></tr></thead><tbody><tr><th scope=\"row\">Single-dose pen or vial, unused</th><td>Refrigerate at 2–8°C (36–46°F) until the printed expiry. Outside the refrigerator, keep at or below 30°C (86°F) and discard after 21 total days at room temperature. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">Multi-dose vial or KwikPen, unopened</th><td>Refrigerate at 2–8°C (36–46°F) until the printed expiry. At room temperature up to 30°C (86°F), discard after 30 days. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">Multi-dose vial or KwikPen, opened</th><td>Keep at 2–8°C (36–46°F) or room temperature up to 30°C (86°F). Discard at the earliest of 30 total days at room temperature, 30 days after first use or four weekly doses. Respect the printed expiry. {{cite:mounjaro}}{{cite:zepbound}}</td></tr></tbody></table><p>Write down the date you first took the box out of the refrigerator and the first-use date. If a refrigerated compounded injection arrived warm or without enough cooling, FDA advises against using it. Contact the pharmacy. {{cite:mounjaro}}{{cite:zepbound}}{{cite:fda}}</p><h3>Other formats and study supplies</h3><table class=\"case-table\"><caption>Does the injection shelf life apply?</caption><thead><tr><th scope=\"col\">Format</th><th scope=\"col\">Which instructions to check</th></tr></thead><tbody><tr><th scope=\"row\">Trial supplies</th><td>Use the study label and contact the site about temperature changes. The SURMOUNT-1 protocol gives no universal home shelf life. {{cite:surmount1-protocol}}</td></tr><tr><th scope=\"row\">Powder or mixed vial</th><td>No verified temperature or after-mixing expiry for an unspecified vial. Check the exact pharmacy preparation. Do not inject a research product. {{cite:products}}{{cite:fda}}</td></tr><tr><th scope=\"row\">Oral or sublingual</th><td>No verified home storage range or shelf life for these tablets. The experimental animal formulation cannot establish limits for compounded products. Ask the dispensing pharmacist. {{cite:oral}}{{cite:review}}{{cite:products}}</td></tr><tr><th scope=\"row\">Nasal spray, patch or cream</th><td>No U.S. tirzepatide label or verified shelf life found for these routes. Ask the pharmacist for documentation for the exact product before use. {{cite:products}}{{cite:fda}}</td></tr></tbody></table>",
+      "legacy_anchors": []
+    },
+    {
+      "id": "eligibility",
+      "heading": "Indications & Who Should Avoid It",
+      "lede": "Mounjaro helps control blood sugar in people aged 10 and older with type 2 diabetes. It also reduces major cardiovascular risk in adults with type 2 diabetes at high risk of these events. {{cite:mounjaro}}",
+      "html": "<p>Zepbound supports long-term weight management in adults with obesity or overweight and a weight-related condition. It also treats moderate to severe OSA in adults with obesity. Both brands accompany diet and physical activity. {{cite:mounjaro}}{{cite:zepbound}}</p><h3>Who should avoid tirzepatide?</h3><ul><li><strong>Do not use</strong> if you or a family member had medullary thyroid cancer, if you have multiple endocrine neoplasia type 2 (MEN2), or if you had a serious allergic reaction to tirzepatide or the product’s ingredients. The thyroid tumor warning comes from rats. Human risk is unknown. {{cite:mounjaro}}{{cite:zepbound}}</li><li>Both labels advise against use in severe gastroparesis, a condition in which the stomach empties very slowly. {{cite:mounjaro}}{{cite:zepbound}}</li><li>If you become pregnant, stop Zepbound. For Mounjaro, discuss the pregnancy and diabetes treatment with your prescriber promptly. {{cite:mounjaro}}{{cite:zepbound}}</li></ul><p><b>Who entered SURMOUNT-1?</b> Adults had a body mass index of at least 30, or at least 27 with a weight-related condition. The trial excluded diabetes and prior pancreatitis. These study criteria differ from the prescribing restrictions above. {{cite:trial}}{{cite:surmount1-protocol}}</p>",
+      "legacy_anchors": [
+        "exclusion"
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "What It Is & How It Works",
+      "lede": "Tirzepatide is a peptide medicine. It activates the receptors for two gut hormones, GIP and GLP-1. These hormones help regulate blood sugar and appetite. {{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<p>As a dual <a href=\"/glossary#agonist\">receptor agonist</a>, tirzepatide helps the pancreas release insulin when blood sugar is high. It also reduces food intake and slows stomach emptying. It is a peptide, distinct from anabolic steroids. {{cite:mounjaro}}{{cite:zepbound}}</p>",
+      "legacy_anchors": []
+    },
+    {
+      "id": "timeline",
+      "heading": "Timeline & Monitoring",
+      "lede": "The first dose check can come after four weeks. The weight studies assessed longer periods. A study endpoint cannot tell you when to stop treatment. {{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<h3>What happened after people stopped?</h3><p>After 36 weeks on tirzepatide, 670 adults entered a randomized withdrawal study. From week 36 to week 88, those continuing Zepbound lost another 5.5% on average. Those switched to placebo gained 14.0%. Both changes use week 36 weight as the starting point (Table 6). {{cite:zepbound}}</p><h3>What to review with your clinician</h3><ul><li>Track weight, digestive symptoms and fluid intake. Persistent vomiting or diarrhea can warrant kidney function checks. {{cite:mounjaro}}{{cite:zepbound}}</li><li>For diabetes, review blood glucose readings and A1c. Discuss any lows before increasing a dose, especially with insulin. {{cite:mounjaro}}</li></ul><p>Browse <a href=\"/cycles\">study durations across compounds</a>.</p>",
+      "legacy_anchors": [
+        "durations",
+        "biomarkers",
+        "timelines"
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Troubleshooting",
+      "lede": "For <strong>one missed injection</strong>, count from the scheduled time. Both brands use a four-day window. Zepbound gives additional instructions after a longer gap. {{cite:mounjaro}}{{cite:zepbound}}",
+      "html": "<table class=\"case-table\"><caption>Missed doses and changes of day</caption><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">What to do</th></tr></thead><tbody><tr><th scope=\"row\">Up to 96 hours late</th><td>Take the missed dose as soon as possible. Resume the usual weekly schedule. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">More than 96 hours late</th><td>Skip that dose and take the next one on the scheduled day. Do not double up. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">Changing the weekly day</th><td>Leave at least three days (72 hours) between injections. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">Missed two or more in a row</th><td>Contact your prescriber before restarting. Zepbound section 2.2 allows consideration of a lower restart dose to reduce digestive side effects. Ask separately about a Mounjaro interruption. {{cite:mounjaro}}{{cite:zepbound}}</td></tr></tbody></table><p><b>Possible extra dose?</b> In the U.S., call Poison Control at 1-800-222-1222 now. Call 911 if someone collapses, has trouble breathing or cannot be awakened. {{cite:poison}}{{cite:mounjaro}}{{cite:zepbound}}</p>",
+      "legacy_anchors": []
+    },
+    {
+      "id": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "lede": "In a direct 72-week study, adults with obesity and no diabetes lost more weight on average with tirzepatide than with semaglutide. The result applies to the injections and doses studied. {{cite:surmount5}}{{cite:direct}}",
+      "html": "<h3>Tirzepatide vs. semaglutide</h3><table class=\"comparison-table\"><caption>SURMOUNT-5 randomized 751 adults with obesity and no diabetes. The same primary analysis compared adjusted mean percentage weight change from baseline at week 72 for tirzepatide and semaglutide. {{cite:surmount5}}{{cite:direct}}</caption><thead><tr><th scope=\"col\">Weekly injection</th><th scope=\"col\">Highest tolerated dose</th><th scope=\"col\">Weight change</th></tr></thead><tbody><tr><th scope=\"row\">Tirzepatide</th><td>10 or 15 mg</td><td>−20.2%</td></tr><tr><th scope=\"row\"><a href=\"/compounds/semaglutide\">Semaglutide</a></th><td>1.7 or 2.4 mg</td><td>−13.7%</td></tr></tbody></table><p>The trial was open-label, so participants knew which drug they took. The study cannot tell you how to switch doses. See the <a href=\"/compare/semaglutide-vs-tirzepatide\">full semaglutide versus tirzepatide comparison</a>. {{cite:surmount5}}</p><h3>How do the other options differ?</h3><table class=\"case-table\"><caption>Ingredients and U.S. status</caption><thead><tr><th scope=\"col\">Product</th><th scope=\"col\">Key difference</th></tr></thead><tbody><tr><th scope=\"row\">Mounjaro and Zepbound</th><td>Both contain tirzepatide. Their approved uses differ. Taking them together duplicates the active ingredient. {{cite:mounjaro}}{{cite:zepbound}}</td></tr><tr><th scope=\"row\">Glemway (CagriSema)</th><td>The FDA-approved combination contains semaglutide and <a href=\"/compounds/cagrilintide\">cagrilintide</a>. Standalone cagrilintide is a separate question. {{cite:glemway}}</td></tr><tr><th scope=\"row\"><a href=\"/compare/retatrutide-vs-tirzepatide\">Retatrutide versus tirzepatide</a></th><td>FDA identifies <a href=\"/compounds/retatrutide\">retatrutide</a> as an unapproved ingredient. Tirzepatide has prescription products for specific indications. {{cite:products}}{{cite:fda}}</td></tr></tbody></table><p><b>Comparing monthly cost?</b> Ask your insurer about coverage for your diagnosis and request pharmacy quotes for the same four weeks, strength and device. Include any supplies the package leaves out. {{cite:mounjaro}}{{cite:zepbound}}</p>",
+      "legacy_anchors": [
+        "compare",
+        "related"
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "lede": "",
+      "html": "",
+      "legacy_anchors": []
+    },
+    {
+      "id": "sources",
+      "heading": "Sources & Updates",
+      "lede": "U.S. prescribing information, study records and community post dates checked <time datetime=\"2026-12-28\">December 28, 2026</time>. The numbered links lead to the evidence for each answer.",
+      "html": "<p>See <a href=\"/about\">how Dashnaiv evaluates sources</a>.</p>",
+      "legacy_anchors": []
+    }
+  ],
+  "guide_version": 2,
+  "evidence_assessment": {
+    "availability": "U.S. prescribing information and randomized trials",
+    "strength": "Product and indication specific",
+    "efficacy_label": "Weight loss versus placebo",
+    "efficacy_summary": "In SURMOUNT-1, adults without diabetes lost an average of 15.0% to 20.9% of their starting weight across three tirzepatide groups versus 3.1% with placebo at 72 weeks. All groups had lifestyle support.",
+    "limitations": [
+      "How much tirzepatide reaches the bloodstream from each sublingual formulation?",
+      "Does tirzepatide cause the optic nerve injury described in postmarketing reports?"
+    ]
+  }
 }
