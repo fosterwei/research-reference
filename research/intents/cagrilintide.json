@@ -10,7 +10,7 @@
   ],
   "scope": "Informational intent only.",
   "thin_serp": false,
-  "h1": "Cagrilintide: CagriSema trial results, the doses and titration used, side effects and where approval stands",
+  "h1": "Cagrilintide Dosage, Reconstitution & Safety",
   "queries": [
     {
       "query": "cagrilintide",
@@ -22,8 +22,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What cagrilintide is and how it acts"
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrisema",
@@ -34,10 +35,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "combination",
-      "heading": "CagriSema: cagrilintide with semaglutide",
-      "target": "/stacks/cagrisema"
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide dosage",
@@ -48,10 +49,11 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "answer",
+      "policy": "evidence-with-boundary",
       "section": "protocol",
-      "heading": "Cagrilintide dosing guide: dose and schedule",
-      "boundary": "These are the doses the manufacturer tested in trials of its own product. They are not a recommendation, and nothing sold as a research chemical has been shown to contain the drug."
+      "heading": "Dosage Chart & Schedule",
+      "boundary": "Glemway’s label covers the two-drug pen. The standalone trial schedules apply only to the study products.",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide peptide",
@@ -63,8 +65,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What cagrilintide is and how it acts"
+      "section": "mechanism",
+      "heading": "What It Is & How It Works",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide reddit",
@@ -75,9 +78,11 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "reported_use",
-      "heading": "What people report outside the trials"
+      "policy": "evidence-with-boundary",
+      "section": "protocol",
+      "heading": "Dosage Chart & Schedule",
+      "source": "U.S. search research, 2026-09-24",
+      "boundary": "Glemway’s label covers the two-drug pen. The standalone trial schedules apply only to the study products."
     },
     {
       "query": "cagrilintide vs retatrutide",
@@ -89,8 +94,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "comparison-table",
-      "heading": "Cagrilintide vs semaglutide, tirzepatide, retatrutide and survodutide"
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide side effects",
@@ -102,8 +108,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects did the trials report?"
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide semaglutide",
@@ -114,10 +121,10 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
       },
       "intent": "informational",
-      "policy": "redirect",
-      "section": "combination",
-      "heading": "CagriSema: cagrilintide with semaglutide",
-      "target": "/stacks/cagrisema"
+      "policy": "evidence-only",
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "amylin analog",
@@ -130,20 +137,8 @@
       "intent": "informational",
       "policy": "evidence-only",
       "section": "mechanism",
-      "heading": "How cagrilintide works"
-    },
-    {
-      "query": "cagrilintide weight loss",
-      "volume": {
-        "clickstream": 50,
-        "google_ads": 140,
-        "kd": 6,
-        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
-      },
-      "intent": "informational",
-      "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the trials find?"
+      "heading": "What It Is & How It Works",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide vs semaglutide",
@@ -155,9 +150,24 @@
       },
       "intent": "informational",
       "policy": "redirect",
-      "section": "compare",
-      "heading": "Other compounds in its class",
-      "target": "/compare/cagrilintide-vs-semaglutide"
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "target": "/compare/cagrilintide-vs-semaglutide",
+      "source": "U.S. search research, 2026-09-24"
+    },
+    {
+      "query": "cagrilintide weight loss",
+      "volume": {
+        "clickstream": 50,
+        "google_ads": 140,
+        "kd": 6,
+        "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-24"
+      },
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide fda approval",
@@ -169,8 +179,9 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Is cagrilintide approved?"
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "source": "U.S. search research, 2026-09-24"
     },
     {
       "query": "cagrilintide results",
@@ -182,52 +193,161 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "evidence_table",
-      "heading": "What did the trials find?"
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "source": "U.S. search research, 2026-09-24"
+    },
+    {
+      "query": "Glemway cagrilintide FDA approved",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "approval",
+      "heading": "Approval & Product Quality"
+    },
+    {
+      "query": "Glemway dosage schedule",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "protocol",
+      "heading": "Dosage Chart & Schedule",
+      "boundary": "Each Glemway dose contains two ingredients. Standalone cagrilintide has no U.S. dosing label."
+    },
+    {
+      "query": "Glemway storage out of fridge",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "storage",
+      "heading": "Storage & Handling"
+    },
+    {
+      "query": "Glemway missed dose",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "troubleshooting",
+      "heading": "Troubleshooting",
+      "boundary": "The missed-dose rule applies only to Glemway. Study participants need instructions from the trial team."
+    },
+    {
+      "query": "cagrilintide reconstitution calculator",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "calculator",
+      "heading": "Reconstitution Calculator",
+      "boundary": "The calculator does general arithmetic. Glemway comes in a preset pen."
+    },
+    {
+      "query": "how to mix cagrilintide powder",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "boundary": "The pen needs no mixing. Its instructions do not apply to research powder or other routes."
+    },
+    {
+      "query": "oral nasal or topical cagrilintide",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "boundary": "The pen needs no mixing. Its instructions do not apply to research powder or other routes."
+    },
+    {
+      "query": "who should avoid Glemway",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-only",
+      "section": "eligibility",
+      "heading": "Indications & Who Should Avoid It"
+    },
+    {
+      "query": "cagrilintide cycle length",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement."
+      },
+      "source": "Product questions from FDA label and benchmark review, 2026-12-25. No new volume measurement.",
+      "intent": "informational",
+      "policy": "evidence-with-boundary",
+      "section": "durations",
+      "heading": "Timeline & Monitoring",
+      "boundary": "Study endpoints tell us when measurements were taken. They do not define a personal treatment cycle."
     }
   ],
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
-    "timeline",
-    "escalation",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
+    "dosage",
     "reconstitution",
-    "method",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "storage",
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
+  "suppress": [],
   "competitors": [
     {
       "url": "https://www.peptidedosingprotocols.com/protocol/cagrilintide",
@@ -252,6 +372,47 @@
       "source": "SERP top result, not fetched"
     }
   ],
-  "information_gain": "The only page that lays out the REDEFINE trials from fifteen indexed randomized trials in one table with doses, durations and outcomes, states plainly that the trial doses and the circulating doses are the same numbers while the product differs, and lists what the trials monitored rather than inventing a monitoring schedule.",
-  "serp_format_rewarded": "Long-form explainer; Wikipedia, PubMed and clinicaltrials.gov rank alongside clinics; news-driven"
+  "information_gain": "A product-by-product lookup separates the FDA-approved Glemway pen from the five standalone phase 2 groups. It traces both maintenance choices and the pen’s out-of-refrigeration limit to the U.S. label. The direct weight-loss comparison holds the trial, time point and analysis constant.",
+  "serp_format_rewarded": "Long-form explainer; Wikipedia, PubMed and clinicaltrials.gov rank alongside clinics; news-driven",
+  "updated": "2026-12-25",
+  "research_notes": {
+    "checked": "2026-12-25",
+    "live": "https://www.dashnaiv.com/compounds/cagrilintide",
+    "benchmark": "https://www.peptidedosingprotocols.com/protocol/cagrilintide",
+    "gap": "The prior Dashnaiv guide describes the combination as awaiting an FDA decision. The benchmark standalone schedule resembles the escalation steps in the new two-ingredient label. Identify the exact product in each title and caption. Keep the trial schedule, outcomes and fictional conversion example separate.",
+    "us_status": "Drugs@FDA active ingredient search in the December 22 data returned only Glemway, NDA 220573, approved December 17. The U.S. label applies to the single-dose pen. The application and standalone trial records do not establish an approval for cagrilintide by itself.",
+    "dosage": "Glemway prescribing information §2.1, Table 1 gives the planned weekly escalation schedule and two maintenance options. For standalone cagrilintide the EU results record 2018-001945-14 gives separate planned study paths from week 0 with transitions at weeks 2, 4 and 6 through week 26. Keep the step graph, HTML lookup and linked image on those five trial paths only. REDEFINE 1 reports target and achieved dosing separately.",
+    "storage": "Use FDA approval letter p. 2 for the 36-month dating period from manufacture at 2–8°C. Use the printed expiry. Keep the separate 7-day discard rule for capped pens out of the refrigerator. Check U.S. PI §16 and instructions for use for Glemway before use, with cap on outside refrigeration, and after injection. Keep the REDEFINE 1 prefilled study pen, research powder and mixtures, oral, nasal and topical formats separate. Drugs@FDA, EU registry 2020-005435-75, FDA and EMA stability guidance do not establish usable shelf lives for other products.",
+    "sources": [
+      "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cagrilintide",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+      "https://www.clinicaltrialsregister.eu/ctr-search/trial/2018-001945-14/results",
+      "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005435-75/ES",
+      "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220573Orig1s000ltr.pdf#page=2",
+      "https://sciencehub.novonordisk.com/content/dam/sciencehub/global/en/congresses-and-scientific-publications/congresses/ow2026/garvey/images/garvey-ow26-cagri-cv-risk-1790x1010-poster-final.pdf#page=1",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf#page=20",
+      "https://pubmed.ncbi.nlm.nih.gov/42456707/"
+    ],
+    "community": {
+      "checked": "2026-12-25",
+      "scope": "Searched r/cagrilintide and r/CagriSema for oral, nasal, topical and research vial regimens. No dated, route-specific report with an identifiable amount and timing qualified. Do not infer a dose from total vial mass or draw volume.",
+      "original_posts": [
+        {
+          "url": "https://www.reddit.com/r/cagrilintide/comments/1fut7t3/isr/",
+          "outcome": "Vial strength only. Amount per dose unclear."
+        },
+        {
+          "url": "https://www.reddit.com/r/CagriSema/comments/1lahm3v/help/",
+          "outcome": "Mixed product and volume. No attributable amount of cagrilintide."
+        },
+        {
+          "url": "https://www.reddit.com/r/cagrilintide/comments/1ftod11/this_is_the_one_for_me_cagrisema_is_my_mix/",
+          "outcome": "Home combination. Could not verify route and date for a specific cagrilintide regimen."
+        }
+      ]
+    },
+    "safety": "For the cagrilintide-only group (302) and placebo (705), use Garvey et al. ObesityWeek 2026 Table 2 for individual digestive symptoms and NEJM Table 3 for other events and their reporting periods. Label Table 2 covers the Glemway combination separately. FDA IFU p. 31 addresses incomplete injections. Medication Guide pp. 38–39 covers dehydration, kidney risks and anesthesia."
+  }
 }

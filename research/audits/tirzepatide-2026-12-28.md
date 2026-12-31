@@ -188,3 +188,9 @@ Built from `dist/compounds/tirzepatide/index.html`; live URL `https://research-r
 ### Release handoff
 
 The independent auditor cleared [2026-12-28.2](https://research-reference-b7dqqaegs-samyings-8318.vercel.app/compounds/tirzepatide) · [commit 5876684](https://github.com/fosterwei/research-reference/commit/587668456dc02abd9f1e149e5a913ef068ec48dd) for editorial review. All reported issues were resolved. The human review is still pending. No editor, review date or separate clinical approval is recorded. The page has not been merged or released. Confirm the reviewer’s name, credentials, LinkedIn profile and date for this revision and obtain release authorization. Recheck the US labels and current sport rules, reconcile the refresh plan and regenerate the sitemap dates against current main. Verify the public byline and Article.editor, any newly eligible companion page, canonical, metadata, calculator and SVG before and after release.
+
+## December 31, 2026 · Editorial confirmation and release
+
+On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Tirzepatide revision 2026-12-28.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. Clinical and protocol sign-off remain separate.
+
+The audit above records the preview before sign-off. The approved content is preserved at [the reviewed commit](https://github.com/fosterwei/research-reference/commit/747d0602d49c2c76818ce8d85f3dd19ae06ae973). The approval covers this guide only. The [pull request](https://github.com/fosterwei/research-reference/pull/178) tracks merge and deployment separately.

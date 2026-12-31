@@ -136,6 +136,40 @@ The author and independent auditor completed the [corrected draft](https://githu
 
 **Next product check.** PT-141 and Sermorelin were released on December 25. Resume the remaining semaglutide, tesamorelin and tirzepatide checks.
 
+## December 25 · Cagrilintide regulatory correction
+
+**Awaiting the editor** · Revision 2026-12-25.2 · [Draft PR #175](https://github.com/fosterwei/research-reference/pull/175) · [Final guide](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/compounds/cagrilintide) · [Calculator](https://research-reference-kl2k5qixx-samyings-8318.vercel.app/calculators/cagrilintide) · [Local preview](http://127.0.0.1:4335/compounds/cagrilintide/) · [Audit and checks](../audits/cagrilintide-2026-12-25.md)
+
+The December 17 [Glemway approval](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026) applies to the combination pen. The December 22 [Drugs@FDA file](https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cagrilintide) showed no separate cagrilintide product. Research, drafting, independent audit, corrections and verification are complete at [825ac17](https://github.com/fosterwei/research-reference/commit/825ac178f58f61538f82f74fa43871fa5cd9829d). This is one correction to an existing page. Preserve the original December 2 batch and queue.
+
+Adam Mirando’s December 2 confirmation remains limited to 2026-12-02.1. Fresh editorial confirmation, separate clinical review, release authorization, merge and production verification are pending. Resume #175 for sign-off. Do not start another copy while it waits. The older CagriSema stack and approval timeline need their own updates.
+
+**Next routine checks** are Semaglutide, Tesamorelin and Tirzepatide in that order. Resume unfinished work or a confirmed release first and recheck U.S. status before drafting.
+
+**December 31 release handoff for Cagrilintide.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Cagrilintide revision 2026-12-25.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. The December 2 review applies to revision 2026-12-02.1 only. Clinical and protocol sign-off remain separate. See [PR #175](https://github.com/fosterwei/research-reference/pull/175) for merge and deployment status.
+
+## December 26 · Semaglutide editorial handoff
+
+[Draft PR #176](https://github.com/fosterwei/research-reference/pull/176) · [2026-12-26.2](https://research-reference-m9oe9wiyw-samyings-8318.vercel.app/compounds/semaglutide) · [commit 5aa7a7c](https://github.com/fosterwei/research-reference/commit/5aa7a7cefd15bd4144b5a015a46ed30b6bae9c60) · [Audit](../audits/semaglutide-2026-12-26.md)
+
+Research, drafting, independent audit, corrections and the rebuilt preview are complete. The exact product checks covered Wegovy and Ozempic injections and tablets, Glemway and the limits of the compounded-vial evidence. The corrected guide separates STEP 1 treatment weeks from elapsed weeks and includes two original community reports. All 26 mapped questions have a destination. The reviewer and date are unconfirmed. Release authorization, merge and live verification are pending. The draft is excluded from indexing.
+
+The [Cagrilintide correction](https://github.com/fosterwei/research-reference/pull/175) remains with the editor. Resume confirmed sign-offs first. Otherwise recheck the U.S. products for Tesamorelin, then Tirzepatide. Keep both audited revisions parked until their own reviews are confirmed.
+
+**December 31 release handoff for Semaglutide.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Semaglutide revision 2026-12-26.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. Clinical and protocol sign-off remain separate. See [PR #176](https://github.com/fosterwei/research-reference/pull/176) for merge and deployment status.
+
+## December 27 · Tesamorelin editorial handoff
+
+[Draft PR #177](https://github.com/fosterwei/research-reference/pull/177) · [2026-12-27.3](https://research-reference-qxc5a1wot-samyings-8318.vercel.app/compounds/tesamorelin) · [commit 675723e](https://github.com/fosterwei/research-reference/commit/675723e6f30edf475eb34a847e78376f959bdbd1) · [Calculator](https://research-reference-qxc5a1wot-samyings-8318.vercel.app/calculators/tesamorelin) · [Audit](../audits/tesamorelin-2026-12-27.md)
+
+Research, drafting, independent audit, corrections and recheck are complete. The revised page separates Egrifta WR and SV, historical trials and two community accounts. Both calculator routes keep kit instructions separate from fictional inputs. The study duration hub uses the cited evidence for each course. All 27 mapped questions have a destination.
+
+**Editorial review pending.** The September credit applies to the earlier edition. Release authorization, merge and live verification remain pending. Production and the original demand queue are unchanged.
+
+**Next in the queue.** Resume any confirmed sign-off first. The [Cagrilintide regulatory correction](https://github.com/fosterwei/research-reference/pull/175) and [Semaglutide](https://github.com/fosterwei/research-reference/pull/176) are awaiting their own reviews. Do not duplicate either revision. Otherwise recheck U.S. products for Tirzepatide next.
+
+**December 31 release handoff for Tesamorelin.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Tesamorelin revision 2026-12-27.3 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. The earlier September 29 credit applies only to that edition. Clinical and protocol sign-off remain separate. See [PR #177](https://github.com/fosterwei/research-reference/pull/177) for merge and deployment status.
+
 ## December 28, 2026 · Tirzepatide
 
 [Draft PR #178](https://github.com/fosterwei/research-reference/pull/178) · [Corrected guide](https://research-reference-b7dqqaegs-samyings-8318.vercel.app/compounds/tirzepatide) · [Study chart](https://research-reference-b7dqqaegs-samyings-8318.vercel.app/compounds/tirzepatide/dosage-chart.svg) · [Audit and release checks](../audits/tirzepatide-2026-12-28.md)
@@ -145,3 +179,5 @@ The remaining approved-product refresh is ready for the editor. [Drugs@FDA](http
 The independent audit covered the initial draft [2026-12-28.1](https://research-reference-nmapsjtdb-samyings-8318.vercel.app/compounds/tirzepatide) · [commit 72b35c2](https://github.com/fosterwei/research-reference/commit/72b35c224f0d19d11e25652d5f12716c20faaffc) and the writer’s corrections [2026-12-28.2](https://research-reference-b7dqqaegs-samyings-8318.vercel.app/compounds/tirzepatide) · [commit 5876684](https://github.com/fosterwei/research-reference/commit/587668456dc02abd9f1e149e5a913ef068ec48dd). The audit records source checks, browser tests and the exact page and SVG digests. All 30 questions have a destination. Editorial confirmation, separate clinical sign-off, release authorization, merge and live verification remain pending. The draft remains outside the sitemap.
 
 **Queue status.** [Cagrilintide #175](https://github.com/fosterwei/research-reference/pull/175), [Semaglutide #176](https://github.com/fosterwei/research-reference/pull/176), [Tesamorelin #177](https://github.com/fosterwei/research-reference/pull/177) and [Tirzepatide #178](https://github.com/fosterwei/research-reference/pull/178) each have an audited draft. Resume confirmed sign-offs first. Check the other PRs and latest main before selecting further work. Preserve each handoff when consolidating the plan. No routine first-pass page remains in this queue.
+
+**December 31 release handoff for Tirzepatide.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Tirzepatide revision 2026-12-28.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. Clinical and protocol sign-off remain separate. See [PR #178](https://github.com/fosterwei/research-reference/pull/178) for merge and deployment status.

@@ -22,7 +22,7 @@ const read = (slug) => {
   return m[1];
 };
 
-function mount(script, values, emptyStart = false) {
+function mount(script, values, emptyStart = false, egrifta = false) {
   const fields = {
     'r-reset': {},
     'r-unit-mcg': { checked: true },
@@ -37,7 +37,8 @@ function mount(script, values, emptyStart = false) {
     'gauge-max', 'concentration', 'count', 'small-draw']) {
     els[`r-${id}`] = { textContent: '', style: {} };
   }
-  els['r-out'].hasAttribute = (attribute) => emptyStart && attribute === 'data-empty-start';
+  els['r-out'].hasAttribute = (attribute) => (emptyStart && attribute === 'data-empty-start')
+    || (egrifta && attribute === 'data-egrifta');
   els['r-reset'].form = { reset() {
     for (const [id, value] of Object.entries(values)) els[id].value = String(value);
   } };
@@ -69,12 +70,47 @@ function check(label, got, want) {
   if (got.includes(want)) { pass++; return; }
   fails.push(`${label}\n     expected to contain: ${want}\n     got:                 ${got}`);
 }
+function checkBlankCalculator(slug, html) {
+  const fields = ['r-mass', 'r-vol', 'r-want'];
+  for (const id of fields) {
+    const tag = html.match(new RegExp('<input\\b[^>]*\\bid="' + id + '"[^>]*>'))?.[0];
+    if (!tag || /\bvalue=/.test(tag)) fails.push(slug + ': expected blank initial ' + id);
+    else pass++;
+  }
+  check(slug + ': worked example is explicitly fictional', html, 'Practice with a fictional vial');
+  check(slug + ': calculator resets to the empty state', html, 'data-empty-start');
+  return fields;
+}
+
 function checkAbsent(label, got, unwanted) {
   if (!got.includes(unwanted)) { pass++; return; }
   fails.push(`${label}\n     unexpected: ${unwanted}\n     got:        ${got}`);
 }
 
 const R = 'reconstitution-calculator', C = 'unit-converter', V = 'vial-planner';
+
+// Both Tesamorelin routes should keep kit instructions separate from practice math.
+for (const section of ['compounds', 'calculators']) {
+  const html = fs.readFileSync(path.join(DIST, section, 'tesamorelin', 'index.html'), 'utf8');
+  const script = html.match(/<script type="module">([\s\S]*?)<\/script>/i)?.[1];
+  if (!script) { fails.push(section + '/tesamorelin: missing calculator script'); continue; }
+  const guarded = /<output\b[^>]*\bdata-egrifta\b/.test(html);
+  const els = mount(script, { 'r-mass': '', 'r-vol': '', 'r-want': '', 'r-scale': 100 }, true, guarded);
+  els['r-want'].value = '200';
+  for (const [mass, liquid] of [[11.6, 1.3], [2, 0.5]]) {
+    els['r-mass'].value = String(mass);
+    els['r-vol'].value = String(liquid);
+    els['r-vol'].input();
+    check(section + ': kit redirects to product instructions', resultText(els, 'r-out'), 'For Egrifta');
+    checkAbsent(section + ': kit suppresses syringe readings', resultText(els, 'r-out'), 'units on');
+    els['r-mass'].value = '4';
+    els['r-vol'].value = '1';
+    els['r-vol'].input();
+    check(section + ': fictional values still calculate', resultText(els, 'r-out'), '0.05 mL = 5 units');
+  }
+  els['r-reset'].click();
+  check(section + ': reset clears result', resultText(els, 'r-out'), 'The conversion will appear here.');
+}
 
 // 5 mg in 2 mL is 2500 mcg/mL, so 250 mcg is 0.1 mL.
 check('recon: concentration',
@@ -206,17 +242,20 @@ if (fs.existsSync(CALC_DIR)) {
     if (!m) { fails.push(`calculators/${slug}: no inline module script`); continue; }
     const record = JSON.parse(fs.readFileSync(path.resolve(DIST, '..', 'data', 'compounds', slug + '.json'), 'utf8'));
     const attributed = (record.attributes.study_doses ?? []).some((claim) => claim.calculator_doses?.length);
-    if (record.guide_version === 2 && !attributed) {
-      const fields = ['r-mass', 'r-vol', 'r-want'];
-      for (const id of fields) {
-        const tag = html.match(new RegExp('<input\\b[^>]*\\bid="' + id + '"[^>]*>'))?.[0];
-        if (!tag || /\bvalue=/.test(tag)) fails.push(slug + ': expected blank initial ' + id);
-        else pass++;
-      }
-      check(slug + ': worked example is explicitly fictional', html, 'Practice with a fictional vial');
-      check(slug + ': dedicated tool resets to the empty state', html, 'data-empty-start');
+    if (record.calculator_context || (record.guide_version === 2 && !attributed)) {
+      const fields = checkBlankCalculator(slug, html);
       checkAbsent(slug + ': reset cannot reintroduce example values', html, 'Reset example');
       checkAbsent(slug + ': no drug-specific preparation schema', html, '"HowTo"');
+        if (slug === 'tesamorelin') {
+          const limits = html.split('id="nochart"')[1]?.split('id="studied"')[0] ?? '';
+          check(slug + ': WR has a labeled concentration', limits, '8 mg/mL');
+          check(slug + ': SV is single use', limits, 'one injection');
+          check(slug + ': product-specific instructions', limits, '/compounds/tesamorelin#reconstitution');
+          for (const id of ['wr', 'sv']) {
+            check(slug + ': direct label for ' + id, limits, record.sources.find(s => s.id === id).url);
+          }
+          checkAbsent(slug + ': no irrelevant study type', html, 'the rest are animal');
+        }
       // The SS-31 table includes fixed amounts and one weight-based case.
       if (slug === 'ss-31') {
         const studyText = html.split('id="studied"')[1]?.split('id="howlong"')[0].replace(/\s+/g, ' ') ?? '';
@@ -269,6 +308,7 @@ if (fs.existsSync(CALC_DIR)) {
     if (!/id="r-out"/.test(html)) { fails.push(`compounds/${slug}: calculator section has no output element`); continue; }
     const m = html.match(/<script type="module">([\s\S]*?)<\/script>/i);
     if (!m) { fails.push(`compounds/${slug}: calculator present but no module script`); continue; }
+    if (record.calculator_context) checkBlankCalculator('compounds/' + slug, html);
     const els = mount(m[1], { 'r-mass': 5, 'r-vol': 2, 'r-want': 250, 'r-scale': 100 });
     if (!resultText(els, 'r-out').startsWith('0.1 mL = 10 units on a U-100')) fails.push(`compounds/${slug}: embedded calculator did not compute`);
     else pass++;
@@ -276,17 +316,29 @@ if (fs.existsSync(CALC_DIR)) {
 }
 
 const cagrilintide = fs.readFileSync(path.join(CALC_DIR, 'cagrilintide', 'index.html'), 'utf8');
-const chart = cagrilintide.split('id="chart"')[1]?.split('<h2')[0] ?? '';
-const chartMasses = [...chart.matchAll(/<th scope="row">([^<]+)/g)].map(([, mass]) => mass);
-if (JSON.stringify(chartMasses) !== JSON.stringify(['1 mg', '2.4 mg', '1 mg', '2.4 mg', '1 mg', '2.4 mg'])) {
-  fails.push(`cagrilintide: only explicitly attributed masses expected in the chart, got ${JSON.stringify(chartMasses)}`);
-} else { pass++; }
-check('cagrilintide: correctly attributed liver trial links to the source', chart, 'pmid-42456707');
+check('cagrilintide: preset product identified', cagrilintide, 'Glemway');
+check('cagrilintide: label linked', cagrilintide, '220573');
+check('cagrilintide: original liver trial retained in study table', cagrilintide.split('id="studied"')[1] ?? '', 'pmid-42456707');
+check('cagrilintide: links to the separate label schedule', cagrilintide, 'href="/compounds/cagrilintide#dosage"');
+check('cagrilintide: links to formulation guidance', cagrilintide, 'href="/compounds/cagrilintide#reconstitution"');
+
+// Continue testing chart attribution and both capacity limits on a charted record.
+const charted = fs.readFileSync(path.join(CALC_DIR, 'retatrutide', 'index.html'), 'utf8');
+const chart = charted.split('id="chart"')[1]?.split('<h2')[0] ?? '';
 const twoMgVial = chart.split('</table>')[0];
+const chartMasses = [...twoMgVial.matchAll(/<th scope="row">([^<]+)/g)].map(([, mass]) => mass);
+const expectedMasses = ['500 mcg', '1 mg', '2 mg', '4 mg', '8 mg', '9 mg', '12 mg'];
+if (JSON.stringify(chartMasses) !== JSON.stringify(expectedMasses)) {
+  fails.push(`retatrutide: unexpected attributed masses ${JSON.stringify(chartMasses)}`);
+} else { pass++; }
+check('retatrutide: obesity trial linked', twoMgVial, 'pmid-42135195');
 const cells = [...twoMgVial.matchAll(/<td class="num">([^<]*)<\/td>/g)].map(([, value]) => value);
-const expectedCells = ['50', '100', 'Exceeds 1 mL syringe', 'Exceeds vial mass', 'Exceeds vial mass', 'Exceeds vial mass'];
+const expectedCells = [
+  '25', '50', '75', '50', '100', 'Exceeds 1 mL syringe', '100', 'Exceeds 1 mL syringe', 'Exceeds 1 mL syringe',
+  ...Array(12).fill('Exceeds vial mass'),
+];
 if (JSON.stringify(cells) !== JSON.stringify(expectedCells)) {
-  fails.push(`cagrilintide: incorrect results for the 2 mg vial, got ${JSON.stringify(cells)}`);
+  fails.push(`retatrutide: incorrect results for the 2 mg vial, got ${JSON.stringify(cells)}`);
 } else { pass++; }
 
 if (fails.length) {

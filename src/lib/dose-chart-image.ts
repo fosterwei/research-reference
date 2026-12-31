@@ -16,6 +16,8 @@ export function renderDoseChartImage(name: string, timeline: TrialDoseTimeline, 
   const cellWidth = (width - 190) / columns.length;
   const x = (column: number) => 158 + column * cellWidth;
   const registryId = source.title.match(/NCT\d{8}/i)?.[0];
+  // Leave room between adjacent two-digit treatment ranges in the image.
+  const columnTitle = (label: string) => timeline.treatmentWeeks ? label.replace(/^Weeks /, 'Wks ') : label;
   const sourceLabel = registryId ? `Study ${registryId} · View source` : 'View the original trial source';
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title description">
@@ -39,7 +41,7 @@ export function renderDoseChartImage(name: string, timeline: TrialDoseTimeline, 
   <text x="32" y="83" class="title"${heading.length > 34 ? ` textLength="${width - 64}" lengthAdjust="spacingAndGlyphs"` : ''}>${esc(heading)}</text>
   <text x="32" y="119" class="subtitle"${subtitle.length > 54 ? ` textLength="${width - 64}" lengthAdjust="spacingAndGlyphs"` : ''}>${esc(subtitle)}</text>
   <text x="88" y="190" class="column" text-anchor="middle">Target</text>
-  ${columns.map(({ label }, index) => `<text x="${x(index) + cellWidth / 2}" y="190" class="column" text-anchor="middle">${label}</text>`).join('\n  ')}
+  ${columns.map(({ label }, index) => `<text x="${x(index) + cellWidth / 2}" y="190" class="column" text-anchor="middle">${columnTitle(label)}</text>`).join('\n  ')}
   ${rows.map(({ target, cells }, row) => {
     const y = 206 + row * 64;
     return `<g>
