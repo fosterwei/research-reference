@@ -13,9 +13,9 @@
     "tesamorelin": "mayoclinic (1), americanpeptides product page (2), riteaid (3), a PMC article (4), clevelandclinic (5), medlineplus (6), an FDA label PDF (7), a clinic page (8). An AI overview is present. The result at rank 2 is a vendor product page carrying eight words of body text.",
     "tesamorelin dosage": "mayoclinic (1), riteaid (2), a dosage calculator (3), a bodybuilding blog (4), the FDA label PDF (5), drugs.com (6), then vendor and clinic pages."
   },
-  "demand_findings": "42,127 clickstream searches at KD 3, which is the lowest difficulty against the highest volume of any record on this site. The demand splits in a way the SERP does not serve: 'tesamorelin' and 'egrifta' are drug queries, while 'tesamorelin bodybuilding', 'tesamorelin benefits' and 'tesamorelin weight loss' are asking about a use no trial has studied. Every measured query is informational.",
-  "h1": "Tesamorelin: what the trials measured, in whom, and what happens when you stop",
-  "dek": "An approved drug, approved for one thing: excess visceral abdominal fat in people with HIV on antiretroviral therapy. Every trial below was run in that population. The pivotal trial reported that the fat came back, and this page says so in the trial's own words.",
+  "demand_findings": "September 30, 2026 US clickstream snapshot. Tesamorelin 42,127 (KD 3), dosage 4,935, Egrifta 1,170, benefits 1,017 and side effects 966. The original 13 query records retain their measured values. Additional tasks come from labels, competitor examples and public questions. Their volumes are unknown. The queue originally deferred this approved product.",
+  "h1": "Tesamorelin Dosage for Egrifta WR and SV",
+  "dek": "Egrifta WR and SV both require daily injections. Learn which vial lasts a week and what happens to visceral fat after stopping.",
   "queries": [
     {
       "query": "tesamorelin",
@@ -27,8 +27,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "what",
-      "heading": "What tesamorelin is, and the one condition it was approved for"
+      "section": "quick-answer",
+      "heading": "Quick Answer",
+      "reader_task": "Identify the medicine and its goal.",
+      "answer_format": "Direct answer with product jumps.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "tesamorelin dosage",
@@ -39,9 +42,12 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-30"
       },
       "intent": "informational",
-      "policy": "answer",
-      "section": "protocol",
-      "heading": "Tesamorelin dosing guide: dose and schedule"
+      "policy": "evidence-only",
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "reader_task": "Read the daily dose by vial strength.",
+      "answer_format": "WR card and side-by-side lookup with historical regimen.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "egrifta",
@@ -53,8 +59,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "regulatory_status",
-      "heading": "Egrifta, and what the approval actually covers"
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "reader_task": "Check U.S. prescription status.",
+      "answer_format": "FDA Purple Book strengths and dates.",
+      "source": "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=022505&event=productdetails"
     },
     {
       "query": "tesamorelin benefits",
@@ -66,9 +75,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "trials",
-      "heading": "What the trials measured, and how much changed",
-      "boundary": "Each figure below is an outcome a trial measured in people with HIV and abdominal fat accumulation. None was measured in healthy adults."
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "reader_task": "Quantify benefit against placebo.",
+      "answer_format": "CT and body weight changes at 26 weeks.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "tesamorelin side effects",
@@ -80,8 +91,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "adverse_events",
-      "heading": "What side effects and safety signals the trials reported"
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "reader_task": "Judge common and urgent risks.",
+      "answer_format": "Urgent actions and a pooled placebo comparison with a note on how the two injection site reaction rates differ in the label.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "tesamorelin vs ipamorelin",
@@ -92,8 +106,13 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-30"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "compare"
+      "policy": "redirect",
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "reader_task": "Compare the evidence and goals.",
+      "answer_format": "Comparison table and detailed link.",
+      "source": "https://www.peptidedosingprotocols.com/protocol/tesamorelin",
+      "target": "/compare/ipamorelin-vs-tesamorelin"
     },
     {
       "query": "what is tesamorelin",
@@ -105,8 +124,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "quick-answer",
-      "heading": "Tesamorelin in two minutes"
+      "section": "mechanism",
+      "heading": "What It Is & How It Works",
+      "reader_task": "Understand the drug class.",
+      "answer_format": "Explain pituitary signaling in plain English.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "tesamorelin results",
@@ -118,9 +140,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "stopping",
-      "heading": "What happened when treatment stopped",
-      "boundary": "The pivotal trial followed people past the end of treatment and reported the result plainly. It is the single most important sentence about this compound and it is missing from every page currently ranking for it."
+      "section": "timeline",
+      "heading": "Timeline & Monitoring",
+      "reader_task": "See what happened after stopping.",
+      "answer_format": "Week 26 to 52 continuation and switch comparison.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "tesamorelin bodybuilding",
@@ -131,10 +155,13 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-30"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "reported-use",
-      "heading": "Bodybuilding and anti-ageing use, and what evidence exists for it",
-      "boundary": "No trial in this record's ledger gave tesamorelin to a healthy adult for muscle, ageing or general fat loss. What follows is what circulates, reported as circulating."
+      "policy": "evidence-with-boundary",
+      "section": "eligibility",
+      "heading": "Indications & Who Should Avoid It",
+      "reader_task": "Check athletic or cosmetic uses.",
+      "answer_format": "Eligibility and anti-doping note.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "boundary": "No labeled bodybuilding regimen."
     },
     {
       "query": "tesamorelin reconstitution",
@@ -146,7 +173,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "reconstitution"
+      "section": "reconstitution",
+      "heading": "Reconstitution & Product Formats",
+      "reader_task": "Pick the correct supplied diluent.",
+      "answer_format": "Two product rows with the exact volume and mixing method.",
+      "source": "https://www.peptidedosingprotocols.com/protocol/tesamorelin"
     },
     {
       "query": "tesamorelin visceral fat",
@@ -158,7 +189,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "trials"
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "reader_task": "Read scan results as area changes.",
+      "answer_format": "Matched placebo and scale weight.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "tesamorelin half life",
@@ -170,7 +205,11 @@
       },
       "intent": "informational",
       "policy": "evidence-only",
-      "section": "routes_studied"
+      "section": "mechanism",
+      "heading": "What It Is & How It Works",
+      "reader_task": "Interpret the short half-life.",
+      "answer_format": "Healthy subject observations with label frequency.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75"
     },
     {
       "query": "tesamorelin weight loss",
@@ -181,8 +220,242 @@
         "source": "dataforseo keyword_overview (clickstream), US/en, 2026-09-30"
       },
       "intent": "informational",
-      "policy": "evidence-only",
-      "section": "reported-use"
+      "policy": "evidence-with-boundary",
+      "section": "clinical-evidence",
+      "heading": "Clinical Evidence & Research Gaps",
+      "reader_task": "Check whether it works for weight loss.",
+      "answer_format": "Contrast scan and weight changes.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "boundary": "No weight management indication."
+    },
+    {
+      "query": "egrifta wr vs sv",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "comparisons",
+      "heading": "Comparisons & Related Reading",
+      "reader_task": "Distinguish injections from weekly mixing.",
+      "answer_format": "Patient tasks by kit.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "tesamorelin storage after mixing",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "storage",
+      "heading": "Storage & Handling",
+      "reader_task": "Identify what to discard and when.",
+      "answer_format": "Look up drug and water separately.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "tesamorelin syringe units",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "calculator",
+      "heading": "Reconstitution Calculator",
+      "reader_task": "Understand syringe markings.",
+      "answer_format": "Fictional example and real kit pointer.",
+      "source": "https://www.peptidedosingprotocols.com/protocol/tesamorelin",
+      "policy": "evidence-with-boundary",
+      "boundary": "Generic calculations cannot set an Egrifta dose."
+    },
+    {
+      "query": "tesamorelin ipamorelin stack",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "safety",
+      "heading": "Side Effects & Safety",
+      "reader_task": "Check interactions and stacking.",
+      "answer_format": "Medication check plus detailed link.",
+      "source": "https://www.peptidedosingprotocols.com/protocol/tesamorelin",
+      "policy": "redirect",
+      "target": "/stacks/tesamorelin-ipamorelin"
+    },
+    {
+      "query": "tesamorelin certificate of analysis",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "approval",
+      "heading": "Approval & Product Quality",
+      "reader_task": "Interpret a purity report.",
+      "answer_format": "Batch certificate checks with separate sterility and endotoxin standards.",
+      "source": "https://www.fda.gov/files/drugs/published/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf#page=35",
+      "policy": "evidence-with-boundary",
+      "boundary": "A purity figure cannot establish sterility."
+    },
+    {
+      "query": "tesamorelin vial 10 mg",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "reader_task": "Check online vial suggestions.",
+      "answer_format": "Separate self-report from proposal.",
+      "source": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/#post-3418940",
+      "policy": "evidence-with-boundary",
+      "boundary": "The U.S. labels do not cover this vial."
+    },
+    {
+      "query": "oral tesamorelin dosage nasal spray topical",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "dosage",
+      "heading": "Dosage Chart & Schedule",
+      "reader_task": "Check other routes.",
+      "answer_format": "Scope of evidence by route.",
+      "source": "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=022505&event=productdetails",
+      "policy": "evidence-with-boundary",
+      "boundary": "No verified dosing schedule in sources checked."
+    },
+    {
+      "query": "tesamorelin clinical monitoring",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "timeline",
+      "heading": "Timeline & Monitoring",
+      "reader_task": "Know what to ask at review.",
+      "answer_format": "Baseline, follow-up and withdrawal list.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "tesamorelin wrong diluent",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "troubleshooting",
+      "heading": "Troubleshooting",
+      "reader_task": "Resolve a preparation error.",
+      "answer_format": "Problem and next action.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "does tesamorelin need refrigeration",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "faq",
+      "heading": "Why do some Egrifta instructions say to refrigerate it?",
+      "reader_task": "Why do some Egrifta instructions say to refrigerate it?",
+      "answer_format": "Direct answer and next step.",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/022505s000lbl.pdf#page=20",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "tesamorelin fasting before bed",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "faq",
+      "heading": "Should I take tesamorelin at bedtime or on an empty stomach?",
+      "reader_task": "Should I take tesamorelin at bedtime or on an empty stomach?",
+      "answer_format": "Direct answer and next step.",
+      "source": "https://www.reddit.com/r/Retatrutide/comments/1ry9lix/comment/obeptkd/",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "tesamorelin missed dose",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "faq",
+      "heading": "What if I miss a dose of tesamorelin?",
+      "reader_task": "What if I miss a dose of tesamorelin?",
+      "answer_format": "Direct answer and next step.",
+      "source": "https://medlineplus.gov/druginfo/meds/a611035.html",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "egrifta wr calculator concentration",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "faq",
+      "heading": "Why does my calculator disagree with the Egrifta WR label?",
+      "reader_task": "Why does my calculator disagree with the Egrifta WR label?",
+      "answer_format": "Direct answer and next step.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "policy": "evidence-only"
+    },
+    {
+      "query": "egrifta monthly cost",
+      "intent": "informational",
+      "volume": {
+        "clickstream": null,
+        "google_ads": null,
+        "kd": null,
+        "source": "Unmeasured reader question from the December 2026 source review."
+      },
+      "section": "faq",
+      "heading": "How much does a month of Egrifta cost?",
+      "reader_task": "How much does a month of Egrifta cost?",
+      "answer_format": "Direct answer and next step.",
+      "source": "https://www.egriftawr.com/thera-patient-support",
+      "policy": "evidence-only"
     }
   ],
   "competitors": [
@@ -226,52 +499,105 @@
       "source": "fetched 2026-09-30, metrics measured; scored D2 F1 S0 U2"
     }
   ],
-  "information_gain": "The only page that leads with the sentence the pivotal trial actually wrote about stopping: that the visceral fat reduction does not persist beyond treatment. Every page currently ranking omits it, and it is the one fact that changes what the compound is for. It is also the only page that frames the whole evidence base by the population it came from, people with HIV and antiretroviral-associated abdominal fat accumulation, and states in the same breath that no trial in this ledger gave tesamorelin to a healthy adult for muscle, ageing or general fat loss, which is what most of the measured demand is asking about. Third, it separates the approved indication from the circulating uses rather than letting a drug approval imply evidence for a use nobody tested.",
-  "serp_format_rewarded": "Drug-information pages with H3-heavy structure, no tables and no citations, plus a vendor product page of eight words at rank 2. A cited page with a trial table and a named reviewer has no like-for-like competitor here. The difficulty score of 3 is believable rather than an artefact.",
+  "information_gain": "Use the exact vial strength to identify the daily volume, water type and discard date. Explain why vial mass divided by added water fails for WR. Show the change in visceral fat after withdrawal from week 26, separately from scale weight and initial response.",
+  "serp_format_rewarded": "September snapshot only. Drug monographs appeared alongside calculators and commercial pages. Use a product lookup, matched placebo rates, a mixing checklist and separate clocks for drug and water.",
   "outline": [
-    "glance",
     "quick-answer",
-    "what",
-    "mechanism",
-    "assessment",
-    "human-trials",
-    "trials",
-    "stopping",
-    "evidence",
-    "doses",
-    "dosage-chart",
-    "protocol",
+    "safety",
+    "approval",
+    "clinical-evidence",
     "calculator",
-    "adverse",
-    "who",
-    "biomarkers",
-    "interactions",
-    "timelines",
-    "timeline",
-    "durations",
-    "routes",
-    "weight",
-    "reported-use",
+    "dosage",
     "reconstitution",
-    "storage-guide",
-    "monitoring",
-    "mistakes",
-    "comparison-table",
-    "compare",
-    "combination",
-    "regulatory",
-    "open",
+    "storage",
+    "eligibility",
+    "mechanism",
+    "timeline",
+    "troubleshooting",
+    "comparisons",
     "faq",
-    "sources",
-    "card",
-    "related",
-    "changelog"
+    "sources"
   ],
-  "suppress": [
-    "storage"
-  ],
-  "open_actions": [
-    "The FDA label for Egrifta sits at rank 7 for the head term and rank 5 for the dosage query, and could not be retrieved: this sandbox reaches Europe PMC but not accessdata.fda.gov, dailymed.nlm.nih.gov or clinicaltrials.gov. The approval facts on this page come from ChEMBL and from the trials, not from the label.",
-    "Neither pivotal trial abstract declares a ClinicalTrials.gov number, so no registration table is possible for this compound from Europe PMC alone."
-  ]
+  "suppress": [],
+  "open_actions": [],
+  "updated": "2026-12-27",
+  "guide_revision": "2026-12-27.3",
+  "refresh_research": {
+    "checked": "2026-12-27",
+    "baseline": "https://www.dashnaiv.com/compounds/tesamorelin",
+    "benchmark": "https://www.peptidedosingprotocols.com/protocol/tesamorelin",
+    "gap": "The competitor makes mixing and schedules easy to scan. Its WR mixing volume and generic refrigerated shelf life conflict with the current U.S. label. Replace generic syringe advice with the named kit instructions. The earlier Dashnaiv guide gave trial doses without both approved products.",
+    "status": [
+      "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=022505&event=productdetails",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224"
+    ],
+    "dose_figure": "Single approved WR dose card. Both labels set fixed daily doses. Original phase 3 trials assigned 2 mg daily through week 26 before rerandomization for another 26 weeks. Assignment is not individual adherence. The small non-HIV study could reduce the dose for high IGF-1 without a common week. No scheduled escalation graph.",
+    "study_sources": [
+      "https://clinicaltrials.gov/study/NCT00123253",
+      "https://clinicaltrials.gov/study/NCT00435136",
+      "https://pubmed.ncbi.nlm.nih.gov/18690162/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3513535/",
+      "https://pubmed.ncbi.nlm.nih.gov/31611038/",
+      "https://cdn.clinicaltrials.gov/large-docs/31/NCT02196831/Prot_SAP_000.pdf#page=14"
+    ],
+    "quality_checks": {
+      "batch_certificate": "https://www.fda.gov/files/drugs/published/Q7-Good-Manufacturing-Practice-Guidance-for-Active-Pharmaceutical-Ingredients-Guidance-for-Industry.pdf#page=35",
+      "sterility_endotoxins": "https://database.ich.org/sites/default/files/Q6A_Guideline.pdf#page=19",
+      "scope": "General manufacturing and quality principles only. No inference about a specific batch or kit."
+    },
+    "safety_check": "Both WR and SV labels, pooled first 26 weeks of original Egrifta trials. Separate §6.1 Table 1 rates from §5.6 narrative on injection site reactions. Neither label explains the difference.",
+    "tesla_follow_up": "TESLA enrolled adults with HIV and fatty liver. Randomized to daily 2 mg tesamorelin under the skin or placebo for 12 months, then 6 months of open-label tesamorelin in those continuing. Up to 18 months on active drug for the original tesamorelin arm only. The protocol allowed an IGF-1-triggered reduction to 1 mg with no common week. This is a separate study, not a dosing cycle for either licensed kit."
+  },
+  "storage_research": {
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=022505&event=productdetails",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224",
+      "https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/022505s000lbl.pdf#page=20"
+    ],
+    "format_findings": [
+      "Sections 2 and 16 and kit instructions. Check both unopened vials, supplies, mixed WR, opened bacteriostatic water, freshly mixed SV, leftover sterile water and the scope of excursions.",
+      "Older 1 mg vial had refrigerated storage. Explain the historical conflict without extending its approval or handling to current strengths.",
+      "No verified human-use temperature or expiry for unbranded research vials before or after mixing, oral or sublingual, nasal or topical products in regulator and clinical sources checked. Require exact product stability evidence."
+    ]
+  },
+  "community_search": {
+    "checked": "2026-12-27",
+    "official_sources": [
+      "https://www.accessdata.fda.gov/scripts/purplebooksearch/index.cfm?blaNo=022505&event=productdetails",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=839334d3-8c1d-4c26-9036-2ab524a6ea75",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d783378-b02d-4f19-99dd-0fc91a042224",
+      "PubMed and ClinicalTrials.gov human tesamorelin studies"
+    ],
+    "routes": [
+      "Unbranded injectable vials",
+      "Oral and sublingual",
+      "Nasal",
+      "Topical"
+    ],
+    "originals": [
+      {
+        "url": "https://www.reddit.com/r/Retatrutide/comments/1ry9lix/comment/obeptkd/",
+        "date": "2026-03-20",
+        "finding": "BengalCat-Dad, Reddit. First week injection report with concurrent retatrutide. Depth and brand unspecified."
+      },
+      {
+        "url": "https://thinksteroids.com/community/threads/tesamorelin-bac-ratio.134428322/#post-3418940",
+        "date": "2025-01-14",
+        "finding": "undersc0re, MESO-Rx #1. Proposed subcutaneous start with an unbranded 10 mg vial. Later increases were tentative. The post confirms neither actual use nor a defined schedule for increases."
+      }
+    ],
+    "outcome": "Keep both original accounts in the separate dosage aside. Reddit and public post searches for oral, sublingual, nasal and topical forms yielded no verified firsthand dose or attributable proposal for those routes. No extrapolation from injections."
+  },
+  "editorial_handoff": {
+    "revision": "2026-12-27.3",
+    "confirmed_at": "2026-12-31",
+    "review_month": "2026-12",
+    "reviewer": "Adam Mirando",
+    "credential": "PharmD",
+    "profile": "https://www.linkedin.com/in/adam-mirando-41772ba9/",
+    "release_authorized": true
+  }
 }

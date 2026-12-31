@@ -157,3 +157,15 @@ Research, drafting, independent audit, corrections and the rebuilt preview are c
 The [Cagrilintide correction](https://github.com/fosterwei/research-reference/pull/175) remains with the editor. Resume confirmed sign-offs first. Otherwise recheck the U.S. products for Tesamorelin, then Tirzepatide. Keep both audited revisions parked until their own reviews are confirmed.
 
 **December 31 release handoff for Semaglutide.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Semaglutide revision 2026-12-26.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. Clinical and protocol sign-off remain separate. See [PR #176](https://github.com/fosterwei/research-reference/pull/176) for merge and deployment status.
+
+## December 27 · Tesamorelin editorial handoff
+
+[Draft PR #177](https://github.com/fosterwei/research-reference/pull/177) · [2026-12-27.3](https://research-reference-qxc5a1wot-samyings-8318.vercel.app/compounds/tesamorelin) · [commit 675723e](https://github.com/fosterwei/research-reference/commit/675723e6f30edf475eb34a847e78376f959bdbd1) · [Calculator](https://research-reference-qxc5a1wot-samyings-8318.vercel.app/calculators/tesamorelin) · [Audit](../audits/tesamorelin-2026-12-27.md)
+
+Research, drafting, independent audit, corrections and recheck are complete. The revised page separates Egrifta WR and SV, historical trials and two community accounts. Both calculator routes keep kit instructions separate from fictional inputs. The study duration hub uses the cited evidence for each course. All 27 mapped questions have a destination.
+
+**Editorial review pending.** The September credit applies to the earlier edition. Release authorization, merge and live verification remain pending. Production and the original demand queue are unchanged.
+
+**Next in the queue.** Resume any confirmed sign-off first. The [Cagrilintide regulatory correction](https://github.com/fosterwei/research-reference/pull/175) and [Semaglutide](https://github.com/fosterwei/research-reference/pull/176) are awaiting their own reviews. Do not duplicate either revision. Otherwise recheck U.S. products for Tirzepatide next.
+
+**December 31 release handoff for Tesamorelin.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Tesamorelin revision 2026-12-27.3 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. The earlier September 29 credit applies only to that edition. Clinical and protocol sign-off remain separate. See [PR #177](https://github.com/fosterwei/research-reference/pull/177) for merge and deployment status.

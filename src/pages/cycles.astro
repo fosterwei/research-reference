@@ -77,7 +77,7 @@ const jsonld = [
             <th scope="row" class="study"><a href={`#${r.e.data.slug}`}>{r.e.data.preferred_name}</a></th>
             <td><Fragment set:html={cite.sentence(r.course!.duration, r.course!.ids)} /></td>
             <td>{r.course!.population ?? '—'}</td>
-            <td><Tier tier={r.e.data.evidence_tier} /></td>
+            <td><Tier tier={r.course!.label} /></td>
           </tr>
         ))}
       </tbody>
