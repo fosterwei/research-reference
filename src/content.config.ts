@@ -128,6 +128,7 @@ const comparisons = defineCollection({
     type: z.literal('comparison'),
     title: z.string(),
     sides: z.array(z.string()).length(2).optional(),
+    approval_labels: z.record(z.string().trim().min(1)).optional(),
     ...base,
   }).passthrough(),
 });

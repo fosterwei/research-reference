@@ -58,7 +58,15 @@ const jsonld = {
 const regA = a && regCompound(a.data.slug), regB = b && regCompound(b.data.slug);
 const sameClass = regA && regB && regA.class === regB.class;
 const humanCount = (c: any) => ((c.data.attributes as any).evidence_table ?? []).filter((r: any) => r.fields?.species === 'Humans' && !/method|in vitro|measured, not given/i.test(r.fields?.design ?? '')).length;
-const approval = (c: any) => { const ch = c.data.evidence_summary?.chembl; if (!ch) return c.data.evidence_summary?.clinical_programme || 'no registered programme'; const ph = Number(ch.max_phase); return ph >= 4 ? `approved${ch.first_approval ? ` (${ch.first_approval})` : ''}` : `not approved · max phase ${isNaN(ph) ? '—' : ph}`; };
+// Approval may postdate the ChEMBL snapshot or apply only to a combination product.
+const approval = (c: any) => {
+  const productStatus = d.approval_labels?.[c.data.slug];
+  if (productStatus) return productStatus;
+  const ch = c.data.evidence_summary?.chembl;
+  if (!ch) return c.data.evidence_summary?.clinical_programme || 'no registered programme';
+  const ph = Number(ch.max_phase);
+  return ph >= 4 ? `approved${ch.first_approval ? ` (${ch.first_approval})` : ''}` : `not approved · max phase ${isNaN(ph) ? '—' : ph}`;
+};
 const rows: Array<[string, string, string]> = a && b ? [
   ['Class', regA ? className(regA.class) : '—', regB ? className(regB.class) : '—'],
   ['Target', regA?.target ?? '—', regB?.target ?? '—'],
@@ -163,7 +171,7 @@ const breadcrumbs = {
               {rows.map(([k, va, vb]) => <><dt>{k}</dt><dd><b>{va}</b> · <b>{vb}</b></dd></>)}
               <dt>Studies naming both</dt><dd><b>{h2h.length}</b> indexed {h2h.length === 1 ? 'paper' : 'papers'}</dd>
             </dl>
-            <p class="foot">Each figure comes from that compound's own record. Print or save this card with its date.</p>
+            <p class="foot">{d.approval_labels ? "Approval information comes from the FDA sources cited in this comparison." : "Each figure comes from that compound's own record."} Print or save this card with its date.</p>
           </div>
         </section>
         <section id="related"><h2>Related records</h2><ul class="cards">

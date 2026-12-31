@@ -1,12 +1,12 @@
 {
   "type": "comparison",
-  "title": "Cagrilintide vs Semaglutide",
+  "title": "Cagrilintide vs semaglutide for weight loss",
   "slug": "cagrilintide-vs-semaglutide",
   "status": "draft",
-  "summary": "Cagrilintide and semaglutide are usually discussed as a combination, but the trial that made the combination famous also randomised people to each drug alone, which makes this one of the few comparisons with a direct answer. Over 68 weeks at 2.4 mg, semaglutide alone produced 16.1% weight loss and cagrilintide alone 11.8%, against 2.3% on placebo and 22.7% for the two together. Cagrilintide's own monotherapy evidence pools to about 6% against placebo, with significant blood-pressure reduction but no meaningful change in HbA1c, which is the clearest functional difference between them. Semaglutide is approved and has reduced cardiovascular events in 17,604 people followed for about three and a half years; cagrilintide is investigational, has no outcome data, and is developed as the addition rather than the base.",
+  "summary": "In REDEFINE 1, people assigned to semaglutide alone lost more weight on average than those assigned to cagrilintide alone. Glemway, the U.S. product studied as CagriSema, combines both medicines in a weekly pen.",
   "seo": {
-    "title": "Cagrilintide vs Semaglutide: One Trial Tested Both Alone",
-    "description": "Cagrilintide vs semaglutide: one trial randomised people to each alone. Semaglutide 16.1 per cent, cagrilintide 11.8 per cent, over 68 weeks at the same dose."
+    "title": "Cagrilintide vs Semaglutide and Glemway for Weight Loss",
+    "description": "Compare both drugs alone and together in REDEFINE 1, see how much weight participants lost and check which products the FDA approved."
   },
   "attributes": {
     "head_to_head": [
@@ -182,6 +182,42 @@
       "url": "https://europepmc.org/article/MED/33567185",
       "published": "2021-02-10",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "wegovy",
+      "title": "FDA · Wegovy injections and tablets U.S. prescribing information. Sections 1–8, 12, 14 and 16, Tables 1–3, 8, 11 and 12. Medication Guide p. 56 and FlexTouch instructions p. 66.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s051lbl.pdf",
+      "published": "2026-12-18",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-novel-drugs-2026",
+      "title": "FDA, Novel Drug Approvals for 2026, entry 60 (Glemway)",
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "published": "2026-12-17",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-cagri",
+      "title": "Drugs@FDA via openFDA · U.S. products containing cagrilintide, checked December 31, 2026",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cagrilintide&limit=100",
+      "published": "2026-12-31",
+      "kind": "regulatory",
+      "date_basis": "accessed"
+    },
+    {
+      "id": "glemway",
+      "title": "FDA · Glemway dual-chamber pen U.S. prescribing information. Sections 1–8 and 16. Table 1 and Medication Guide.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+      "published": "2026-12-17",
+      "kind": "regulatory"
+    },
+    {
+      "id": "nn-redefine1-topline",
+      "title": "CagriSema demonstrates superior weight loss in adults with obesity or overweight in the REDEFINE 1 trial (company announcement No 99/2024)",
+      "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=915082",
+      "published": "2024-12-20",
+      "kind": "manufacturer"
     }
   ],
   "related": [
@@ -191,7 +227,7 @@
   "faq": [
     {
       "question": "Which is better, cagrilintide or semaglutide?",
-      "answer": "For weight loss, semaglutide, on direct evidence. In the trial that randomised people to each drug alone at 2.4 mg for 68 weeks, semaglutide produced 16.1% weight loss and cagrilintide 11.8%. Semaglutide also lowers blood sugar, which cagrilintide alone does not meaningfully, and has cardiovascular outcome data, which cagrilintide has none of."
+      "answer": "In REDEFINE 1, semaglutide alone led to greater average weight loss than cagrilintide alone over 68 weeks. The FDA has approved cagrilintide only with semaglutide in Glemway."
     },
     {
       "question": "Has anyone compared them directly?",
@@ -207,7 +243,7 @@
     },
     {
       "question": "Can I take cagrilintide instead of semaglutide?",
-      "answer": "There is no way to. Cagrilintide has never been approved as a single agent in any country and exists only inside its development programme, where it is used as an addition to semaglutide rather than as an alternative."
+      "answer": "There is no FDA-approved standalone cagrilintide alternative. Glemway already contains semaglutide, so it would not avoid exposure to semaglutide."
     },
     {
       "question": "How do they work differently?",
@@ -215,7 +251,7 @@
     },
     {
       "question": "What doses were compared?",
-      "answer": "2.4 mg once weekly for both, which is what makes the comparison clean. That is semaglutide's approved weight-management dose and the dose cagrilintide was tested at in the same trial."
+      "answer": "REDEFINE 1 used a target of 2.4 mg weekly in each single-drug arm. The approved combination pen has its own dosing schedule."
     },
     {
       "question": "Is cagrilintide better tolerated?",
@@ -223,7 +259,7 @@
     },
     {
       "question": "Why combine them if one is clearly better?",
-      "answer": "Because they work through different receptors, so their effects add. In the same trial the combination reached 22.7%, above either alone, and that is the whole rationale for the fixed-dose product."
+      "answer": "They act on different receptors. REDEFINE 1 reported more average weight loss with the combination than with either ingredient alone."
     },
     {
       "question": "Does semaglutide prevent heart attacks?",
@@ -231,7 +267,7 @@
     },
     {
       "question": "When will cagrilintide be available?",
-      "answer": "Its route to market is as part of the fixed-dose combination, which is not yet approved and has no published approval date. There is no indication that it will be marketed as a single agent."
+      "answer": "The FDA approved the combination as Glemway on December 17, 2026. No U.S. approval for standalone cagrilintide appeared in Drugs@FDA as of December 31."
     },
     {
       "question": "What is amylin?",
@@ -239,9 +275,9 @@
     }
   ],
   "open_questions": [
-    "The arm-level figures for REDEFINE 1 are the manufacturer's announced numbers; the published paper reports the combination under a different estimand.",
+    "The REDEFINE 1 group averages cannot predict an individual’s weight loss or which treatment they will tolerate.",
     "Adverse events are not published at a level that supports comparing tolerability between the two monotherapy arms.",
-    "Cagrilintide has no cardiovascular or other outcome data, and no registration programme as a single agent.",
+    "Whether Glemway reduces major cardiovascular events remains an open question. The U.S. label describes the limits of the available evidence.",
     "No study has compared cagrilintide with another amylin analogue, or with tirzepatide, and no study has followed it for clinical outcomes."
   ],
   "review": {
@@ -272,6 +308,10 @@
     {
       "date": "2026-11-08",
       "change": "Added 11 numbered citation marks to the written sections, each linking a stated finding to the paper it comes from. Sentences that are the page's own reasoning, general background or regulatory status remain unmarked."
+    },
+    {
+      "date": "2026-12-31",
+      "change": "Compared the FDA indications for semaglutide and Glemway and clarified the status of the standalone cagrilintide trial arm."
     }
   ],
   "sides": [
@@ -282,23 +322,23 @@
     {
       "id": "quick-answer",
       "heading": "The comparison in two minutes",
-      "html": "<p><strong>This one has a direct answer, which is rare on this site.</strong> The trial that made the combination famous also randomised people to each drug alone. Over 68 weeks at the same dose, semaglutide produced <b>16.1%</b> weight loss and cagrilintide <b>11.8%</b>, against 2.3% on placebo.</p><p><strong>Cagrilintide is the addition, not the base.</strong> Its own monotherapy evidence puts it at about 6% against placebo in pooled analysis,{{cite:pmid-42583410}} and the development programme uses it on top of semaglutide rather than instead of it.</p><p><strong>Semaglutide also has something cagrilintide has nothing of.</strong> A cardiovascular outcome trial in 17,604 people, where it cut cardiovascular death, heart attack and stroke by a fifth over about three and a half years.{{cite:pmid-37952131}}</p><p><strong>They work on different satiety systems</strong>, which is the reason to combine rather than choose: GLP-1 for one, the amylin receptors for the other.</p><p><strong>Status.</strong> Semaglutide is approved and prescribed. Cagrilintide is investigational and available only in trials.</p>"
+      "html": "<p><strong>Which led to more weight loss?</strong> In REDEFINE 1, people assigned to semaglutide alone lost an average of 14.9% over 68 weeks, compared with 11.5% on cagrilintide alone. Those figures include treatment changes.{{cite:nn-redefine1-topline}}</p><p><strong>What about heart health?</strong> Semaglutide reduced major cardiovascular events in a trial of 17,604 people at high risk. The FDA label says a cardiovascular benefit for Glemway remains unproven.{{cite:pmid-37952131}}{{cite:glemway}}</p><p><strong>What can a doctor prescribe in the U.S.?</strong> Semaglutide is available on its own. The FDA approved cagrilintide with semaglutide as Glemway on December 17, 2026. The FDA database lists no standalone cagrilintide medicine.{{cite:wegovy}}{{cite:fda-novel-drugs-2026}}{{cite:fda-cagri}}</p>"
     },
     {
       "id": "head-to-head-arms",
       "heading": "The one trial that gave each of them alone",
-      "lede": "No cross-trial arithmetic is needed here, which is unusual enough to be the point of the page.",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>REDEFINE 1, all four arms at 68 weeks, as announced by the manufacturer.</caption><thead><tr><th scope=\"col\">Arm</th><th scope=\"col\">Participants</th><th scope=\"col\">Weight loss</th></tr></thead><tbody><tr><td>Cagrilintide 2.4 mg + semaglutide 2.4 mg</td><td>2,108</td><td>22.7%</td></tr><tr><td><b>Semaglutide 2.4 mg alone</b></td><td>302</td><td><b>16.1%</b></td></tr><tr><td><b>Cagrilintide 2.4 mg alone</b></td><td>302</td><td><b>11.8%</b></td></tr><tr><td>Placebo</td><td>705</td><td>2.3%</td></tr></tbody></table></div></div><p>The two middle rows are the comparison. Same trial, same 68 weeks, same 2.4 mg dose, same population, randomised allocation. Almost every comparison on this site has to be hedged because the figures come from different studies; this one does not.</p><p><b>Semaglutide alone beat cagrilintide alone by about four and a half percentage points</b>, which is roughly a third more weight loss. Both beat placebo comfortably.</p><p>One caveat belongs here. These arm-level figures are the manufacturer's, reported under the estimand that asks what the drug does when taken as intended. The published paper reports the combination arm as -20.4% under a different estimand,{{cite:pmid-40544433}} which is explained on the <a href='/stacks/cagrisema'>CagriSema page</a>. The relationship between the two monotherapy arms is unaffected, because both are counted the same way.</p>"
+      "lede": "REDEFINE 1 compared both ingredients separately and together in the same study.",
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>REDEFINE 1 · Average weight loss after 68 weeks in adults without diabetes</caption><thead><tr><th scope=\"col\">Treatment group</th><th scope=\"col\">Regardless of treatment changes</th><th scope=\"col\">If everyone stayed on treatment</th></tr></thead><tbody><tr><th scope=\"row\">CagriSema (Glemway)</th><td>20.4%</td><td>22.7%</td></tr><tr><th scope=\"row\">Semaglutide alone</th><td>14.9%</td><td>16.1%</td></tr><tr><th scope=\"row\">Cagrilintide alone</th><td>11.5%</td><td>11.8%</td></tr><tr><th scope=\"row\">Placebo</th><td>3.0%</td><td>2.3%</td></tr></tbody></table></div></div><p>Read down one column to compare groups. Both analyses use the same 3,417 participants. The second estimates what would have happened if everyone had continued their assigned treatment.{{cite:nn-redefine1-topline}}{{cite:pmid-40544433}}</p><p>The two single-drug groups had the same weekly target of 2.4 mg. The <a href=\"/stacks/cagrisema#numbers-estimand\">CagriSema guide</a> explains how the two analyses handle treatment changes.{{cite:pmid-40544433}}</p>"
     },
     {
       "id": "monotherapy",
       "heading": "Cagrilintide on its own",
-      "html": "<p>Outside that trial, cagrilintide's own evidence is thinner than its partner's. A 2026 meta-analysis of four randomised trials in 5,425 participants found cagrilintide monotherapy produced significant falls in body weight (mean difference -6.08%, or -5.89 kg) and in blood pressure, but no meaningful improvement in HbA1c{{cite:pmid-42583410}}.</p><p>Two things in that sentence matter. The weight figure, around 6%, is well below what the same analysis found for the combination and below the 11.8% in the trial arm, which is what happens when shorter and smaller trials are pooled with longer ones. And the absence of an effect on HbA1c marks the clearest difference between the two drugs: semaglutide lowers blood sugar and cagrilintide, on its own, does not meaningfully.</p><p>That is the honest summary of cagrilintide alone: a real weight effect, smaller than semaglutide's, without the glycaemic benefit, in a compound that is not approved anywhere.</p>"
+      "html": "<p>Outside that trial, cagrilintide's own evidence is thinner than its partner's. A 2026 meta-analysis of four randomised trials in 5,425 participants found cagrilintide monotherapy produced significant falls in body weight (mean difference -6.08%, or -5.89 kg) and in blood pressure, but no meaningful improvement in HbA1c{{cite:pmid-42583410}}.</p><p>Two things in that sentence matter. The weight figure, around 6%, is well below what the same analysis found for the combination and below the 11.8% in the trial arm, which is what happens when shorter and smaller trials are pooled with longer ones. And the absence of an effect on HbA1c marks the clearest difference between the two drugs: semaglutide lowers blood sugar and cagrilintide, on its own, does not meaningfully.</p><p>The cagrilintide-only arm was a research comparison. Its results cannot tell you how much weight people lost on the two-drug pen.{{cite:glemway}}</p>"
     },
     {
       "id": "trials-table",
       "heading": "The trials each one has behind it",
-      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>What each compound has been through.</caption><thead><tr><th scope=\"col\"></th><th scope=\"col\">Cagrilintide</th><th scope=\"col\">Semaglutide</th></tr></thead><tbody><tr><td>Pivotal weight trial</td><td>No monotherapy registration trial; studied as a comparator arm and in phase 2</td><td>STEP 1: 1,961 adults, 68 weeks, -14.9%{{cite:pmid-33567185}}</td></tr><tr><td>Largest evidence</td><td>Four randomised trials pooled, 5,425 participants{{cite:pmid-42583410}}</td><td>Dozens of trials across obesity and diabetes</td></tr><tr><td>Cardiovascular outcomes</td><td>None</td><td>17,604 people, mean 39.8 months, hazard ratio 0.80{{cite:pmid-37952131}}</td></tr><tr><td>Role in the combination programme</td><td>The addition</td><td>The base</td></tr><tr><td>Approval</td><td>None</td><td>Approved since 2017 for diabetes, later for weight management</td></tr></tbody></table></div></div><p>The asymmetry in the bottom rows is what the weight percentages do not show. Semaglutide has been followed for years in a population at cardiovascular risk and reduced events;{{cite:pmid-37952131}} cagrilintide has not been followed for outcomes at all.</p>"
+      "html": "<div class=\"card clip\"><div class=\"tblwrap\"><table class=\"tbl\"><caption>What each compound has been through.</caption><thead><tr><th scope=\"col\"></th><th scope=\"col\">Cagrilintide</th><th scope=\"col\">Semaglutide</th></tr></thead><tbody><tr><td>Pivotal weight trial</td><td>Standalone comparator in REDEFINE 1.{{cite:pmid-40544433}}</td><td>STEP 1: 1,961 adults, 68 weeks, -14.9%{{cite:pmid-33567185}}</td></tr><tr><td>Largest evidence</td><td>Four randomised trials pooled, 5,425 participants{{cite:pmid-42583410}}</td><td>Dozens of trials across obesity and diabetes</td></tr><tr><td>Cardiovascular outcomes</td><td>None</td><td>17,604 people, mean 39.8 months, hazard ratio 0.80{{cite:pmid-37952131}}</td></tr><tr><td>FDA approval</td><td>Only in Glemway with semaglutide{{cite:fda-cagri}}</td><td>On its own, including Wegovy, and in Glemway{{cite:wegovy}}{{cite:glemway}}</td></tr></tbody></table></div></div><p>The asymmetry in the bottom rows is what the weight percentages do not show. Semaglutide has been followed for years in a population at cardiovascular risk and reduced events;{{cite:pmid-37952131}} a cardiovascular benefit for Glemway remains unproven.{{cite:glemway}}</p>"
     },
     {
       "id": "mechanism-guide",
@@ -308,23 +348,27 @@
     {
       "id": "doses",
       "heading": "Doses as studied",
-      "html": "<p>Both were given at <b>2.4 mg once weekly</b> by subcutaneous injection in the trial that compared them, which is what makes that comparison clean.{{cite:pmid-40544433}} Semaglutide's 2.4 mg is its approved weight-management dose, reached after a 16-week escalation. Cagrilintide has no approved dose, because it has no approval.</p><p>Cagrilintide's full dose detail, including the lower 1.0 mg arms used in the diabetes trials, is on its own record.</p>"
+      "html": "<p>REDEFINE 1 assigned a target of <b>2.4 mg once weekly</b> to each single-drug arm. The combination arm targeted 2.4 mg of each ingredient.{{cite:pmid-40544433}}</p><p>The single-drug cagrilintide target has no U.S. prescribing label. The <a href=\"/blog/cagrisema-dosing-schedule\">Glemway schedule</a> uses paired doses and allows two maintenance strengths.{{cite:fda-cagri}}{{cite:glemway}}</p>"
     },
     {
       "id": "status",
-      "heading": "Status: one approved, one investigational",
-      "html": "<p><b>Semaglutide</b> is an approved medicine, prescribed for type 2 diabetes and for weight management, with a label and a supply chain.</p><p><b>Cagrilintide</b> is investigational. It has never been approved anywhere as a single agent, and its route to market is as half of the fixed-dose combination, which is itself not yet approved. There is no legitimate way to obtain cagrilintide alone.</p><p>Records: <a href=\"/compounds/cagrilintide\">cagrilintide</a>, <a href=\"/compounds/semaglutide\">semaglutide</a>, and the combination at <a href=\"/stacks/cagrisema\">CagriSema</a>.</p>"
+      "heading": "Which products have FDA approval?",
+      "html": "<p><strong>Semaglutide alone.</strong> Wegovy has its own FDA indications, including weight management and reduction of cardiovascular risk in eligible patients.{{cite:wegovy}}</p><p><strong>Semaglutide with cagrilintide.</strong> The FDA approved <a href=\"/stacks/cagrisema\">Glemway</a> for adult weight management alongside a reduced-calorie diet and increased activity. Eligibility requires obesity or overweight with a weight-related condition. The label says the combination’s effect on major cardiovascular events has yet to be established.{{cite:glemway}}</p><p><strong>Cagrilintide alone.</strong> A search of Drugs@FDA on December 31 found only the combination. The approval does not cover separate cagrilintide vials.{{cite:fda-cagri}}</p>"
     },
     {
       "id": "choosing",
       "heading": "What the evidence lets you say",
-      "html": "<p><strong>Supported:</strong> semaglutide alone produces more weight loss than cagrilintide alone, measured directly in one trial at matched doses; cagrilintide alone produces a real but smaller effect, around 6% in pooled analysis, without a meaningful effect on blood sugar; the two together beat either; semaglutide reduces cardiovascular events and cagrilintide has no outcome data.</p><p><strong>Not supported:</strong> that cagrilintide is an alternative to semaglutide, since the programme treats it as an addition and there is no approved product; that its tolerability advantage is established, since the comparison of adverse events between the monotherapy arms is not published at that level; that any of this describes material sold outside the trials.</p><p>The practical answer to the question people ask is that it is not a choice anyone currently has: one of these is a medicine and the other exists only inside a development programme.</p>"
+      "html": "<p>The comparison supports a difference in average weight loss in the same trial. It cannot predict which treatment an individual will tolerate better.{{cite:pmid-40544433}}</p><p>Glemway already contains semaglutide. The label advises against taking it alongside another semaglutide product or another GLP-1 receptor agonist.{{cite:glemway}}</p>"
     },
     {
       "id": "mistakes",
       "heading": "Common mistakes in this comparison",
-      "html": "<ol class=\"list\"><li><strong>Treating cagrilintide as the more powerful new drug.</strong> Alone it produced less weight loss than semaglutide in the trial that tested both.</li><li><strong>Quoting the combination's figure for cagrilintide.</strong> The 22.7% belongs to both drugs together.</li><li><strong>Assuming an amylin drug helps blood sugar.</strong> Pooled analysis found no meaningful change in HbA1c on cagrilintide monotherapy.{{cite:pmid-42583410}}</li><li><strong>Comparing across trials when a within-trial comparison exists.</strong> This is one of the few pairs where it does.</li><li><strong>Reading investigational as nearly available.</strong> Cagrilintide has never been approved as a single agent anywhere.</li><li><strong>Ignoring the outcome data.</strong> One of these two has prevented cardiovascular events in a trial of 17,604 people.{{cite:pmid-37952131}}</li></ol>"
+      "html": "<ol class=\"list\"><li><strong>Treating cagrilintide as the more powerful new drug.</strong> Alone it produced less weight loss than semaglutide in the trial that tested both.</li><li><strong>Quoting the combination's figure for cagrilintide.</strong> The 22.7% belongs to both drugs together.</li><li><strong>Assuming an amylin drug helps blood sugar.</strong> Pooled analysis found no meaningful change in HbA1c on cagrilintide monotherapy.{{cite:pmid-42583410}}</li><li><strong>Comparing across trials when a within-trial comparison exists.</strong> This is one of the few pairs where it does.</li><li><strong>Confusing the two products.</strong> The U.S. approval covers the combination pen. It does not cover standalone cagrilintide.{{cite:fda-cagri}}</li><li><strong>Ignoring the outcome data.</strong> One of these two has prevented cardiovascular events in a trial of 17,604 people.{{cite:pmid-37952131}}</li></ol>"
     }
   ],
-  "prose_reviewed": true
+  "prose_reviewed": true,
+  "approval_labels": {
+    "cagrilintide": "FDA approved in Glemway only (2026)",
+    "semaglutide": "FDA approved alone and in Glemway"
+  }
 }

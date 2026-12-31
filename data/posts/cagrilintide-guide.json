@@ -5,11 +5,11 @@
   "category": "Research",
   "title": "Cagrilintide guide: how it works, the trial doses, CagriSema, and the diabetes medicines around it",
   "short_title": "Cagrilintide guide",
-  "excerpt": "Every cagrilintide guide on this site in one place, arranged by topic: how the amylin analogue works, the doses its trials used, CagriSema, the new weight-loss drugs, and the diabetes medicines it would join.",
-  "body": "<p><b>Cagrilintide</b> is a once-weekly amylin analogue from Novo Nordisk. On its own it reduced body weight by up to <b>10.8%</b> over 26 weeks in its dose-finding phase 2 trial [[1]], and combined with semaglutide as <b>CagriSema</b> it reduced weight by about <b>20%</b> over 68 weeks in adults without diabetes [[2]] and by about <b>14%</b> in adults with type 2 diabetes [[3]]. It is not approved anywhere yet.</p><p>This index lists every guide in the series. Each topic has one main guide and shorter guides underneath it that go deeper on one question. For the record itself, with every study, its tier and its source, start with the <a href=\"/compounds/cagrilintide\">cagrilintide compound record</a>. For the combination, the <a href=\"/stacks/cagrisema\">CagriSema record</a> is the main guide of its topic, and the head-to-head arms are on <a href=\"/compare/cagrilintide-vs-semaglutide\">cagrilintide vs semaglutide</a>.</p>",
+  "excerpt": "Find guides to cagrilintide, the FDA-approved Glemway combination, trial results, side effects and research into type 2 diabetes.",
+  "body": "<p><b>Cagrilintide</b> is a once-weekly amylin analogue from Novo Nordisk. On its own it reduced body weight by up to <b>10.8%</b> over 26 weeks in its dose-finding phase 2 trial [[1]], and combined with semaglutide as <b>CagriSema</b> it reduced weight by about <b>20%</b> over 68 weeks in adults without diabetes [[2]] and by about <b>14%</b> in adults with type 2 diabetes [[3]]. The FDA approved CagriSema as <b>Glemway</b> for weight management on December 17, 2026. Cagrilintide alone remains investigational in the U.S.[[4]][[5]]</p><p>This index lists every guide in the series. Each topic has one main guide and shorter guides underneath it that go deeper on one question. For the record itself, with every study, its tier and its source, start with the <a href=\"/compounds/cagrilintide\">cagrilintide compound record</a>. For the combination, the <a href=\"/stacks/cagrisema\">CagriSema record</a> is the main guide of its topic, and the head-to-head arms are on <a href=\"/compare/cagrilintide-vs-semaglutide\">cagrilintide vs semaglutide</a>.</p>",
   "seo": {
-    "title": "Cagrilintide Guide: Every Topic, From Dosing to CagriSema",
-    "description": "Every cagrilintide guide in one index: how it works, side effects, the trial doses, CagriSema, new weight-loss drugs and the diabetes medicines it would join."
+    "title": "Cagrilintide Guide | Glemway, CagriSema and Trial Results",
+    "description": "Find the Glemway label schedule, FDA timeline, side effect rates and evidence for cagrilintide alone and in combination with semaglutide."
   },
   "series": "cagrilintide",
   "role": "index",
@@ -70,6 +70,21 @@
       "url": "https://europepmc.org/article/MED/40544432",
       "published": "2025-06-22",
       "kind": "peer-reviewed"
+    },
+    {
+      "id": "fda-novel-drugs-2026",
+      "title": "FDA, Novel Drug Approvals for 2026, entry 60 (Glemway)",
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "published": "2026-12-17",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-cagri",
+      "title": "Drugs@FDA via openFDA · U.S. products containing cagrilintide, checked December 31, 2026",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cagrilintide&limit=100",
+      "published": "2026-12-31",
+      "kind": "regulatory",
+      "date_basis": "accessed"
     }
   ],
   "review": {
@@ -87,6 +102,10 @@
     {
       "date": "2026-11-08",
       "change": "Reviewed by Adam Mirando, PharmD."
+    },
+    {
+      "date": "2026-12-31",
+      "change": "Linked the CagriSema name to Glemway and clarified the U.S. approval."
     }
   ],
   "uniqueness_pct": 97.0

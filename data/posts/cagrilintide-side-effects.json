@@ -6,7 +6,7 @@
   "title": "Cagrilintide side effects: how often each one happened in the trials",
   "short_title": "Cagrilintide side effects",
   "excerpt": "The main cagrilintide side effects in trials were nausea, constipation and other stomach effects, in 41% to 63% of people on cagrilintide alone against 32% on placebo [[1]], plus injection-site reactions. Here is each rate, trial by trial.",
-  "body": "<p>The most common <b>cagrilintide side effects</b> in clinical trials were gastrointestinal: nausea, constipation and diarrhoea. In the phase 2 trial of cagrilintide alone, <b>41% to 63%</b> of participants on the drug had a gastrointestinal adverse event, depending on dose, against 32% on placebo, and nausea affected <b>20% to 47%</b> against 18% [[1]]. Injection-site (administration-site) reactions were among the most frequent events too [[1]]. Most stomach effects in the larger phase 3 trials were mild to moderate and transient [[2]].</p><p>This page sets out each rate from the trials that reported it, compares cagrilintide with semaglutide and placebo in the same trials, and says what is still unknown. It belongs to the guide on <a href=\"/blog/how-cagrilintide-works\">how cagrilintide works</a>; the trial doses behind these numbers are in <a href=\"/blog/cagrilintide-dosage\">cagrilintide dosage in the trials</a>, and the combination product has its own record, <a href=\"/stacks/cagrisema\">CagriSema</a>.</p>",
+  "body": "<p>The most common <b>cagrilintide side effects</b> in clinical trials were gastrointestinal: nausea, constipation and diarrhoea. In the phase 2 trial of cagrilintide alone, <b>41% to 63%</b> of participants on the drug had a gastrointestinal adverse event, depending on dose, against 32% on placebo, and nausea affected <b>20% to 47%</b> against 18% [[1]]. Injection-site (administration-site) reactions were among the most frequent events too [[1]]. Most stomach effects in the larger phase 3 trials were mild to moderate and transient [[2]].</p><p>This page sets out each rate from the trials that reported it, compares cagrilintide with semaglutide and placebo in the same trials, and says what is still unknown. It belongs to the guide on <a href=\"/blog/how-cagrilintide-works\">how cagrilintide works</a>; the trial doses behind these numbers are in <a href=\"/blog/cagrilintide-dosage\">cagrilintide dosage in the trials</a>, and the combination product has its own record, <a href=\"/stacks/cagrisema\">CagriSema</a>.</p><p>For the prescription combination, the FDA approved <a href=\"/stacks/cagrisema\">Glemway (CagriSema)</a> on December 17, 2026. Its label includes warnings about severe digestive reactions and pancreatitis. Rates from studies of cagrilintide alone cannot predict the risk for an individual using the pen.[[17]][[18]]</p>",
   "seo": {
     "title": "Cagrilintide Side Effects: Rates From Every Major Trial",
     "description": "Cagrilintide side effects in numbers: nausea, constipation, injection-site reactions and dropouts, trial by trial, compared with semaglutide and placebo."
@@ -55,7 +55,7 @@
     {
       "id": "unknowns",
       "heading": "What is not known about cagrilintide safety",
-      "html": "<ul><li><b>Long-term use.</b> The longest completed trials ran 68 weeks for weight loss [[2]]. The CagriSema cardiovascular-outcomes trial, REDEFINE 3, is still running [[5]].</li><li><b>Cagrilintide alone in phase 3.</b> The dedicated RENEW trials have started but not reported [[16]].</li><li><b>Rare events.</b> Trials of a few thousand people can miss uncommon harms; no regulator has yet reviewed the full safety file and published a label [[5]].</li><li><b>Products outside trials.</b> Every number on this page describes the manufacturer's drug in monitored trials. For anything sold under the name, identity, purity and dose are unknown, which adds risks no trial measured.</li></ul>"
+      "html": "<ul><li><b>Long-term use.</b> The longest completed trials ran 68 weeks for weight loss [[2]]. The CagriSema cardiovascular-outcomes trial, REDEFINE 3, is still running [[5]].</li><li><b>Cagrilintide alone in phase 3.</b> The dedicated RENEW trials have started but not reported [[16]].</li><li><b>Rare events.</b> Trials can miss uncommon harms. Review the Glemway prescribing information with a clinician for the combination’s warnings and contraindications.[[18]]</li><li><b>Unregulated products.</b> Trial rates cannot establish the safety, purity or strength of online research vials.[[19]]</li></ul>"
     }
   ],
   "faq": [
@@ -91,6 +91,10 @@
     {
       "date": "2026-11-08",
       "change": "Reviewed by Adam Mirando, PharmD."
+    },
+    {
+      "date": "2026-12-31",
+      "change": "Replaced the preapproval safety statement with Glemway warnings and clarified which trial rates apply to the combination."
     }
   ],
   "sources": [
@@ -205,6 +209,28 @@
       "url": "https://annualreport.novonordisk.com/2025/strategic-aspirations/innovation-and-therapeutic-focus.html",
       "published": "2026-02-04",
       "kind": "manufacturer"
+    },
+    {
+      "id": "fda-novel-drugs-2026",
+      "title": "FDA, Novel Drug Approvals for 2026, entry 60 (Glemway)",
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "published": "2026-12-17",
+      "kind": "regulatory"
+    },
+    {
+      "id": "glemway",
+      "title": "FDA · Glemway dual-chamber pen U.S. prescribing information. Sections 1–8 and 16. Table 1 and Medication Guide.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+      "published": "2026-12-17",
+      "kind": "regulatory"
+    },
+    {
+      "id": "fda-cagri",
+      "title": "Drugs@FDA via openFDA · U.S. products containing cagrilintide, checked December 31, 2026",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:cagrilintide&limit=100",
+      "published": "2026-12-31",
+      "kind": "regulatory",
+      "date_basis": "accessed"
     }
   ],
   "uniqueness_pct": 97.2
