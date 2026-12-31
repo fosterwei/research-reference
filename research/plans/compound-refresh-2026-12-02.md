@@ -147,3 +147,13 @@ Adam Mirando’s December 2 confirmation remains limited to 2026-12-02.1. Fresh 
 **Next routine checks** are Semaglutide, Tesamorelin and Tirzepatide in that order. Resume unfinished work or a confirmed release first and recheck U.S. status before drafting.
 
 **December 31 release handoff for Cagrilintide.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Cagrilintide revision 2026-12-25.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. The December 2 review applies to revision 2026-12-02.1 only. Clinical and protocol sign-off remain separate. See [PR #175](https://github.com/fosterwei/research-reference/pull/175) for merge and deployment status.
+
+## December 26 · Semaglutide editorial handoff
+
+[Draft PR #176](https://github.com/fosterwei/research-reference/pull/176) · [2026-12-26.2](https://research-reference-m9oe9wiyw-samyings-8318.vercel.app/compounds/semaglutide) · [commit 5aa7a7c](https://github.com/fosterwei/research-reference/commit/5aa7a7cefd15bd4144b5a015a46ed30b6bae9c60) · [Audit](../audits/semaglutide-2026-12-26.md)
+
+Research, drafting, independent audit, corrections and the rebuilt preview are complete. The exact product checks covered Wegovy and Ozempic injections and tablets, Glemway and the limits of the compounded-vial evidence. The corrected guide separates STEP 1 treatment weeks from elapsed weeks and includes two original community reports. All 26 mapped questions have a destination. The reviewer and date are unconfirmed. Release authorization, merge and live verification are pending. The draft is excluded from indexing.
+
+The [Cagrilintide correction](https://github.com/fosterwei/research-reference/pull/175) remains with the editor. Resume confirmed sign-offs first. Otherwise recheck the U.S. products for Tesamorelin, then Tirzepatide. Keep both audited revisions parked until their own reviews are confirmed.
+
+**December 31 release handoff for Semaglutide.** On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Semaglutide revision 2026-12-26.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. Clinical and protocol sign-off remain separate. See [PR #176](https://github.com/fosterwei/research-reference/pull/176) for merge and deployment status.

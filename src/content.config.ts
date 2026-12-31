@@ -32,6 +32,7 @@ const claim = z.object({
   dose_timeline: z.object({
     source_id: z.string().min(1),
     end_week: z.number().int().positive(),
+    week_basis: z.literal('treatment').optional(),
     steps: z.array(z.object({
       week: z.number().int().nonnegative(),
       amount: z.number().finite().positive(),

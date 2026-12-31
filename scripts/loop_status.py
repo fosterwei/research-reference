@@ -12,11 +12,11 @@ Columns follow docs/content-sop.md and docs/content-automation.md:
   S5 outl   an outline
   S6 uniq   uniqueness_pct written to the record
   S6 fmt    docs/design.md 9.10 minimums met in the built page
-  audit     research/audits/<slug>-*.md with a triage table
+  audit     research/audits/<slug>-<YYYY-MM-DD>.md with a triage table
   exit      the audit file carries an exit run (Part 3)
 The point is that skipping a stage shows up here rather than being remembered.
 """
-import glob, json, os, re, sys, pathlib
+import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 TYPES = {'compounds': 'compounds', 'stacks': 'stacks', 'comparisons': 'compare', 'posts': 'blog'}
 
@@ -34,8 +34,11 @@ def status():
         # A measured volume from any instrument counts: DataForSEO clickstream or Ads, or a Semrush export.
         # A recorded measured absence (key present, value null, with a source) counts too.
         vol = bool(qs) and all(any(k in (q.get('volume') or {}) for k in ('clickstream', 'google_ads', 'semrush')) for q in qs)
-        audits = glob.glob(str(ROOT / f'research/audits/{slug}-*.md'))
-        texts = [pathlib.Path(a).read_text(encoding='utf-8') for a in audits]
+        # A comparison such as semaglutide-vs-retatrutide has its own audit.
+        # Only a dated audit of this exact slug can complete the two review stages.
+        audits = (ROOT / 'research/audits').glob(f'{slug}-*.md')
+        texts = [a.read_text(encoding='utf-8') for a in audits
+                 if re.fullmatch(r'\d{4}-\d{2}-\d{2}', a.stem[len(slug) + 1:])]
         page = ROOT / 'dist' / t / slug / 'index.html'
         fmt = None
         if page.exists():
