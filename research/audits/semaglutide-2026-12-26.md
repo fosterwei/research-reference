@@ -178,3 +178,11 @@ Built from `dist/compounds/semaglutide/index.html`; live URL `https://research-r
 - The independent recheck cleared the corrected warnings, co-use details, navigation and chart. The preview is ready for the editor. Human editorial confirmation, separate protocol or clinical sign-off, release authorization, merge and live verification are all outstanding.
 
 At release, refresh against main and verify the exact revision, reviewer’s name, credential, LinkedIn URL and confirmed date. Recheck signed metadata, newly eligible routes, the sitemap, live canonical, chart and calculator. Do not carry over a signature from another page.
+
+## December 31, 2026 · Editorial confirmation and release
+
+On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Semaglutide revision 2026-12-26.2 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. Clinical and protocol sign-off remain separate.
+
+The audit above records the preview before sign-off. The approved content is preserved at [the reviewed commit](https://github.com/fosterwei/research-reference/commit/96fab583b1a323e96642be8fb565fbb71ac3e41c). The approval covers this guide only. The [pull request](https://github.com/fosterwei/research-reference/pull/176) tracks merge and deployment separately.
+
+The publication check found an uncited legacy ChEMBL placeholder in the internal regulatory status field. It now uses the reviewed summary and its existing FDA references for Wegovy, both Ozempic forms and Glemway. The guide text is unchanged.
