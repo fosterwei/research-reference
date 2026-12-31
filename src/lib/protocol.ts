@@ -4,7 +4,7 @@
 // FAQ answers. Every figure here is a field of a cited claim; nothing is
 // computed into a new dose.
 type DoseStep = { week: number; amount: number };
-type DoseTimeline = { source_id: string; end_week: number; steps: DoseStep[] };
+type DoseTimeline = { source_id: string; end_week: number; week_basis?: 'treatment'; steps: DoseStep[] };
 type DoseSource = { id: string; kind?: string };
 
 export type PClaim = {
@@ -99,7 +99,10 @@ export function doseFigureGroup(claims: PClaim[], sources: DoseSource[], slug?: 
   }
 
   const candidates = [...groups.values()];
-  return candidates.find((group) => group.claim.evidence_label === 'approved-label')
+  // A documented trial timeline drives the graph, lookup and SVG together.
+  // A separate product label may supply exact doses for the same compound.
+  return candidates.find((group) => doseFigureTimeline(group, sources))
+    ?? candidates.find((group) => group.claim.evidence_label === 'approved-label')
     ?? candidates.find((group) => group.claim.fields?.phase === 'maintenance' && group.doses.length > 1)
     ?? candidates.find((group) => group.doses.length > 1)
     ?? candidates[0] ?? firstCited;
@@ -117,6 +120,7 @@ export function doseFigureTimeline(group: DoseGroup | undefined, sources: DoseSo
     const dose = claim.fields?.dose;
     const targets = typeof dose === 'string' ? plottedDoses(dose) : [];
     if (!timeline || timeline.source_id !== first.source_id || timeline.end_week !== first.end_week ||
+      timeline.week_basis !== first.week_basis ||
       !claim.source_ids?.includes(timeline.source_id) || targets.length !== 1) return;
     const [target] = targets;
     const { steps, end_week: endWeek } = timeline;
@@ -131,6 +135,7 @@ export function doseFigureTimeline(group: DoseGroup | undefined, sources: DoseSo
   return {
     arms,
     endWeek: first.end_week,
+    treatmentWeeks: first.week_basis === 'treatment',
     sourceId: first.source_id,
     unit: group.doses[0].unit,
     frequency: frequency && !/^not stated/i.test(frequency) ? frequency : undefined,
@@ -139,12 +144,18 @@ export function doseFigureTimeline(group: DoseGroup | undefined, sources: DoseSo
 
 export type TrialDoseTimeline = NonNullable<ReturnType<typeof doseFigureTimeline>>;
 
-export function trialDoseLookup({ arms, endWeek }: TrialDoseTimeline) {
+export function trialDoseLookup({ arms, endWeek, treatmentWeeks }: TrialDoseTimeline) {
   const weeks = [...new Set(arms.flatMap(({ steps }) => steps.map(({ week }) => week)))].sort((a, b) => a - b);
-  const columns = weeks.map((week, index) => ({
-    week,
-    label: index === weeks.length - 1 ? `Weeks ${week}–${endWeek}` : `Week ${week}`,
-  }));
+  const columns = weeks.map((week, index) => {
+    // Some registries number the first treatment week 1. The plotted change
+    // after four elapsed weeks then applies to treatment weeks 5 through 8.
+    if (treatmentWeeks) {
+      const start = week + 1;
+      const end = weeks[index + 1] ?? endWeek;
+      return { week, label: start === end ? `Week ${start}` : `Weeks ${start}–${end}` };
+    }
+    return { week, label: index === weeks.length - 1 ? `Weeks ${week}–${endWeek}` : `Week ${week}` };
+  });
   const rows = arms.map(({ target, steps }) => ({
     target,
     cells: weeks.map((week) => {

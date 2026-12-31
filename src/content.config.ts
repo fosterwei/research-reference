@@ -32,6 +32,7 @@ const claim = z.object({
   dose_timeline: z.object({
     source_id: z.string().min(1),
     end_week: z.number().int().positive(),
+    week_basis: z.literal('treatment').optional(),
     steps: z.array(z.object({
       week: z.number().int().nonnegative(),
       amount: z.number().finite().positive(),
@@ -87,6 +88,11 @@ const compounds = defineCollection({
     aliases: z.array(z.string()).default([]),
     evidence_tier: evidenceLabel,
     comparison_peers: z.array(z.string()).default([]),
+    // A preset product may have verified study masses but no vial conversions.
+    calculator_context: z.object({
+      note: z.string().trim().min(1),
+      source_id: z.string().trim().min(1),
+    }).optional(),
     dose_chart: z.object({
       title: z.string().trim().max(60).optional(),
       caption: z.string().trim().optional(),

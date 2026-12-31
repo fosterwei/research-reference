@@ -188,3 +188,9 @@ Built from `dist/compounds/tesamorelin/index.html`; live URL `https://research-r
 The content heuristic stayed at 46/100, AI citation readiness at 60/100 and Flesch at 29. The score still reflects technical language and a missing reviewer. The tool checks legacy reviewer wording and rewards direct quotations. The contract uses plain summaries and a confirmed Article.editor. The visible pending message appears beneath the H1 and in Sources.
 
 The corrected preview is ready for editorial review. Human confirmation, separate clinical or protocol sign-off, release authorization, merge and live verification remain outstanding. At release, recheck current labels and the base branch, confirm the reviewer’s name, credential, profile link and actual review date for this exact revision, and verify the rendered byline and Article.editor. Rebuild and check the public canonical, calculator, assets and sitemap after deployment.
+
+## December 31, 2026 · Editorial confirmation and release
+
+On December 31, 2026 the owner confirmed [Adam Mirando](https://www.linkedin.com/in/adam-mirando-41772ba9/), PharmD, reviewed Tesamorelin revision 2026-12-27.3 in December 2026 and authorized publication. The record uses the confirmation date internally and displays December 2026. The earlier September 29 credit applies only to that edition. Clinical and protocol sign-off remain separate.
+
+The audit above records the preview before sign-off. The approved content is preserved at [the reviewed commit](https://github.com/fosterwei/research-reference/commit/a917b0039f4d1179fc698e053f9e4d95cfec83c3). The approval covers this guide only. The [pull request](https://github.com/fosterwei/research-reference/pull/177) tracks merge and deployment separately.
