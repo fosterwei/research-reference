@@ -201,6 +201,9 @@
       .numeric-table { table-layout: fixed; font-size: .85rem; }
       .numeric-table th, .numeric-table td { padding: .55rem .4rem; overflow-wrap: anywhere; }
       .numeric-table th:first-child { width: 42%; }
+      /* Let the treatment name take the space left by the shorter placebo column. */
+      .safety-rates { table-layout: auto; }
+      .safety-rates th { overflow-wrap: normal; }
       .timeline-table { table-layout: fixed; font-size: .85rem; }
       .timeline-table th, .timeline-table td { padding: .55rem .4rem; overflow-wrap: anywhere; }
       .timeline-table th:first-child { width: 19%; }
